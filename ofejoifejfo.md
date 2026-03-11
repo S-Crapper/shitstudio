@@ -1338,3 +1338,5 @@ cp -r ~/Downloads/OP/zrythm-1/data/css-themes/ ~/usr/local/share/zrythm/themes/c
 cp -r ~/Downloads/OP/zrythm-1/data/icon-themes/zrythm-dark ~/.local/share/icons/
 cp ~/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
 /usr/local/bin/zrythm
+
+cp /Users/bigguy/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/

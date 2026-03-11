@@ -17,6 +17,11 @@ $dialog_bg_color: $bg_dark_variant1;
 @define-color window_bg_color #{$window_bg_color};
 @define-color dialog_bg_color #{$dialog_bg_color};
 
+// Set default text color to black
+* {
+  color: $text_color;
+}
+
 /* taken from libadwaita */
 $ease-out-quad: cubic-bezier(0.25, 0.46, 0.45, 0.94);
 $focus_transition: outline-color 200ms $ease-out-quad,
@@ -33,7 +38,7 @@ $focus_border_color:  gtkalpha($accent_color, 0.5);
 entry selection,
 :not(.sourceview) > text selection
 {
-  color: $bg_lighter_variant1;
+  color: $text_color;
   background-color: $z_yellow;
 }
 

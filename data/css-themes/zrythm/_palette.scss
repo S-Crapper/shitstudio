@@ -16,10 +16,10 @@ $bg_light_variant1: #FAFAFA;
 $bg_light_variant2: #F5F5F5;
 $bg_lighter_variant1: #FFFFFF;
 $bg_lighter_variant2: #FFFFFF;
-$dark_variant1: #878787;
-$dark_variant2: #919191;
-$light_variant1: #FFFFFF;
-$light_variant2: #FFFFFF;
+$dark_variant1: #484848;
+$dark_variant2: #616161;
+$light_variant1: #2f2f2f;
+$light_variant2: #626262;
 $bright_green: #637E86;
 $darkish_green: #92ADB5;
 $dark_orange: #DB4B1F;
@@ -43,4 +43,5 @@ $highlight_both_fg: black;
 /* see https://coolors.co/ to generate more or use GPick */
 
 /* other colors */
+$text_color: black;
 $dim_fg: gtkalpha(currentColor, .55);

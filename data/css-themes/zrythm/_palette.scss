@@ -1,0 +1,46 @@
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-License-Identifier: LGPL-2.1-or-later
+/*
+ * These are used as variables in other sass files.
+ * Theme authors can declare whatever they want here.
+ */
+
+@import '_functions';
+
+$bg_color: #C2C7C7;
+$bg_dark_variant1: #B2B8B8;
+$bg_dark_variant2: #A2AAAA;
+$bg_darker_variant1: #9DA5A5;
+$bg_darker_variant2: #828C8C;
+$bg_light_variant1: #CFD3D3;
+$bg_light_variant2: #CACECE;
+$bg_lighter_variant1: #DADDDD;
+$bg_lighter_variant2: #D5D8D8;
+$dark_variant1: #5A6363;
+$dark_variant2: #646D6D;
+$light_variant1: #FFFFFF;
+$light_variant2: #FFFFFF;
+$bright_green: #637E86;
+$darkish_green: #92ADB5;
+$dark_orange: #00D38D;
+$darker_orange: #00A36D;
+$z_yellow: #DB4B1F;
+$bright_orange: #D9633F;
+$z_purple: #B6258F;
+$matcha: #03C3D5;
+$hover_color: gtkalpha(white, 0.05);
+$selection_color: gtkalpha(white, 0.05);
+$light_blueish: gtkalpha(#1aa3ff, 0.2);
+$prefader_send: #3C6AB6;
+$postfader_send: #A557C1;
+$highlight_scale_bg: #648DCE;
+$highlight_chord_bg: #3C6AB6;
+$highlight_both_bg: #2A4C83;
+$highlight_scale_fg: #F19223;
+$highlight_bass_fg: white;
+$highlight_both_fg: white;
+
+/* see https://coolors.co/ to generate more or use GPick */
+
+/* other colors */
+$dim_fg: gtkalpha(currentColor, .55);

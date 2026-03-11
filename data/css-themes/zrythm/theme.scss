@@ -175,7 +175,7 @@ button {
   }
 
   &.channel-slot-activate-btn {
-    border-radius: 100px;
+    border-radius: 0;
     min-height: 0px;
     min-width: 0px;
     padding: 4px;
@@ -236,7 +236,7 @@ modulator-view two-col-expander-box
   margin: 4px;
   border-style: solid;
   border-width: 2px;
-  border-radius: 6px;
+  border-radius: 0;
   /* FIXME use predefined colors */
   border-color: #555555;
 
@@ -258,14 +258,14 @@ modulator-view two-col-expander-box
 .inspector
 {
   .fader-controls-expander buttonbox {
-    border-bottom-left-radius: 6px;
-    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
   }
 
   expander-box >button,
   two-col-expander-box>button {
-    border-top-left-radius: 6px;
-    border-top-right-radius: 6px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
   }
 }
 
@@ -296,7 +296,7 @@ channel {
     /*margin: 5px;*/
     border-style: none;
     border-width: 2px;
-    border-radius: 8px;
+    border-radius: 0;
     /* FIXME use predefined colors */
     border-color: #BBBBBB;
 
@@ -430,7 +430,7 @@ popover.snap-grid-popover button.note-type {
 .selected-element {
   border: 2px solid gtkalpha(#ccc, 0.4);
   padding: 1px;
-  border-radius: 3px;
+  border-radius: 0;
 }
 
 .selectable-element {
@@ -510,7 +510,7 @@ channel-slot {
 }
 
 channel-slot {
-  border-radius: 6px;
+  border-radius: 0;
   margin: 1px;
 
   &.empty {
@@ -559,7 +559,7 @@ fader {
 .signal-preview {
   border-color: gtkalpha(white,0.2);
   border-style: solid;
-  border-radius: 4px;
+  border-radius: 0;
   border-width: 1px;
 }
 

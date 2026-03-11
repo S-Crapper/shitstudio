@@ -1316,7 +1316,25 @@ cd ~/Downloads/OP/operator-1
 
 /usr/local/bin/zrythm
 
+
+
 zrythm
 
 cp ~/Downloads/OP/zrythm-1/data/css-themes/ ~/.local/share/zrythm/themes/css
- cp -r ~/Downloads/OP/zrythm-1/data/css-themes/ ~/.local/share/zrythm/themes/css
+ cp -r ~/Downloads/OP/zrythm-1/data/css-themes/ ~/usr/local/share/zrythm/themes/css
+ cp -r ~/Downloads/OP/zrythm-1/data/icon-themes/zrythm-dark ~/.local/share/icons/
+
+# Copy the CSS theme
+cp ~/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
+
+
+meson setup build --prefix=/usr/local -Dbuildtype=release  -Duser_manual=false  -Dtests=false  -Dmanpage=false  -Djack=disabled  -Dx11=disabled --wipe
+meson compile -C build --wipe
+sudo meson install -C build
+cp -r ~/Downloads/OP/zrythm-1/data/icon-themes/zrythm-dark ~/.local/share/icons/
+cp ~/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
+cp ~/Downloads/OP/zrythm-1/data/css-themes/ ~/.local/share/zrythm/themes/css
+cp -r ~/Downloads/OP/zrythm-1/data/css-themes/ ~/usr/local/share/zrythm/themes/css
+cp -r ~/Downloads/OP/zrythm-1/data/icon-themes/zrythm-dark ~/.local/share/icons/
+cp ~/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
+/usr/local/bin/zrythm

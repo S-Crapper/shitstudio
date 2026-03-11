@@ -7,29 +7,29 @@
 
 @import '_functions';
 
-$bg_color: #C2C7C7;
-$bg_dark_variant1: #B2B8B8;
-$bg_dark_variant2: #A2AAAA;
-$bg_darker_variant1: #9DA5A5;
-$bg_darker_variant2: #828C8C;
-$bg_light_variant1: #CFD3D3;
-$bg_light_variant2: #CACECE;
-$bg_lighter_variant1: #DADDDD;
-$bg_lighter_variant2: #D5D8D8;
-$dark_variant1: #5A6363;
-$dark_variant2: #646D6D;
+$bg_color: #EDEDED;
+$bg_dark_variant1: #DEDEDE;
+$bg_dark_variant2: #CECECE;
+$bg_darker_variant1: #C9C9C9;
+$bg_darker_variant2: #B0B0B0;
+$bg_light_variant1: #FAFAFA;
+$bg_light_variant2: #F5F5F5;
+$bg_lighter_variant1: #FFFFFF;
+$bg_lighter_variant2: #FFFFFF;
+$dark_variant1: #878787;
+$dark_variant2: #919191;
 $light_variant1: #FFFFFF;
 $light_variant2: #FFFFFF;
 $bright_green: #637E86;
 $darkish_green: #92ADB5;
-$dark_orange: #00D38D;
-$darker_orange: #00A36D;
+$dark_orange: #DB4B1F;
+$darker_orange: #a23513;
 $z_yellow: #DB4B1F;
 $bright_orange: #D9633F;
 $z_purple: #B6258F;
 $matcha: #03C3D5;
-$hover_color: gtkalpha(white, 0.05);
-$selection_color: gtkalpha(white, 0.05);
+$hover_color: gtkalpha(black, 0.05);
+$selection_color: gtkalpha(black, 0.05);
 $light_blueish: gtkalpha(#1aa3ff, 0.2);
 $prefader_send: #3C6AB6;
 $postfader_send: #A557C1;
@@ -37,8 +37,8 @@ $highlight_scale_bg: #648DCE;
 $highlight_chord_bg: #3C6AB6;
 $highlight_both_bg: #2A4C83;
 $highlight_scale_fg: #F19223;
-$highlight_bass_fg: white;
-$highlight_both_fg: white;
+$highlight_bass_fg: black;
+$highlight_both_fg: black;
 
 /* see https://coolors.co/ to generate more or use GPick */
 

@@ -16,9 +16,22 @@ $dialog_bg_color: $bg_dark_variant1;
 @define-color accent_bg_color #{$bright_orange};
 @define-color window_bg_color #{$window_bg_color};
 @define-color dialog_bg_color #{$dialog_bg_color};
+@define-color window_fg_color #{$text_color};
+@define-color text_fg_color #{$text_color};
+@define-color foreground #{$text_color};
 
 // Set default text color to black
 * {
+  color: $text_color;
+}
+
+/* Ensure text in common widgets is black */
+entry, 
+text,
+label,
+button,
+button label,
+{
   color: $text_color;
 }
 

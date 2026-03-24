@@ -45,3 +45,71 @@ $highlight_both_fg: white;
 /* other colors */
 $text_color: rgb(255, 255, 255);
 $dim_fg: gtkalpha(currentColor, .55);
+
+/* ========== ADDITIONAL COLOR VARIANTS ========== */
+/* extended neutral grays for more granular control */
+$gray_100: #1A1A1A;
+$gray_200: #2D2D2D;
+$gray_300: #404040;
+$gray_400: #595959;
+$gray_500: #808080;
+$gray_600: #A6A6A6;
+$gray_700: #CCCCCC;
+$gray_800: #E0E0E0;
+$gray_900: #F5F5F5;
+
+/* expanded accent and highlight colors */
+$accent_red: #E74C3C;
+$accent_red_light: #EC7063;
+$accent_red_dark: #C0392B;
+
+$accent_blue: #3498DB;
+$accent_blue_light: #5DADE2;
+$accent_blue_dark: #2874A6;
+
+$accent_green: #27AE60;
+$accent_green_light: #52BE80;
+$accent_green_dark: #1E8449;
+
+$accent_cyan: #16A085;
+$accent_cyan_light: #48C9B0;
+$accent_cyan_dark: #117A65;
+
+$accent_pink: #E84393;
+$accent_pink_light: #EC6BA9;
+$accent_pink_dark: #C71F7A;
+
+/* semantic UI colors */
+$success_color: #27AE60;
+$warning_color: #F39C12;
+$error_color: #E74C3C;
+$info_color: #3498DB;
+
+$success_bg: gtkalpha($success_color, 0.15);
+$warning_bg: gtkalpha($warning_color, 0.15);
+$error_bg: gtkalpha($error_color, 0.15);
+$info_bg: gtkalpha($info_color, 0.15);
+
+/* border and divider colors */
+$border_color: $gray_300;
+$border_color_light: $gray_200;
+$border_color_dark: $gray_400;
+$divider_color: gtkalpha($gray_400, 0.3);
+
+/* ========== CORNER RADIUS VARIABLES ========== */
+/* standardized corner radius for consistent design */
+$radius_none: 0;
+$radius_sm: 2px;
+$radius_md: 4px;
+$radius_lg: 6px;
+$radius_xl: 8px;
+$radius_xxl: 12px;
+$radius_full: 50%;
+
+/* semantic radius usage */
+$radius_button: $radius_md;
+$radius_input: $radius_md;
+$radius_card: $radius_lg;
+$radius_modal: $radius_lg;
+$radius_popover: $radius_md;
+$radius_tooltip: $radius_sm;

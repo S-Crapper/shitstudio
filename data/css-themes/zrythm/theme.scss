@@ -33,6 +33,25 @@ button,
 button label,
 {
   color: $text_color;
+  border-radius: 0;
+}
+
+/* Force sharp corners on all GTK widgets */
+button,
+entry,
+textview,
+popover,
+revealer,
+expander,
+treeview,
+listview,
+columnview,
+menubutton,
+dropdown,
+.linked button:first-child,
+.linked button:last-child
+{
+  border-radius: 0;
 }
 
 /* taken from libadwaita */

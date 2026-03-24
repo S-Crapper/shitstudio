@@ -1340,3 +1340,38 @@ cp ~/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share
 /usr/local/bin/zrythm
 
 cp /Users/bigguy/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
+
+
+
+
+
+C
+
+rm -rf ~/.local/share/zrythm/
+rm -rf ~/.config/zrythm/
+
+cd ~/Downloads/OP/zrythm-1
+
+
+rm -rf build
+
+
+meson setup build --prefix=/usr/local \
+      -Dbuildtype=release \
+      -Duser_manual=false \
+      -Dtests=false \
+      -Dmanpage=false \
+      -Djack=disabled \
+      -Dx11=disabled
+
+
+meson compile -C build
+
+
+sudo meson install -C build
+
+sudo cp /usr/local/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema.xml \
+        /opt/homebrew/share/glib-2.0/schemas/
+sudo glib-compile-schemas /opt/homebrew/share/glib-2.0/schemas/
+
+/usr/local/bin/zrythm

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -39,7 +39,7 @@ typedef struct PortIdentifier  PortIdentifier;
 /** Causes loud volume in when < 1k. */
 #define FADER_DEFAULT_FADE_FRAMES_SHORT 1024
 #define FADER_DEFAULT_FADE_FRAMES \
-  (ZRYTHM_TESTING ? FADER_DEFAULT_FADE_FRAMES_SHORT : 8192)
+  (SHITSTUDIO_TESTING ? FADER_DEFAULT_FADE_FRAMES_SHORT : 8192)
 
 #define FADER_FADE_FRAMES_FOR_TYPE(f) \
   ((f)->type == FADER_TYPE_MONITOR \

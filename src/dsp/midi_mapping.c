@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/control_port.h"
 #include "dsp/midi_event.h"
@@ -11,7 +11,7 @@
 #include "utils/arrays.h"
 #include "utils/flags.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 static MidiMapping *
 create_midi_mapping (void)
@@ -92,7 +92,7 @@ midi_mappings_bind_at (
       g_message ("bounded MIDI mapping from %s to %s", str, dest_port->id.label);
     }
 
-  if (fire_events && ZRYTHM_HAVE_UI)
+  if (fire_events && SHITSTUDIO_HAVE_UI)
     {
       EVENTS_PUSH (ET_MIDI_BINDINGS_CHANGED, NULL);
     }
@@ -119,7 +119,7 @@ midi_mappings_unbind (MidiMappings * self, int idx, bool fire_events)
 
   object_free_w_func_and_null (midi_mapping_free, mapping_before);
 
-  if (fire_events && ZRYTHM_HAVE_UI)
+  if (fire_events && SHITSTUDIO_HAVE_UI)
     {
       EVENTS_PUSH (ET_MIDI_BINDINGS_CHANGED, NULL);
     }

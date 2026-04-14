@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2018-2019, 2022-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2019, 2022-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #include "dsp/tracklist.h"
@@ -9,7 +9,7 @@
 #include "gui/widgets/tracklist_header.h"
 #include "project.h"
 #include "utils/resources.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 G_DEFINE_TYPE (TracklistHeaderWidget, tracklist_header_widget, GTK_TYPE_WIDGET)
 

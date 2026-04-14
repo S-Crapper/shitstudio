@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: 2014-2016 David Robillard <d@drobilla.net>
 // SPDX-License-Identifier: ISC
 

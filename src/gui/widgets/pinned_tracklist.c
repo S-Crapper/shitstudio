@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2018-2019, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2019, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #include "dsp/engine.h"
@@ -14,7 +14,7 @@
 #include "gui/widgets/track.h"
 #include "project.h"
 #include "utils/gtk.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 G_DEFINE_TYPE (PinnedTracklistWidget, pinned_tracklist_widget, GTK_TYPE_BOX)
 

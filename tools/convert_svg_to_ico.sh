@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 #
 # Convert SVG to ICO using ImageMagick, with transparent background and multi-size icons
 # from https://gist.github.com/azam/3b6995a29b9f079282f3

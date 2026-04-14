@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \mainpage Documentation
@@ -7,8 +7,8 @@
  * \section introduction Introduction
  *
  * This documentation is aimed at developers wishing
- * to study the source code or contribute to Zrythm.
- * This is a general outline of how Zrythm works, and
+ * to study the source code or contribute to Shitstudio.
+ * This is a general outline of how Shitstudio works, and
  * more detailed information can be found by looking
  * at each tab above.
  *
@@ -16,7 +16,7 @@
  * Pages and Modules above
  *
  * The main structs to look at would be Project
- * and Zrythm (inc/project.h and inc/zrythm.h)
+ * and Shitstudio (inc/project.h and inc/shitstudio.h)
  *
  * \section contributing Contributing
  *

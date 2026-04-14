@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -24,7 +24,7 @@
  * ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -41,8 +41,8 @@
 #include "utils/datetime.h"
 #include "utils/io.h"
 #include "utils/string.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <gtk/gtk.h>
 
@@ -280,10 +280,10 @@ _backtrace_get (
   if (state && msg_str)
     {
 
-      if (write_to_file && ZRYTHM)
+      if (write_to_file && SHITSTUDIO)
         {
           char * str_datetime = datetime_get_for_filename ();
-          char * user_bt_dir = zrythm_get_dir (ZRYTHM_DIR_USER_BACKTRACE);
+          char * user_bt_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_BACKTRACE);
           char * backtrace_filepath = g_strdup_printf (
             "%s%sbacktrace_%s.txt", user_bt_dir, G_DIR_SEPARATOR_S,
             str_datetime);

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __TEST_HELPERS_PLUGIN_MANAGER_H__
 #define __TEST_HELPERS_PLUGIN_MANAGER_H__
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "plugins/plugin_manager.h"
@@ -19,7 +19,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -75,7 +75,7 @@ test_plugin_manager_get_plugin_setting (
 {
   {
     char * basename = g_path_get_basename (pl_bundle);
-    char * tmpdir = g_dir_make_tmp ("zrythm_vst_XXXXXX", NULL);
+    char * tmpdir = g_dir_make_tmp ("shitstudio_vst_XXXXXX", NULL);
     char * dest_path = g_build_filename (tmpdir, basename, NULL);
     if (g_str_has_suffix (pl_bundle, "vst3"))
       {

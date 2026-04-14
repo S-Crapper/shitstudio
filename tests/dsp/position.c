@@ -1,18 +1,18 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/position.h"
 #include "utils/math.h"
 #include "utils/string.h"
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_conversions (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos;
   position_init (&pos);
@@ -23,13 +23,13 @@ test_conversions (void)
   position_from_frames (&pos, 10000);
   g_assert_cmpint ((int) pos.ticks, >, 0);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_get_totals (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos;
   position_init (&pos);
@@ -105,13 +105,13 @@ test_get_totals (void)
     ret, ==,
     position_get_total_beats (&pos, true) * (int) TRANSPORT->sixteenths_per_beat);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_set_to (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position     pos;
   const char * expect = "4.1.1.0";
@@ -126,13 +126,13 @@ test_set_to (void)
   position_to_string (&pos, res);
   g_assert_true (string_contains_substr (res, expect));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_print_position (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   g_debug ("---");
 
@@ -154,13 +154,13 @@ test_print_position (void)
 
   g_debug ("---");
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_position_from_ticks (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos;
   double   ticks = 50000.0;
@@ -172,13 +172,13 @@ test_position_from_ticks (void)
     math_round_double_to_signed_32 (ticks / TRANSPORT->ticks_per_bar + 1));
   g_assert_cmpint (position_get_bars (&pos, true), >, 0);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_position_to_frames (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos;
   double   ticks = 50000.0;
@@ -190,13 +190,13 @@ test_position_to_frames (void)
     frames, ==,
     math_round_double_to_signed_64 (AUDIO_ENGINE->frames_per_tick * ticks));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_get_total_beats (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position start_pos = { .ticks = 4782.3818594104323, .frames = 69376 };
   Position end_pos = { .ticks = 4800.0290249433119, .frames = 69632 };
@@ -213,13 +213,13 @@ test_get_total_beats (void)
   beats = position_get_total_beats (&end_pos, false);
   g_assert_cmpint (beats, ==, 5);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_position_benchmarks (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   double   ticks = 50000.0;
   gint64   loop_times = 5;
@@ -241,13 +241,13 @@ test_position_benchmarks (void)
     }
   g_message ("time: %ld", total_time / loop_times);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_snap (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   g_assert_cmpint (SNAP_GRID_TIMELINE->snap_note_length, ==, NOTE_LENGTH_BAR);
 
@@ -296,7 +296,7 @@ test_snap (void)
   g_message ("cur pos %s test pos %s", buf1, buf2);
   g_assert_cmppos (&cur_pos, &test_pos);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

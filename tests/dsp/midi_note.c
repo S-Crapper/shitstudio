@@ -1,13 +1,13 @@
-// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/midi_note.h"
 #include "dsp/region.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 

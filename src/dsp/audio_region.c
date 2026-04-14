@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <inttypes.h>
 
@@ -26,7 +26,7 @@
 #include "utils/io.h"
 #include "utils/math.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -318,7 +318,7 @@ audio_region_fill_stereo_ports (
   /* if timestretching in the timeline, skip processing */
   if (
     G_UNLIKELY (
-      ZRYTHM_HAVE_UI && MW_TIMELINE
+      SHITSTUDIO_HAVE_UI && MW_TIMELINE
       && MW_TIMELINE->action == UI_OVERLAY_ACTION_STRETCHING_R))
     {
       dsp_fill (

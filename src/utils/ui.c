@@ -1,9 +1,9 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2020 Ryan Gonzalez <rymg19 at gmail dot com>
 // SPDX-FileCopyrightText: © 2024 Miró Allard <miro.allard@pm.me>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <math.h>
 
@@ -32,7 +32,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -157,7 +157,7 @@ ui_show_message_full (
 
   /* if have UI, also show a message dialog */
   AdwDialog * win = NULL;
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       AdwAlertDialog * dialog =
         ADW_ALERT_DIALOG (adw_alert_dialog_new (title, buf));

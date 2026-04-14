@@ -1,6 +1,6 @@
 // clang-format off
 // SPDX-FileCopyrightText: © 2022 Robert Panovics <robert dot panovics at gmail dot com>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 /**

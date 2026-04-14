@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/chord_descriptor.h"
 #include "dsp/scale.h"
@@ -8,7 +8,7 @@
 #include "settings/chord_preset_pack_manager.h"
 #include "utils/gtk.h"
 #include "utils/resources.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 

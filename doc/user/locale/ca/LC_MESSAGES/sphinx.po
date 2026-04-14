@@ -1,16 +1,16 @@
-# Catalan translations for Zrythm package.
-# Copyright (C) 2018-2022 The Zrythm contributors
-# This file is distributed under the same license as the Zrythm package.
-#  <alex@zrythm.org>, 2022.
+# Catalan translations for Shitstudio package.
+# Copyright (C) 2018-2022 The Shitstudio contributors
+# This file is distributed under the same license as the Shitstudio package.
+#  <alex@shitstudio.org>, 2022.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Zrythm 1.0.0-alpha.28\n"
+"Project-Id-Version: Shitstudio 1.0.0-alpha.28\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-01-22 17:46+0000\n"
 "PO-Revision-Date: 2022-02-19 21:56+0000\n"
 "Last-Translator: Maite Guix <maite.guix@gmail.com>\n"
-"Language-Team: Catalan <https://hosted.weblate.org/projects/zrythm/"
+"Language-Team: Catalan <https://hosted.weblate.org/projects/shitstudio/"
 "user-manual-sphinx/ca/>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"

@@ -1,8 +1,8 @@
-SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-SPDX-License-Identifier: LicenseRef-ZrythmLicense
+SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 [description]
-Zrythm is a digital audio workstation designed to be
+Shitstudio is a digital audio workstation designed to be
 featureful and easy to use.  It offers unlimited automation options, LV2
 plugin support, JACK support and chord assistance.
 
@@ -11,27 +11,27 @@ plugin support, JACK support and chord assistance.
 .BR LV2_PATH
 Specify custom path for scanning LV2 plugins
 .TP
-.BR ZRYTHM_DSP_THREADS
+.BR SHITSTUDIO_DSP_THREADS
 Number of threads to use for DSP, including the main one
 .TP
-.BR ZRYTHM_SKIP_PLUGIN_SCAN
+.BR SHITSTUDIO_SKIP_PLUGIN_SCAN
 Disable plugin scanning
 .TP
-.BR ZRYTHM_DEBUG
+.BR SHITSTUDIO_DEBUG
 Show additional debug info about objects
 
 [files]
 .TP
-.R \fI<zrythm_path>/log\fR
-Log files for each Zrythm run
+.R \fI<shitstudio_path>/log\fR
+Log files for each Shitstudio run
 .TP
-.R \fI<zrythm_path>/templates\fR
+.R \fI<shitstudio_path>/templates\fR
 Project templates
 .TP
-.R \fI<zrythm_path>/themes\fR
+.R \fI<shitstudio_path>/themes\fR
 User themes
 .TP
-.R \fI<zrythm_path>/cached_vst_descriptors.yaml\fR
+.R \fI<shitstudio_path>/cached_vst_descriptors.yaml\fR
 Cached VST plugin descriptors
 
 [author]

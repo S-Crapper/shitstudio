@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/audio_region.h"
 #include "dsp/audio_track.h"
@@ -25,7 +25,7 @@
 #include "utils/mem.h"
 #include "utils/mpmc_queue.h"
 #include "utils/objects.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 
@@ -719,7 +719,7 @@ add_events_from_midi_cc_control_ports (
         }
       else if (cc->id.flags2 & PORT_FLAG2_MIDI_POLY_KEY_PRESSURE)
         {
-#if ZRYTHM_TARGET_VER_MAJ > 1
+#if SHITSTUDIO_TARGET_VER_MAJ > 1
           /* TODO - unsupported in v1 */
 #endif
         }

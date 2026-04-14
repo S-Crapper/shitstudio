@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 .. _track-inspector:
@@ -172,7 +172,7 @@ Signal Flow
 To give a better picture of how the signal flows across the different parts of a track,
 the signal flow for an instrument track is displayed below.
 
-.. seealso:: See the :ref:`Routing chapter <routing/intro:Routing>` for more info on how Zrythm handles signals.
+.. seealso:: See the :ref:`Routing chapter <routing/intro:Routing>` for more info on how Shitstudio handles signals.
 
 .. graphviz::
    :align: center

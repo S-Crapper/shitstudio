@@ -1,16 +1,16 @@
-.. SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
-.. sectionauthor:: Alexandros Theodotou <alex@zrythm.org>
+.. sectionauthor:: Alexandros Theodotou <alex@shitstudio.org>
 
 .. _preferences:
 
 Preferences
 ===========
 
-Zrythm has a Preferences dialog containing all
+Shitstudio has a Preferences dialog containing all
 of the global settings that can be accessed by
 clicking the gear icon or with :kbd:`Control-,`
 
@@ -24,9 +24,9 @@ Preferences are grouped by sections, such as
 each item in the preferences contains a description
 that explains what it does (when not self-explanatory).
 
-.. important:: Zrythm must be restarted for some changes to take effect.
+.. important:: Shitstudio must be restarted for some changes to take effect.
 
-.. note:: Zrythm stores these preferences using
+.. note:: Shitstudio stores these preferences using
    the GSettings mechanism, which comes with the
    ``gsettings`` command for changing settings
    from the command line, or the optional GUI tool
@@ -34,8 +34,8 @@ that explains what it does (when not self-explanatory).
 
    Normally, you shouldn't need to access any of
    these settings this way and it is not recommended to
-   edit them this way as Zrythm validates some settings
-   before it saves them (Zrythm also uses some settings
+   edit them this way as Shitstudio validates some settings
+   before it saves them (Shitstudio also uses some settings
    internally), but this can be useful for debugging problems.
 
 Searching
@@ -57,11 +57,11 @@ Notable Preferences
 
 Below is a list of notable preference items with some comments about them.
 
-Zrythm User Path
+Shitstudio User Path
 ~~~~~~~~~~~~~~~~
 
-This is the path where Zrythm will save user data, such as projects, temporary
-files, presets and exported audio. The default is :file:`zrythm` under
+This is the path where Shitstudio will save user data, such as projects, temporary
+files, presets and exported audio. The default is :file:`shitstudio` under
 
 * :envvar:`XDG_DATA_HOME` (see the
   `XDG Base Directory Specification <https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html>`_)
@@ -75,7 +75,7 @@ Backend Selection
 
 The audio/MIDI backend in under
 :menuselection:`General --> Engine` controls which
-audio engine implementation Zrythm will use to
+audio engine implementation Shitstudio will use to
 receive input from and send output to devices.
 :term:`JACK`/JACK MIDI is the recommended backend
 combination on all systems.
@@ -89,7 +89,7 @@ using the :guilabel:`MIDI controllers` and
 :guilabel:`Audio inputs` settings
 under :menuselection:`General --> Engine`.
 
-Zrythm will ignore input from any devices not explicitly enabled.
+Shitstudio will ignore input from any devices not explicitly enabled.
 
 Undo Stack Length
 ~~~~~~~~~~~~~~~~~
@@ -101,10 +101,10 @@ project. For example, if set to 128, you can go
 back 128 (undoable) user actions.
 
 .. hint:: The undo history is saved inside
-   Zrythm projects, so you can still undo even after
-   you load the project in a new instance of Zrythm.
+   Shitstudio projects, so you can still undo even after
+   you load the project in a new instance of Shitstudio.
 
-   Consider this functionality temporary/short-term. Do not rely long-term on this functionality as Zrythm may drop the undo history when upgrading projects to newer versions (due to compatibility reasons, or to fix bugs).
+   Consider this functionality temporary/short-term. Do not rely long-term on this functionality as Shitstudio may drop the undo history when upgrading projects to newer versions (due to compatibility reasons, or to fix bugs).
 
 .. warning:: Setting this to a very large number will
    increase the size of project files and it may
@@ -114,7 +114,7 @@ back 128 (undoable) user actions.
 Backup Saving
 ~~~~~~~~~~~~~
 
-Zrythm can save backups automatically while working
+Shitstudio can save backups automatically while working
 on a project. You can specify the interval to do
 this, in minutes, under
 :menuselection:`Projects --> General`. To disable
@@ -129,7 +129,7 @@ under :menuselection:`UI --> General`.
 Reset to Factory Settings
 -------------------------
 
-There is an option to reset Zrythm to its default
+There is an option to reset Shitstudio to its default
 settings under :menuselection:`General --> Other`.
 
-.. seealso:: This behaves similarly to :option:`zrythm --reset-to-factory` on the command line.
+.. seealso:: This behaves similarly to :option:`shitstudio --reset-to-factory` on the command line.

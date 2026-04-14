@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------
-author: "Zrythm DAW"
+author: "Shitstudio DAW"
 copyright: "© 2022 Alexandros Theodotou"
 license: "AGPL-3.0-or-later"
 name: "Delay"
@@ -719,7 +719,7 @@ class delay : public dsp {
  public:
 	
 	void metadata(Meta* m) { 
-		m->declare("author", "Zrythm DAW");
+		m->declare("author", "Shitstudio DAW");
 		m->declare("basics.lib/name", "Faust Basic Element Library");
 		m->declare("basics.lib/version", "0.5");
 		m->declare("compile_options", "-a /usr/share/faust/lv2.cpp -lang cpp -i -cn delay -es 1 -mcd 16 -single -ftz 0");
@@ -740,10 +740,10 @@ class delay : public dsp {
 		m->declare("signals.lib/name", "Faust Signal Routing Library");
 		m->declare("signals.lib/version", "0.1");
 		m->declare("version", "1.0");
-		m->declare("zrythm-utils.lib/copyright", "© 2022 Alexandros Theodotou");
-		m->declare("zrythm-utils.lib/license", "AGPL-3.0-or-later");
-		m->declare("zrythm-utils.lib/name", "Zrythm utils");
-		m->declare("zrythm-utils.lib/version", "1.0");
+		m->declare("shitstudio-utils.lib/copyright", "© 2022 Alexandros Theodotou");
+		m->declare("shitstudio-utils.lib/license", "AGPL-3.0-or-later");
+		m->declare("shitstudio-utils.lib/name", "Shitstudio utils");
+		m->declare("shitstudio-utils.lib/version", "1.0");
 	}
 
 	virtual int getNumInputs() {
@@ -903,7 +903,7 @@ class delay : public dsp {
 #endif
 
 #ifndef URI_PREFIX
-#define URI_PREFIX "https://lv2.zrythm.org/faust-builtin"
+#define URI_PREFIX "https://lv2.shitstudio.org/faust-builtin"
 #endif
 
 #ifndef PLUGIN_URI

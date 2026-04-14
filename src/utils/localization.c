@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -8,7 +8,7 @@
  *
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "gui/widgets/main_window.h"
 #include "settings/settings.h"
@@ -16,12 +16,12 @@
 #include "utils/localization.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
-#include "po/zrythm-locales.h"
+#include "po/shitstudio-locales.h"
 #include <locale.h>
 
 #ifdef _WOE32
@@ -237,7 +237,7 @@ localization_locale_exists (LocalizationLanguage lang)
  * inits gettext.
  *
  * @param use_locale Use the user's local instead of
- *   the Zrythm settings.
+ *   the Shitstudio settings.
  * @param print_debug_messages Set to false to
  *   silence messages.
  *
@@ -261,7 +261,7 @@ localization_init (
     {
       /* get selected locale */
       GSettings * prefs =
-        g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".preferences.ui.general");
+        g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".preferences.ui.general");
       lang = g_settings_get_enum (prefs, "language");
       g_object_unref (G_OBJECT (prefs));
 
@@ -311,7 +311,7 @@ localization_init (
             language_strings[lang]);
           if (queue_error_if_not_installed)
             {
-              zrythm_app->startup_errors[zrythm_app->num_startup_errors++] = msg;
+              shitstudio_app->startup_errors[shitstudio_app->num_startup_errors++] = msg;
             }
           g_warning ("%s", msg);
         }
@@ -331,7 +331,7 @@ localization_init (
   bindtextdomain (GETTEXT_PACKAGE, windows_localedir);
   bindtextdomain ("libadwaita", windows_localedir);
 #else
-  char * localedir = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_LOCALEDIR);
+  char * localedir = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_LOCALEDIR);
   bindtextdomain (GETTEXT_PACKAGE, localedir);
   bindtextdomain ("libadwaita", localedir);
   g_debug ("setting textdomain: %s, %s", GETTEXT_PACKAGE, localedir);

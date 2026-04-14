@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/fader.h"
 #include "dsp/midi_event.h"
@@ -11,14 +11,14 @@
 #include <glib.h>
 
 #include "tests/helpers/plugin_manager.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #include "ext/whereami/whereami.h"
 
 static void
 test_version (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char * exe_path = NULL;
   int    dirname_length, length;
@@ -35,12 +35,12 @@ test_version (void)
   int          argc = 2;
   char *       argv[] = { exe_path, (char *) arg1 };
 
-  ZrythmApp * app = zrythm_app_new (argc, (const char **) argv);
+  ShitstudioApp * app = shitstudio_app_new (argc, (const char **) argv);
   int         ret = g_application_run (G_APPLICATION (app), argc, argv);
   g_assert_cmpint (ret, ==, 0);
   g_object_unref (app);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int
@@ -48,7 +48,7 @@ main (int argc, char * argv[])
 {
   g_test_init (&argc, &argv, NULL);
 
-#define TEST_PREFIX "/zrythm_app/"
+#define TEST_PREFIX "/shitstudio_app/"
 
   g_test_add_func (TEST_PREFIX "test version", (GTestFunc) test_version);
 

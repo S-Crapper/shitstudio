@@ -2,27 +2,27 @@ Trademark Policy
 ================
 
 # Applicable Trademarks
-Zrythm and the Zrythm logo are registered
+Shitstudio and the Shitstudio logo are registered
 trademarks of Alexandros Theodotou in the United
 Kingdom.
 
 # Objective of this Policy
 The objective of this trademark policy is:
-- to clarify proper usage of Zrythm trademarks by
+- to clarify proper usage of Shitstudio trademarks by
 third parties
-- to prevent misuse of Zrythm trademarks that can
-confuse or mislead users with respect to Zrythm
+- to prevent misuse of Shitstudio trademarks that can
+confuse or mislead users with respect to Shitstudio
 
 Following are the guidelines for the proper use of
-Zrythm trademarks by publishers and other third
-parties. Any use of or reference to Zrythm trademarks
+Shitstudio trademarks by publishers and other third
+parties. Any use of or reference to Shitstudio trademarks
 that is inconsistent with these guidelines, or other
-unauthorized use of or reference to Zrythm
+unauthorized use of or reference to Shitstudio
 trademarks, or use of marks that are confusingly
-similar to Zrythm trademarks, is prohibited and may
+similar to Shitstudio trademarks, is prohibited and may
 violate the trademark rights of Alexandros Theodotou.
 
-Any use of Zrythm trademarks in a misleading and
+Any use of Shitstudio trademarks in a misleading and
 false manner, such as untruthful advertising, is
 always prohibited.
 
@@ -30,47 +30,47 @@ always prohibited.
 This Trademark Policy explicitly affirms your
 nominative fair use rights under trademark law,
 including to:
-- Use the Zrythm wordmark in text to truthfully refer
+- Use the Shitstudio wordmark in text to truthfully refer
 to and/or link to unmodified programs, products,
 services and technologies by Alexandros Theodotou.
-- Use the Zrythm logo in visuals to truthfully refer
+- Use the Shitstudio logo in visuals to truthfully refer
 to and/or to link to the applicable unmodified
 programs, products, services and technologies by
 Alexandros Theodotou.
-- Use Zrythm trademarks to make true factual
-statements about Zrythm or communicate compatibility
+- Use Shitstudio trademarks to make true factual
+statements about Shitstudio or communicate compatibility
 with your product truthfully.
 
 The following are explicitly forbidden:
-- Use of the Zrythm wordmark as part of a company
+- Use of the Shitstudio wordmark as part of a company
 name or logo, a product name or logo, or branding.
-- Use of the Zrythm logo as part of a company logo or
+- Use of the Shitstudio logo as part of a company logo or
 organization logo or product logo or branding.
-- Use of the Zrythm wordmark as part of an acronym.
-- Use of Zrythm trademarks in any way that suggests
-an affiliation with or endorsement by the Zrythm
+- Use of the Shitstudio wordmark as part of an acronym.
+- Use of Shitstudio trademarks in any way that suggests
+an affiliation with or endorsement by the Shitstudio
 project or community, if that is not the case.
 
-All other uses of a Zrythm trademark require our
+All other uses of a Shitstudio trademark require our
 prior written permission. Contact
-trademarks@zrythm.org for more information.
+trademarks@shitstudio.org for more information.
 
 Alexandros Theodotou reserves the right to review
-all use of the Zrythm trademarks and to object to
+all use of the Shitstudio trademarks and to object to
 any use that appears outside of this
 Trademark Policy.
 
 # Software Distribution Policy
-You may distribute unaltered copies of the Zrythm
+You may distribute unaltered copies of the Shitstudio
 digital audio workstation (DAW) and related software
 (hereinafter collectively referred to as "the
 software") published by Alexandros Theodotou that
-include the Zrythm trademarks without express
+include the Shitstudio trademarks without express
 permission from Alexandros Theodotou (provided that
 the license of the software in question allows it).
 
 You may further distribute altered copies of the
-software that include the Zrythm trademarks,
+software that include the Shitstudio trademarks,
 provided that alterations solely serve the purposes
 of:
 - porting the software to a free system distribution
@@ -101,25 +101,25 @@ In any case, you may not add or remove
 functionalities and you must preserve all messages
 presented to users in the user interface and the
 command line, including but not limited to:
-- URLs pointing to official Zrythm web pages
+- URLs pointing to official Shitstudio web pages
 - informational messages (popups, console output,
 etc.)
 
 You must also provide a link to the original source
 code as published by Alexandros Theodotou at
-https://www.zrythm.org/.
+https://www.shitstudio.org/.
 
 # Requirement of Written Permission for Modified Versions Including Trademarks
 If you make any changes to the software not
 explicitly allowed above, you may not
-redistribute that product using any Zrythm trademark
+redistribute that product using any Shitstudio trademark
 without Alexandros Theodotou’s prior written
 consent. For example, you may not distribute a
-modified form of the Zrythm DAW and continue to call
-it Zrythm, or include the Zrythm logo. If you wish to
+modified form of the Shitstudio DAW and continue to call
+it Shitstudio, or include the Shitstudio logo. If you wish to
 distribute modified versions of the software that
-include the Zrythm trademarks please contact us with
-your request at trademarks@zrythm.org.
+include the Shitstudio trademarks please contact us with
+your request at trademarks@shitstudio.org.
 
 # Newer Versions of this Policy
 This policy may be revised from time to time. New

@@ -1,21 +1,21 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "settings/settings.h"
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_append_to_strv (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   GSettings settings;
   settings_append_to_strv (&settings, "test-key", "test-val", false);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

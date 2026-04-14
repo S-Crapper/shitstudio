@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/audio_bus_track.h"
 #include "dsp/automation_region.h"
@@ -20,7 +20,7 @@
 #include "utils/math.h"
 #include "utils/objects.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 /**
  * Returns whether the cached render node for @ref
@@ -226,7 +226,7 @@ automation_point_draw (
     g_settings_get_boolean (S_UI, "show-automation-values")
     && !(arranger->action != UI_OVERLAY_ACTION_NONE && !obj->transient))
     {
-#if ZRYTHM_TARGET_VER_MAJ > 1
+#if SHITSTUDIO_TARGET_VER_MAJ > 1
       char text[50];
       sprintf (text, "%f", (double) ap->fvalue);
       cairo_set_source_rgba (cr, 1, 1, 1, 1);

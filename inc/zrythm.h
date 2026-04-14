@@ -1,16 +1,16 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
  *
- * The main Zrythm struct.
+ * The main Shitstudio struct.
  */
 
-#ifndef __ZRYTHM_H__
-#define __ZRYTHM_H__
+#ifndef __SHITSTUDIO_H__
+#define __SHITSTUDIO_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 
@@ -37,146 +37,146 @@ typedef struct PCGRand                PCGRand;
  * @{
  */
 
-#define ZRYTHM (zrythm)
+#define SHITSTUDIO (shitstudio)
 
-#define ZRYTHM_PROJECTS_DIR "projects"
+#define SHITSTUDIO_PROJECTS_DIR "projects"
 
 #define MAX_RECENT_PROJECTS 20
-#define DEBUGGING (G_UNLIKELY (ZRYTHM && ZRYTHM->debug))
-#define ZRYTHM_TESTING (G_UNLIKELY (ZRYTHM && ZRYTHM->testing))
-#define ZRYTHM_GENERATING_PROJECT (ZRYTHM->generating_project)
-#define ZRYTHM_HAVE_UI (ZRYTHM && ZRYTHM->have_ui)
+#define DEBUGGING (G_UNLIKELY (SHITSTUDIO && SHITSTUDIO->debug))
+#define SHITSTUDIO_TESTING (G_UNLIKELY (SHITSTUDIO && SHITSTUDIO->testing))
+#define SHITSTUDIO_GENERATING_PROJECT (SHITSTUDIO->generating_project)
+#define SHITSTUDIO_HAVE_UI (SHITSTUDIO && SHITSTUDIO->have_ui)
 
 #ifdef HAVE_LSP_DSP
-#  define ZRYTHM_USE_OPTIMIZED_DSP (G_LIKELY (ZRYTHM->use_optimized_dsp))
+#  define SHITSTUDIO_USE_OPTIMIZED_DSP (G_LIKELY (SHITSTUDIO->use_optimized_dsp))
 #else
-#  define ZRYTHM_USE_OPTIMIZED_DSP false
+#  define SHITSTUDIO_USE_OPTIMIZED_DSP false
 #endif
 
 /**
- * Type of Zrythm directory.
+ * Type of Shitstudio directory.
  */
-typedef enum ZrythmDirType
+typedef enum ShitstudioDirType
 {
   /*
    * ----
-   * System directories that ship with Zrythm
+   * System directories that ship with Shitstudio
    * and must not be changed.
    * ----
    */
 
   /**
    * The prefix, or in the case of windows installer
-   * the root dir (C/program files/zrythm), or in the
+   * the root dir (C/program files/shitstudio), or in the
    * case of macos installer the bundle path.
    *
    * In all cases, "share" is expected to be found
    * in this dir.
    */
-  ZRYTHM_DIR_SYSTEM_PREFIX,
+  SHITSTUDIO_DIR_SYSTEM_PREFIX,
 
-  /** "bin" under \ref ZRYTHM_DIR_SYSTEM_PREFIX. */
-  ZRYTHM_DIR_SYSTEM_BINDIR,
+  /** "bin" under \ref SHITSTUDIO_DIR_SYSTEM_PREFIX. */
+  SHITSTUDIO_DIR_SYSTEM_BINDIR,
 
-  /** "share" under \ref ZRYTHM_DIR_SYSTEM_PREFIX. */
-  ZRYTHM_DIR_SYSTEM_PARENT_DATADIR,
+  /** "share" under \ref SHITSTUDIO_DIR_SYSTEM_PREFIX. */
+  SHITSTUDIO_DIR_SYSTEM_PARENT_DATADIR,
 
   /** libdir name under
-   * \ref ZRYTHM_DIR_SYSTEM_PREFIX. */
-  ZRYTHM_DIR_SYSTEM_PARENT_LIBDIR,
+   * \ref SHITSTUDIO_DIR_SYSTEM_PREFIX. */
+  SHITSTUDIO_DIR_SYSTEM_PARENT_LIBDIR,
 
-  /** libdir/zrythm */
-  ZRYTHM_DIR_SYSTEM_ZRYTHM_LIBDIR,
+  /** libdir/shitstudio */
+  SHITSTUDIO_DIR_SYSTEM_SHITSTUDIO_LIBDIR,
 
-  /** libdir/zrythm/lv2 */
-  ZRYTHM_DIR_SYSTEM_BUNDLED_PLUGINSDIR,
+  /** libdir/shitstudio/lv2 */
+  SHITSTUDIO_DIR_SYSTEM_BUNDLED_PLUGINSDIR,
 
   /** Localization under "share". */
-  ZRYTHM_DIR_SYSTEM_LOCALEDIR,
+  SHITSTUDIO_DIR_SYSTEM_LOCALEDIR,
 
   /**
    * "gtksourceview-5/language-specs" under
    * "share".
    */
-  ZRYTHM_DIR_SYSTEM_SOURCEVIEW_LANGUAGE_SPECS_DIR,
+  SHITSTUDIO_DIR_SYSTEM_SOURCEVIEW_LANGUAGE_SPECS_DIR,
 
   /**
    * "gtksourceview-5/language-specs" under
-   * "share/zrythm".
+   * "share/shitstudio".
    */
-  ZRYTHM_DIR_SYSTEM_BUNDLED_SOURCEVIEW_LANGUAGE_SPECS_DIR,
+  SHITSTUDIO_DIR_SYSTEM_BUNDLED_SOURCEVIEW_LANGUAGE_SPECS_DIR,
 
-  /** share/zrythm */
-  ZRYTHM_DIR_SYSTEM_ZRYTHM_DATADIR,
+  /** share/shitstudio */
+  SHITSTUDIO_DIR_SYSTEM_SHITSTUDIO_DATADIR,
 
   /** Samples. */
-  ZRYTHM_DIR_SYSTEM_SAMPLESDIR,
+  SHITSTUDIO_DIR_SYSTEM_SAMPLESDIR,
 
   /** Scripts. */
-  ZRYTHM_DIR_SYSTEM_SCRIPTSDIR,
+  SHITSTUDIO_DIR_SYSTEM_SCRIPTSDIR,
 
   /** Themes. */
-  ZRYTHM_DIR_SYSTEM_THEMESDIR,
+  SHITSTUDIO_DIR_SYSTEM_THEMESDIR,
 
   /** CSS themes. */
-  ZRYTHM_DIR_SYSTEM_THEMES_CSS_DIR,
+  SHITSTUDIO_DIR_SYSTEM_THEMES_CSS_DIR,
 
   /** Icon themes. */
-  ZRYTHM_DIR_SYSTEM_THEMES_ICONS_DIR,
+  SHITSTUDIO_DIR_SYSTEM_THEMES_ICONS_DIR,
 
   /**
-   * Special external Zrythm plugins path (not
-   * part of the Zrythm source code).
+   * Special external Shitstudio plugins path (not
+   * part of the Shitstudio source code).
    *
    * Used for ZLFO and other plugins.
    */
-  ZRYTHM_DIR_SYSTEM_SPECIAL_LV2_PLUGINS_DIR,
+  SHITSTUDIO_DIR_SYSTEM_SPECIAL_LV2_PLUGINS_DIR,
 
-  /** The directory fonts/zrythm under datadir. */
-  ZRYTHM_DIR_SYSTEM_FONTSDIR,
+  /** The directory fonts/shitstudio under datadir. */
+  SHITSTUDIO_DIR_SYSTEM_FONTSDIR,
 
   /** Project templates. */
-  ZRYTHM_DIR_SYSTEM_TEMPLATES,
+  SHITSTUDIO_DIR_SYSTEM_TEMPLATES,
 
   /* ************************************ */
 
   /*
    * ----
-   * Zrythm user directories that contain
+   * Shitstudio user directories that contain
    * user-modifiable data.
    * ----
    */
 
-  /** Main zrythm directory from gsettings. */
-  ZRYTHM_DIR_USER_TOP,
+  /** Main shitstudio directory from gsettings. */
+  SHITSTUDIO_DIR_USER_TOP,
 
-  /** Subdirs of \ref ZRYTHM_DIR_USER_TOP. */
-  ZRYTHM_DIR_USER_PROJECTS,
-  ZRYTHM_DIR_USER_TEMPLATES,
-  ZRYTHM_DIR_USER_THEMES,
+  /** Subdirs of \ref SHITSTUDIO_DIR_USER_TOP. */
+  SHITSTUDIO_DIR_USER_PROJECTS,
+  SHITSTUDIO_DIR_USER_TEMPLATES,
+  SHITSTUDIO_DIR_USER_THEMES,
 
   /** User CSS themes. */
-  ZRYTHM_DIR_USER_THEMES_CSS,
+  SHITSTUDIO_DIR_USER_THEMES_CSS,
 
   /** User icon themes. */
-  ZRYTHM_DIR_USER_THEMES_ICONS,
+  SHITSTUDIO_DIR_USER_THEMES_ICONS,
 
   /** User scripts. */
-  ZRYTHM_DIR_USER_SCRIPTS,
+  SHITSTUDIO_DIR_USER_SCRIPTS,
 
   /** Log files. */
-  ZRYTHM_DIR_USER_LOG,
+  SHITSTUDIO_DIR_USER_LOG,
 
   /** Profiling files. */
-  ZRYTHM_DIR_USER_PROFILING,
+  SHITSTUDIO_DIR_USER_PROFILING,
 
   /** Gdb backtrace files. */
-  ZRYTHM_DIR_USER_GDB,
+  SHITSTUDIO_DIR_USER_GDB,
 
   /** Backtraces. */
-  ZRYTHM_DIR_USER_BACKTRACE,
+  SHITSTUDIO_DIR_USER_BACKTRACE,
 
-} ZrythmDirType;
+} ShitstudioDirType;
 
 /**
  * To be used throughout the program.
@@ -184,7 +184,7 @@ typedef enum ZrythmDirType
  * Everything here should be global and function
  * regardless of the project.
  */
-typedef struct Zrythm
+typedef struct Shitstudio
 {
   /** argv[0]. */
   const char * exe_path;
@@ -218,7 +218,7 @@ typedef struct Zrythm
   /**
    * Demo project template used when running for the first time.
    *
-   * This is a copy of one of the strings in Zrythm.templates.
+   * This is a copy of one of the strings in Shitstudio.templates.
    */
   char * demo_template;
 
@@ -284,7 +284,7 @@ typedef struct Zrythm
   /** Log settings. */
   // Log *               log;
 
-  /** 1 if Zrythm has a UI, 0 if headless (eg, when
+  /** 1 if Shitstudio has a UI, 0 if headless (eg, when
    * unit-testing). */
   bool have_ui;
 
@@ -294,7 +294,7 @@ typedef struct Zrythm
 
   CairoCaches * cairo_caches;
 
-  /** Zrythm directory used during unit tests. */
+  /** Shitstudio directory used during unit tests. */
   char * testing_dir;
 
   /** Undo stack length, used during tests. */
@@ -323,18 +323,18 @@ typedef struct Zrythm
 
   /** Process ID for pipewire (used in tests). */
   GPid pipewire_pid;
-} Zrythm;
+} Shitstudio;
 
 /**
  * Global variable, should be available to all files.
  */
-extern Zrythm * zrythm;
+extern Shitstudio * shitstudio;
 
 void
-zrythm_add_to_recent_projects (Zrythm * self, const char * filepath);
+shitstudio_add_to_recent_projects (Shitstudio * self, const char * filepath);
 
 void
-zrythm_remove_recent_project (char * filepath);
+shitstudio_remove_recent_project (char * filepath);
 
 /**
  * Returns the version string.
@@ -345,19 +345,19 @@ zrythm_remove_recent_project (char * filepath);
  */
 MALLOC
 char *
-zrythm_get_version (bool with_v);
+shitstudio_get_version (bool with_v);
 
 /**
- * Returns whether the current Zrythm version is a
+ * Returns whether the current Shitstudio version is a
  * release version.
  *
  * @note This only does regex checking.
  */
 bool
-zrythm_is_release (bool official);
+shitstudio_is_release (bool official);
 
 char *
-zrythm_fetch_latest_release_ver_finish (GAsyncResult * result, GError ** error);
+shitstudio_fetch_latest_release_ver_finish (GAsyncResult * result, GError ** error);
 
 /**
  * @param callback A GAsyncReadyCallback to call when the
@@ -365,7 +365,7 @@ zrythm_fetch_latest_release_ver_finish (GAsyncResult * result, GError ** error);
  * @param callback_data Data to pass to @p callback.
  */
 void
-zrythm_fetch_latest_release_ver_async (
+shitstudio_fetch_latest_release_ver_async (
   GAsyncReadyCallback callback,
   gpointer            callback_data);
 
@@ -374,7 +374,7 @@ zrythm_fetch_latest_release_ver_async (
  * release.
  */
 bool
-zrythm_is_latest_release (const char * remote_latest_release);
+shitstudio_is_latest_release (const char * remote_latest_release);
 
 /**
  * Returns the version and the capabilities.
@@ -384,36 +384,36 @@ zrythm_is_latest_release (const char * remote_latest_release);
  *   additional system info (for bug reports).
  */
 void
-zrythm_get_version_with_capabilities (char * buf, bool include_system_info);
+shitstudio_get_version_with_capabilities (char * buf, bool include_system_info);
 
 /**
  * Returns system info (mainly used for bug
  * reports).
  */
 char *
-zrythm_get_system_info (void);
+shitstudio_get_system_info (void);
 
 /**
- * Returns the default user "zrythm" dir.
+ * Returns the default user "shitstudio" dir.
  *
  * This is used when resetting or when the
  * dir is not selected by the user yet.
  */
 char *
-zrythm_get_default_user_dir (void);
+shitstudio_get_default_user_dir (void);
 
 /**
- * Returns a Zrythm directory specified by
+ * Returns a Shitstudio directory specified by
  * \ref type.
  *
  * @return A newly allocated string.
  */
 char *
-zrythm_get_dir (ZrythmDirType type);
+shitstudio_get_dir (ShitstudioDirType type);
 
 /**
  * Returns the prefix or in the case of windows
- * the root dir (C/program files/zrythm) or in the
+ * the root dir (C/program files/shitstudio) or in the
  * case of macos the bundle path.
  *
  * In all cases, "share" is expected to be found
@@ -422,12 +422,12 @@ zrythm_get_dir (ZrythmDirType type);
  * @return A newly allocated string.
  */
 char *
-zrythm_get_prefix (void);
+shitstudio_get_prefix (void);
 
 /**
- * Gets the zrythm directory, either from the
+ * Gets the shitstudio directory, either from the
  * settings if non-empty, or the default
- * ($XDG_DATA_DIR/zrythm).
+ * ($XDG_DATA_DIR/shitstudio).
  *
  * @param force_default Ignore the settings and get
  *   the default dir.
@@ -435,7 +435,7 @@ zrythm_get_prefix (void);
  * Must be free'd by caller.
  */
 char *
-zrythm_get_user_dir (bool force_default);
+shitstudio_get_user_dir (bool force_default);
 
 /**
  * Initializes/creates the default dirs/files in the user
@@ -444,32 +444,32 @@ zrythm_get_user_dir (bool force_default);
  * @return Whether successful.
  */
 NONNULL bool
-zrythm_init_user_dirs_and_files (Zrythm * self, GError ** error);
+shitstudio_init_user_dirs_and_files (Shitstudio * self, GError ** error);
 
 /**
  * Initializes the array of project templates.
  */
 NONNULL void
-zrythm_init_templates (Zrythm * self);
+shitstudio_init_templates (Shitstudio * self);
 
 /**
- * Creates a new Zrythm instance.
+ * Creates a new Shitstudio instance.
  *
- * @param have_ui Whether Zrythm is instantiated
+ * @param have_ui Whether Shitstudio is instantiated
  *   with a UI (false if headless).
  * @param testing Whether this is a unit test.
  */
-Zrythm *
-zrythm_new (const char * exe_path, bool have_ui, bool testing, bool optimized_dsp);
+Shitstudio *
+shitstudio_new (const char * exe_path, bool have_ui, bool testing, bool optimized_dsp);
 
 /**
  * Frees the instance and any unfreed members.
  */
 void
-zrythm_free (Zrythm * self);
+shitstudio_free (Shitstudio * self);
 
 /**
  * @}
  */
 
-#endif /* __ZRYTHM_H__ */
+#endif /* __SHITSTUDIO_H__ */

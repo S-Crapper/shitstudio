@@ -1,6 +1,6 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2020 Ryan Gonzalez <rymg19 at gmail dot com>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -11,7 +11,7 @@
 #ifndef __AUDIO_ENGINE_H__
 #define __AUDIO_ENGINE_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/control_room.h"
 #include "dsp/exporter.h"
@@ -114,7 +114,7 @@ typedef struct MPMCQueue         MPMCQueue;
       _ev->arg = (void *) _arg; \
       _ev->uint_arg = _uint_arg; \
       _ev->float_arg = _float_arg; \
-      if (zrythm_app->gtk_thread == g_thread_self ()) \
+      if (shitstudio_app->gtk_thread == g_thread_self ()) \
         { \
           _ev->backtrace = backtrace_get ("", 40, false); \
           g_debug ( \
@@ -678,7 +678,7 @@ typedef struct AudioEngine
    * Last time an XRUN notification was shown.
    *
    * This is to prevent multiple XRUN notifications
-   * being shown so quickly that Zrythm becomes
+   * being shown so quickly that Shitstudio becomes
    * unusable.
    */
   gint64 last_xrun_notification;
@@ -700,7 +700,7 @@ typedef struct AudioEngine
 
   /** Time at start to keep track if trial limit
    * is reached. */
-  gint64 zrythm_start_time;
+  gint64 shitstudio_start_time;
 
   /** Flag to keep track of the first time the
    * limit is reached. */

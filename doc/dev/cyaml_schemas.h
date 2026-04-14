@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  *
@@ -7,7 +7,7 @@
  *
  * \section introduction_cyaml Introduction
  *
- * Zrythm uses <a href="https://github.com/tlsa/libcyaml">libcyaml</a> to save
+ * Shitstudio uses <a href="https://github.com/tlsa/libcyaml">libcyaml</a> to save
  * projects into YAML. Cyaml can serialize C structs, given that you provide it
  * with the schemas of each struct. This page has some tips on writing schemas.
  *

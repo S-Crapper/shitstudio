@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/mixer_selections_action.h"
 #include "actions/undo_manager.h"
@@ -11,7 +11,7 @@
 #include "plugins/plugin_manager.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -125,7 +125,7 @@ _test_copy_plugins (
 static void
 test_copy_plugins (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   _test_copy_plugins (TRIPLE_SYNTH_BUNDLE, TRIPLE_SYNTH_URI, true, false);
 #ifdef HAVE_CARLA
@@ -138,13 +138,13 @@ test_copy_plugins (void)
 #  endif /* HAVE_CARLA */
 #endif   /* HAVE_NO_DELAY_LINE */
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_midi_fx_slot_deletion (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create MIDI track */
   track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
@@ -182,7 +182,7 @@ test_midi_fx_slot_deletion (void)
   undo_manager_redo (UNDO_MANAGER, NULL);
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -305,7 +305,7 @@ _test_create_plugins (
 static void
 test_create_plugins (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* only run with carla */
   for (int i = 1; i < 2; i++)
@@ -348,7 +348,7 @@ test_create_plugins (void)
 #endif
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 #ifdef HAVE_LSP_COMPRESSOR
@@ -493,14 +493,14 @@ static void
 test_port_and_plugin_track_pos_after_move (void)
 {
   return;
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_LSP_COMPRESSOR
   _test_port_and_plugin_track_pos_after_move (
     LSP_COMPRESSOR_BUNDLE, LSP_COMPRESSOR_URI, false);
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 #ifdef HAVE_CARLA
@@ -508,21 +508,21 @@ static void
 test_port_and_plugin_track_pos_after_move_with_carla (void)
 {
   return;
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #  ifdef HAVE_LSP_COMPRESSOR
   _test_port_and_plugin_track_pos_after_move (
     LSP_COMPRESSOR_BUNDLE, LSP_COMPRESSOR_URI, true);
 #  endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 #endif
 
 static void
 test_move_two_plugins_one_slot_up (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_LSP_COMPRESSOR
   /* create a track with an insert */
@@ -840,13 +840,13 @@ test_move_two_plugins_one_slot_up (void)
   undo_manager_undo (UNDO_MANAGER, NULL);
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_create_modulator (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_AMS_LFO
 #  ifdef HAVE_CARLA
@@ -915,13 +915,13 @@ test_create_modulator (void)
 #  endif /* HAVE_CARLA */
 #endif   /* HAVE_AMS_LFO */
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_move_pl_after_duplicating_track (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #if defined(HAVE_LSP_SIDECHAIN_COMPRESSOR)
 
@@ -972,14 +972,14 @@ test_move_pl_after_duplicating_track (void)
 
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_move_plugin_from_inserts_to_midi_fx (void)
 {
 #ifdef HAVE_MIDI_CC_MAP
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create a track with an insert */
   track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
@@ -1018,14 +1018,14 @@ test_move_plugin_from_inserts_to_midi_fx (void)
   track = TRACKLIST->tracks[track_pos];
   g_assert_true (track_validate (track));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
 static void
 test_undoing_deletion_of_multiple_inserts (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   test_plugin_manager_create_tracks_from_plugin (
     TRIPLE_SYNTH_BUNDLE, TRIPLE_SYNTH_URI, true, false, 1);
@@ -1062,7 +1062,7 @@ test_undoing_deletion_of_multiple_inserts (void)
   /* undo deletion */
   undo_manager_undo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1307,7 +1307,7 @@ _test_replace_instrument (
 static void
 test_replace_instrument (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   for (int i = 0; i < 2; i++)
     {
@@ -1331,13 +1331,13 @@ test_replace_instrument (void)
 #endif
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_save_modulators (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #if defined(HAVE_CARLA) && defined(HAVE_GEONKICK)
   PluginSetting * setting = test_plugin_manager_get_plugin_setting (
@@ -1352,7 +1352,7 @@ test_save_modulators (void)
   test_project_save_and_reload ();
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

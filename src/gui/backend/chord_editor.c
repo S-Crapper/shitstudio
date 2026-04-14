@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 #include <stdlib.h>
@@ -13,7 +13,7 @@
 #include "project.h"
 #include "settings/chord_preset.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 void
 chord_editor_init (ChordEditor * self)

@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/midi_region.h"
@@ -9,9 +9,9 @@
 #include "dsp/transport.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 typedef struct
 {
@@ -181,7 +181,7 @@ main (int argc, char * argv[])
 {
   g_test_init (&argc, &argv, NULL);
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #define TEST_PREFIX "/audio/region/"
 

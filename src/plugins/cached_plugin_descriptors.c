@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "plugins/cached_plugin_descriptors.h"
 #include "utils/error.h"
@@ -7,17 +7,17 @@
 #include "utils/io.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 
 static char *
 get_cached_plugin_descriptors_file_path (void)
 {
-  char * zrythm_dir = zrythm_get_dir (ZRYTHM_DIR_USER_TOP);
-  g_return_val_if_fail (zrythm_dir, NULL);
+  char * shitstudio_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_TOP);
+  g_return_val_if_fail (shitstudio_dir, NULL);
 
-  return g_build_filename (zrythm_dir, "cached_plugin_descriptors.yaml", NULL);
+  return g_build_filename (shitstudio_dir, "cached_plugin_descriptors.yaml", NULL);
 }
 
 void

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __GUI_WIDGETS_FILE_BROWSER_FILTERS_H__
 #define __GUI_WIDGETS_FILE_BROWSER_FILTERS_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/supported_file.h"
 #include "utils/types.h"

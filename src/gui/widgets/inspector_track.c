@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/backend/event_manager.h"
 #include "gui/backend/tracklist_selections.h"
@@ -20,7 +20,7 @@
 #include "settings/settings.h"
 #include "utils/gtk.h"
 #include "utils/resources.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>

@@ -1,9 +1,9 @@
-.. SPDX-FileCopyrightText: © 2020, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
-.. sectionauthor:: Alexandros Theodotou <alex@zrythm.org>
+.. sectionauthor:: Alexandros Theodotou <alex@shitstudio.org>
 
 Glossary
 ========
@@ -31,7 +31,7 @@ Glossary
   Carla
     A
     `plugin host <https://kx.studio/Applications:Carla>`_
-    that provides a library Zrythm uses to load some
+    that provides a library Shitstudio uses to load some
     plugins. Plugins loaded through Carla can be
     bridged to separate processes.
 
@@ -126,7 +126,7 @@ Glossary
 
   Plugin
     A plugin is an external module that provides
-    audio processing capabilities to Zrythm, such
+    audio processing capabilities to Shitstudio, such
     as an :term:`SFZ` instrument or an :term:`LV2`
     reverb plugin.
 
@@ -169,7 +169,7 @@ Glossary
 
   XRUN
     A buffer overrun or underrun. This means that
-    Zrythm was either not fast enough to deliver
+    Shitstudio was either not fast enough to deliver
     data to the backend or not fast enough to process
     incoming data from the backend. Usually XRUNs
     are audible as crackles or pops.

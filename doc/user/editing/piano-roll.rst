@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 .. _piano-roll:
@@ -77,7 +77,7 @@ roll.
    MIDI arranger with notes
 
 The MIDI arranger contains MIDI notes drawn as rectangles
-from their start position to their end position. Zrythm
+from their start position to their end position. Shitstudio
 will send a MIDI note on signal when the start position
 of a note is reached, and a note off signal when the end
 position of a note is reached.

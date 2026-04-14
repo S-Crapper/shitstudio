@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/fader.h"
@@ -10,7 +10,7 @@
 #include "utils/math.h"
 
 #include "tests/helpers/plugin_manager.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_fader_process_with_instrument (
@@ -58,13 +58,13 @@ test_fader_process_with_instrument (
 static void
 test_fader_process (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   (void) test_fader_process_with_instrument;
   test_fader_process_with_instrument (
     TEST_INSTRUMENT_BUNDLE_URI, TEST_INSTRUMENT_URI, true);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static bool
@@ -101,7 +101,7 @@ test_track_has_sound (Track * track, bool expect_sound)
 static void
 test_solo (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create audio track */
   char *          filepath = g_build_filename (TESTS_SRCDIR, "test.wav", NULL);
@@ -184,7 +184,7 @@ test_solo (void)
   g_assert_true (track_get_soloed (audio_track));
   g_assert_true (track_get_soloed (audio_track2));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

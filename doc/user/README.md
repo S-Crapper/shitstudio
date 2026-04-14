@@ -1,9 +1,9 @@
 <!---
-SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
+SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
 SPDX-License-Identifier: FSFAP
 -->
 
-Zrythm User Manual
+Shitstudio User Manual
 ==================
 
 # Dependencies
@@ -38,7 +38,7 @@ reference it with
 
     :ref:`audio-bus-track`
 
-- To use zrythm-dark icons, use
+- To use shitstudio-dark icons, use
 
     |icon_zoom-in|
 

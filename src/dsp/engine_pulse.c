@@ -1,8 +1,8 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2020 Ryan Gonzalez <rymg19 at gmail dot com>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_PULSEAUDIO
 
@@ -18,7 +18,7 @@
 #  include "project.h"
 #  include "settings/settings.h"
 #  include "utils/ui.h"
-#  include "zrythm_app.h"
+#  include "shitstudio_app.h"
 
 #  include <glib/gi18n.h>
 #  include <gtk/gtk.h>
@@ -27,7 +27,7 @@
 #  include <pulse/sample.h>
 #  include <pulse/stream.h>
 
-#  define ZRYTHM_PULSE_CLIENT "Zrythm"
+#  define SHITSTUDIO_PULSE_CLIENT "Shitstudio"
 
 #  define FRAMES_TO_BYTES(frames) (((size_t) frames) * sizeof (float) * 2)
 
@@ -101,7 +101,7 @@ engine_pulse_stream_underflow_callback (pa_stream * stream, void * userdata)
 
   g_message ("Pulse buffer underflow");
 
-  if (ZRYTHM_HAVE_UI && MAIN_WINDOW)
+  if (SHITSTUDIO_HAVE_UI && MAIN_WINDOW)
     g_idle_add (engine_pulse_notify_underflow, NULL);
 
   self->pulse_notified_underflow = TRUE;
@@ -193,7 +193,7 @@ engine_pulse_try_lock_connect_sync (
     }
 
   *context = pa_context_new (
-    pa_threaded_mainloop_get_api (*mainloop), ZRYTHM_PULSE_CLIENT);
+    pa_threaded_mainloop_get_api (*mainloop), SHITSTUDIO_PULSE_CLIENT);
 
   pa_context_set_state_callback (
     *context, engine_pulse_context_state_callback, *mainloop);
@@ -254,7 +254,7 @@ engine_pulse_setup (AudioEngine * self)
       S_P_GENERAL_ENGINE, "sample-rate"));
 
   self->pulse_stream = pa_stream_new (
-    self->pulse_context, ZRYTHM_PULSE_CLIENT, &requested_spec, NULL);
+    self->pulse_context, SHITSTUDIO_PULSE_CLIENT, &requested_spec, NULL);
   if (self->pulse_stream == NULL)
     {
       g_warning (

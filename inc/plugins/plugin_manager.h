@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -26,7 +26,7 @@ TYPEDEF_STRUCT (ZCarlaDiscovery);
  * @{
  */
 
-#define PLUGIN_MANAGER (ZRYTHM->plugin_manager)
+#define PLUGIN_MANAGER (SHITSTUDIO->plugin_manager)
 
 typedef struct PluginDescriptor PluginDescriptor;
 

@@ -1,18 +1,18 @@
-// SPDX-FileCopyrightText: © 2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/midi_function.h"
 
 #include <glib.h>
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_crescendo (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   bool success = track_create_with_action (
     TRACK_TYPE_MIDI, NULL, NULL, NULL, TRACKLIST->num_tracks, 1, -1, NULL, NULL);
@@ -79,7 +79,7 @@ test_crescendo (void)
   g_assert_cmpuint (mn1->vel->vel, ==, 90);
   g_assert_cmpuint (mn2->vel->vel, ==, 30);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

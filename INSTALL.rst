@@ -1,4 +1,4 @@
-.. SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex at zrythm dot org>
+.. SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex at shitstudio dot org>
 .. SPDX-License-Identifier: FSFAP
 
 Installation Instructions
@@ -38,7 +38,7 @@ Dependencies
 ~~~~~~~~~~~~
 
 The following dependencies must be installed before
-attempting to build or run Zrythm.
+attempting to build or run Shitstudio.
 
 Required
 ++++++++
@@ -70,7 +70,7 @@ Required
 `libpanel (LGPLv3+) <https://gitlab.gnome.org/chergert/libpanel/>`_
   Dock and panel widgets
 
-Note: if you want detach support use `our fork <https://gitlab.zrythm.org/zrythm/libpanel-detach>`_ (``zrythm_detach`` branch).
+Note: if you want detach support use `our fork <https://gitlab.shitstudio.org/shitstudio/libpanel-detach>`_ (``shitstudio_detach`` branch).
 
 `libsndfile (LGPLv2.1+) <http://libsndfile.github.io/libsndfile/>`_
   Audio file IO
@@ -195,16 +195,16 @@ install the `GSettings <https://developer.gnome.org/gio/stable/GSettings.html>`_
 If you don't want to install anything permanent on
 your system, you can install it somewhere
 temporary by configuring with
-``--prefix=/tmp/zrythm`` for example, and
+``--prefix=/tmp/shitstudio`` for example, and
 then you can run it with
-``/tmp/zrythm/bin/zrythm_launch``.
+``/tmp/shitstudio/bin/shitstudio_launch``.
 
 Running
 -------
 
-When running Zrythm from the command line, it is
-recommended to use ``zrythm_launch`` instead of
-running the ``zrythm`` binary directly. This takes
+When running Shitstudio from the command line, it is
+recommended to use ``shitstudio_launch`` instead of
+running the ``shitstudio`` binary directly. This takes
 care of using the correct GSettings schemas and
 other resources in the installed prefix.
 

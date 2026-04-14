@@ -1,7 +1,7 @@
 inc/dir.h
-inc/zrythm_app.h
+inc/shitstudio_app.h
 inc/project.h
-inc/zrythm.h
+inc/shitstudio.h
 inc/Wrapper.h
 inc/actions/undo_manager.h
 inc/actions/arranger_selections.h
@@ -247,7 +247,7 @@ inc/utils/stoat.h
 inc/utils/general.h
 inc/utils/resampler.h
 inc/utils/flags.h
-inc/utils/zrythm_object.h
+inc/utils/shitstudio_object.h
 inc/utils/cpu_windows.h
 inc/gui/dir.h
 inc/gui/backend/arranger_object.h
@@ -477,8 +477,8 @@ inc/settings/chord_preset_pack.h
 inc/project/project_init_flow_manager.h
 src/main.c
 src/project.c
-src/zrythm_app.c
-src/zrythm.c
+src/shitstudio_app.c
+src/shitstudio.c
 src/actions/range_action.c
 src/actions/undo_manager.c
 src/actions/undoable_action.c
@@ -852,7 +852,7 @@ src/gui/widgets/popovers/track_filter_popover.c
 src/guile/project_generator.c
 src/guile/project.c
 src/guile/guile.c
-src/guile/zrythm.c
+src/guile/shitstudio.c
 src/guile/actions/undo_manager.c
 src/guile/actions/port_connection_action.c
 src/guile/actions/tracklist_selections_action.c
@@ -962,6 +962,6 @@ resources/ui/file_browser_filters.ui
 resources/ui/toolbox.ui
 resources/gtk/menus.ui
 resources/gtk/help-overlay.ui
-data/zrythm.desktop.in
-build/data/org.zrythm.Zrythm.gschema.xml
-build/data/org.zrythm.Zrythm.appdata.xml.in
+data/shitstudio.desktop.in
+build/data/org.shitstudio.Shitstudio.gschema.xml
+build/data/org.shitstudio.Shitstudio.appdata.xml.in

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -24,7 +24,7 @@ typedef struct MPMCQueue      MPMCQueue;
  * @{
  */
 
-#define RECORDING_MANAGER (ZRYTHM->recording_manager)
+#define RECORDING_MANAGER (SHITSTUDIO->recording_manager)
 
 typedef struct RecordingManager
 {

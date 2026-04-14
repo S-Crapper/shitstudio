@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 .. _main-toolbar:
@@ -62,5 +62,5 @@ Preferences
   Show the :ref:`preferences dialog <preferences>`.
 Shortcuts
   Show all the available keyboard shortcuts.
-About Zrythm
-  Display information about Zrythm.
+About Shitstudio
+  Display information about Shitstudio.

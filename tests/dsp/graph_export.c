@@ -1,25 +1,25 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/graph.h"
 #include "dsp/graph_export.h"
 #include "project.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "helpers/plugin_manager.h"
-#include "helpers/zrythm.h"
+#include "helpers/shitstudio.h"
 
 static void
 test_svg_export (void)
 {
 #ifdef HAVE_CGRAPH
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
-  char * tmp_dir = g_dir_make_tmp ("zrythm_graph_export_XXXXXX", NULL);
+  char * tmp_dir = g_dir_make_tmp ("shitstudio_graph_export_XXXXXX", NULL);
   char * filepath = g_build_filename (tmp_dir, "test.svg", NULL);
 
   graph_export_as_simple (GRAPH_EXPORT_SVG, filepath);
@@ -29,7 +29,7 @@ test_svg_export (void)
   g_free (filepath);
   g_free (tmp_dir);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 

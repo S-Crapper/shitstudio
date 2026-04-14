@@ -58,7 +58,7 @@ max height with `max-content-height`.
 # Showing popups on startup
 
 First need to set style provider in
-`zrythm_app_startup()` otherwise we get segfaults.
+`shitstudio_app_startup()` otherwise we get segfaults.
 
 # Custom widget text node styling
 
@@ -77,6 +77,6 @@ And you can set focus-on-click to false to disable that (and that's again someth
 ```
 
 <!---
-SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
+SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
 SPDX-License-Identifier: FSFAP
 -->

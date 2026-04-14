@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include <math.h>
 
@@ -9,12 +9,12 @@
 #include "dsp/track_processor.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #include <locale.h>
 
@@ -25,7 +25,7 @@
 static void
 test_process_master (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop dummy audio engine processing so we can
    * process manually */
@@ -60,7 +60,7 @@ test_process_master (void)
         0.000001f);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

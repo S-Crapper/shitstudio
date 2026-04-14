@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/arranger_selections.h"
 #include "actions/mixer_selections_action.h"
@@ -10,7 +10,7 @@
 #include "dsp/engine.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib.h>
 #include <glib/gi18n.h>
@@ -394,7 +394,7 @@ undoable_action_get_plugins (UndoableAction * self, GPtrArray * arr)
 void
 undoable_action_set_num_actions (UndoableAction * self, int num_actions)
 {
-  g_return_if_fail (num_actions > 0 && num_actions < ZRYTHM->undo_stack_len);
+  g_return_if_fail (num_actions > 0 && num_actions < SHITSTUDIO->undo_stack_len);
   self->num_actions = num_actions;
 }
 

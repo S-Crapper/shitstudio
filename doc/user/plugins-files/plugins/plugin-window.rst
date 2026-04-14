@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019-2020, 2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2020, 2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Plugin Window
@@ -25,12 +25,12 @@ generic UI will be generated for it.
 Bridging
 --------
 
-By default, plugins are instantiated in a separate process from Zrythm so that Zrythm
-doesn't crash if a plugin misbehaves (Zrythm calls this *bridging*). However, this has the side effect that
+By default, plugins are instantiated in a separate process from Shitstudio so that Shitstudio
+doesn't crash if a plugin misbehaves (Shitstudio calls this *bridging*). However, this has the side effect that
 :term:`DSP` is not as fast as it could be (although fast enough in most
 cases), because there is cross-process communication.
 
-Sometimes, you may want to manually tell Zrythm
+Sometimes, you may want to manually tell Shitstudio
 to open plugins in a specific way. You can find the
 options available for each plugin by right clicking
 on the plugin in the :ref:`plugin-browser`.
@@ -40,6 +40,6 @@ on the plugin in the :ref:`plugin-browser`.
 
    Opening Compressor in normal (unbridged) mode
 
-.. tip:: Zrythm will remember the last setting used for each
+.. tip:: Shitstudio will remember the last setting used for each
    plugin and automatically apply it when you choose to
    instantiate that plugin from the plugin browser in the future.

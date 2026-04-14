@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2018-2019 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2019 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdlib.h>
 
@@ -20,7 +20,7 @@
 #include "utils/arrays.h"
 #include "utils/midi.h"
 #include "utils/stoat.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <gtk/gtk.h>
 

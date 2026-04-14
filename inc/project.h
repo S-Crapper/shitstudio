@@ -1,11 +1,11 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
  *
  * A project (or song), containing all the project
- * data as opposed to zrythm_app.h which manages
+ * data as opposed to shitstudio_app.h which manages
  * global things like plugin descriptors and global
  * settings.
  */
@@ -33,7 +33,7 @@
 #include "gui/backend/timeline_selections.h"
 #include "gui/backend/tool.h"
 #include "plugins/plugin.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <gtk/gtk.h>
 
@@ -53,7 +53,7 @@ typedef struct TracklistSelections TracklistSelections;
 #define PROJECT_FORMAT_MAJOR 1
 #define PROJECT_FORMAT_MINOR 10
 
-#define PROJECT ZRYTHM->project
+#define PROJECT SHITSTUDIO->project
 #define DEFAULT_PROJECT_NAME "Untitled Project"
 #define PROJECT_FILE "project.zpj"
 #define PROJECT_BACKUPS_DIR "backups"
@@ -282,7 +282,7 @@ typedef struct Project
    */
   SelectionType last_selection;
 
-  /** Zrythm version, for serialization */
+  /** Shitstudio version, for serialization */
   char * version;
 
   /** Semaphore used to block saving. */
@@ -477,7 +477,7 @@ project_clone (const Project * src, bool for_backup, GError ** error);
  * Creates an empty project object.
  */
 COLD Project *
-project_new (Zrythm * zrythm);
+project_new (Shitstudio * shitstudio);
 
 /**
  * Tears down the project.

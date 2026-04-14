@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -53,7 +53,7 @@ typedef struct MidiMapping
 } MidiMapping;
 
 /**
- * All MIDI mappings in Zrythm.
+ * All MIDI mappings in Shitstudio.
  */
 typedef struct MidiMappings
 {

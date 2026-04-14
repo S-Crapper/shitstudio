@@ -1,5 +1,5 @@
 <!---
-SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@zrythm.org>
+SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@shitstudio.org>
 SPDX-License-Identifier: FSFAP
 -->
 

@@ -1,7 +1,7 @@
 #!@BASH@
 #
-# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 #
 # This script generates the bash/fish/zsh completion
 # files.
@@ -19,5 +19,5 @@ pushd "$run_sh_dir"
 "$run_sh" $completions_type "$manpage"
 popd
 
-cp "$run_sh_dir"/completions/$completions_type/*zrythm* \
+cp "$run_sh_dir"/completions/$completions_type/*shitstudio* \
   "$out_file"

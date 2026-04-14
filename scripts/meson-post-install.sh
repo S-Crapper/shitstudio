@@ -1,15 +1,15 @@
 #!/usr/bin/env sh
 #
-# SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 prefix="$MESON_INSTALL_DESTDIR_PREFIX"
 datadir="$prefix/share"
 schemadir="$datadir/glib-2.0/schemas"
-fontsdir="$datadir/fonts/zrythm"
+fontsdir="$datadir/fonts/shitstudio"
 desktop_db_dir="$datadir/applications"
 mime_dir="$datadir/mime"
-doc_dir="$datadir/doc/zrythm"
+doc_dir="$datadir/doc/shitstudio"
 
 if [ ! "$DESTDIR" ]; then
   echo "Compiling gsettings schemas..."

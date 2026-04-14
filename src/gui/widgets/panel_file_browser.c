@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -33,8 +33,8 @@
 #include "utils/objects.h"
 #include "utils/resources.h"
 #include "utils/string.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -346,7 +346,7 @@ on_file_row_activated (GtkListView * list_view, guint position, gpointer user_da
     }
   else if (supported_file_type_is_supported (descr->type))
     {
-      if (zrythm_app_check_and_show_trial_limit_error (zrythm_app))
+      if (shitstudio_app_check_and_show_trial_limit_error (shitstudio_app))
         return;
 
       GError * err = NULL;

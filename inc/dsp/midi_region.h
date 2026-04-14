@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -210,7 +210,7 @@ midi_region_remove_all_midi_notes (ZRegion * region);
  * @param add_region_start Add the region start
  *   offset to the positions.
  * @param export_full Traverse loops and export the
- *   MIDI file as it would be played inside Zrythm.
+ *   MIDI file as it would be played inside Shitstudio.
  *   If this is 0, only the original region (from
  *   true start to true end) is exported.
  * @param lanes_as_tracks Export lanes as separate
@@ -233,7 +233,7 @@ midi_region_write_to_midi_file (
  *
  * @param full_path Absolute path to the MIDI file.
  * @param export_full Traverse loops and export the
- *   MIDI file as it would be played inside Zrythm.
+ *   MIDI file as it would be played inside Shitstudio.
  *   If this is 0, only the original region (from
  *   true start to true end) is exported.
  */
@@ -264,7 +264,7 @@ midi_region_is_note_playable (const ZRegion * self, const MidiNote * midi_note);
  * @param add_region_start Add the region start offset to the
  *   positions.
  * @param export_full Traverse loops and export the MIDI file
- *   as it would be played inside Zrythm. If this is 0, only
+ *   as it would be played inside Shitstudio. If this is 0, only
  *   the original region (from true start to true end) is
  *   exported.
  * @param start Events before this (global) position will be

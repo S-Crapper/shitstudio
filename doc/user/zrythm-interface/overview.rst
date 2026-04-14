@@ -1,12 +1,12 @@
-.. SPDX-FileCopyrightText: © 2019-2021, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2021, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Overview
 ========
 
-The Zrythm interface is split into various
+The Shitstudio interface is split into various
 sub-modules.
 
 .. figure:: /_static/img/user-interface-annotated.png

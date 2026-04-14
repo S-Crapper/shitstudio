@@ -8,14 +8,14 @@
 @prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix units: <http://lv2plug.in/ns/extensions/units#> .
 @prefix urid:  <http://lv2plug.in/ns/ext/urid#> .
-<https://lv2.zrythm.org/faust-builtin/triple_synth>
+<https://lv2.shitstudio.org/faust-builtin/triple_synth>
        a lv2:Plugin, lv2:InstrumentPlugin ;
        doap:name "Triple Synth" ;
        lv2:binary <triple_synth@LIB_SUFFIX@> ;
        lv2:requiredFeature urid:map ;
        lv2:optionalFeature epp:supportsStrictBounds ;
        lv2:optionalFeature lv2:hardRTCapable ;
-       doap:maintainer [ foaf:name "Zrythm DAW" ] ;
+       doap:maintainer [ foaf:name "Shitstudio DAW" ] ;
        rdfs:comment "Synth with 3 detuned oscillators" ;
        doap:revision "1.0" ;
        doap:license "AGPL-3.0-or-later" ;

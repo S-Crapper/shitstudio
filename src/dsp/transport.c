@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/audio_region.h"
 #include "dsp/engine.h"
@@ -29,7 +29,7 @@
 #include "utils/flags.h"
 #include "utils/math.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <gtk/gtk.h>
 
@@ -49,19 +49,19 @@ init_common (Transport * self)
   self->play_state = PLAYSTATE_PAUSED;
 
   self->loop =
-    ZRYTHM_TESTING ? true : g_settings_get_boolean (S_TRANSPORT, "loop");
+    SHITSTUDIO_TESTING ? true : g_settings_get_boolean (S_TRANSPORT, "loop");
   self->metronome_enabled =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? true
       : g_settings_get_boolean (S_TRANSPORT, "metronome-enabled");
   self->punch_mode =
-    ZRYTHM_TESTING ? true : g_settings_get_boolean (S_TRANSPORT, "punch-mode");
+    SHITSTUDIO_TESTING ? true : g_settings_get_boolean (S_TRANSPORT, "punch-mode");
   self->start_playback_on_midi_input =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? false
       : g_settings_get_boolean (S_TRANSPORT, "start-on-midi-input");
   self->recording_mode =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? RECORDING_MODE_TAKES
       : g_settings_get_enum (S_TRANSPORT, "recording-mode");
 
@@ -382,7 +382,7 @@ transport_set_punch_mode_enabled (Transport * self, bool enabled)
 {
   self->punch_mode = enabled;
 
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
       g_settings_set_boolean (S_TRANSPORT, "punch-mode", enabled);
     }
@@ -400,7 +400,7 @@ transport_set_recording_mode (Transport * self, TransportRecordingMode mode)
 {
   self->recording_mode = mode;
 
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
       g_settings_set_enum (S_TRANSPORT, "recording-mode", mode);
     }
@@ -442,7 +442,7 @@ transport_request_pause (Transport * self, bool with_wait)
   /* can only be called from the gtk thread or when preparing
    * to export */
   g_return_if_fail (
-    !AUDIO_ENGINE->run || ZRYTHM_APP_IS_GTK_THREAD
+    !AUDIO_ENGINE->run || SHITSTUDIO_APP_IS_GTK_THREAD
     || AUDIO_ENGINE->preparing_to_export);
 
   if (with_wait)
@@ -453,7 +453,7 @@ transport_request_pause (Transport * self, bool with_wait)
   self->play_state = PLAYSTATE_PAUSE_REQUESTED;
 
   TRANSPORT->playhead_before_pause = self->playhead_pos;
-  if (!ZRYTHM_TESTING && g_settings_get_boolean (S_TRANSPORT, "return-to-cue"))
+  if (!SHITSTUDIO_TESTING && g_settings_get_boolean (S_TRANSPORT, "return-to-cue"))
     {
       transport_move_playhead (
         self, &self->cue_pos, F_PANIC, F_NO_SET_CUE_POINT, F_PUBLISH_EVENTS);
@@ -477,14 +477,14 @@ void
 transport_request_roll (Transport * self, bool with_wait)
 {
   /* can only be called from the gtk thread */
-  g_return_if_fail (!AUDIO_ENGINE->run || ZRYTHM_APP_IS_GTK_THREAD);
+  g_return_if_fail (!AUDIO_ENGINE->run || SHITSTUDIO_APP_IS_GTK_THREAD);
 
   if (with_wait)
     {
       zix_sem_wait (&AUDIO_ENGINE->port_operation_lock);
     }
 
-  if (ZRYTHM && !ZRYTHM_TESTING)
+  if (SHITSTUDIO && !SHITSTUDIO_TESTING)
     {
       /* handle countin */
       PrerollCountBars bars =
@@ -741,7 +741,7 @@ move_to_marker_or_pos_and_fire_events (
     self, marker ? &marker->base.pos : pos, F_PANIC, F_SET_CUE_POINT,
     F_PUBLISH_EVENTS);
 
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       arranger_widget_foreach (foreach_arranger_handle_playhead_auto_scroll);
     }
@@ -822,7 +822,7 @@ void
 transport_set_loop (Transport * self, bool enabled, bool with_wait)
 {
   /* can only be called from the gtk thread */
-  g_return_if_fail (!AUDIO_ENGINE->run || ZRYTHM_APP_IS_GTK_THREAD);
+  g_return_if_fail (!AUDIO_ENGINE->run || SHITSTUDIO_APP_IS_GTK_THREAD);
 
   if (with_wait)
     {
@@ -831,7 +831,7 @@ transport_set_loop (Transport * self, bool enabled, bool with_wait)
 
   self->loop = enabled;
 
-  if (ZRYTHM && !ZRYTHM_TESTING)
+  if (SHITSTUDIO && !SHITSTUDIO_TESTING)
     {
       g_settings_set_boolean (S_TRANSPORT, "loop", enabled);
     }
@@ -1045,7 +1045,7 @@ transport_position_is_inside_punch_range (Transport * self, Position * pos)
 void
 transport_recalculate_total_bars (Transport * self, ArrangerSelections * sel)
 {
-  if (!ZRYTHM_HAVE_UI)
+  if (!SHITSTUDIO_HAVE_UI)
     return;
 
   int total_bars = self->total_bars;
@@ -1114,7 +1114,7 @@ void
 transport_move_backward (Transport * self, bool with_wait)
 {
   /* can only be called from the gtk thread */
-  g_return_if_fail (!AUDIO_ENGINE->run || ZRYTHM_APP_IS_GTK_THREAD);
+  g_return_if_fail (!AUDIO_ENGINE->run || SHITSTUDIO_APP_IS_GTK_THREAD);
 
   if (with_wait)
     {
@@ -1153,7 +1153,7 @@ void
 transport_move_forward (Transport * self, bool with_wait)
 {
   /* can only be called from the gtk thread */
-  g_return_if_fail (!AUDIO_ENGINE->run || ZRYTHM_APP_IS_GTK_THREAD);
+  g_return_if_fail (!AUDIO_ENGINE->run || SHITSTUDIO_APP_IS_GTK_THREAD);
 
   if (with_wait)
     {
@@ -1184,7 +1184,7 @@ transport_set_recording (
   bool        fire_events)
 {
   /* can only be called from the gtk thread */
-  g_return_if_fail (!AUDIO_ENGINE->run || ZRYTHM_APP_IS_GTK_THREAD);
+  g_return_if_fail (!AUDIO_ENGINE->run || SHITSTUDIO_APP_IS_GTK_THREAD);
 
   if (with_wait)
     {

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/engine.h"
 #include "dsp/kmeter_dsp.h"
@@ -12,7 +12,7 @@
 #include "project.h"
 #include "utils/math.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <zix/ring.h>
 
@@ -20,7 +20,7 @@ void
 meter_get_value (Meter * self, AudioValueFormat format, float * val, float * max)
 {
   Port * port = self->port;
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       g_return_if_fail (IS_PORT_AND_NONNULL (port));
     }

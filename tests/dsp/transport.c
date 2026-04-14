@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/transport.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -16,12 +16,12 @@
 static void
 test_load_project_bpm (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* save and reload the project */
   test_project_save_and_reload ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -7,7 +7,7 @@
  * Application settings.
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -20,7 +20,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/terminal.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -36,26 +36,26 @@ settings_new (void)
 {
   Settings * self = object_new (Settings);
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       return self;
     }
 
-  self->general = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".general");
-  self->export_audio = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".export.audio");
-  self->export_midi = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".export.midi");
-  self->monitor = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".monitor");
-  self->ui = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".ui");
-  self->ui_inspector = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".ui.inspector");
-  self->ui_mixer = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".ui.mixer");
+  self->general = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".general");
+  self->export_audio = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".export.audio");
+  self->export_midi = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".export.midi");
+  self->monitor = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".monitor");
+  self->ui = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".ui");
+  self->ui_inspector = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".ui.inspector");
+  self->ui_mixer = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".ui.mixer");
   self->ui_plugin_browser =
-    g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".ui.plugin-browser");
-  self->ui_panels = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".ui.panels");
+    g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".ui.plugin-browser");
+  self->ui_panels = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".ui.panels");
   self->ui_file_browser =
-    g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".ui.file-browser");
-  self->transport = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".transport");
+    g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".ui.file-browser");
+  self->transport = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".transport");
 
-#define PREFERENCES_PREFIX GSETTINGS_ZRYTHM_PREFIX ".preferences."
+#define PREFERENCES_PREFIX GSETTINGS_SHITSTUDIO_PREFIX ".preferences."
 #define NEW_PREFERENCES_SETTINGS(a, b) \
   self->preferences_##a##_##b = g_settings_new (PREFERENCES_PREFIX #a "." #b); \
   g_return_val_if_fail (self->preferences_##a##_##b, NULL)
@@ -86,7 +86,7 @@ settings_new (void)
       NULL);
   self->plugin_settings =
     g_settings_new_with_backend (
-      GSETTINGS_ZRYTHM_PREFIX ".plugin-settings",
+      GSETTINGS_SHITSTUDIO_PREFIX ".plugin-settings",
       psettings_backend);
   g_settings_set_boolean (
     self->plugin_settings, "loop", 1);
@@ -190,7 +190,7 @@ print_or_reset (int print_only, int pretty_print, int exit_on_finish)
   char * schema_str;
   while ((schema_str = non_relocatable[i++]))
     {
-      if (string_contains_substr (schema_str, GSETTINGS_ZRYTHM_PREFIX))
+      if (string_contains_substr (schema_str, GSETTINGS_SHITSTUDIO_PREFIX))
         {
           GSettingsSchema * schema =
             g_settings_schema_source_lookup (source, schema_str, 1);
@@ -239,7 +239,7 @@ settings_reset_to_factory (bool confirm, bool exit_on_finish)
     {
       printf (
         "%s ",
-        _ ("This will reset Zrythm to factory settings. You will lose all "
+        _ ("This will reset Shitstudio to factory settings. You will lose all "
            "your preferences. Type 'y' to continue:"));
       char c = getchar ();
       if (c != 'y')
@@ -409,7 +409,7 @@ settings_append_to_strv (
   bool         ignore_if_duplicate)
 {
   if (
-    ignore_if_duplicate && !ZRYTHM_TESTING
+    ignore_if_duplicate && !SHITSTUDIO_TESTING
     && settings_strv_contains_str (settings, key, val))
     {
       return;
@@ -420,14 +420,14 @@ settings_append_to_strv (
     ignore_if_duplicate);
 
   GStrvBuilder * builder = g_strv_builder_new ();
-  char ** strv = ZRYTHM_TESTING ? NULL : g_settings_get_strv (settings, key);
+  char ** strv = SHITSTUDIO_TESTING ? NULL : g_settings_get_strv (settings, key);
   if (strv)
     g_strv_builder_addv (builder, (const char **) strv);
   g_strv_builder_add (builder, val);
 
   char ** new_strv = g_strv_builder_end (builder);
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       for (size_t i = 0; new_strv[i] != NULL; i++)
         {

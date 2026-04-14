@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 /**
@@ -13,7 +13,7 @@
 #ifndef __GUI_WIDGETS_FILE_AUDITIONER_CONTROLS_H__
 #define __GUI_WIDGETS_FILE_AUDITIONER_CONTROLS_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/supported_file.h"
 

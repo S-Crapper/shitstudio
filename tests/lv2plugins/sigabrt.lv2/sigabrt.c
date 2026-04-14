@@ -37,7 +37,7 @@
    file is a good convention to follow.  If this URI does not match that used
    in the data files, the host will fail to load the plugin.
 */
-#define AMP_URI "https://www.zrythm.org/plugins/sigabrt"
+#define AMP_URI "https://www.shitstudio.org/plugins/sigabrt"
 
 /**
    In code, ports are referred to by index.  An enumeration of port indices

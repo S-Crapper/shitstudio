@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/engine.h"
 #include "gui/widgets/dialogs/bind_cc_dialog.h"
@@ -9,7 +9,7 @@
 #include "utils/midi.h"
 #include "utils/resources.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -100,7 +100,7 @@ bind_cc_dialog_widget_new (Port * port, bool perform_action)
   self->perform_action = perform_action;
 
   GtkWindow * window =
-    gtk_application_get_active_window (GTK_APPLICATION (zrythm_app));
+    gtk_application_get_active_window (GTK_APPLICATION (shitstudio_app));
   gtk_window_set_modal (GTK_WINDOW (self), true);
   gtk_window_set_transient_for (GTK_WINDOW (self), GTK_WINDOW (window));
 

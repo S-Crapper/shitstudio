@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/engine.h"
 #include "dsp/ext_port.h"
@@ -14,8 +14,8 @@
 #include "utils/mem.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 void
 hardware_processor_init_loaded (HardwareProcessor * self, AudioEngine * engine)
@@ -299,10 +299,10 @@ hardware_processor_rescan_ext_ports (HardwareProcessor * self)
 int
 hardware_processor_setup (HardwareProcessor * self)
 {
-  if (ZRYTHM_TESTING || ZRYTHM_GENERATING_PROJECT)
+  if (SHITSTUDIO_TESTING || SHITSTUDIO_GENERATING_PROJECT)
     return 0;
 
-  g_return_val_if_fail (ZRYTHM_APP_IS_GTK_THREAD && S_P_GENERAL_ENGINE, -1);
+  g_return_val_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD && S_P_GENERAL_ENGINE, -1);
 
   if (self->is_input)
     {

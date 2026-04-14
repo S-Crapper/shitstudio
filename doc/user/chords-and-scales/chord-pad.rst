@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019, 2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019, 2022 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Chord Pad
@@ -22,7 +22,7 @@ These 12 chords are linked to the chords in the
 Presets
 -------
 
-Zrythm comes with pre-installed chord presets, and
+Shitstudio comes with pre-installed chord presets, and
 it also allows you to generate chord presets from
 scales, or even save your own.
 
@@ -30,7 +30,7 @@ Preset Packs
 ~~~~~~~~~~~~
 
 A list of preset packs and presets is found in the
-:ref:`Right Panel <zrythm-interface/right-panel:Right Panel>`
+:ref:`Right Panel <shitstudio-interface/right-panel:Right Panel>`
 under :guilabel:`Chord Preset Browser`.
 
 .. figure:: /_static/img/chord-preset-browser.png
@@ -55,7 +55,7 @@ playback controls. This works similarly to
 Standard Packs
 ~~~~~~~~~~~~~~
 
-Zrythm comes with some standard packs that cannot be
+Shitstudio comes with some standard packs that cannot be
 renamed or deleted.
 
 Custom Packs

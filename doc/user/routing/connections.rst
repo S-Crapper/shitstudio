@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 .. _making-connections:
@@ -14,7 +14,7 @@ Making Connections
 Direct Connections
 ~~~~~~~~~~~~~~~~~~
 
-Zrythm allows the user to connect almost any port
+Shitstudio allows the user to connect almost any port
 to any other port, as long as they are compatible.
 For example, you can route an LFO's CV output to
 a filter plugin's cutoff parameter.
@@ -65,7 +65,7 @@ Managing Connections
 
 Connections can be managed in the
 Connections tab in the
-:ref:`main manel <zrythm-interface/main-panel:Main Panel>`.
+:ref:`main manel <shitstudio-interface/main-panel:Main Panel>`.
 
 .. figure:: /_static/img/connections-tab.png
    :align: center
@@ -97,8 +97,8 @@ Routing Graph
 -------------
 It may be helpful to be able to view the routing
 graph when making connections. We plan to add this
-functionality into Zrythm in the future, but for
-now Zrythm allows you to export the whole routing
+functionality into Shitstudio in the future, but for
+now Shitstudio allows you to export the whole routing
 graph as an image, so you can view it externally.
 
 See :ref:`export-routing-graph` for details.

@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/midi_region.h"
@@ -10,15 +10,15 @@
 #include "project.h"
 #include "utils/flags.h"
 #include "utils/io.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_add_marker (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * track = P_MARKER_TRACK;
   g_assert_cmpint (track->num_markers, ==, 2);
@@ -45,7 +45,7 @@ test_add_marker (void)
         }
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

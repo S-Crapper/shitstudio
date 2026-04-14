@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * @file
@@ -71,7 +71,7 @@ typedef struct HardwareProcessor
   size_t     ext_midi_ports_size;
 
   /**
-   * Ports to be used by Zrythm, corresponding to the
+   * Ports to be used by Shitstudio, corresponding to the
    * external ports.
    */
   Port ** audio_ports;

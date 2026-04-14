@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/engine.h"
 #include "gui/widgets/dialogs/add_tracks_to_group_dialog.h"
@@ -11,7 +11,7 @@
 #include "utils/midi.h"
 #include "utils/resources.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>

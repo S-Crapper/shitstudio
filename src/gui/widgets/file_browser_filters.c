@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -18,7 +18,7 @@
 #include "utils/gtk.h"
 #include "utils/objects.h"
 #include "utils/resources.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 

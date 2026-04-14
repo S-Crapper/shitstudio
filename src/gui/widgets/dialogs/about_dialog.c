@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 /* auto-generated */
 #include "gui/widgets/dialogs/about_dialog.h"
 #include "utils/resources.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <adwaita.h>
 #include <glib/gi18n.h>
@@ -20,23 +20,23 @@ GtkWindow *
 about_dialog_widget_new (GtkWindow * parent)
 {
   const char * artists[] = {
-    "Alexandros Theodotou <alex@zrythm.org>", "Daniel Peterson",
+    "Alexandros Theodotou <alex@shitstudio.org>", "Daniel Peterson",
     "Carlos Han (C.K. Design)", NULL
   };
   const char * authors[] = {
-    "Alexandros Theodotou <alex@zrythm.org>", "Miró Allard",  "Ryan Gonzalez",
+    "Alexandros Theodotou <alex@shitstudio.org>", "Miró Allard",  "Ryan Gonzalez",
     "Sascha Bast <sash@mischkonsum.org>",     "Georg Krause", NULL
   };
   const char * documenters[] = {
-    "Alexandros Theodotou <alex@zrythm.org>", NULL
+    "Alexandros Theodotou <alex@shitstudio.org>", NULL
   };
   const char * translators = TRANSLATORS_STR;
 
-  char * version = zrythm_get_version (true);
-  char * sys_nfo = zrythm_get_system_info ();
+  char * version = shitstudio_get_version (true);
+  char * sys_nfo = shitstudio_get_system_info ();
 
   AdwAboutWindow * dialog = ADW_ABOUT_WINDOW (adw_about_window_new_from_appdata (
-    RESOURCES_PATH_TOP "/org.zrythm.Zrythm.appdata.xml", RELEASE_VERSION));
+    RESOURCES_PATH_TOP "/org.shitstudio.Shitstudio.appdata.xml", RELEASE_VERSION));
 
   adw_about_window_set_artists (dialog, artists);
   adw_about_window_set_developers (dialog, authors);
@@ -46,7 +46,7 @@ about_dialog_widget_new (GtkWindow * parent)
     dialog,
     "Copyright © " COPYRIGHT_YEARS " " COPYRIGHT_NAME
 #if !defined(HAVE_CUSTOM_LOGO_AND_SPLASH) || !defined(HAVE_CUSTOM_NAME)
-    "\nZrythm and the Zrythm logo are trademarks of Alexandros Theodotou, registered in the UK and other countries"
+    "\nShitstudio and the Shitstudio logo are trademarks of Alexandros Theodotou, registered in the UK and other countries"
 #endif
   );
   adw_about_window_set_comments (

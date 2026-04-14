@@ -7,7 +7,7 @@ corresponding .blp file and regenerate this file with blueprint-compiler.
 <interface>
   <requires lib="gtk" version="4.0"/>
   <template class="GreeterWidget" parent="AdwWindow">
-    <property name="icon-name">zrythm</property>
+    <property name="icon-name">shitstudio</property>
     <property name="modal">true</property>
     <property name="width-request">256</property>
     <property name="content">
@@ -69,9 +69,9 @@ corresponding .blp file and regenerate this file with blueprint-compiler.
                                     <property name="vexpand">true</property>
                                     <child>
                                       <object class="AdwStatusPage">
-                                        <property name="icon-name">zrythm</property>
+                                        <property name="icon-name">shitstudio</property>
                                         <property name="title" translatable="true">Welcome</property>
-                                        <property name="description" translatable="true">Welcome to the Zrythm digital audio workstation. Move to the next page to proceed.</property>
+                                        <property name="description" translatable="true">Welcome to the Shitstudio digital audio workstation. Move to the next page to proceed.</property>
                                         <property name="vexpand">true</property>
                                         <property name="hexpand">true</property>
                                       </object>
@@ -188,8 +188,8 @@ corresponding .blp file and regenerate this file with blueprint-compiler.
                     <property name="orientation">1</property>
                     <child>
                       <object class="AdwStatusPage" id="status_page">
-                        <property name="icon-name">zrythm-monochrome</property>
-                        <property name="title">Zrythm</property>
+                        <property name="icon-name">shitstudio-monochrome</property>
+                        <property name="title">Shitstudio</property>
                         <property name="hexpand">true</property>
                       </object>
                     </child>
@@ -341,7 +341,7 @@ corresponding .blp file and regenerate this file with blueprint-compiler.
         <attribute name="action">app.preferences</attribute>
       </item>
       <item>
-        <attribute name="label" translatable="true">_About Zrythm</attribute>
+        <attribute name="label" translatable="true">_About Shitstudio</attribute>
         <attribute name="action">app.about</attribute>
       </item>
     </section>

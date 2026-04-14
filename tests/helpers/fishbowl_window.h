@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 /**
@@ -124,7 +124,7 @@ fishbowl_window_widget_class_init (FishbowlWindowWidgetClass * _klass)
 {
   GtkWidgetClass * klass = GTK_WIDGET_CLASS (_klass);
   gtk_widget_class_set_template_from_resource (
-    GTK_WIDGET_CLASS (klass), "/org/zrythm/Zrythm/app/ui/fishbowl_window.ui");
+    GTK_WIDGET_CLASS (klass), "/org/shitstudio/Shitstudio/app/ui/fishbowl_window.ui");
 
   gtk_widget_class_bind_template_child (
     klass, FishbowlWindowWidget, changes_allow);

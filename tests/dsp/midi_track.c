@@ -1,19 +1,19 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/engine_dummy.h"
 #include "dsp/midi_event.h"
 #include "dsp/midi_track.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "tests/helpers/plugin_manager.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #include <locale.h>
 
@@ -67,7 +67,7 @@ prepare_region_with_note_at_start_to_end (
 static void
 test_fill_midi_events (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   TrackFixture   _fixture;
   TrackFixture * fixture = &_fixture;
@@ -733,13 +733,13 @@ test_fill_midi_events (void)
   g_assert_cmpuint (ev->time, ==, 14);
   midi_events_clear (events, F_QUEUED);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_fill_midi_events_from_engine (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* deactivate audio engine processing so we can process
    * manually */
@@ -794,7 +794,7 @@ test_fill_midi_events_from_engine (void)
   g_message ("--- processing recording events...");
   g_assert_cmpint (midi_events->num_events, ==, 0);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

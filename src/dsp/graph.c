@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -1183,7 +1183,7 @@ int
 graph_start (Graph * graph)
 {
   int num_cores = MIN (MAX_GRAPH_THREADS, audio_get_num_cores ());
-  graph->num_threads = env_get_int ("ZRYTHM_DSP_THREADS", num_cores - 2);
+  graph->num_threads = env_get_int ("SHITSTUDIO_DSP_THREADS", num_cores - 2);
   g_warn_if_fail (graph->num_threads >= 0);
 
   graph->num_threads = MAX (graph->num_threads, 0);

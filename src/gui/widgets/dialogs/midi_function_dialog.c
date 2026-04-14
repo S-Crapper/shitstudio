@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/widgets/dialogs/midi_function_dialog.h"
 #include "project.h"
@@ -24,7 +24,7 @@ get_g_settings_schema_id (MidiFunctionType type)
 {
   char * type_id = midi_function_type_to_string_id (type);
   char * ret = g_strdup_printf (
-    "%s%s", GSETTINGS_ZRYTHM_PREFIX ".ui.midi-functions.", type_id);
+    "%s%s", GSETTINGS_SHITSTUDIO_PREFIX ".ui.midi-functions.", type_id);
   g_free (type_id);
   return ret;
 }
@@ -297,7 +297,7 @@ midi_function_dialog_widget_class_init (MidiFunctionDialogWidgetClass * _klass)
 static void
 midi_function_dialog_widget_init (MidiFunctionDialogWidget * self)
 {
-  gtk_window_set_icon_name (GTK_WINDOW (self), "zrythm");
+  gtk_window_set_icon_name (GTK_WINDOW (self), "shitstudio");
   gtk_window_set_modal (GTK_WINDOW (self), true);
 
   self->view = ADW_TOOLBAR_VIEW (adw_toolbar_view_new ());

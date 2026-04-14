@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020, 2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Overview
@@ -9,7 +9,7 @@ Overview
 Deprecation Notice
 ------------------
 
-.. important:: Zrythm used to offer scripting capabilities using GNU Guile.
+.. important:: Shitstudio used to offer scripting capabilities using GNU Guile.
    This functionality has been disabled and is considered deprecated.
    We will be migrating to a different framework for scripting - likely libpeas-based.
    Ideas and suggestions are welcome.
@@ -19,11 +19,11 @@ Deprecation Notice
 Previous Scripting Capabilities
 -------------------------------
 
-Zrythm offers a scripting interface implemented
+Shitstudio offers a scripting interface implemented
 using
 `GNU Guile <https://www.gnu.org/software/guile/>`_
 that supports multiple scripting languages.
-Zrythm currently supports the following scripting
+Shitstudio currently supports the following scripting
 languages:
 
 - `ECMAScript <https://en.wikipedia.org/wiki/ECMAScript>`_

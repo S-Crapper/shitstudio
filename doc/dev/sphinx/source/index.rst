@@ -1,12 +1,12 @@
-..  SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-..  SPDX-License-Identifier: LicenseRef-ZrythmLicense
+..  SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+..  SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-.. Zrythm documentation master file, created by
+.. Shitstudio documentation master file, created by
    sphinx-quickstart on Tue Sep 29 00:15:57 2020.
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-Welcome to Zrythm's documentation!
+Welcome to Shitstudio's documentation!
 ==================================
 
 .. toctree::

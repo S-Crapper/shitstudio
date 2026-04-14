@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/channel_send_action.h"
 #include "actions/undoable_action.h"
@@ -20,7 +20,7 @@
 #include "utils/color.h"
 #include "utils/flags.h"
 #include "utils/math.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -30,7 +30,7 @@
 static void
 test_route_master_send_to_fx (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create audio fx track */
   Track * audio_fx = track_create_empty_with_action (TRACK_TYPE_AUDIO_BUS, NULL);
@@ -55,7 +55,7 @@ test_route_master_send_to_fx (void)
   /* assert expected messages */
   g_test_assert_expected_messages ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

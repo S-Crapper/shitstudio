@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/automation_function.h"
 #include "dsp/engine.h"
@@ -9,7 +9,7 @@
 #include "project.h"
 #include "settings/settings.h"
 #include "utils/flags.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 static void
 flip (AutomationSelections * sel, bool vertical)

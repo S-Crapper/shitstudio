@@ -1,7 +1,7 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2022 Robert Panovics <robert dot panovics at gmail dot com>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #include "gui/widgets/add_track_menu_button.h"

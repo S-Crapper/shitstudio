@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "io/serialization/actions.h"
 #include "io/serialization/arranger_objects.h"
@@ -619,7 +619,7 @@ project_serialize_to_json_str (const Project * prj, GError ** error)
     }
   yyjson_mut_doc_set_root (doc, root);
 
-  yyjson_mut_obj_add_str (doc, root, "type", "ZrythmProject");
+  yyjson_mut_obj_add_str (doc, root, "type", "ShitstudioProject");
   yyjson_mut_obj_add_int (doc, root, "formatMajor", PROJECT_FORMAT_MAJOR);
   yyjson_mut_obj_add_int (doc, root, "formatMinor", PROJECT_FORMAT_MINOR);
 
@@ -766,11 +766,11 @@ project_deserialize_from_json_str (const char * json, GError ** error)
     }
 
   yyjson_obj_iter it = yyjson_obj_iter_with (root);
-  if (!yyjson_equals_str (yyjson_obj_iter_get (&it, "type"), "ZrythmProject"))
+  if (!yyjson_equals_str (yyjson_obj_iter_get (&it, "type"), "ShitstudioProject"))
     {
       g_set_error_literal (
         error, Z_IO_SERIALIZATION_PROJECT_ERROR,
-        Z_IO_SERIALIZATION_PROJECT_ERROR_FAILED, "Not a Zrythm project");
+        Z_IO_SERIALIZATION_PROJECT_ERROR_FAILED, "Not a Shitstudio project");
       return NULL;
     }
 

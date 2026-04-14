@@ -1,9 +1,9 @@
-.. SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
-.. sectionauthor:: Alexandros Theodotou <alex@zrythm.org>
+.. sectionauthor:: Alexandros Theodotou <alex@shitstudio.org>
 
 Installation
 ============
@@ -13,9 +13,9 @@ Installation
 Installers
 ----------
 You can install the latest version of
-Zrythm for your distro or operating system using an
+Shitstudio for your distro or operating system using an
 installer from the
-`Download <https://www.zrythm.org/en/download.html>`_
+`Download <https://www.shitstudio.org/en/download.html>`_
 page on our website.
 
 This is the easiest and recommended way to install
@@ -28,29 +28,29 @@ Windows
 +++++++
 
 .. important::
-  On Windows, Zrythm will only work when installed in the default
-  path. Installing Zrythm to external hard drives or setting the
-  Zrythm user path to external hard drives is not supported.
+  On Windows, Shitstudio will only work when installed in the default
+  path. Installing Shitstudio to external hard drives or setting the
+  Shitstudio user path to external hard drives is not supported.
 
 Flatpak
 -------
-Zrythm is available on `Flathub`_ under the ID
-`org.zrythm.Zrythm`_.
+Shitstudio is available on `Flathub`_ under the ID
+`org.shitstudio.Shitstudio`_.
 
 Distribution Repositories
 -------------------------
-If Zrythm is available in your distro's repositories,
+If Shitstudio is available in your distro's repositories,
 you can also install it from there.
 
 Building from Source
 --------------------
-You can build Zrythm from source, either using
-a `source distribution tarball <https://www.zrythm.org/releases/>`_
-or `git <https://gitlab.zrythm.org/zrythm/zrythm/>`_.
+You can build Shitstudio from source, either using
+a `source distribution tarball <https://www.shitstudio.org/releases/>`_
+or `git <https://gitlab.shitstudio.org/shitstudio/shitstudio/>`_.
 
 See ``INSTALL.rst`` in
 the source distribution for installation
 instructions.
 
 .. _Flathub: https://flathub.org
-.. _org.zrythm.Zrythm: https://flathub.org/apps/details/org.zrythm.Zrythm
+.. _org.shitstudio.Shitstudio: https://flathub.org/apps/details/org.shitstudio.Shitstudio

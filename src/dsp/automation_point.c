@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /** \file
  */
@@ -28,7 +28,7 @@
 #include "utils/math.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -44,7 +44,7 @@ _create_new (const Position * pos)
   curve_opts_init (&self->curve_opts);
   self->curve_opts.curviness = 0;
   self->curve_opts.algo =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? CURVE_ALGORITHM_SUPERELLIPSE
       : (CurveAlgorithm) g_settings_get_enum (
           S_P_EDITING_AUTOMATION, "curve-algorithm");
@@ -72,7 +72,7 @@ automation_point_set_region_and_index (
 
   /* set the info to the transient too */
   if (
-    (ZRYTHM_HAVE_UI || ZRYTHM_TESTING) && PROJECT->loaded && obj->transient
+    (SHITSTUDIO_HAVE_UI || SHITSTUDIO_TESTING) && PROJECT->loaded && obj->transient
     && arranger_object_should_orig_be_visible (obj, NULL))
     {
       ArrangerObject *  trans_obj = obj->transient;
@@ -103,7 +103,7 @@ automation_point_new_float (
 {
   AutomationPoint * self = _create_new (pos);
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       math_assert_nonnann (value);
       math_assert_nonnann (normalized_val);
@@ -156,7 +156,7 @@ automation_point_set_fvalue (
   Port * port = automation_point_get_port (self);
   g_return_if_fail (IS_PORT_AND_NONNULL (port));
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       math_assert_nonnann (real_val);
     }
@@ -178,7 +178,7 @@ automation_point_set_fvalue (
   self->fvalue = real_val;
   self->normalized_val = normalized_val;
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       math_assert_nonnann (self->fvalue);
       math_assert_nonnann (self->normalized_val);

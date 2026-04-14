@@ -8,7 +8,7 @@ corresponding .blp file and regenerate this file with blueprint-compiler.
   <requires lib="gtk" version="4.0"/>
   <template class="BindCcDialogWidget" parent="GtkDialog">
     <property name="title" translatable="true">Bind MIDI CC</property>
-    <property name="icon-name">zrythm</property>
+    <property name="icon-name">shitstudio</property>
     <child internal-child="content_area">
       <object class="GtkBox">
         <property name="orientation">1</property>

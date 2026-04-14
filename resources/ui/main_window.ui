@@ -7,7 +7,7 @@ corresponding .blp file and regenerate this file with blueprint-compiler.
 <interface>
   <requires lib="gtk" version="4.0"/>
   <template class="MainWindowWidget" parent="AdwApplicationWindow">
-    <property name="icon-name">zrythm</property>
+    <property name="icon-name">shitstudio</property>
     <signal name="destroy" handler="on_main_window_destroy"/>
     <property name="content">
       <object class="AdwToolbarView">
@@ -177,7 +177,7 @@ corresponding .blp file and regenerate this file with blueprint-compiler.
         <attribute name="action">win.show-help-overlay</attribute>
       </item>
       <item>
-        <attribute name="label" translatable="true">_About Zrythm</attribute>
+        <attribute name="label" translatable="true">_About Shitstudio</attribute>
         <attribute name="action">app.about</attribute>
       </item>
     </section>

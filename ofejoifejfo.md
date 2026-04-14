@@ -1,7 +1,7 @@
-I'll create a comprehensive markdown file for you. Save this as `ZRYTHM_BUILD_GUIDE.md`:
+I'll create a comprehensive markdown file for you. Save this as `SHITSTUDIO_BUILD_GUIDE.md`:
 
 ```markdown
-# Complete Guide: Building Zrythm v1 on macOS (M1 Pro)
+# Complete Guide: Building Shitstudio v1 on macOS (M1 Pro)
 
 **Target Audience:** Students with M1 Pro MacBook Pros (16GB RAM)  
 **Estimated Time:** 30-45 minutes for first build  
@@ -11,7 +11,7 @@ I'll create a comprehensive markdown file for you. Save this as `ZRYTHM_BUILD_GU
 
 ## ⚠️ Important Notices
 
-- **Zrythm v1 on macOS is BETA QUALITY** - Expect some instability
+- **Shitstudio v1 on macOS is BETA QUALITY** - Expect some instability
 - **v2 is under active development** - Use v1 branch for a working version
 - **Build time:** ~10-15 minutes on M1 Pro
 - **Disk space:** ~2GB needed for build
@@ -24,8 +24,8 @@ I'll create a comprehensive markdown file for you. Save this as `ZRYTHM_BUILD_GU
 2. [Installing Dependencies](#installing-dependencies)
 3. [Building Carla](#building-carla)
 4. [Environment Configuration](#environment-configuration)
-5. [Building Zrythm](#building-zrythm)
-6. [Running Zrythm](#running-zrythm)
+5. [Building Shitstudio](#building-shitstudio)
+6. [Running Shitstudio](#running-shitstudio)
 7. [Rebuilding After Changes](#rebuilding-after-changes)
 8. [Creating Installers](#creating-installers)
 9. [Troubleshooting](#troubleshooting)
@@ -84,7 +84,7 @@ brew install meson ninja pkg-config gtk4 libadwaita gtksourceview5 \
 
 ## Building Carla
 
-Carla is a **required dependency** for Zrythm v1 (cannot be disabled). The Homebrew version is too old (2.5.10), so we need to build version 2.6.0 from source.
+Carla is a **required dependency** for Shitstudio v1 (cannot be disabled). The Homebrew version is too old (2.5.10), so we need to build version 2.6.0 from source.
 
 ### Step 1: Clone Carla Repository
 
@@ -141,7 +141,7 @@ nano ~/.zshrc
 Scroll to the bottom of the file and paste these lines:
 
 ```bash
-# Zrythm Build Environment
+# Shitstudio Build Environment
 export GUILE_LOAD_PATH="/opt/homebrew/share/guile/site/3.0"
 export GUILE_LOAD_COMPILED_PATH="/opt/homebrew/lib/guile/3.0/site-ccache"
 export GUILE_SYSTEM_EXTENSIONS_PATH="/opt/homebrew/lib/guile/3.0/extensions"
@@ -173,7 +173,7 @@ You should see `/opt/homebrew/lib:...` in the output.
 
 ---
 
-## Building Zrythm
+## Building Shitstudio
 
 ### Step 1: Create Working Directory
 
@@ -183,10 +183,10 @@ mkdir -p OP
 cd OP
 ```
 
-### Step 2: Clone Zrythm Repository
+### Step 2: Clone Shitstudio Repository
 
 ```bash
-git clone https://github.com/zrythm/zrythm.git operator-1
+git clone https://github.com/shitstudio/shitstudio.git operator-1
 cd operator-1
 ```
 
@@ -262,15 +262,15 @@ meson compile -C build
 sudo meson install -C build
 ```
 
-This installs Zrythm system-wide.
+This installs Shitstudio system-wide.
 
 ### Step 8: Install GSettings Schema
 
-**This step is required** for Zrythm to find its configuration:
+**This step is required** for Shitstudio to find its configuration:
 
 ```bash
 # Copy schema to Homebrew's glib location
-sudo cp /usr/local/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema.xml \
+sudo cp /usr/local/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema.xml \
         /opt/homebrew/share/glib-2.0/schemas/
 
 # Compile the schemas
@@ -279,7 +279,7 @@ sudo glib-compile-schemas /opt/homebrew/share/glib-2.0/schemas/
 
 ---
 
-## Running Zrythm
+## Running Shitstudio
 
 ### Option 1: Run from Build Directory
 
@@ -293,13 +293,13 @@ cd ~/Downloads/OP/operator-1
 If you ran `sudo meson install`:
 
 ```bash
-/usr/local/bin/zrythm
+/usr/local/bin/shitstudio
 ```
 
 Or simply:
 
 ```bash
-zrythm
+shitstudio
 ```
 
 (if `/usr/local/bin` is in your PATH)
@@ -349,7 +349,7 @@ meson compile -C build
 sudo meson install -C build
 
 # Update schemas (only if you changed .gschema.xml files)
-sudo cp /usr/local/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema.xml \
+sudo cp /usr/local/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema.xml \
         /opt/homebrew/share/glib-2.0/schemas/
 sudo glib-compile-schemas /opt/homebrew/share/glib-2.0/schemas/
 ```
@@ -412,7 +412,7 @@ cat > Operator.app/Contents/Info.plist << 'EOF'
     <key>CFBundleName</key>
     <string>Operator</string>
     <key>CFBundleIdentifier</key>
-    <string>org.zrythm.operator</string>
+    <string>org.shitstudio.operator</string>
     <key>CFBundleVersion</key>
     <string>1.0.0</string>
     <key>LSMinimumSystemVersion</key>
@@ -523,14 +523,14 @@ install_name_tool -add_rpath "@executable_path/../Frameworks" "$BUNDLE/Contents/
 
 # Copy schemas
 echo "📋 Copying schemas..."
-cp /usr/local/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema.xml \
+cp /usr/local/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema.xml \
    "$BUNDLE/Contents/share/glib-2.0/schemas/"
 glib-compile-schemas "$BUNDLE/Contents/share/glib-2.0/schemas/"
 
 # Copy other data files if they exist
-if [ -d /usr/local/share/zrythm ]; then
+if [ -d /usr/local/share/shitstudio ]; then
     echo "📁 Copying data files..."
-    cp -r /usr/local/share/zrythm "$BUNDLE/Contents/share/" 2>/dev/null || true
+    cp -r /usr/local/share/shitstudio "$BUNDLE/Contents/share/" 2>/dev/null || true
 fi
 
 # Create launcher script
@@ -563,7 +563,7 @@ cat > "$BUNDLE/Contents/Info.plist" << 'PLIST'
     <key>CFBundleExecutable</key>
     <string>operator-launcher</string>
     <key>CFBundleIdentifier</key>
-    <string>org.zrythm.operator</string>
+    <string>org.shitstudio.operator</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
@@ -628,20 +628,20 @@ This creates `Operator-1.0.dmg` which can be shared with others.
 
 ---
 
-### Method 3: Using Official Zrythm Installer Scripts
+### Method 3: Using Official Shitstudio Installer Scripts
 
 **Best for:** Learning professional build practices
 
-The Zrythm project provides official installer scripts at:  
-https://github.com/zrythm/zrythm-installer
+The Shitstudio project provides official installer scripts at:  
+https://github.com/shitstudio/shitstudio-installer
 
 #### Explore the Official Scripts
 
 ```bash
 # Clone the installer repository
 cd ~/Downloads
-git clone https://github.com/zrythm/zrythm-installer.git
-cd zrythm-installer
+git clone https://github.com/shitstudio/shitstudio-installer.git
+cd shitstudio-installer
 
 # Install Node.js dependencies
 npm install
@@ -679,13 +679,13 @@ Make sure this is in your `~/.zshrc` file.
 
 ---
 
-### Issue: "Settings schema 'org.zrythm.Zrythm.general' is not installed"
+### Issue: "Settings schema 'org.shitstudio.Shitstudio.general' is not installed"
 
 **Cause:** GSettings schema not installed or not compiled
 
 **Solution:**
 ```bash
-sudo cp /usr/local/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema.xml \
+sudo cp /usr/local/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema.xml \
         /opt/homebrew/share/glib-2.0/schemas/
 sudo glib-compile-schemas /opt/homebrew/share/glib-2.0/schemas/
 ```
@@ -749,11 +749,11 @@ meson compile -C build
 
 ### Issue: Plugins crash when loading
 
-**Known Issue:** Zrythm v1 on macOS has beta-quality plugin support
+**Known Issue:** Shitstudio v1 on macOS has beta-quality plugin support
 
 **Workarounds:**
 1. Use only AU (Audio Units) plugins - most stable on macOS
-2. Use the built-in Zrythm plugins:
+2. Use the built-in Shitstudio plugins:
    - Triple Synth
    - Compressor
    - Peak Limiter
@@ -777,7 +777,7 @@ meson compile -C build
    ```
 4. Check Console.app for crash logs:
    - Open Console.app (Applications → Utilities → Console)
-   - Filter for "operator" or "zrythm"
+   - Filter for "operator" or "shitstudio"
    - Try loading the plugin again
    - Review the crash report
 
@@ -803,7 +803,7 @@ source ~/.zshrc
 ```bash
 cd ~/Downloads/OP
 rm -rf operator-1
-git clone https://github.com/zrythm/zrythm.git operator-1
+git clone https://github.com/shitstudio/shitstudio.git operator-1
 cd operator-1
 git checkout v1
 git submodule update --init --recursive
@@ -851,14 +851,14 @@ These are warnings about code using older API functions. They do not prevent the
 
 ---
 
-### Issue: npm errors when trying to use zrythm-installer
+### Issue: npm errors when trying to use shitstudio-installer
 
 **Cause:** Running npm in wrong directory
 
 **Solution:**
 ```bash
-# npm install should be run in the zrythm-installer directory, NOT operator-1
-cd ~/Downloads/zrythm-installer
+# npm install should be run in the shitstudio-installer directory, NOT operator-1
+cd ~/Downloads/shitstudio-installer
 npm install
 
 # NOT here:
@@ -902,32 +902,32 @@ sudo make install PREFIX=/usr/local
 
 ## Uninstalling
 
-### Remove Installed Zrythm
+### Remove Installed Shitstudio
 
 ```bash
 # Remove installed files
-sudo rm -f /usr/local/bin/zrythm
+sudo rm -f /usr/local/bin/shitstudio
 sudo rm -f /usr/local/bin/operator
-sudo rm -rf /usr/local/share/zrythm
-sudo rm -f /usr/local/lib/libzrythm*.dylib
+sudo rm -rf /usr/local/share/shitstudio
+sudo rm -f /usr/local/lib/libshitstudio*.dylib
 
 # Remove schemas
-sudo rm -f /opt/homebrew/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema.xml
-sudo rm -f /usr/local/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema.xml
+sudo rm -f /opt/homebrew/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema.xml
+sudo rm -f /usr/local/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema.xml
 sudo glib-compile-schemas /opt/homebrew/share/glib-2.0/schemas/
 ```
 
 ### Remove Source Code
 
 ```bash
-# Remove Zrythm source
+# Remove Shitstudio source
 rm -rf ~/Downloads/OP/operator-1
 
 # Remove Carla source
 rm -rf ~/Downloads/Carla
 
 # Remove installer scripts
-rm -rf ~/Downloads/zrythm-installer
+rm -rf ~/Downloads/shitstudio-installer
 ```
 
 ### Remove Carla
@@ -958,7 +958,7 @@ nano ~/.zshrc
 
 Remove these lines:
 ```bash
-# Zrythm Build Environment
+# Shitstudio Build Environment
 export GUILE_LOAD_PATH="/opt/homebrew/share/guile/site/3.0"
 export GUILE_LOAD_COMPILED_PATH="/opt/homebrew/lib/guile/3.0/site-ccache"
 export GUILE_SYSTEM_EXTENSIONS_PATH="/opt/homebrew/lib/guile/3.0/extensions"
@@ -978,25 +978,25 @@ source ~/.zshrc
 ## Additional Resources
 
 ### Official Documentation
-- **User Manual:** https://manual.zrythm.org/
-- **Developer Docs:** https://docs.zrythm.org/
+- **User Manual:** https://manual.shitstudio.org/
+- **Developer Docs:** https://docs.shitstudio.org/
 
 ### Community Support
-- **Issue Tracker:** https://gitlab.zrythm.org/zrythm/zrythm/-/issues
-- **Forum:** https://forum.zrythm.org/
+- **Issue Tracker:** https://gitlab.shitstudio.org/shitstudio/shitstudio/-/issues
+- **Forum:** https://forum.shitstudio.org/
 - **Discord:** https://discord.gg/ScHUMcNtPb
-- **Matrix Chat:** https://matrix.to/#/#zrythmdaw:matrix.org
-- **IRC:** #zrythm on Libera.Chat
+- **Matrix Chat:** https://matrix.to/#/#shitstudiodaw:matrix.org
+- **IRC:** #shitstudio on Libera.Chat
 
 ### Development Resources
-- **GitHub Mirror:** https://github.com/zrythm/zrythm
-- **GitLab (Primary):** https://gitlab.zrythm.org/zrythm/zrythm
-- **Installer Scripts:** https://github.com/zrythm/zrythm-installer
-- **Release Downloads:** https://www.zrythm.org/releases
+- **GitHub Mirror:** https://github.com/shitstudio/shitstudio
+- **GitLab (Primary):** https://gitlab.shitstudio.org/shitstudio/shitstudio
+- **Installer Scripts:** https://github.com/shitstudio/shitstudio-installer
+- **Release Downloads:** https://www.shitstudio.org/releases
 
 ### Learning Resources
-- **Contributing Guide:** https://gitlab.zrythm.org/zrythm/zrythm/-/blob/master/CONTRIBUTING.md
-- **Developer Documentation:** https://docs.zrythm.org/
+- **Contributing Guide:** https://gitlab.shitstudio.org/shitstudio/shitstudio/-/blob/master/CONTRIBUTING.md
+- **Developer Documentation:** https://docs.shitstudio.org/
 - **API Reference:** Generated from source code
 
 ---
@@ -1046,10 +1046,10 @@ cd ~/Downloads/OP/operator-1
 ### Check Installed Version
 ```bash
 # If you installed system-wide
-zrythm --version
+shitstudio --version
 
 # Or
-/usr/local/bin/zrythm --version
+/usr/local/bin/shitstudio --version
 ```
 
 ### View Build Logs
@@ -1094,8 +1094,8 @@ Before distributing to students, verify:
 - [ ] Carla installed to `/usr/local`
 - [ ] `libcarla_host-plugin.dylib` exists and is accessible
 
-### Zrythm Build
-- [ ] Zrythm repository cloned
+### Shitstudio Build
+- [ ] Shitstudio repository cloned
 - [ ] v1 branch checked out (verify with `git branch`)
 - [ ] Submodules initialized
 - [ ] Meson configure completes without errors
@@ -1133,14 +1133,14 @@ Before distributing to students, verify:
 
 **A:** Yes! You can name it anything:
 ```bash
-git clone https://github.com/zrythm/zrythm.git my-awesome-daw
+git clone https://github.com/shitstudio/shitstudio.git my-awesome-daw
 cd my-awesome-daw
 # Continue with the same build steps
 ```
 
-### Q: Why is it called "operator" instead of "zrythm"?
+### Q: Why is it called "operator" instead of "shitstudio"?
 
-**A:** The executable name comes from your directory name (`operator-1`). If you cloned to a directory named `zrythm`, the executable would be called `zrythm`.
+**A:** The executable name comes from your directory name (`operator-1`). If you cloned to a directory named `shitstudio`, the executable would be called `shitstudio`.
 
 ### Q: Can I build on Intel Macs?
 
@@ -1163,7 +1163,7 @@ cd my-awesome-daw
 
 ### Q: Why do I need Carla?
 
-**A:** Zrythm v1 uses Carla as a **required** plugin host. It cannot be disabled. v2 may have different requirements.
+**A:** Shitstudio v1 uses Carla as a **required** plugin host. It cannot be disabled. v2 may have different requirements.
 
 ### Q: Will this work on macOS Sequoia / Sonoma / Ventura?
 
@@ -1174,7 +1174,7 @@ cd my-awesome-daw
 - macOS 14 Sonoma
 - macOS 15 Sequoia
 
-### Q: How do I update to a newer version of Zrythm?
+### Q: How do I update to a newer version of Shitstudio?
 
 **A:**
 ```bash
@@ -1213,7 +1213,7 @@ rm -rf build
 1. **Build Race:** See who can complete first successful build
 2. **Troubleshooting Exercise:** Give everyone a different broken build to fix
 3. **Installer Comparison:** Compare student-made installers vs official ones
-4. **Plugin Development:** Use built Zrythm to test student-created plugins
+4. **Plugin Development:** Use built Shitstudio to test student-created plugins
 
 ### Assessment Ideas
 - ✓ Successful build completion
@@ -1226,8 +1226,8 @@ rm -rf build
 
 ## License & Legal
 
-### Zrythm License
-Zrythm is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**
+### Shitstudio License
+Shitstudio is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**
 
 This means:
 - ✓ You can use it freely
@@ -1241,10 +1241,10 @@ This means:
 **For commercial use:** Consult with a lawyer about AGPL-3.0 implications.
 
 ### Trademark Notice
-"Zrythm" is a trademark. If you create a derivative work:
-- Don't use "Zrythm" in your application name
-- You can say "Based on Zrythm" or "Fork of Zrythm"
-- See https://gitlab.zrythm.org/zrythm/zrythm/-/blob/master/TRADEMARKS.md
+"Shitstudio" is a trademark. If you create a derivative work:
+- Don't use "Shitstudio" in your application name
+- You can say "Based on Shitstudio" or "Fork of Shitstudio"
+- See https://gitlab.shitstudio.org/shitstudio/shitstudio/-/blob/master/TRADEMARKS.md
 
 ### Dependencies
 All Homebrew dependencies have their own licenses (mostly MIT, BSD, GPL, LGPL). Check individual packages for details.
@@ -1257,7 +1257,7 @@ All Homebrew dependencies have their own licenses (mostly MIT, BSD, GPL, LGPL). 
 - Initial comprehensive guide
 - Tested on M1 Pro MacBook Pro
 - macOS 14.x Sonoma
-- Zrythm v1.0.0
+- Shitstudio v1.0.0
 
 ---
 
@@ -1274,8 +1274,8 @@ Found an error? Have a suggestion? Please:
 
 ## Acknowledgments
 
-- **Zrythm Development Team** - For creating this amazing DAW
-- **Alexandros Theodotou** - Primary Zrythm developer
+- **Shitstudio Development Team** - For creating this amazing DAW
+- **Alexandros Theodotou** - Primary Shitstudio developer
 - **Homebrew Team** - For the package manager
 - **Carla Team** - For the plugin host
 
@@ -1288,7 +1288,7 @@ Found an error? Have a suggestion? Please:
 *Document Version: 1.0*  
 *Last Updated: February 14, 2026*  
 *Tested on: M1 Pro MacBook Pro, 16GB RAM, macOS 14.x+*  
-*Zrythm Version: v1.0.0 (v1 branch)*
+*Shitstudio Version: v1.0.0 (v1 branch)*
 ```
 
 
@@ -1305,7 +1305,7 @@ meson compile -C build
 
 sudo meson install -C build
 
-sudo cp /usr/local/share/glib-2.0/schemls /usr/local/share/as/org.zrythm.Zrythm.gschema.xml \
+sudo cp /usr/local/share/glib-2.0/schemls /usr/local/share/as/org.shitstudio.Shitstudio.gschema.xml \
         /opt/homebrew/share/glib-2.0/schemas/
 
 sudo glib-compile-schemas /opt/homebrew/share/glib-2.0/schemas/
@@ -1314,43 +1314,42 @@ sudo glib-compile-schemas /opt/homebrew/share/glib-2.0/schemas/
 cd ~/Downloads/OP/operator-1
 ./build/src/operator
 
-/usr/local/bin/zrythm
+/usr/local/bin/shitstudio
 
 
 
-zrythm
+shitstudio
 
-cp ~/Downloads/OP/zrythm-1/data/css-themes/ ~/.local/share/zrythm/themes/css
- cp -r ~/Downloads/OP/zrythm-1/data/css-themes/ ~/usr/local/share/zrythm/themes/css
- cp -r ~/Downloads/OP/zrythm-1/data/icon-themes/zrythm-dark ~/.local/share/icons/
+cp ~/Downloads/OP/shitstudio-1/data/css-themes/ ~/.local/share/shitstudio/themes/css
+ cp -r ~/Downloads/OP/shitstudio-1/data/css-themes/ ~/usr/local/share/shitstudio/themes/css
+ cp -r ~/Downloads/OP/shitstudio-1/data/icon-themes/shitstudio-dark ~/.local/share/icons/
 
 # Copy the CSS theme
-cp ~/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
+cp ~/Downloads/OP/shitstudio-1/build/data/css-themes/shitstudio-theme.css ~/.local/share/shitstudio/themes/css/
 
 
 meson setup build --prefix=/usr/local -Dbuildtype=release  -Duser_manual=false  -Dtests=false  -Dmanpage=false  -Djack=disabled  -Dx11=disabled --wipe
 meson compile -C build --wipe
 sudo meson install -C build
-cp -r ~/Downloads/OP/zrythm-1/data/icon-themes/zrythm-dark ~/.local/share/icons/
-cp ~/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
-cp ~/Downloads/OP/zrythm-1/data/css-themes/ ~/.local/share/zrythm/themes/css
-cp -r ~/Downloads/OP/zrythm-1/data/css-themes/ ~/usr/local/share/zrythm/themes/css
-cp -r ~/Downloads/OP/zrythm-1/data/icon-themes/zrythm-dark ~/.local/share/icons/
-cp ~/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
-/usr/local/bin/zrythm
+cp -r ~/Downloads/OP/shitstudio-1/data/icon-themes/shitstudio-dark ~/.local/share/icons/
+cp ~/Downloads/OP/shitstudio-1/build/data/css-themes/shitstudio-theme.css ~/.local/share/shitstudio/themes/css/
+cp ~/Downloads/OP/shitstudio-1/data/css-themes/ ~/.local/share/shitstudio/themes/css
+cp -r ~/Downloads/OP/shitstudio-1/data/css-themes/ ~/usr/local/share/shitstudio/themes/css
+cp -r ~/Downloads/OP/shitstudio-1/data/icon-themes/shitstudio-dark ~/.local/share/icons/
+cp ~/Downloads/OP/shitstudio-1/build/data/css-themes/shitstudio-theme.css ~/.local/share/shitstudio/themes/css/
+/usr/local/bin/shitstudio
 
-cp /Users/bigguy/Downloads/OP/zrythm-1/build/data/css-themes/zrythm-theme.css ~/.local/share/zrythm/themes/css/
-
-
+cp /Users/bigguy/Downloads/OP/shitstudio-1/build/data/css-themes/shitstudio-theme.css ~/.local/share/shitstudio/themes/css/
 
 
 
-C
 
-rm -rf ~/.local/share/zrythm/
-rm -rf ~/.config/zrythm/
 
-cd ~/Downloads/OP/zrythm-1
+
+rm -rf ~/.local/share/shitstudio/
+rm -rf ~/.config/shitstudio/
+
+cd ~/Downloads/OP/shitstudio-1
 
 
 rm -rf build
@@ -1370,8 +1369,8 @@ meson compile -C build
 
 sudo meson install -C build
 
-sudo cp /usr/local/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema.xml \
+sudo cp /usr/local/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema.xml \
         /opt/homebrew/share/glib-2.0/schemas/
 sudo glib-compile-schemas /opt/homebrew/share/glib-2.0/schemas/
 
-/usr/local/bin/zrythm
+/usr/local/bin/shitstudio

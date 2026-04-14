@@ -1,9 +1,9 @@
-.. SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
-.. sectionauthor:: Alexandros Theodotou <alex@zrythm.org>
+.. sectionauthor:: Alexandros Theodotou <alex@shitstudio.org>
 
 Saving & Loading
 ================
@@ -11,7 +11,7 @@ Saving & Loading
 Loading Projects
 ----------------
 
-When Zrythm launches, it will ask you to select a
+When Shitstudio launches, it will ask you to select a
 project to load from a list of recent projects or
 from a path, or to create a new one.
 
@@ -20,7 +20,7 @@ from a path, or to create a new one.
 
    Project selection
 
-When you select a project, Zrythm will load it.
+When you select a project, Shitstudio will load it.
 
 To load a project from a path, click :guilabel:`Open From Path...`.
 
@@ -36,7 +36,7 @@ and choose a title, parent directory and template, then click
 
    New project creation
 
-.. tip:: A blank template is available, and you can create your own templates by copying a project directory under :file:`templates` in the :ref:`Zrythm user path <configuration/preferences:Zrythm User Path>`.
+.. tip:: A blank template is available, and you can create your own templates by copying a project directory under :file:`templates` in the :ref:`Shitstudio user path <configuration/preferences:Shitstudio User Path>`.
 
 Saving Projects
 ---------------
@@ -45,13 +45,13 @@ Saving works as you would expect: :guilabel:`Save As...` will save the Project i
 and :guilabel:`Save` will save the Project in the
 previous location.
 
-.. important:: When saving projects, Zrythm expects you to give it a directory.
+.. important:: When saving projects, Shitstudio expects you to give it a directory.
 
 Automatic Backups
 -----------------
 
-Zrythm has an option to auto-save the current project as a back-up.
-When launching Zrythm and selecting to load your project, Zrythm will
+Shitstudio has an option to auto-save the current project as a back-up.
+When launching Shitstudio and selecting to load your project, Shitstudio will
 let you know if there are newer back-ups of that project and ask you
 if you want to load them instead.
 

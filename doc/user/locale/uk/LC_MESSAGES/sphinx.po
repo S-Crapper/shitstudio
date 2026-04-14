@@ -1,16 +1,16 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2019-2021 The Zrythm contributors
-# This file is distributed under the same license as the Zrythm package.
+# Copyright (C) 2019-2021 The Shitstudio contributors
+# This file is distributed under the same license as the Shitstudio package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2021.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Zrythm 1.0.0-alpha.15\n"
+"Project-Id-Version: Shitstudio 1.0.0-alpha.15\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-04-25 05:03+0100\n"
 "PO-Revision-Date: 2021-04-27 03:32+0000\n"
 "Last-Translator: Tymofij Lytvynenko <till.svit@gmail.com>\n"
-"Language-Team: Ukrainian <https://hosted.weblate.org/projects/zrythm/user-"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/shitstudio/user-"
 "manual-sphinx/uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"

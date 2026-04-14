@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #ifndef __AUDIO_EXT_PORT_H__
 #define __AUDIO_EXT_PORT_H__
@@ -10,7 +10,7 @@
  * External ports.
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/fader.h"
 #include "plugins/plugin.h"
@@ -278,7 +278,7 @@ ext_port_get_enabled (ExtPort * self);
 /**
  * Collects external ports of the given type.
  *
- * @param flow The signal flow. Note that this is inverse to what Zrythm sees.
+ * @param flow The signal flow. Note that this is inverse to what Shitstudio sees.
  * E.g., to get MIDI inputs like MIDI keyboards, pass \ref FLOW_OUTPUT here.
  * @param hw Hardware or not.
  */

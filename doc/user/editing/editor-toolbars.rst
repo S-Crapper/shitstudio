@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020, 2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Toolbar Options
@@ -96,7 +96,7 @@ settings.
 Playhead Tracking
 -----------------
 
-Zrythm includes functionality for forcing the
+Shitstudio includes functionality for forcing the
 playhead to remain inside the visibile area during
 playback.
 
@@ -261,7 +261,7 @@ custom functions using user scripts.
 Ghost Notes
 ~~~~~~~~~~~
 
-By default, Zrythm will only display MIDI notes in the selected region. Clicking the mask buton will *ghost* (display with less opacity) MIDI notes
+By default, Shitstudio will only display MIDI notes in the selected region. Clicking the mask buton will *ghost* (display with less opacity) MIDI notes
 from other regions in the same track.
 
 .. figure:: /_static/img/ghosted-notes.png
@@ -327,7 +327,7 @@ External Program
      dialog.
 
   Once you've made your changes to the file, close
-  the external app and press OK. Zrythm will then
+  the external app and press OK. Shitstudio will then
   apply your changes to the selected audio part.
 
   .. important:: The length of the audio must stay

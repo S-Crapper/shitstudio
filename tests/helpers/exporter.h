@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __TEST_HELPERS_EXPORTER_H__
 #define __TEST_HELPERS_EXPORTER_H__
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 char *
 test_exporter_export_audio (ExportTimeRange time_range, ExportMode mode);

@@ -1,15 +1,15 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the zrythm package.
+# This file is distributed under the same license as the shitstudio package.
 # Maite Guix <maite.guix@gmail.com>, 2022, 2023, 2024.
 msgid ""
 msgstr ""
-"Project-Id-Version: zrythm\n"
-"Report-Msgid-Bugs-To: \"https://gitlab.zrythm.org/zrythm/zrythm/-/issues\"\n"
+"Project-Id-Version: shitstudio\n"
+"Report-Msgid-Bugs-To: \"https://gitlab.shitstudio.org/shitstudio/shitstudio/-/issues\"\n"
 "POT-Creation-Date: 2024-04-17 21:18+0900\n"
 "PO-Revision-Date: 2024-02-12 20:45+0000\n"
 "Last-Translator: Maite Guix <maite.guix@gmail.com>\n"
-"Language-Team: Catalan <https://hosted.weblate.org/projects/zrythm/zrythm/ca/"
+"Language-Team: Catalan <https://hosted.weblate.org/projects/shitstudio/shitstudio/ca/"
 ">\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
@@ -32,12 +32,12 @@ msgstr "Postatenuador"
 
 #: inc/dsp/track.h:163 src/gui/widgets/track_properties_expander.c:94
 #: src/gui/widgets/popovers/automatable_selector_popover.c:326
-#: build/data/org.zrythm.Zrythm.gschema.xml:703
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:703
 msgid "Instrument"
 msgstr "Instrument"
 
 #: inc/dsp/track.h:164 src/dsp/region.c:471 src/gui/widgets/bot_bar.c:415
-#: build/data/org.zrythm.Zrythm.gschema.xml:1245
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1245
 msgid "Audio"
 msgstr "Àudio"
 
@@ -635,7 +635,7 @@ msgstr "Duplicar"
 
 #: inc/utils/gtk.h:67 src/gui/widgets/track.c:333
 #: src/gui/widgets/monitor_section.c:35 src/gui/widgets/monitor_section.c:272
-#: build/data/org.zrythm.Zrythm.gschema.xml:316
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:316
 msgid "Mute"
 msgstr "Silenciar"
 
@@ -736,53 +736,53 @@ msgstr "Error en escriure la piscina d'àudio al disc"
 msgid "Failed to clone project"
 msgstr "Error en clonar el projecte"
 
-#: src/zrythm_app.c:127
+#: src/shitstudio_app.c:127
 msgid "Error - Backtrace:\n"
 msgstr "Error - traça inversa:\n"
 
-#: src/zrythm_app.c:129
+#: src/shitstudio_app.c:129
 #, c-format
 msgid "Error: %s - Backtrace:\n"
 msgstr "Error: %s - traça inversa:\n"
 
-#: src/zrythm_app.c:156
+#: src/shitstudio_app.c:156
 #, c-format
 msgid "%s has crashed. "
 msgstr "%s ha fallat. "
 
-#: src/zrythm_app.c:215
+#: src/shitstudio_app.c:215
 msgid "Failed fetching the latest release version"
 msgstr "No s'ha pogut obtenir la darrera versió del llançament"
 
-#: src/zrythm_app.c:228
+#: src/shitstudio_app.c:228
 msgid "Changelog"
 msgstr "Registre de canvis"
 
-#: src/zrythm_app.c:230
+#: src/shitstudio_app.c:230
 #, c-format
 msgid "Running %s version <b>%s</b>%s%s"
 msgstr "Executant %s versió <b>%s</b>%s%s"
 
-#: src/zrythm_app.c:250
-msgid "New Zrythm Version"
-msgstr "Nova versió Zrythm"
+#: src/shitstudio_app.c:250
+msgid "New Shitstudio Version"
+msgstr "Nova versió Shitstudio"
 
-#: src/zrythm_app.c:251
+#: src/shitstudio_app.c:251
 #, c-format
 msgid ""
-"A new version of Zrythm has been released: <b>%s</b>\n"
+"A new version of Shitstudio has been released: <b>%s</b>\n"
 "\n"
 "Your current version is %s"
 msgstr ""
-"Hi ha una nova versió de Zrythm: <b>%s</b>\n"
+"Hi ha una nova versió de Shitstudio: <b>%s</b>\n"
 "\n"
 "La versió actual és %s"
 
-#: src/zrythm_app.c:382
+#: src/shitstudio_app.c:382
 msgid "No Project Selected"
 msgstr "Cap projecte seleccionat"
 
-#: src/zrythm_app.c:385
+#: src/shitstudio_app.c:385
 #, c-format
 msgid ""
 "No project has been selected or project failed to load. %s will now close."
@@ -790,47 +790,47 @@ msgstr ""
 "No s'ha seleccionat cap projecte o no s'ha pogut carregar cap projecte. %s "
 "ara es tancarà."
 
-#: src/zrythm_app.c:409
+#: src/shitstudio_app.c:409
 #, fuzzy
 msgid "Loading Project"
 msgstr "Carregant el projecte"
 
-#: src/zrythm_app.c:427
+#: src/shitstudio_app.c:427
 #, fuzzy
 msgid "Initializing"
 msgstr "Iniciant..."
 
-#: src/zrythm_app.c:427
+#: src/shitstudio_app.c:427
 msgid "Initializing settings"
 msgstr "Inicialitzant els paràmetres"
 
-#: src/zrythm_app.c:432
+#: src/shitstudio_app.c:432
 #, c-format
 msgid "Initializing %s directories"
 msgstr "Inicialitzant %s directoris"
 
-#: src/zrythm_app.c:446
+#: src/shitstudio_app.c:446
 msgid "Initializing logging system"
 msgstr "Inicialitzant el sistema de registre"
 
-#: src/zrythm_app.c:467
+#: src/shitstudio_app.c:467
 msgid "Initializing caches"
 msgstr "Inicialitzant la memòria cau"
 
-#: src/zrythm_app.c:471
+#: src/shitstudio_app.c:471
 msgid "Initializing file manager"
 msgstr "Inicialitzant l'administrador de fitxers"
 
-#: src/zrythm_app.c:475
+#: src/shitstudio_app.c:475
 #, fuzzy
 msgid "Scanning Plugins"
 msgstr "Explorant complements"
 
-#: src/zrythm_app.c:706
+#: src/shitstudio_app.c:706
 msgid "Icon Theme Not Found"
 msgstr "Tema d'icona no trobat"
 
-#: src/zrythm_app.c:750
+#: src/shitstudio_app.c:750
 #, c-format
 msgid ""
 "Your user does not have enough privileges to allow %s to lock unlimited "
@@ -841,17 +841,17 @@ msgstr ""
 "memòria il·limitada. Això pot provocar interrupcions d'àudio. Consulta la "
 "secció 'Getting Started' del manual d'usuari per a més detalls."
 
-#: src/zrythm_app.c:766
+#: src/shitstudio_app.c:766
 #, c-format
 msgid "Could not get system memory lock limit (%s)"
 msgstr "No s'ha pogut obtenir el límit de bloqueig de memòria del sistema (%s)"
 
-#: src/zrythm_app.c:785
+#: src/shitstudio_app.c:785
 #, c-format
 msgid "Cannot lock down memory: %s"
 msgstr "No es pot bloquejar la memòria: %s"
 
-#: src/zrythm_app.c:911
+#: src/shitstudio_app.c:911
 #, c-format
 msgid ""
 "%s-%s\n"
@@ -863,7 +863,7 @@ msgid ""
 "under certain conditions. See the file 'COPYING' for details.\n"
 "\n"
 "Write comments and bugs to %s\n"
-"Support this project at https://liberapay.com/Zrythm\n"
+"Support this project at https://liberapay.com/Shitstudio\n"
 "\n"
 msgstr ""
 "%s-%s\n"
@@ -876,55 +876,55 @@ msgstr ""
 "detalls.\n"
 "\n"
 "Escriu comentaris i errors a %s\n"
-"Dona suport a aquest projecte a https://liberapay.com/Zrythm\n"
+"Dona suport a aquest projecte a https://liberapay.com/Shitstudio\n"
 "\n"
 
-#: src/zrythm_app.c:1282
+#: src/shitstudio_app.c:1282
 msgid "An output file was not specified. Please pass one with `--output=FILE`."
 msgstr "Cap fitxer de sortida especificat. Indica un amb `--output=FILE`."
 
-#: src/zrythm_app.c:1309
+#: src/shitstudio_app.c:1309
 #, c-format
 msgid "libguile is required for this option\n"
 msgstr "es requereix libguile per a aquesta opció\n"
 
-#: src/zrythm_app.c:1435
+#: src/shitstudio_app.c:1435
 msgid "Print version information"
 msgstr "Mostrar la informació de la versió"
 
-#: src/zrythm_app.c:1437
+#: src/shitstudio_app.c:1437
 msgid "Generate a project from SCRIPT-FILE"
 msgstr "Generar un projecte a partir de SCRIPT-FILE"
 
-#: src/zrythm_app.c:1439
+#: src/shitstudio_app.c:1439
 msgid "Print output in user-friendly way"
 msgstr "Sortida d'impressió d'una manera més amigable"
 
-#: src/zrythm_app.c:1441
+#: src/shitstudio_app.c:1441
 msgid "Print current settings"
 msgstr "Imprimir els paràmetres actuals"
 
-#: src/zrythm_app.c:1443 src/gui/widgets/preferences.c:705
+#: src/shitstudio_app.c:1443 src/gui/widgets/preferences.c:705
 msgid "Reset to factory settings"
 msgstr "Restabliment dels paràmetres de fàbrica"
 
-#: src/zrythm_app.c:1445
+#: src/shitstudio_app.c:1445
 msgid "Override the audio backend to use"
 msgstr "Sobreescriure el rerefons d'àudio a utilitzar"
 
-#: src/zrythm_app.c:1447
+#: src/shitstudio_app.c:1447
 msgid "Override the MIDI backend to use"
 msgstr "Sobreescriure el rerefons MIDI a utilitzar"
 
-#: src/zrythm_app.c:1449
+#: src/shitstudio_app.c:1449
 msgid "Shorthand for --midi-backend=none --audio-backend=none"
 msgstr "Transcripció per a --midi-backend=none --audio-backend=none"
 
-#: src/zrythm_app.c:1471
+#: src/shitstudio_app.c:1471
 msgid "[PROJECT-FILE]"
 msgstr "[PROJECTE-FITXER]"
 
-#: src/zrythm_app.c:1476
+#: src/shitstudio_app.c:1476
 #, fuzzy, c-format
 msgid ""
 "Examples:\n"
@@ -942,15 +942,15 @@ msgstr ""
 "\n"
 "Informa els problemes a %s\n"
 
-#: src/zrythm_app.c:1486
+#: src/shitstudio_app.c:1486
 #, c-format
 msgid "Run %s, optionally passing a project file."
 msgstr "Executa %s, passant opcionalment un fitxer de projecte."
 
-#: src/zrythm_app.c:1514
+#: src/shitstudio_app.c:1514
 #, c-format
-msgid "This version of Zrythm does not support creating more than %d tracks."
-msgstr "Aquesta versió de Zrythm no admet la creació de més de %d pistes."
+msgid "This version of Shitstudio does not support creating more than %d tracks."
+msgstr "Aquesta versió de Shitstudio no admet la creació de més de %d pistes."
 
 #: src/actions/range_action.c:673
 msgid "Insert silence"
@@ -2404,7 +2404,7 @@ msgid "Latch"
 msgstr "Pestell"
 
 #: src/dsp/region.c:474 src/gui/widgets/track.c:864
-#: build/data/org.zrythm.Zrythm.gschema.xml:1259
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1259
 msgid "Automation"
 msgstr "Automatització"
 
@@ -3276,7 +3276,7 @@ msgid "Redo"
 msgstr "Refer"
 
 #: src/gui/widgets/main_window.c:270
-#: build/data/org.zrythm.Zrythm.gschema.xml:1273
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1273
 msgid "Undo"
 msgstr "Desfer"
 
@@ -3295,10 +3295,10 @@ msgstr "Restablir els paràmetres?"
 
 #: src/gui/widgets/preferences.c:170
 msgid ""
-"This will reset Zrythm to factory settings. <b>You will lose all your "
+"This will reset Shitstudio to factory settings. <b>You will lose all your "
 "preferences</b>."
 msgstr ""
-"Això restablirà Zrythm a la configuració de fàbrica. <b>Perdràs totes les "
+"Això restablirà Shitstudio a la configuració de fàbrica. <b>Perdràs totes les "
 "teves preferències</b>."
 
 #: src/gui/widgets/preferences.c:173
@@ -3314,14 +3314,14 @@ msgid "Select a file"
 msgstr "Seleccionar un fitxer"
 
 #: src/gui/widgets/preferences.c:672
-#: build/data/org.zrythm.Zrythm.gschema.xml:1123
-#: build/data/org.zrythm.Zrythm.gschema.xml:1191
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1123
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1191
 msgid "Paths"
 msgstr "Camins"
 
 #: src/gui/widgets/preferences.c:673
-#: build/data/org.zrythm.Zrythm.gschema.xml:1159
-#: build/data/org.zrythm.Zrythm.gschema.xml:1190
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1159
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1190
 msgid "Plugins"
 msgstr "Complements"
 
@@ -3338,7 +3338,7 @@ msgstr ""
 
 #. add option to reset to factory
 #: src/gui/widgets/preferences.c:688
-#: build/data/org.zrythm.Zrythm.gschema.xml:1151
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1151
 msgid "Other"
 msgstr "Altres"
 
@@ -3374,7 +3374,7 @@ msgid "Instruments"
 msgstr "Instruments"
 
 #: src/gui/widgets/route_target_selector.c:108
-#: build/data/org.zrythm.Zrythm.gschema.xml:1074
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1074
 msgid "Engine"
 msgstr "Motor"
 
@@ -3483,23 +3483,23 @@ msgstr "Tipus de corba"
 
 #: src/gui/widgets/event_viewer.c:700 src/gui/widgets/item_factory.c:310
 #: src/gui/widgets/item_factory.c:781
-#: build/data/org.zrythm.Zrythm.gschema.xml:582
-#: build/data/org.zrythm.Zrythm.gschema.xml:615
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:582
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:615
 msgid "Curviness"
 msgstr "Curvatura"
 
 #: src/gui/widgets/file_auditioner_controls.c:203
-#: build/data/org.zrythm.Zrythm.gschema.xml:678
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:678
 msgid "Autoplay"
 msgstr "Reproducció automàtica"
 
 #: src/gui/widgets/file_auditioner_controls.c:207
-#: build/data/org.zrythm.Zrythm.gschema.xml:683
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:683
 msgid "Show unsupported files"
 msgstr "Mostrar fitxers no compatibles"
 
 #: src/gui/widgets/file_auditioner_controls.c:210
-#: build/data/org.zrythm.Zrythm.gschema.xml:688
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:688
 msgid "Show hidden files"
 msgstr "Mostrar els fitxers ocults"
 
@@ -3714,9 +3714,9 @@ msgid "Add track"
 msgstr "Afegir pista"
 
 #: src/gui/widgets/automation_arranger.c:220
-#: build/data/org.zrythm.Zrythm.gschema.xml:577
-#: build/data/org.zrythm.Zrythm.gschema.xml:610
-#: build/data/org.zrythm.Zrythm.gschema.xml:1263
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:577
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:610
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1263
 msgid "Curve algorithm"
 msgstr "Algorisme de corba"
 
@@ -4012,7 +4012,7 @@ msgid "Create takes (mute previous)"
 msgstr "Crear captures (silenciar anteriors)"
 
 #: src/gui/widgets/transport_controls.c:342
-#: build/data/org.zrythm.Zrythm.gschema.xml:1059
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1059
 msgid "Recording mode"
 msgstr "Mode gravació"
 
@@ -4281,7 +4281,7 @@ msgstr "BBT"
 #: src/gui/widgets/ruler.c:1386 src/gui/widgets/bot_bar.c:162
 #: src/gui/widgets/dialogs/midi_function_dialog.c:148
 #: src/gui/widgets/dialogs/midi_function_dialog.c:213
-#: build/data/org.zrythm.Zrythm.gschema.xml:591
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:591
 msgid "Time"
 msgstr "Temps"
 
@@ -4684,10 +4684,10 @@ msgid "Project loading failed"
 msgstr "Ha fallat la càrrega del projecte"
 
 #: src/gui/widgets/greeter.c:287 src/gui/widgets/greeter.c:655
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:6
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:38
-msgid "Zrythm"
-msgstr "Zrythm"
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:6
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:38
+msgid "Shitstudio"
+msgstr "Shitstudio"
 
 #. get next available "Untitled Project"
 #: src/gui/widgets/greeter.c:452
@@ -4712,19 +4712,19 @@ msgstr "Projecte en blanc"
 #: src/gui/widgets/dialogs/welcome_message_dialog.c:26
 #, c-format
 msgid ""
-"If this is your first time using Zrythm, we suggest going through the "
+"If this is your first time using Shitstudio, we suggest going through the "
 "'Getting Started' section in the %suser manual%s."
 msgstr ""
-"Si és la primera vegada que utilitzes Zrythm, et suggerim que vagis a la "
+"Si és la primera vegada que utilitzes Shitstudio, et suggerim que vagis a la "
 "secció 'Getting Started' del %smanual d'usuari%s."
 
 #: src/gui/widgets/greeter.c:702
 #, fuzzy, c-format
 msgid ""
-"Zrythm relies on donations and purchases to sustain development. If you "
+"Shitstudio relies on donations and purchases to sustain development. If you "
 "enjoy the software, please consider %sdonating%s or %sbuying an installer%s."
 msgstr ""
-"%sZrythm depén de donacions i compres per a mantenir el desenvolupament%s. "
+"%sShitstudio depén de donacions i compres per a mantenir el desenvolupament%s. "
 "Si t'agrada el programari, considera %sdonar%s o %scomprar un instal·lador%s."
 
 #: src/gui/widgets/greeter.c:718
@@ -4735,10 +4735,10 @@ msgstr "Només s'admeten els complements instal·lats per a Flatpak."
 #: src/gui/widgets/greeter.c:726
 #, fuzzy, c-format
 msgid ""
-"Zrythm and the Zrythm logo are %strademarks of Alexandros Theodotou%s, "
+"Shitstudio and the Shitstudio logo are %strademarks of Alexandros Theodotou%s, "
 "registered in the UK and other countries."
 msgstr ""
-"Zrythm i el logotip de Zrythm són %smarques comercials d'Alexandros "
+"Shitstudio i el logotip de Shitstudio són %smarques comercials d'Alexandros "
 "Theodotou%s."
 
 #: src/gui/widgets/greeter.c:746
@@ -4769,7 +4769,7 @@ msgstr "Seleccionar un directori"
 #, c-format
 msgid ""
 "You can create your own templates by copying a project directory under "
-"“templates” in the <a href=\"%s\">Zrythm user path</a>."
+"“templates” in the <a href=\"%s\">Shitstudio user path</a>."
 msgstr ""
 
 #: src/gui/widgets/greeter.c:834
@@ -4876,10 +4876,10 @@ msgstr "Pista"
 #: src/gui/widgets/dialogs/welcome_message_dialog.c:34
 #, c-format
 msgid ""
-"%sZrythm relies on donations and purchases to sustain development%s. If you "
+"%sShitstudio relies on donations and purchases to sustain development%s. If you "
 "enjoy the software, please consider %sdonating%s or %sbuying an installer%s."
 msgstr ""
-"%sZrythm depén de donacions i compres per a mantenir el desenvolupament%s. "
+"%sShitstudio depén de donacions i compres per a mantenir el desenvolupament%s. "
 "Si t'agrada el programari, considera %sdonar%s o %scomprar un instal·lador%s."
 
 #: src/gui/widgets/dialogs/welcome_message_dialog.c:46
@@ -4889,12 +4889,12 @@ msgstr "Usuaris de Flatpak"
 #: src/gui/widgets/dialogs/welcome_message_dialog.c:47
 msgid ""
 "The PipeWire version of this Flatpak runtime has a known bug that may cause "
-"errors when starting Zrythm. We recommend setting a fixed buffer size for "
-"Zrythm in your PipeWire config to avoid this."
+"errors when starting Shitstudio. We recommend setting a fixed buffer size for "
+"Shitstudio in your PipeWire config to avoid this."
 msgstr ""
 "La versió PipeWire d'aquest executable Flatpak té un error conegut que pot "
-"provocar errors en iniciar Zrythm. Recomanem establir una mida de memòria "
-"intermèdia fixa per a Zrythm a la configuració de PipeWire per a evitar-ho."
+"provocar errors en iniciar Shitstudio. Recomanem establir una mida de memòria "
+"intermèdia fixa per a Shitstudio a la configuració de PipeWire per a evitar-ho."
 
 #: src/gui/widgets/dialogs/welcome_message_dialog.c:55
 msgid "Flatpak limitation"
@@ -4906,9 +4906,9 @@ msgstr "Només s'admeten els complements instal·lats per a Flatpak."
 
 #: src/gui/widgets/dialogs/welcome_message_dialog.c:67
 #, c-format
-msgid "Zrythm and the Zrythm logo are %strademarks of Alexandros Theodotou%s."
+msgid "Shitstudio and the Shitstudio logo are %strademarks of Alexandros Theodotou%s."
 msgstr ""
-"Zrythm i el logotip de Zrythm són %smarques comercials d'Alexandros "
+"Shitstudio i el logotip de Shitstudio són %smarques comercials d'Alexandros "
 "Theodotou%s."
 
 #: src/gui/widgets/dialogs/welcome_message_dialog.c:77
@@ -4916,8 +4916,8 @@ msgid "Welcome"
 msgstr "Benvingut"
 
 #: src/gui/widgets/dialogs/welcome_message_dialog.c:79
-msgid "Welcome to the Zrythm DAW"
-msgstr "Benvingut a Zrythm DAW"
+msgid "Welcome to the Shitstudio DAW"
+msgstr "Benvingut a Shitstudio DAW"
 
 #: src/gui/widgets/dialogs/midi_function_dialog.c:87
 msgid "Start Velocity"
@@ -4942,7 +4942,7 @@ msgid "Note: Flam is currently unimplemented"
 msgstr "Nota: El Flam no està implementat"
 
 #: src/gui/widgets/dialogs/midi_function_dialog.c:171
-#: build/data/org.zrythm.Zrythm.gschema.xml:605
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:605
 msgid "Ascending"
 msgstr "Ascendent"
 
@@ -6020,10 +6020,10 @@ msgstr "Error en restablir l'esquema %s"
 
 #: src/settings/settings.c:243
 msgid ""
-"This will reset Zrythm to factory settings. You will lose all your "
+"This will reset Shitstudio to factory settings. You will lose all your "
 "preferences. Type 'y' to continue:"
 msgstr ""
-"Això restablirà Zrythm a la configuració de fàbrica. Perdràs totes les teves "
+"Això restablirà Shitstudio a la configuració de fàbrica. Perdràs totes les teves "
 "preferències. Escriu 'y' per a continuar:"
 
 #: src/settings/settings.c:248
@@ -6154,184 +6154,184 @@ msgstr "Obrir la còpia de seguretat"
 msgid "Ignore"
 msgstr "Ignorar"
 
-#: data/zrythm.desktop.in:6
+#: data/shitstudio.desktop.in:6
 msgid "@DESKTOP_ENTRY_NAME@"
 msgstr "@DESKTOP_ENTRY_NAME@"
 
-#: data/zrythm.desktop.in:7
+#: data/shitstudio.desktop.in:7
 msgid "Digital Audio Workstation"
 msgstr "Estació de treball d'àudio digital"
 
-#: data/zrythm.desktop.in:9
+#: data/shitstudio.desktop.in:9
 msgid "highly automated and intuitive digital audio workstation"
 msgstr "estació de treball d'àudio digital altament automatitzada i intuïtiva"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/zrythm.desktop.in:11
+#: data/shitstudio.desktop.in:11
 msgid "daw;audio;midi;music;"
 msgstr "daw;àudio;midi;música;"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:243
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:243
 msgid "Recent project list"
 msgstr "Llista de projectes recents"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:244
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:244
 msgid "A list of recent projects to be referenced on startup."
 msgstr ""
 "Una llista de projectes recents als quals es farà referència en iniciar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:248
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:248
 msgid "First run"
 msgstr "Primera execució"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:249
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:249
 msgid "Whether this is the first run or not."
 msgstr "Tant si és la primera execució com si no."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:253
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:253
 msgid "Installation directory"
 msgstr "Directori d'instal·lació"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:254
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:254
 msgid ""
-"This is the directory Zrythm is installed in. Currently only used on Windows."
+"This is the directory Shitstudio is installed in. Currently only used on Windows."
 msgstr ""
-"Aquest és el directori on està instal·lat Zrythm. Actualment només "
+"Aquest és el directori on està instal·lat Shitstudio. Actualment només "
 "s'utilitza a Windows."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:258
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:258
 msgid "Last project directory"
 msgstr "Directori de l'últim projecte"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:259
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:259
 msgid "Last directory a project was created in."
 msgstr "Últim directori on es va crear un projecte."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:263
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:263
 msgid "List of all versions run at least once"
 msgstr "Llista de totes les versions que s'executen almenys una vegada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:264
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:264
 msgid "A list of versions run at least once."
 msgstr "Una llista de versions executades almenys una vegada."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:268
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:268
 msgid "Last version that was notified of a new release"
 msgstr "Última versió que s'ha notificat d'una nova versió"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:269
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:269
 msgid ""
 "The last version that received a 'new version has been released' "
 "notification."
 msgstr ""
 "L'última versió que va rebre la notificació «S'ha publicat una nova versió»."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:273
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:273
 msgid "First check for updates"
 msgstr "Primera comprovació d'actualitzacions"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:274
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:274
 msgid "Whether this is the first time attempting to check for updates."
 msgstr ""
 "Si és la primera vegada que s'intenta comprovar si hi ha actualitzacions."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:283
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:283
 msgid "Monitor volume"
 msgstr "Volum del monitor"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:284
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:284
 msgid "The monitor volume in amplitude (0 to 2)."
 msgstr "El volum del monitor en amplitud (0 a 2)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:289
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:289
 msgid "Mute volume"
 msgstr "Volum del silenci"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:290
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:290
 msgid "The monitor mute volume in amplitude (0 to 2)."
 msgstr "El volum del silenci del monitor en amplitud (0 a 2)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:295
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:295
 msgid "Listen volume"
 msgstr "Volum d'escolta"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:296
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:296
 msgid "The monitor listen volume in amplitude (0 to 2)."
 msgstr "El volum d'escolta del monitor en amplitud (0 a 2)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:301
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:301
 msgid "Dim volume"
 msgstr "Volum disminuït"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:302
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:302
 msgid "The monitor dim volume in amplitude (0 to 2)."
 msgstr "El volum disminuït del monitor en amplitud (0 a 2)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:306
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:306
 msgid "Sum to mono"
 msgstr "Suma a mono"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:307
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:307
 msgid "Whether to sum the monitor signal to mono."
 msgstr "Si s'ha de sumar el senyal del monitor a mono."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:311
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:311
 msgid "Dim output"
 msgstr "Sortida disminuïda"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:312
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:312
 msgid "Whether to dim the the monitor signal."
 msgstr "Si s'ha de disminuir el senyal del monitor."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:317
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:317
 msgid "Whether to mute the monitor signal."
 msgstr "Si cal silenciar el senyal del monitor."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:321
-#: build/data/org.zrythm.Zrythm.gschema.xml:326
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:321
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:326
 msgid "Left output devices"
 msgstr "Dispositius de sortida esquerra"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:322
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:322
 msgid "A list of output devices to route the left monitor output to."
 msgstr ""
 "Una llista de dispositius de sortida on encaminar la sortida del monitor "
 "esquerre."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:327
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:327
 msgid "A list of output devices to route the right monitor output to."
 msgstr ""
 "Una llista de dispositius de sortida on dirigir la sortida del monitor dret."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:335
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:335
 msgid "Bounce with parents"
 msgstr "Rebot amb principals"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:336
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:336
 msgid "Whether to bounce with parent tracks (direct outputs)."
 msgstr "Si s'ha de rebotar amb les pistes principals (sortides directes)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:340
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:340
 msgid "Disable after bounce"
 msgstr "Inhabilitar després de rebotar"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:341
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:341
 msgid "Disable track after bouncing."
 msgstr "Inhabilitar la pista després de rebotar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:345
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:345
 msgid "Bounce step"
 msgstr "Pas de rebot"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:346
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:346
 msgid "Step in the processing chain to bounce at."
 msgstr "Pas a la cadena de processament per a rebotar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:350
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:350
 msgid "Bounce tail"
 msgstr "Cua de rebot"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:351
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:351
 msgid ""
 "Tail to allow when bouncing (for example to catch reverb tails), in "
 "milliseconds."
@@ -6339,19 +6339,19 @@ msgstr ""
 "Cua permessa durant el rebot (per exemple, atrapar cues de reverberació), en "
 "mil·lisegons."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:355
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:355
 msgid "Timeline object length"
 msgstr "Durada de l'objecte de la línia de temps"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:356
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:356
 msgid "Default length to use when creating timeline objects."
 msgstr "Durada predeterminada en crear objectes de línia de temps."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:360
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:360
 msgid "Timeline object length type"
 msgstr "Tipus de durada d'objecte de línia de temps"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:361
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:361
 msgid ""
 "Default length type to use when creating timeline objects (normal, dotted, "
 "triplet)."
@@ -6359,27 +6359,27 @@ msgstr ""
 "Tipus de durada per defecte a utilitzar quan es creen objectes de línia de "
 "temps (normal, amb punts, treset)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:366
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:366
 msgid "Last timeline object's length"
 msgstr "Durada de l'últim objecte de la línia de temps"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:367
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:367
 msgid "The length of the last created timeline object (in ticks)."
 msgstr "La durada de l'últim objecte de línia de temps creat (en marques)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:371
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:371
 msgid "Editor object length"
 msgstr "Durada d'objecte editat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:372
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:372
 msgid "Default length to use when creating editor objects."
 msgstr "Durada predeterminada que s'utilitza quan es creen objectes d'editor."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:376
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:376
 msgid "Editor object length type"
 msgstr "Tipus de durada d'objecte editor"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:377
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:377
 msgid ""
 "Default length type to use when creating editor objects (normal, dotted, "
 "triplet)."
@@ -6387,19 +6387,19 @@ msgstr ""
 "Tipus de durada per defecte a utilitzar quan es creen objectes de l'editor "
 "(normal, amb punts, treset)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:382
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:382
 msgid "Last editor object's length"
 msgstr "Durada de l'últim objecte editat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:383
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:383
 msgid "The length of the last created editor object (in ticks)."
 msgstr "La durada de l'últim objecte d'editor creat (en marques)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:387
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:387
 msgid "Note notation"
 msgstr "Notació de nota"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:388
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:388
 msgid ""
 "The note notation used in the piano roll - MIDI pitch index or musical (C, "
 "C#, etc.)"
@@ -6407,29 +6407,29 @@ msgstr ""
 "La notació de notes utilitzada al rotlle de pianola - índex de to MIDI o "
 "notes (Do, Do#, etc.)"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:392
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:392
 msgid "Default velocity"
 msgstr "Velocitat predeterminada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:393
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:393
 msgid "The default velocity to use when creating new MIDI notes."
 msgstr ""
 "La velocitat predeterminada que s'ha d'utilitzar quan es creen notes MIDI "
 "noves."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:397
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:397
 msgid "Last set velocity"
 msgstr "Última velocitat establida"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:398
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:398
 msgid "Last set velocity on a MIDI note."
 msgstr "Últim ajust de velocitat en una nota MIDI."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:402
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:402
 msgid "Musical mode"
 msgstr "Mode musical"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:403
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:403
 msgid ""
 "Whether to use musical mode. If this is on, time-stretching will be applied "
 "to events so that they match the project BPM. This mostly applies to audio "
@@ -6439,36 +6439,36 @@ msgstr ""
 "temporal als esdeveniments perquè coincideixin amb el BPM del projecte. Això "
 "s'aplica sobretot a les regions d'àudio."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:407
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:407
 msgid "Listen to notes while they are moved"
 msgstr "Escoltar notes mentre es mouen"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:408
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:408
 msgid "Whether to listen to MIDI notes while dragging them in the piano roll."
 msgstr "Si escoltar notes MIDI mentre s'arrosseguen al rotlle de pianola."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:412
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:412
 msgid "Ghost notes"
 msgstr "Notes fantasma"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:413
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:413
 msgid "Whether to show notes of other regions in the piano roll."
 msgstr "Si mostrar notes d'altres regions al rotlle de pianola."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:417
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:417
 msgid "Piano roll highlight"
 msgstr "Realçat al rotlle de pianola"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:418
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:418
 msgid "Whether to highlight chords, scales, both or none in the piano roll."
 msgstr ""
 "Ja sigui per a realçar acords, escales, ambdós o cap al rotlle de pianola."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:422
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:422
 msgid "Piano roll MIDI modifier"
 msgstr "Modificador MIDI del rotlle de pianola"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:423
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:423
 msgid ""
 "The MIDI modifier to display in the MIDI editor (only velocity is valid at "
 "the moment)."
@@ -6476,124 +6476,124 @@ msgstr ""
 "El modificador MIDI a mostrar a l'editor MIDI (només la velocitat és vàlida "
 "en aquest moment)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:427
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:427
 msgid "Show automation values"
 msgstr "Mostrar els valors d'automatització"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:428
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:428
 msgid "Whether to show automation values in the automation editor."
 msgstr "Si es mostren els valors d'automatització a l'editor d'automatització."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:432
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:432
 msgid "Browser divider position"
 msgstr "Posició del divisor del navegador"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:433
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:433
 msgid "Height of the top part of the plugin/file browser."
 msgstr "Altura de la part superior del navegador de complements / fitxers."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:437
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:437
 msgid "Left panel divider position"
 msgstr "Posició del divisor del quadre esquerre"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:438
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:438
 msgid "Position of the resize handle of the left panel."
 msgstr "Posició de la nansa de redimensionament del quadre esquerre."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:442
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:442
 msgid "Left panel tab index"
 msgstr "Índex de la pestanya del quadre esquerre"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:443
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:443
 msgid "Index of the currently opened left panel tab."
 msgstr "Índex de la pestanya del quadre esquerre oberta actualment."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:447
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:447
 msgid "Right panel divider position"
 msgstr "Posició del divisor del quadre dret"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:448
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:448
 msgid "Position of the resize handle of the right panel."
 msgstr "Posició de la nansa de redimensionament del quadre dret."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:452
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:452
 msgid "Right panel tab index"
 msgstr "Índex de pestanya del quadre dret"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:453
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:453
 msgid "Index of the currently opened right panel tab."
 msgstr "Índex de la pestanya del quadre dret actualment obert."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:457
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:457
 msgid "Bot panel divider position"
 msgstr "Posició del divisor del quadre bot"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:458
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:458
 msgid "Position of the resize handle of the bot panel."
 msgstr "Posició de la nansa de redimensionament del quadre bot."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:462
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:462
 msgid "Bot panel tab index"
 msgstr "Índex de la pestanya del quadre bot"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:463
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:463
 msgid "Index of the currently opened bottom panel tab."
 msgstr "Índex de la pestanya del quadre inferior oberta actualment."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:467
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:467
 msgid "Timeline event viewer visibility"
 msgstr "Visibilitat del visor d'esdeveniments de la línia de temps"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:468
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:468
 msgid "Whether the timeline event viewer is visible or not."
 msgstr "Si el visor d'esdeveniments de la línia de temps és visible o no."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:472
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:472
 msgid "Editor event viewer visibility"
 msgstr "Visibilitat del visor d'esdeveniments d'editor"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:473
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:473
 msgid "Whether the editor event viewer is visible."
 msgstr "Si el visor d'esdeveniments de l'editor és visible."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:477
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:477
 msgid "Playhead display type"
 msgstr "Tipus de visualització del capçal de reproducció"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:478
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:478
 msgid "Selected playhead display type (BBT/time)."
 msgstr ""
 "Tipus de visualització del capçal de reproducció seleccionat (BBT / temps)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:482
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:482
 msgid "JACK transport type"
 msgstr "Tipus de transport JACK"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:483
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:483
 msgid "Selected JACK transport behavior (master/client/none)"
 msgstr "Comportament de transport JACK seleccionat (mestre/client/cap)"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:487
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:487
 msgid "Ruler display type"
 msgstr "Tipus de visualització de la regla"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:488
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:488
 msgid "Selected ruler display type (BBT/time)."
 msgstr "Tipus de visualització del regle seleccionat (BBT / temps)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:492
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:492
 msgid "Selected editing tool"
 msgstr "Eina d'edició seleccionada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:493
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:493
 msgid "Selected editing tool."
 msgstr "Eina d'edició seleccionada."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:497
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:497
 msgid "Last used MIDI function"
 msgstr "Última funció MIDI utilitzada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:498
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:498
 msgid ""
 "Last used MIDI function (index corresponding to enum in midi function "
 "action)."
@@ -6601,11 +6601,11 @@ msgstr ""
 "Última funció MIDI utilitzada (índex corresponent a l'enumeració en l'acció "
 "de la funció midi)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:502
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:502
 msgid "Last used automation function"
 msgstr "Última funció d'automatització utilitzada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:503
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:503
 msgid ""
 "Last used automation function (index corresponding to enum in automation "
 "function action)."
@@ -6613,11 +6613,11 @@ msgstr ""
 "Última funció d'automatització utilitzada (índex corresponent a l'enumeració "
 "de l'acció de la funció d'automatització)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:507
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:507
 msgid "Last used audio function"
 msgstr "Última funció d'àudio utilitzada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:508
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:508
 msgid ""
 "Last used audio function (index corresponding to enum in audio function "
 "action)."
@@ -6625,30 +6625,30 @@ msgstr ""
 "Última funció d'àudio utilitzada (índex corresponent a l'enumeració de "
 "l'acció de la funció d'àudio)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:513
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:513
 msgid "Last used pitch shift ratio"
 msgstr "Última ràtio de canvi de to utilitzada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:514
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:514
 msgid "Last used pitch shift ratio."
 msgstr "Última ràtio de canvi de to utilitzada."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:518
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:518
 msgid "Playhead scroll edges (timeline)"
 msgstr "Vores de desplaçament del capçal de reproducció (línia de temps)"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:519
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:519
 msgid ""
 "Whether to scroll when the playhead reaches the visible edge (timeline)."
 msgstr ""
 "Si s'ha de desplaçar quan el capçal de reproducció arriba a la vora visible "
 "(línia de temps)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:523
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:523
 msgid "Follow playhead (timeline)"
 msgstr "Seguir el capçal de reproducció (línia de temps)"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:524
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:524
 msgid ""
 "Whether to follow the playhead. When this is on, the visible area will stay "
 "centered on the playhead (timeline)."
@@ -6656,21 +6656,21 @@ msgstr ""
 "Si s'ha de seguir el capçal de reproducció. Quan això estigui encés, l'àrea "
 "visible es mantindrà centrada en el capçal de reproducció (línia de temps)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:528
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:528
 msgid "Playhead scroll edges (editor)"
 msgstr "Vores de desplaçament del capçal de reproducció (editor)"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:529
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:529
 msgid "Whether to scroll when the playhead reaches the visible edge (editor)."
 msgstr ""
 "Si s'ha de desplaçar quan el capçal de reproducció arribi a la vora visible "
 "(editor)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:533
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:533
 msgid "Follow playhead (editor)"
 msgstr "Seguir el capçal de reproducció (editor)"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:534
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:534
 msgid ""
 "Whether to follow the playhead. When this is on, the visible area will stay "
 "centered on the playhead (editor)."
@@ -6678,44 +6678,44 @@ msgstr ""
 "Si s'ha de seguir el capçal de reproducció. Quan això estigui encés, l'àrea "
 "visible romandrà centrada al capçal de reproducció (editor)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:538
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:538
 msgid "Track filter name"
 msgstr "Nom del filtre de pista"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:539
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:539
 msgid "Name to filter tracks with."
 msgstr "Nom amb el qual filtrar pistes."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:543
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:543
 msgid "Track filter type"
 msgstr "Tipus de filtre de pista"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:544
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:544
 msgid "Track types to filter tracks with."
 msgstr "Tipus de pistes amb les quals filtrar pistes."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:548
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:548
 msgid "Show disabled tracks"
 msgstr "Veure pistes inhabilitades"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:549
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:549
 msgid "Whether to show disabled tracks when filtering."
 msgstr "Ja sigui per a mostrar pistes inhabilitades quan es filtra."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:553
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:553
 msgid "Auto-arm tracks"
 msgstr "Arma automàticament les pistes"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:554
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:554
 msgid "Whether to automatically arm tracks for recording."
 msgstr "Si s'han d'armar automàticament les pistes per a la gravació."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:558
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:558
 #, fuzzy
 msgid "Auto-select tracks"
 msgstr "Arma automàticament les pistes"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:559
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:559
 #, fuzzy
 msgid ""
 "Whether to automatically select tracks when a region beloging to the track "
@@ -6724,783 +6724,783 @@ msgstr ""
 "Si s'han d'exportar les pistes seleccionades com a fitxer de mescla únic o "
 "cada pista al seu propi fitxer."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:567
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:567
 msgid "Start velocity"
 msgstr "Velocitat d'arrencada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:568
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:568
 msgid "Start velocity."
 msgstr "Velocitat d'arrencada."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:572
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:572
 msgid "End velocity"
 msgstr "Velocitat final"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:573
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:573
 msgid "End velocity."
 msgstr "Velocitat final."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:578
-#: build/data/org.zrythm.Zrythm.gschema.xml:611
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:578
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:611
 msgid "Curve algorithm."
 msgstr "Algorisme de corba."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:583
-#: build/data/org.zrythm.Zrythm.gschema.xml:616
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:583
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:616
 msgid "Curviness percentage."
 msgstr "Percentatge de curvatura."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:592
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:592
 msgid "Time (ms)."
 msgstr "Temps (ms)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:596
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:596
 msgid "velocity"
 msgstr "velocitat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:597
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:597
 msgid "Velocity of the added note."
 msgstr "Velocitat de la nota afegida."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:606
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:606
 msgid "Whether to strum in ascending order."
 msgstr "Si s'ha de fer strum en ordre ascendent."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:620
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:620
 msgid "Total time"
 msgstr "Temps total"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:621
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:621
 msgid "Total time per chord in ms."
 msgstr "Temps total per acord en ms."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:629
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:629
 msgid "Plugin browser tab"
 msgstr "Pestanya del navegador de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:630
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:630
 msgid "Selected plugin browser tab."
 msgstr "Pestanya del navegador de complements seleccionada."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:634
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:634
 msgid "Plugin browser filter"
 msgstr "Filtre del navegador de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:635
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:635
 msgid "Selected plugin browser filter"
 msgstr "Filtre del navegador de complements seleccionat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:639
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:639
 msgid "Plugin browser sort style"
 msgstr "Estil d'ordenació del navegador de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:640
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:640
 msgid "Selected plugin browser sort style"
 msgstr "Estil d'ordenació del navegador de complements seleccionat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:644
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:644
 msgid "Plugin browser collections"
 msgstr "Col·leccions de navegadors de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:645
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:645
 msgid "Tree paths of the selected collections in the plugin browser."
 msgstr ""
 "Camins d'arbre de les col·leccions seleccionades al navegador de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:649
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:649
 msgid "Plugin browser authors"
 msgstr "Autor del navegador de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:650
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:650
 msgid "Tree paths of the selected authors in the plugin browser."
 msgstr "Camins d'arbre dels autors seleccionats al navegador de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:654
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:654
 msgid "Plugin browser categories"
 msgstr "Categories del navegador de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:655
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:655
 msgid "Tree paths of the selected categories in the plugin browser."
 msgstr ""
 "Camins d'arbre de les categories seleccionades al navegador de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:659
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:659
 msgid "Plugin browser protocols"
 msgstr "Protocols del navegador de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:660
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:660
 msgid "Tree paths of the selected protocols in the plugin browser."
 msgstr ""
 "Camins d'arbre dels protocols seleccionats al navegador de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:668
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:668
 msgid "File browser bookmarks"
 msgstr "Favorits del navegador de fitxers"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:669
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:669
 msgid "Location bookmarks for file browser (absolute paths)."
 msgstr "Favorits d'ubicació per al navegador de fitxers (camins absoluts)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:673
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:673
 msgid "File browser selected bookmark"
 msgstr "Favorit seleccionat del navegador de fitxers"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:674
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:674
 msgid "Selected bookmark in file browser."
 msgstr "Favorit seleccionat al navegador de fitxers."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:679
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:679
 msgid "Whether to autoplay the selected file."
 msgstr "Si s'ha de reproduir automàticament el fitxer seleccionat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:684
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:684
 msgid "Whether to show unsupported files in the file browser."
 msgstr "Si s'han de mostrar fitxers no admesos al navegador de fitxers."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:689
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:689
 msgid "Whether to show hidden files in the file browser."
 msgstr "Si s'han de mostrar els fitxers ocults al navegador de fitxers."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:693
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:693
 msgid "File browser filter"
 msgstr "Filtre del navegador de fitxers"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:694
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:694
 msgid "Selected file browser filter"
 msgstr "Filtre del navegador de fitxers seleccionat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:698
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:698
 msgid "Last location"
 msgstr "Última ubicació"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:699
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:699
 msgid "Last visited location."
 msgstr "Última ubicació visitada."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:704
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:704
 msgid "Instrument plugin to use for MIDI auditioning."
 msgstr "Complement d'instrument que s'utilitzarà per a audicions MIDI."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:712
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:712
 msgid "Inserts expanded"
 msgstr "Insercions expandides"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:713
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:713
 msgid "Whether inserts are expanded."
 msgstr "Si s’expandeixen les insercions."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:717
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:717
 msgid "MIDI FX expanded"
 msgstr "MIDI FX expandit"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:718
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:718
 msgid "Whether MIDI FX are expanded."
 msgstr "Si MIDI FX s’expandeix."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:722
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:722
 msgid "Sends expanded"
 msgstr "Envia expandits"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:723
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:723
 msgid "Whether sends are expanded."
 msgstr "Si s'expandeixen els enviaments."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:731
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:731
 msgid "Track properties expanded"
 msgstr "Propietats de la pista expandides"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:732
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:732
 msgid "Whether track properties is expanded."
 msgstr "Si les propietats de pista s’expandeixen."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:736
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:736
 msgid "Track outputs expanded"
 msgstr "Sortides de pista expandides"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:737
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:737
 msgid "Whether track outputs is expanded."
 msgstr "Si les sortides de pista s’expandeixen."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:741
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:741
 msgid "Track sends expanded"
 msgstr "Enviaments de pista expandits"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:742
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:742
 msgid "Whether track sends is expanded."
 msgstr "Si els enviaments de pista s'expandeixen."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:746
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:746
 msgid "Track inputs expanded"
 msgstr "Entrades de pista expandides"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:747
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:747
 msgid "Whether track inputs is expanded."
 msgstr "Si les entrades de pista s’expandeixen."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:751
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:751
 msgid "Track controls expanded"
 msgstr "Controls de pista expandits"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:752
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:752
 msgid "Whether track controls is expanded."
 msgstr "Si els controls de pista s’expandeixen."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:756
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:756
 msgid "Track inserts expanded"
 msgstr "Insercions de pista expandides"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:757
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:757
 msgid "Whether track inserts is expanded."
 msgstr "Si les insercions de pista s’expandeixen."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:761
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:761
 msgid "Track midi-fx expanded"
 msgstr "Pista fx-midi expandida"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:762
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:762
 msgid "Whether track midi-fx is expanded."
 msgstr "Si la pista midi-fx s’expandeix."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:766
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:766
 msgid "Track fader expanded"
 msgstr "Atenuador de pista expandit"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:767
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:767
 msgid "Whether track fader is expanded."
 msgstr "Si l'atenuador de pista s’expandeix."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:771
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:771
 msgid "Track comment expanded"
 msgstr "Comentari de pista expandit"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:772
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:772
 msgid "Whether track comment is expanded."
 msgstr "Si el comentari de la pista s’expandeix ."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:780
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:780
 msgid "Track visibility detached"
 msgstr "Visibilitat de la pista desconnectada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:781
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:781
 msgid "Whether the track visibility panel is detached."
 msgstr "Si el quadre de visibilitat de la pista està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:785
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:785
 msgid "Track visibility size"
 msgstr "Mida de la visibilitat de la pista"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:786
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:786
 msgid "Track visibility panel size when detached."
 msgstr "Mida del quadre de visibilitat de la pista quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:790
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:790
 msgid "Track inspector detached"
 msgstr "Inspector de pistes desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:791
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:791
 msgid "Whether the track inspector panel is detached."
 msgstr "Si el quadre d'inspector de pistes està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:795
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:795
 msgid "Track inspector size"
 msgstr "Mida de l'inspector de pistes"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:796
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:796
 msgid "Track inspector panel size when detached."
 msgstr "Mida del quadre d'inspector de pistes quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:800
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:800
 msgid "Plugin inspector detached"
 msgstr "Inspector de complements desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:801
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:801
 msgid "Whether the plugin inspector panel is detached."
 msgstr "Si el quadre d'inspector de complements està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:805
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:805
 msgid "Plugin inspector size"
 msgstr "Mida de l'inspector de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:806
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:806
 msgid "Plugin inspector panel size when detached."
 msgstr "Mida del quadre d'inspector de complements quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:810
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:810
 msgid "Plugin browser detached"
 msgstr "El navegador de complements s'ha desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:811
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:811
 msgid "Whether the plugin browser panel is detached."
 msgstr "Si el quadre del navegador de complements està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:815
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:815
 msgid "Plugin browser size"
 msgstr "Mida del navegador de complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:816
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:816
 msgid "Plugin browser panel size when detached."
 msgstr "Mida del quadre del navegador de complements quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:820
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:820
 msgid "File browser detached"
 msgstr "Navegador de fitxers desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:821
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:821
 msgid "Whether the file browser panel is detached."
 msgstr "Si el quadre del navegador de fitxers està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:825
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:825
 msgid "Chord pack browser detached"
 msgstr "Navegador de paquets d'acords desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:826
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:826
 msgid "Whether the chord pack browser panel is detached."
 msgstr "Si el quadre del navegador de paquets d'acords està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:830
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:830
 msgid "File browser size"
 msgstr "Mida del navegador de fitxers"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:831
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:831
 msgid "File browser panel size when detached."
 msgstr "Mida del quadre del navegador de fitxers quan es separa."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:835
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:835
 msgid "Monitor section detached"
 msgstr "Secció monitor desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:836
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:836
 msgid "Whether the monitor section panel is detached."
 msgstr "Si el quadre de la secció del monitor està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:840
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:840
 msgid "Monitor section size"
 msgstr "Mida de la secció del monitor"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:841
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:841
 msgid "Monitor section panel size when detached."
 msgstr "Mida del quadre de la secció del monitor quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:845
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:845
 msgid "Modulator view detached"
 msgstr "Visualització del modulador desconnectada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:846
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:846
 msgid "Whether the modulator view panel is detached."
 msgstr "Si el quadre de visualització del modulador està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:850
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:850
 msgid "Modulator view size"
 msgstr "Mida de la visualització del modulador"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:851
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:851
 msgid "Modulator view panel size when detached."
 msgstr "Mida del quadre de visualització del modulador quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:855
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:855
 msgid "Mixer detached"
 msgstr "Mesclador desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:856
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:856
 msgid "Whether the mixer panel is detached."
 msgstr "Si el quadre del mesclador està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:860
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:860
 msgid "Mixer size"
 msgstr "Mida del mesclador"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:861
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:861
 msgid "Mixer panel size when detached."
 msgstr "Mida del quadre mesclador quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:865
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:865
 msgid "Clip editor detached"
 msgstr "Editor de clips desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:866
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:866
 msgid "Whether the clip editor panel is detached."
 msgstr "Si el quadre de l'editor de clips està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:870
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:870
 msgid "Clip editor size"
 msgstr "Mida de l'editor de clips"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:871
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:871
 msgid "Clip editor panel size when detached."
 msgstr "Mida del quadre de l'editor de clips quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:875
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:875
 msgid "Chord pad detached"
 msgstr "Pad d'acords desconnectat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:876
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:876
 msgid "Whether the chord pad panel is detached."
 msgstr "Si el quadre del pad d'acords està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:880
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:880
 msgid "Chord pad size"
 msgstr "Mida del pad d'acords"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:881
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:881
 msgid "Chord pad panel size when detached."
 msgstr "Mida del quadre del pad d'acords quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:885
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:885
 msgid "Timeline detached"
 msgstr "Línia de temps desconnectada"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:886
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:886
 msgid "Whether the timeline panel is detached."
 msgstr "Si el quadre de la línia de temps està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:890
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:890
 msgid "Timeline size"
 msgstr "Mida de la línia de temps"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:891
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:891
 msgid "Timeline panel size when detached."
 msgstr "Mida del quadre de la línia de temps quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:895
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:895
 msgid "CC bindings detached"
 msgstr "Vinculacions CC desconnectades"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:896
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:896
 msgid "Whether the CC bindings panel is detached."
 msgstr "Si el quadre de vinculacions CC està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:900
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:900
 msgid "CC bindings size"
 msgstr "Mida de les vinculacions CC"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:901
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:901
 msgid "CC bindings panel size when detached."
 msgstr "Mida del quadre de vinculacions CC quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:905
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:905
 msgid "Port connections detached"
 msgstr "Connexions de port desconnectades"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:906
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:906
 msgid "Whether the port connections panel is detached."
 msgstr "Si el quadre de connexions del port està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:910
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:910
 msgid "Port connections size"
 msgstr "Mida de les connexions de port"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:911
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:911
 msgid "Port connections panel size when detached."
 msgstr "Mida del quadre de connexions de port quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:915
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:915
 msgid "Scenes detached"
 msgstr "Escenes desconnectades"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:916
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:916
 msgid "Whether the scenes panel is detached."
 msgstr "Si el quadre d'escenes està desconnectat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:920
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:920
 msgid "Scenes size"
 msgstr "Mida de les escenes"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:921
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:921
 msgid "Scenes panel size when detached."
 msgstr "Mida del quadre d'escenes quan es desconnecta."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:929
-#: build/data/org.zrythm.Zrythm.gschema.xml:978
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:929
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:978
 msgid "Genre"
 msgstr "Gènere"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:930
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:930
 msgid "Genre to use when exporting, if the file type supports it."
 msgstr "Gènere a utilitzar en exportar, si el tipus de fitxer ho admet."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:934
-#: build/data/org.zrythm.Zrythm.gschema.xml:983
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:934
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:983
 msgid "Artist"
 msgstr "Artista"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:935
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:935
 msgid "Artist to use when exporting, if the file type supports it."
 msgstr "Artista que s'utilitzarà en exportar, si el tipus de fitxer ho admet."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:939
-#: build/data/org.zrythm.Zrythm.gschema.xml:988
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:939
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:988
 msgid "Title"
 msgstr "Títol"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:940
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:940
 msgid "Title to use when exporting, if the file type supports it."
 msgstr "Títol que s'utilitzarà quan s'exporti, si el tipus de fitxer ho admet."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:944
-#: build/data/org.zrythm.Zrythm.gschema.xml:993
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:944
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:993
 msgid "Time range"
 msgstr "Interval de temps"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:945
-#: build/data/org.zrythm.Zrythm.gschema.xml:994
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:945
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:994
 msgid "Time range to export."
 msgstr "Interval de temps a exportar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:949
-#: build/data/org.zrythm.Zrythm.gschema.xml:999
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:949
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:999
 msgid "Format"
 msgstr "Format"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:950
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:950
 msgid "Format to export to."
 msgstr "Format d'exportació."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:954
-#: build/data/org.zrythm.Zrythm.gschema.xml:1004
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:954
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1004
 msgid "Filename pattern"
 msgstr "Patró de nom de fitxer"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:955
-#: build/data/org.zrythm.Zrythm.gschema.xml:1005
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:955
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1005
 msgid "Filename pattern for exported files."
 msgstr "Patró de nom de fitxer per als fitxers exportats."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:959
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:959
 msgid "Dither"
 msgstr "Dither"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:960
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:960
 msgid "Add low level noise to reduce errors on lower bit depths."
 msgstr ""
 "Afegir soroll de baix nivell per a reduir els errors a profunditats de bits "
 "més baixes."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:964
-#: build/data/org.zrythm.Zrythm.gschema.xml:1014
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:964
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1014
 msgid "Export stems"
 msgstr "Exportar pliques"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:965
-#: build/data/org.zrythm.Zrythm.gschema.xml:1015
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:965
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1015
 msgid "Whether to export stems instead of the mixdown."
 msgstr "Si s’exporten les pliques en lloc de la mescla."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:969
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:969
 msgid "Bit depth"
 msgstr "Profunditat de bits"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:970
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:970
 msgid "Bit depth to use when exporting"
 msgstr "Profunditat de bits a utilitzar en exportar"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:979
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:979
 msgid "Genre to use when exporting."
 msgstr "Gènere a utilitzar en exportar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:984
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:984
 msgid "Artist to use when exporting."
 msgstr "Artista a utilitzar en exportar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:989
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:989
 msgid "Title to use when exporting."
 msgstr "Títol a utilitzar en exportar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1000
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1000
 msgid "MIDI file format (Type 0 or 1)."
 msgstr "Format de fitxer MIDI (tipus 0 o 1)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1009
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1009
 msgid "Lanes as tracks"
 msgstr "Carrils com a pistes"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1010
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1010
 msgid "Export track lanes as separate MIDI tracks."
 msgstr "Exportar els carrils de pistes com a pistes MIDI separades."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1023
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1023
 msgid "Transport loop"
 msgstr "Repetició de transport"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1024
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1024
 msgid "Whether looping is enabled."
 msgstr "Si la repetició està habilitada."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1028
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1028
 msgid "Return to cue"
 msgstr "Tornar a la fita"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1029
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1029
 msgid "Whether return to cue on stop is enabled."
 msgstr "Si tornar a la fita en aturar-se està habilitat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1033
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1033
 msgid "Metronome enabled"
 msgstr "Metrònom habilitat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1034
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1034
 msgid "Whether the metronome is enabled."
 msgstr "Si el metrònom està habilitat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1039
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1039
 msgid "Metronome volume"
 msgstr "Volum del metrònom"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1040
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1040
 msgid "The metronome volume in amplitude (0 to 2)."
 msgstr "El volum del metrònom en amplitud (0 a 2)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1044
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1044
 msgid "Metronome Count-in"
 msgstr "Comptatge del metrònom"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1045
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1045
 msgid "Count-in bars for the metronome."
 msgstr "Barres de comptatge per al metrònom."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1049
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1049
 msgid "Punch mode enabled"
 msgstr "Mode punch habilitat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1050
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1050
 msgid "Whether punch in/out is enabled for recording."
 msgstr "Si el punch in/out està habilitat per a la gravació."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1054
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1054
 msgid "Start playback on MIDI input"
 msgstr "Iniciar la reproducció a l'entrada MIDI"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1055
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1055
 msgid "Whether to start playback on MIDI input."
 msgstr "Si s'inicia la reproducció a l'entrada MIDI."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1060
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1060
 msgid "Recording mode."
 msgstr "Mode gravació."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1064
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1064
 msgid "Recording Pre-Roll"
 msgstr "Gravació pre-rotlle"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1065
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1065
 msgid "Number of bars to pre-roll when recording."
 msgstr "Nombre de barres a pre-rotlle quan es grava."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1073
-#: build/data/org.zrythm.Zrythm.gschema.xml:1122
-#: build/data/org.zrythm.Zrythm.gschema.xml:1136
-#: build/data/org.zrythm.Zrythm.gschema.xml:1150
-#: build/data/org.zrythm.Zrythm.gschema.xml:1288
-#: build/data/org.zrythm.Zrythm.gschema.xml:1303
-#: build/data/org.zrythm.Zrythm.gschema.xml:1357
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1073
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1122
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1136
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1150
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1288
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1303
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1357
 msgid "General"
 msgstr "General"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1078
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1078
 msgid "Audio backend"
 msgstr "Rerefons d'àudio"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1083
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1083
 msgid "RtAudio device"
 msgstr "Dispositiu RtAudio"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1088
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1088
 msgid "SDL device"
 msgstr "Dispositiu SDL"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1093
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1093
 msgid "Samplerate"
 msgstr "Freqüència de mostreig"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1094
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1094
 msgid "Samplerate to pass to the backend."
 msgstr "Freqüència de mostreig per a passar al rerefons."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1098
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1098
 msgid "Buffer size"
 msgstr "Mida de la memòria intermèdia"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1099
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1099
 msgid "Buffer size to pass to the backend."
 msgstr "Mida de la memòria intermèdia per a passar al rerefons."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1103
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1103
 msgid "MIDI backend"
 msgstr "Rerefons MIDI"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1108
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1108
 msgid "Audio inputs"
 msgstr "Entrades d’àudio"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1109
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1109
 msgid "A list of audio inputs to enable."
 msgstr "Una llista d'entrades d'àudio a habilitar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1113
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1113
 msgid "MIDI controllers"
 msgstr "Controladors MIDI"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1114
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1114
 msgid "A list of controllers to enable."
 msgstr "Una llista de controladors a habilitar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1127
-msgid "Zrythm path"
-msgstr "Camí a Zrythm"
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1127
+msgid "Shitstudio path"
+msgstr "Camí a Shitstudio"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1128
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1128
 msgid "Directory used to save user data in."
 msgstr "El directori que s'utilitza per a desar les dades d'usuari."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1137
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1137
 msgid "Updates"
 msgstr "Actualitzacions"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1141
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1141
 msgid "Check for updates"
 msgstr "Comprovar si hi ha actualitzacions"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1142
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1142
 msgid "Whether to check for updates on startup."
 msgstr "Si cal comprovar si hi ha actualitzacions a l'iniciar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1160
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1160
 msgid "UIs"
 msgstr "IU"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1164
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1164
 msgid "Open UI on instantiation"
 msgstr "Obrir la IU en instanciar"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1165
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1165
 msgid "Open plugin UIs when they are instantiated."
 msgstr "Obrir les interfícies d'usuari de complements quan s'instanciïn."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1169
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1169
 msgid "Keep window on top"
 msgstr "Mantenir la finestra a la part superior"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1170
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1170
 msgid "Show plugin UIs on top of the main window (if possible)."
 msgstr ""
 "Mostra les IUi del complement a la part superior de la finestra principal "
 "(si és possible)."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1175
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1175
 msgid "Refresh rate"
 msgstr "Freqüència d’actualització"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1176
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1176
 msgid ""
 "Refresh rate in Hz. If set to 0, the screen's refresh rate will be used."
 msgstr ""
 "Freqüència d’actualització en Hz. Si s'estableix a 0, s'utilitzarà la "
 "freqüència d'actualització de la pantalla."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1181
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1181
 msgid "Scale factor"
 msgstr "Factor d'escala"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1182
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1182
 msgid ""
 "Scale factor to pass to plugin UIs. If set to 0, the monitor's scale factor "
 "will be used."
@@ -7508,446 +7508,446 @@ msgstr ""
 "Factor d'escala per a passar a les IU del complement. Si s'estableix a 0, "
 "s'utilitzarà el factor d'escala del monitor."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1195
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1195
 msgid "VST2 plugins"
 msgstr "Complements VST2"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1196
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1196
 #, fuzzy
 msgid "VST2 plugin search paths."
 msgstr "Camins de cerca de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1200
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1200
 #, fuzzy
 msgid "VST3 plugins"
 msgstr "Complements VST2"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1201
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1201
 #, fuzzy
 msgid "VST3 plugin search paths."
 msgstr "Camins de cerca de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1205
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1205
 #, fuzzy
 msgid "CLAP plugins"
 msgstr "Complements"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1206
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1206
 #, fuzzy
 msgid "CLAP plugin search paths."
 msgstr "Camins de cerca de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1210
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1210
 #, fuzzy
 msgid "LV2 plugins"
 msgstr "Complements VST2"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1211
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1211
 msgid ""
-"LV2 plugin search paths. Paths for plugins bundled with Zrythm will be "
+"LV2 plugin search paths. Paths for plugins bundled with Shitstudio will be "
 "appended to this list."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1215
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1215
 #, fuzzy
 msgid "DSSI plugins"
 msgstr "Complements VST2"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1216
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1216
 #, fuzzy
 msgid "DSSI plugin search paths."
 msgstr "Camins de cerca de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1220
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1220
 #, fuzzy
 msgid "LADSPA plugins"
 msgstr "Complements VST2"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1221
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1221
 #, fuzzy
 msgid "LADSPA plugin search paths."
 msgstr "Camins de cerca de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1225
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1225
 #, fuzzy
 msgid "JSFX plugins"
 msgstr "Camins del complement JSFX"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1226
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1226
 #, fuzzy
 msgid "JSFX plugin search paths."
 msgstr "Camins de cerca de complements."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1230
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1230
 msgid "SFZ instruments"
 msgstr "Instruments SFZ"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1231
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1231
 #, fuzzy
 msgid "SFZ instrument search paths."
 msgstr "Camins de cerca d'instruments."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1235
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1235
 msgid "SF2 instruments"
 msgstr "Instruments SF2"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1236
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1236
 #, fuzzy
 msgid "SF2 instrument search paths."
 msgstr "Camins de cerca d'instruments."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1244
-#: build/data/org.zrythm.Zrythm.gschema.xml:1258
-#: build/data/org.zrythm.Zrythm.gschema.xml:1272
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1244
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1258
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1272
 msgid "Editing"
 msgstr "Edició"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1249
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1249
 msgid "Fade algorithm"
 msgstr "Algorisme d'atenuació"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1250
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1250
 msgid "Default fade in/out algorithm."
 msgstr "Algorisme d'atenuació in/out predeterminat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1264
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1264
 msgid "Default automation curve algorithm."
 msgstr "Algorisme de corba d'automatització per defecte."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1278
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1278
 msgid "Undo stack length"
 msgstr "Desfer la longitud de la pila"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1279
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1279
 msgid "Maximum undo history stack length. Set to -1 for unlimited."
 msgstr ""
 "Longitud màxima de la pila de l'historial de desfer. Establir a -1 per a "
 "il·limitat."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1287
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1287
 msgid "Projects"
 msgstr "Projectes"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1293
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1293
 msgid "Autosave interval"
 msgstr "Interval de desat automàtic"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1294
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1294
 msgid "Interval to auto-save project backups, in minutes. Set to 0 to disable."
 msgstr ""
 "Interval per a desar els projectes automàticament, en minuts. Establir a 0 "
 "per a inhabilitar."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1302
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1302
 msgid "UI"
 msgstr "IU"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1307
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1307
 msgid "Draw detail"
 msgstr "Dibuixar detall"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1308
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1308
 msgid "Level of detail to use when drawing graphics."
 msgstr "Nivell de detall a utilitzar en dibuixar gràfics."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1313
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1313
 msgid "Font scale"
 msgstr "Escala de la font"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1314
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1314
 msgid "Font scaling."
 msgstr "Escala de lletra."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1318
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1318
 msgid "User interface language"
 msgstr "Idioma de la interfície d'usuari"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1323
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1323
 msgid "CSS theme"
 msgstr "Tema CSS"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1328
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1328
 msgid "Icon theme"
 msgstr "Tema de les icones"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1337
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1337
 msgid "DSP"
 msgstr "DSP"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1338
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1338
 msgid "Pan"
 msgstr "Panoràmica"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1342
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1342
 msgid "Pan algorithm"
 msgstr "Algorisme de panoràmica"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1343
-#: build/data/org.zrythm.Zrythm.gschema.xml:1348
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1343
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1348
 msgid "Not used at the moment."
 msgstr "No s'utilitza de moment."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1347
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1347
 msgid "Pan law"
 msgstr "Regla de panoràmica"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1356
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1356
 msgid "Scripting"
 msgstr "Crear scripts"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1361
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1361
 msgid "Default script"
 msgstr "Script predeterminat"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1362
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1362
 msgid "Default script to use in the scripting window."
 msgstr "El script per defecte que s'utilitzarà a la finestra de script."
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:7
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:7
 #, fuzzy
-msgid "The Zrythm project"
+msgid "The Shitstudio project"
 msgstr "Desar el projecte"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:8
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:8
 msgid "Digital audio workstation"
 msgstr "Estació de treball d'àudio digital"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:10
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:10
 msgid ""
-"Zrythm is a digital audio workstation designed to be featureful and easy to "
+"Shitstudio is a digital audio workstation designed to be featureful and easy to "
 "use. It offers streamlined editing workflows with flexible tools, limitless "
 "automation capabilities, powerful mixing features, chord assistance and "
 "support for various plugin and file formats."
 msgstr ""
-"Zrythm és una estació de treball d'àudio digital dissenyada per a ser "
+"Shitstudio és una estació de treball d'àudio digital dissenyada per a ser "
 "funcional i fàcil d'utilitzar. Ofereix fluxos de treball d'edició "
 "simplificats amb eines flexibles, capacitats d'automatització il·limitades, "
 "potents funcions de mescla, assistència d'acords i suport per a diversos "
 "formats de fitxers i complements."
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:33
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:33
 msgid "Main window with plugins"
 msgstr "Finestra principal amb complements"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:39
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:39
 msgid "DAW"
 msgstr "DAW"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:54
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:79
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:120
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:54
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:79
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:120
 msgid "Added:"
 msgstr "Afegit:"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:56
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:56
 msgid "Add context menu to import files (#4751)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:58
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:84
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:98
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:128
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:58
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:84
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:98
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:128
 msgid "Changed:"
 msgstr "Canviat:"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:60
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:60
 msgid ""
 "Don't rescan hardware ports periodically (instead do it when the engine gets "
 "paused on user actions)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:61
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:61
 msgid ""
 "Port chord selector dialog to AdwDialog and hide tabs with unimplemented "
 "functionality (#5071)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:62
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:62
 msgid "Update Portuguese (Brazil), Turkish, Spanish translations"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:63
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:63
 msgid "Update various sections in the user manual"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:64
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:64
 msgid "Hide Scenes tab in the main panel"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:66
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:104
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:134
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:66
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:104
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:134
 msgid "Fixed:"
 msgstr "Solucionat:"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:68
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:68
 msgid ""
 "Added a temporary workaround to VST3 plugins not accepting all notes off "
 "(#5062)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:69
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:69
 msgid ""
 "Fix not being able to select RtAudio device ports in preferences (#5033)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:70
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:70
 msgid ""
 "Fix `is_midi` flag not being copied when cloning hardware ports (may fix "
 "issue with MIDI controllers not working)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:71
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:71
 msgid "Re-enable search in the preferences"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:72
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:72
 #, fuzzy
 msgid "Fix being unable to delete MIDI CC bindings"
 msgstr "Arregla la impossibilitat d'exportar pliques"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:81
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:81
 msgid "Implement ctrl-drag to move the loop range in the timeline (#4815)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:82
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:82
 #, fuzzy
 msgid "Print libadwaita/libpanel versions in debug info"
 msgstr "Inclou les versions Carla i GTK a la informació de depuració"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:86
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:86
 msgid "Remove unneeded `volatile` keywords from some variables"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:87
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:87
 #, fuzzy
 msgid "Monitor section tab: use speaker icon from GNOME icon library"
 msgstr ""
 "Substituir algunes icones per icones de la biblioteca d'icones del GNOME"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:88
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:88
 msgid ""
 "Stretch objects with Ctrl modifier instead of having a separate stretch mode "
 "(#5036)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:89
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:89
 msgid "Change modulator icon to a knob (#5073)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:90
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:90
 msgid "Don't allow resizing if the hovered object is too narrow (#5070)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:91
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:91
 msgid ""
 "Update Russian, Interlingua, Catalan, Afrikaans, Finnish, Turkish, Polish, "
 "Chinese (Simplified), Japanese translations"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:100
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:100
 msgid ""
 "Change how object resizing works: revert original object(s) on undo (fixes "
 "undoing audio stretching not reverting the original audio, #4955)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:101
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:101
 msgid "Bump required libadwaita/gtk versions to latest stable releases"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:102
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:102
 msgid "Revert to previous fader style (#5054)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:106
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:106
 msgid ""
 "Fix track inputs switching to wrong input in the inspector after selecting a "
 "different track"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:107
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:107
 #, fuzzy
 msgid "Fix some issues reported by ASAN"
 msgstr ""
 "Soluciona problemes amb els tipus de lletra en alguns ginys personalitzats"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:108
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:108
 #, fuzzy
 msgid "Fix memory leak when loading project files"
 msgstr "Afegir més comprovació d'errors a diverses operacions"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:109
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:109
 msgid "Fix home VST2 path being used when scanning DSSI plugins (#5058)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:111
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:142
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:111
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:142
 msgid "Removed:"
 msgstr "Eliminat:"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:113
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:113
 msgid "Hide MIDI modifier chooser (out of scope for v1, #5053)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:122
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:122
 msgid "Build: Add flatpak manifest for building in GNOME Builder"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:123
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:123
 msgid "Source: Add editor config file"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:124
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:124
 msgid "Add more relevant categories in desktop file"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:125
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:125
 msgid "Auto-scroll when dragging towards edges of the ruler (#5043)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:126
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:126
 msgid "Show fade in/out line indicator in audio regions in timeline on hover"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:130
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:130
 msgid "Replace most cursors used in arrangers (#5029)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:131
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:131
 #, fuzzy
 msgid "Update Interlingua, Catalan translations"
 msgstr "Afegides les traduccions al macedoni"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:132
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:132
 msgid "Build: set gettext package name and version"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:136
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:136
 msgid "Fix diminuendo (crescendo MIDI function with downward slope) (#4999)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:137
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:137
 msgid "Fix wrong icon name in desktop file"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:138
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:138
 msgid ""
 "Fix automation points for non-float parameters being drawn at wrong "
 "positions (#4177)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:139
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:139
 msgid "Fix missing `document-edit` icon"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:140
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:140
 #, fuzzy
 msgid "Fix incorrectly allowing audio region fade in/out to crossfade (#4975)"
 msgstr ""
 "Soluciona el que permetia configurar incorrectament la sortida d'una pista a "
 "si mateixa"
 
-#: build/data/org.zrythm.Zrythm.appdata.xml.in:144
+#: build/data/org.shitstudio.Shitstudio.appdata.xml.in:144
 msgid "Remove styling of panel resize separators (#5046)"
 msgstr ""
 
@@ -8059,8 +8059,8 @@ msgstr ""
 #~ msgid "About %s"
 #~ msgstr "Quant al %s"
 
-#~ msgid "About Zrythm"
-#~ msgstr "Quant al Zrythm"
+#~ msgid "About Shitstudio"
+#~ msgstr "Quant al Shitstudio"
 
 #~ msgid "Chat (Matrix)"
 #~ msgstr "Xat (Matrix)"
@@ -8322,8 +8322,8 @@ msgstr ""
 #~ msgstr "Favorits"
 
 #, fuzzy
-#~ msgid "Set Up Zrythm"
-#~ msgstr "Configurar Zrythm"
+#~ msgid "Set Up Shitstudio"
+#~ msgstr "Configurar Shitstudio"
 
 #~ msgid "Return to cue point on stop"
 #~ msgstr "Retornar a la fita quan s'aturi"
@@ -8805,13 +8805,13 @@ msgstr ""
 #~ msgid "Rename selected object"
 #~ msgstr "No es pot canviar el nom dels objectes seleccionats"
 
-#~ msgid "The Zrythm contributors"
-#~ msgstr "Col·laboradors de Zrythm"
+#~ msgid "The Shitstudio contributors"
+#~ msgstr "Col·laboradors de Shitstudio"
 
 #~ msgid ""
-#~ "Zrythm can be extended with user scripts written in Scheme or ECMAScript."
+#~ "Shitstudio can be extended with user scripts written in Scheme or ECMAScript."
 #~ msgstr ""
-#~ "Zrythm es pot ampliar amb scripts d'usuari escrits en Scheme o ECMAScript."
+#~ "Shitstudio es pot ampliar amb scripts d'usuari escrits en Scheme o ECMAScript."
 
 #, fuzzy
 #~ msgid ""
@@ -9246,7 +9246,7 @@ msgstr ""
 #~ "Afegir les funcions MIDI Crescendo, Flam, Capgirar H/V, Portato, "
 #~ "Staccato, Legato, Strum"
 
-#~ msgid "Implement MIDI clock (output) for syncing to Zrythm"
+#~ msgid "Implement MIDI clock (output) for syncing to Shitstudio"
 #~ msgstr ""
 #~ "Implementació del rellotge MIDI (sortida) per a sincronitzar amb Zrhythm"
 
@@ -9801,9 +9801,9 @@ msgstr ""
 #~ msgid "Merge \"Plugin\" and \"Other\" plugin categories"
 #~ msgstr "Combina les categories de complements «Complements» i «Altres»"
 
-#~ msgid "Use \"Zrythm beta\" as the desktop file name in installer versions"
+#~ msgid "Use \"Shitstudio beta\" as the desktop file name in installer versions"
 #~ msgstr ""
-#~ "Utilitza «Zrythm beta» com a nom de fitxer d'escriptori a les versions "
+#~ "Utilitza «Shitstudio beta» com a nom de fitxer d'escriptori a les versions "
 #~ "d'instal·lador"
 
 #~ msgid ""
@@ -9819,10 +9819,10 @@ msgstr ""
 #~ "S'ha corregit el salt de la primera nota MIDI quan es rebota a l'àudio"
 
 #~ msgid ""
-#~ "Fix Zrythm potentially not getting notified of buffer size changes on "
+#~ "Fix Shitstudio potentially not getting notified of buffer size changes on "
 #~ "JACK/PipeWire"
 #~ msgstr ""
-#~ "Soluciona que Zrythm no rebés una notificació dels canvis de mida de la "
+#~ "Soluciona que Shitstudio no rebés una notificació dels canvis de mida de la "
 #~ "memòria intermèdia a JACK/PipeWire"
 
 #~ msgid ""
@@ -10095,10 +10095,10 @@ msgstr ""
 #~ msgstr "No mostris el pic vermell als comptadors MIDI"
 
 #, fuzzy
-#~ msgid "Windows MME: only print debug messages if `ZRYTHM_DEBUG` is set"
+#~ msgid "Windows MME: only print debug messages if `SHITSTUDIO_DEBUG` is set"
 #~ msgstr ""
 #~ "Windows MME: només imprimeix missatges de depuració si s'ha establert "
-#~ "`ZRYTHM_DEBUG`"
+#~ "`SHITSTUDIO_DEBUG`"
 
 #~ msgid "Stop SIGSEGV handler from being called multiple times"
 #~ msgstr "Evita que el controlador SIGSEGV sigui cridat diverses vegades"
@@ -10113,10 +10113,10 @@ msgstr ""
 #~ "filtratge de pistes"
 
 #~ msgid ""
-#~ "Avoid showing bug report dialogs for known issues that are not Zrythm bugs"
+#~ "Avoid showing bug report dialogs for known issues that are not Shitstudio bugs"
 #~ msgstr ""
 #~ "Evita mostrar els diàlegs d'informes d'errors per problemes coneguts que "
-#~ "no siguin errors de Zrythm"
+#~ "no siguin errors de Shitstudio"
 
 #~ msgid ""
 #~ "Fix screen moving backwards when zooming in towards the end of the project"
@@ -10381,8 +10381,8 @@ msgstr ""
 #~ "Simplificar la comprovació dels canvis no desats (només mira l'última "
 #~ "acció realitzada)"
 
-#~ msgid "User manual: change PDF author to 'The Zrythm contributors'"
-#~ msgstr "Manual d'usuari: canvia l'autor del PDF a «The Zrythm contributors»"
+#~ msgid "User manual: change PDF author to 'The Shitstudio contributors'"
+#~ msgstr "Manual d'usuari: canvia l'autor del PDF a «The Shitstudio contributors»"
 
 #~ msgid "Hardcode standard LV2 paths for all OSes"
 #~ msgstr "Rutes LV2 estàndard de codi dur per a tots els sistemes operatius"
@@ -10801,8 +10801,8 @@ msgstr ""
 #~ msgid "Fix non-fatal error when importing empty MIDI files"
 #~ msgstr "Correcció de l'error no fatal en importar fitxers MIDI buits"
 
-#~ msgid "Remove message that says Zrythm is in alpha"
-#~ msgstr "Eliminar el missatge que diu que Zrythm està en alfa"
+#~ msgid "Remove message that says Shitstudio is in alpha"
+#~ msgstr "Eliminar el missatge que diu que Shitstudio està en alfa"
 
 #~ msgid "Font scale."
 #~ msgstr "Escala de la font."
@@ -10836,16 +10836,16 @@ msgstr ""
 
 #, fuzzy
 #~ msgid ""
-#~ "<b><i>Note: Zrythm is currently in beta</i></b>\n"
+#~ "<b><i>Note: Shitstudio is currently in beta</i></b>\n"
 #~ "\n"
-#~ "Welcome to Zrythm.\n"
-#~ "This will guide you through the basic setup of Zrythm. First, choose your "
+#~ "Welcome to Shitstudio.\n"
+#~ "This will guide you through the basic setup of Shitstudio. First, choose your "
 #~ "language."
 #~ msgstr ""
-#~ "<b><i> Nota: Zrythm es troba actualment en versió alfa </i></b>\n"
+#~ "<b><i> Nota: Shitstudio es troba actualment en versió alfa </i></b>\n"
 #~ "\n"
-#~ "Benvingut a Zrythm.\n"
-#~ "Se't guiarà a través de la configuració bàsica de Zrythm. Primer, tria "
+#~ "Benvingut a Shitstudio.\n"
+#~ "Se't guiarà a través de la configuració bàsica de Shitstudio. Primer, tria "
 #~ "l'idioma."
 
 #~ msgid ""
@@ -10877,7 +10877,7 @@ msgstr ""
 #~ msgstr "Provar els backend"
 
 #~ msgid ""
-#~ "Zrythm is a digital audio workstation designed to be featureful and easy "
+#~ "Shitstudio is a digital audio workstation designed to be featureful and easy "
 #~ "to use. It allows limitless automation through curves, LFOs and "
 #~ "envelopes, supports multiple plugin formats including LV2, VST2 and VST3, "
 #~ "works with multiple backends including JACK, RtAudio/RtMidi and SDL2, "
@@ -10885,7 +10885,7 @@ msgstr ""
 #~ "and can be used in multiple languages including English, French, "
 #~ "Portuguese, Japanese and German."
 #~ msgstr ""
-#~ "Zrythm és una estació de treball d'àudio digital dissenyada per ser "
+#~ "Shitstudio és una estació de treball d'àudio digital dissenyada per ser "
 #~ "funcional i fàcil d'utilitzar. Permet l'automatització il·limitada a "
 #~ "través de corbes, LFO i envolupants, admet múltiples formats de "
 #~ "complements, inclosos LV2, VST2 i VST3, treballa amb múltiples backends "
@@ -10918,8 +10918,8 @@ msgstr ""
 #~ msgid "Selection end"
 #~ msgstr "Final de la selecció"
 
-#~ msgid "Zrythm DAW"
-#~ msgstr "Zrythm DAW"
+#~ msgid "Shitstudio DAW"
+#~ msgstr "Shitstudio DAW"
 
 #~ msgid "A highly automated and intuitive digital audio workstation"
 #~ msgstr ""

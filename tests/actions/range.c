@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/range_action.h"
 #include "actions/tracklist_selections.h"
@@ -16,7 +16,7 @@
 #include "dsp/region.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -80,7 +80,7 @@ static int audio_track_pos = -1;
 static void
 test_prepare_common (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create MIDI track with region */
   Track * midi_track = track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
@@ -355,7 +355,7 @@ test_insert_silence (void)
 
   check_after_insert ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -474,13 +474,13 @@ test_remove_range (void)
 
   check_after_remove ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_remove_range_w_start_marker (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create audio track */
   audio_track_pos = TRACKLIST->num_tracks;
@@ -501,13 +501,13 @@ test_remove_range_w_start_marker (void)
 
   check_start_end_markers ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_remove_range_w_objects_inside (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create midi track with region */
   midi_track_pos = TRACKLIST->num_tracks;
@@ -547,7 +547,7 @@ test_remove_range_w_objects_inside (void)
   g_assert_cmpint (midi_track->lanes[0]->num_regions, ==, 1);
   g_assert_cmpint (P_CHORD_TRACK->num_scales, ==, 2);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

@@ -1,37 +1,37 @@
-# #-#-#-#-#  appendix.po (Zrythm 0.4)  #-#-#-#-#
+# #-#-#-#-#  appendix.po (Shitstudio 0.4)  #-#-#-#-#
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2019, Alexandros Theodotou
-# This file is distributed under the same license as the Zrythm package.
+# This file is distributed under the same license as the Shitstudio package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2019.
 #
-# #-#-#-#-#  chords-and-scales.po (Zrythm 0.5)  #-#-#-#-#
-# #-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#
-# #-#-#-#-#  connections.po (Zrythm 0.8)  #-#-#-#-#
+# #-#-#-#-#  chords-and-scales.po (Shitstudio 0.5)  #-#-#-#-#
+# #-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#
+# #-#-#-#-#  connections.po (Shitstudio 0.8)  #-#-#-#-#
 # Copyright (C) 2019-2020 Alexandros Theodotou
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2020.
-# Alexandros Theodotou <alex@zrythm.org>, 2020.
-# #-#-#-#-#  contributing.po (Zrythm 0.4)  #-#-#-#-#
-# #-#-#-#-#  credits.po (Zrythm 0.6)  #-#-#-#-#
-# #-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#
-# #-#-#-#-#  exporting.po (Zrythm 0.5)  #-#-#-#-#
-# #-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#
-# #-#-#-#-#  glossary.po (Zrythm 1.0.0-alpha.0)  #-#-#-#-#
-# Copyright (C) 2019-2020 The Zrythm contributors
-# #-#-#-#-#  index.po (Zrythm 0.4)  #-#-#-#-#
-# #-#-#-#-#  invoking-from-command-line.po (Zrythm 1.0.0-alpha.0)  #-#-#-#-#
-# #-#-#-#-#  mixing.po (Zrythm 0.4)  #-#-#-#-#
-# #-#-#-#-#  modulators.po (Zrythm 0.5)  #-#-#-#-#
-# #-#-#-#-#  playback-and-recording.po (Zrythm 0.5)  #-#-#-#-#
-# #-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#
-# #-#-#-#-#  projects.po (Zrythm 0.4)  #-#-#-#-#
-# #-#-#-#-#  routing.po (Zrythm 0.8)  #-#-#-#-#
-# #-#-#-#-#  scripting.po (Zrythm 0.8)  #-#-#-#-#
-# #-#-#-#-#  theming.po (Zrythm 0.8)  #-#-#-#-#
-# #-#-#-#-#  tracks.po (Zrythm 0.5)  #-#-#-#-#
-# #-#-#-#-#  user-media.po (Zrythm 0.8)  #-#-#-#-#
-# #-#-#-#-#  zrythm-interface.po (Zrythm 0.4)  #-#-#-#-#
-# #-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#
-# #-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#
+# Alexandros Theodotou <alex@shitstudio.org>, 2020.
+# #-#-#-#-#  contributing.po (Shitstudio 0.4)  #-#-#-#-#
+# #-#-#-#-#  credits.po (Shitstudio 0.6)  #-#-#-#-#
+# #-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#
+# #-#-#-#-#  exporting.po (Shitstudio 0.5)  #-#-#-#-#
+# #-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#
+# #-#-#-#-#  glossary.po (Shitstudio 1.0.0-alpha.0)  #-#-#-#-#
+# Copyright (C) 2019-2020 The Shitstudio contributors
+# #-#-#-#-#  index.po (Shitstudio 0.4)  #-#-#-#-#
+# #-#-#-#-#  invoking-from-command-line.po (Shitstudio 1.0.0-alpha.0)  #-#-#-#-#
+# #-#-#-#-#  mixing.po (Shitstudio 0.4)  #-#-#-#-#
+# #-#-#-#-#  modulators.po (Shitstudio 0.5)  #-#-#-#-#
+# #-#-#-#-#  playback-and-recording.po (Shitstudio 0.5)  #-#-#-#-#
+# #-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#
+# #-#-#-#-#  projects.po (Shitstudio 0.4)  #-#-#-#-#
+# #-#-#-#-#  routing.po (Shitstudio 0.8)  #-#-#-#-#
+# #-#-#-#-#  scripting.po (Shitstudio 0.8)  #-#-#-#-#
+# #-#-#-#-#  theming.po (Shitstudio 0.8)  #-#-#-#-#
+# #-#-#-#-#  tracks.po (Shitstudio 0.5)  #-#-#-#-#
+# #-#-#-#-#  user-media.po (Shitstudio 0.8)  #-#-#-#-#
+# #-#-#-#-#  shitstudio-interface.po (Shitstudio 0.4)  #-#-#-#-#
+# #-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#
+# #-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
@@ -40,7 +40,7 @@ msgstr ""
 "PO-Revision-Date: 2023-09-18 20:45+0000\n"
 "Last-Translator: olly1240 <olly1240@gmail.com>\n"
 "Language: it\n"
-"Language-Team: Italian <https://hosted.weblate.org/projects/zrythm/user-"
+"Language-Team: Italian <https://hosted.weblate.org/projects/shitstudio/user-"
 "manual/it/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "MIME-Version: 1.0\n"
@@ -55,25 +55,25 @@ msgstr "Variabili Di Ambiente"
 #: ../../appendix/environment.rst:13
 #, fuzzy
 msgid ""
-"Zrythm understands the following environment variables. They can be "
+"Shitstudio understands the following environment variables. They can be "
 "configured in :file:`.bashrc` or a similar shell configuration file, the "
 "operating system's settings, or they can be passed directly when running :"
-"program:`zrythm` or :program:`zrythm_launch`, like: "
-"``ZRYTHM_SKIP_PLUGIN_SCAN=1 zrythm_launch``"
+"program:`shitstudio` or :program:`shitstudio_launch`, like: "
+"``SHITSTUDIO_SKIP_PLUGIN_SCAN=1 shitstudio_launch``"
 msgstr ""
-"Zrythm capisce le seguenti variabili d'ambiente. Esse possono essere "
+"Shitstudio capisce le seguenti variabili d'ambiente. Esse possono essere "
 "configurate in :file: `.bashrc` o in un file di condifgurazione di una shell "
 "simile, impostazioni di sistema oppure possono essere passate direttamente "
-"quando :program:`zrythm` o :program:`zrythm_launch`è in esecuzione, ad "
-"esempio: ``LV2_PATH=/my/custom/path zrythm_launch``"
+"quando :program:`shitstudio` o :program:`shitstudio_launch`è in esecuzione, ad "
+"esempio: ``LV2_PATH=/my/custom/path shitstudio_launch``"
 
 #: ../../appendix/environment.rst:21
 msgid "Set to 1 to disable plugin scanning."
 msgstr "Imposta ad 1 per disabilitare la scansione dei plugin."
 
 #: ../../appendix/environment.rst:23
-msgid "Example: ``ZRYTHM_SKIP_PLUGIN_SCAN=1``"
-msgstr "Per esempio: ``ZRYTHM_SKIP_PLUGIN_SCAN=1``"
+msgid "Example: ``SHITSTUDIO_SKIP_PLUGIN_SCAN=1``"
+msgstr "Per esempio: ``SHITSTUDIO_SKIP_PLUGIN_SCAN=1``"
 
 #: ../../appendix/environment.rst:28
 msgid "Number of DSP threads to use. Defaults to number of CPU cores - 1."
@@ -97,12 +97,12 @@ msgstr "Percorso utente"
 #: ../../appendix/files-and-directories.rst:11
 #, fuzzy
 msgid ""
-"When Zrythm is launched for the first time, it will also ask you to select a "
-"directory for saving your user data. See :ref:`Zrythm user path "
-"<configuration/preferences:Zrythm User Path>` for details."
+"When Shitstudio is launched for the first time, it will also ask you to select a "
+"directory for saving your user data. See :ref:`Shitstudio user path "
+"<configuration/preferences:Shitstudio User Path>` for details."
 msgstr ""
-"Quando Zrythm viene avviato per la prima volta, ti chiederà di selezionare "
-"una cartella dove salvare i dati utente. Vedi :term: `Zrythm user path` per "
+"Quando Shitstudio viene avviato per la prima volta, ti chiederà di selezionare "
+"una cartella dove salvare i dati utente. Vedi :term: `Shitstudio user path` per "
 "i dettagli."
 
 #: ../../appendix/files-and-directories.rst:16
@@ -110,9 +110,9 @@ msgid "Installed Files"
 msgstr "File installati"
 
 #: ../../appendix/files-and-directories.rst:17
-msgid "When Zrythm is installed, it installs the following files by default."
+msgid "When Shitstudio is installed, it installs the following files by default."
 msgstr ""
-"Quando Zrythm viene installato, installa i seguenti file in maniera "
+"Quando Shitstudio viene installato, installa i seguenti file in maniera "
 "predefinita."
 
 #: ../../appendix/files-and-directories.rst:21
@@ -126,13 +126,13 @@ msgid ""
 "freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html>`_ that "
 "describes how a particular program should be launched, how it appears in "
 "menus, etc. This is normally installed at :file:`/usr/share/applications/"
-"zrythm.desktop`."
+"shitstudio.desktop`."
 msgstr ""
 "Un `freedesktop-compliant configuration file <https://specifications."
 "freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html>`_ (File "
 "di configurazione conforme alle specifiche freedesktop) che descrive come un "
 "programma specifico debba essere lanciato, come appare nei menu, etc. Questo "
-"viene normalmente installato in :file:`/usr/share/applications/zrythm."
+"viene normalmente installato in :file:`/usr/share/applications/shitstudio."
 "desktop`."
 
 #: ../../appendix/files-and-directories.rst:29
@@ -142,7 +142,7 @@ msgstr ""
 #: ../../appendix/files-and-directories.rst:30
 msgid ""
 "This file contains the schema for user configurations. It is normally "
-"installed at :file:`/usr/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema."
+"installed at :file:`/usr/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema."
 "xml`."
 msgstr ""
 
@@ -153,10 +153,10 @@ msgstr "Icona Desktop"
 #: ../../appendix/files-and-directories.rst:36
 msgid ""
 "This is used by the desktop environment. Normally installed at :file:`/usr/"
-"share/icons/hicolor/scalable/apps/zrythm.svg`."
+"share/icons/hicolor/scalable/apps/shitstudio.svg`."
 msgstr ""
 "Questo viene usato dall'ambiente desktop (DE). Normalmente installato in :"
-"file:`/usr/share/icons/hicolor/scalable/apps/zrythm.svg`."
+"file:`/usr/share/icons/hicolor/scalable/apps/shitstudio.svg`."
 
 #: ../../appendix/files-and-directories.rst:41
 msgid "Localization Files"
@@ -165,10 +165,10 @@ msgstr "File di Traduzione"
 #: ../../appendix/files-and-directories.rst:42
 msgid ""
 "Localization files are installed under :file:`/usr/share/locale`. For "
-"example, :file:`/usr/share/locale/ko/LC_MESSAGES/zrythm.mo` for Korean."
+"example, :file:`/usr/share/locale/ko/LC_MESSAGES/shitstudio.mo` for Korean."
 msgstr ""
 "I file di traduzione sono installati dentro :file:`/usr/share/locale`. Ad "
-"esempio, :file:`/usr/share/locale/ko/LC_MESSAGES/zrythm.mo`per il coreano."
+"esempio, :file:`/usr/share/locale/ko/LC_MESSAGES/shitstudio.mo`per il coreano."
 
 #: ../../appendix/files-and-directories.rst:48
 #: ../../getting-started/getting-plugins.rst:100
@@ -177,11 +177,11 @@ msgstr "Campioni"
 
 #: ../../appendix/files-and-directories.rst:49
 msgid ""
-"Default audio samples used by Zrythm (such as the metronome). Normally "
-"installed under :file:`/usr/share/zrythm/samples`."
+"Default audio samples used by Shitstudio (such as the metronome). Normally "
+"installed under :file:`/usr/share/shitstudio/samples`."
 msgstr ""
-"Campioni audio predefiniti utilizzati da Zrythm (ad esempio il metronomo). "
-"Normalmente installati in :file:`/usr/share/zrythm/samples`."
+"Campioni audio predefiniti utilizzati da Shitstudio (ad esempio il metronomo). "
+"Normalmente installati in :file:`/usr/share/shitstudio/samples`."
 
 #: ../../appendix/files-and-directories.rst:54
 msgid "Fonts"
@@ -190,12 +190,12 @@ msgstr "Font"
 #: ../../appendix/files-and-directories.rst:55
 msgid ""
 "Unless your distribution provides packages for the required fonts, fonts "
-"required by Zrythm will normally be installed under :file:`/usr/share/fonts/"
-"zrythm`."
+"required by Shitstudio will normally be installed under :file:`/usr/share/fonts/"
+"shitstudio`."
 msgstr ""
 "A meno che la tua distribuzione provveda i pacchetti per i font richiesti, i "
-"font richiesti da Zrythm saranno normalmente installati dentro :file:`/usr/"
-"share/fonts/zrythm`."
+"font richiesti da Shitstudio saranno normalmente installati dentro :file:`/usr/"
+"share/fonts/shitstudio`."
 
 #: ../../appendix/files-and-directories.rst:61
 msgid "GtkSourceView Stylesheets"
@@ -203,11 +203,11 @@ msgstr "GtkSourceView Stylesheets"
 
 #: ../../appendix/files-and-directories.rst:62
 msgid ""
-"Zrythm will install CSS stylesheets to be used by some text input widgets "
-"under :file:`/usr/share/zrythm/sourceview-styles`."
+"Shitstudio will install CSS stylesheets to be used by some text input widgets "
+"under :file:`/usr/share/shitstudio/sourceview-styles`."
 msgstr ""
-"Zrythm installerà i fogli di stile CSS usati per alcuni widget per l'input "
-"di testo dentro :file:`/usr/share/zrythm/sourceview-styles`."
+"Shitstudio installerà i fogli di stile CSS usati per alcuni widget per l'input "
+"di testo dentro :file:`/usr/share/shitstudio/sourceview-styles`."
 
 #: ../../appendix/files-and-directories.rst:67
 msgid "Themes"
@@ -216,21 +216,21 @@ msgstr "Temi"
 #: ../../appendix/files-and-directories.rst:68
 msgid ""
 "Default themes (including icon themes) will normally be installed under :"
-"file:`/usr/share/zrythm/themes`."
+"file:`/usr/share/shitstudio/themes`."
 msgstr ""
 "Temi predefiniti (inclusi i temi delle icone) saranno normalmente installati "
-"dentro :file:`/usr/share/zrythm/themes`."
+"dentro :file:`/usr/share/shitstudio/themes`."
 
 #: ../../appendix/files-and-directories.rst:72
 #, fuzzy
 msgid ""
-"Zrythm provides ways to override some of these files with user-specified "
-"files in the :ref:`Zrythm user path <configuration/preferences:Zrythm User "
+"Shitstudio provides ways to override some of these files with user-specified "
+"files in the :ref:`Shitstudio user path <configuration/preferences:Shitstudio User "
 "Path>`. See :ref:`theming/intro:Theming` for details."
 msgstr ""
-"Zrythm fornisce dei modi per ignorare la configurazione alcuni di questi "
+"Shitstudio fornisce dei modi per ignorare la configurazione alcuni di questi "
 "file utilizzando invece quella contenuta nei file definiti dall'utente in :"
-"term:`Zrythm user path`. Vedi :doc:`../theming/intro` per i dettagli."
+"term:`Shitstudio user path`. Vedi :doc:`../theming/intro` per i dettagli."
 
 #: ../../appendix/files-and-directories.rst:78
 msgid "User Files"
@@ -243,38 +243,38 @@ msgstr ""
 #: ../../appendix/files-and-directories.rst:81
 msgid ""
 "Plugin descriptor cache for faster scanning. This is found at :file:"
-"`cached_plugin_descriptors.yaml` under the :ref:`Zrythm user path "
-"<configuration/preferences:Zrythm User Path>`."
+"`cached_plugin_descriptors.yaml` under the :ref:`Shitstudio user path "
+"<configuration/preferences:Shitstudio User Path>`."
 msgstr ""
 
 #: ../../appendix/files-and-directories.rst:87
 #, fuzzy
 msgid "Plugin Collections"
 msgstr ""
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Proprietà del plugin"
 
 #: ../../appendix/files-and-directories.rst:88
 msgid ""
 "This file contains your plugin collections. It is found at :file:"
-"`plugin_collections.yaml` under the :ref:`Zrythm user path <configuration/"
-"preferences:Zrythm User Path>`."
+"`plugin_collections.yaml` under the :ref:`Shitstudio user path <configuration/"
+"preferences:Shitstudio User Path>`."
 msgstr ""
 
 #: ../../appendix/files-and-directories.rst:94
 #, fuzzy
 msgid "Plugin Settings"
 msgstr ""
-"#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Impostazioni del plugin.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../appendix/files-and-directories.rst:95
 msgid ""
-"Located at :file:`plugin-settings.yaml` under the :ref:`Zrythm user path "
-"<configuration/preferences:Zrythm User Path>`, this is a collection of per-"
+"Located at :file:`plugin-settings.yaml` under the :ref:`Shitstudio user path "
+"<configuration/preferences:Shitstudio User Path>`, this is a collection of per-"
 "plugin settings, such as whether to open the plugin with :term:`Carla`, the :"
 "ref:`bridge mode <plugins-files/plugins/plugin-window:Bridging>` to use and "
 "whether to use a :ref:`generic UI <plugins-files/plugins/plugin-window:"
@@ -283,7 +283,7 @@ msgstr ""
 
 #: ../../appendix/files-and-directories.rst:103
 msgid ""
-"This file is generated and maintained automatically by Zrythm and users are "
+"This file is generated and maintained automatically by Shitstudio and users are "
 "not expected to edit it."
 msgstr ""
 
@@ -293,9 +293,9 @@ msgstr ""
 
 #: ../../appendix/files-and-directories.rst:108
 msgid ""
-"Zrythm will write to a log file on each run inside the :file:`log` "
-"subdirectory under the :ref:`Zrythm user path <configuration/preferences:"
-"Zrythm User Path>`. The filename will contain the current date and time, for "
+"Shitstudio will write to a log file on each run inside the :file:`log` "
+"subdirectory under the :ref:`Shitstudio user path <configuration/preferences:"
+"Shitstudio User Path>`. The filename will contain the current date and time, for "
 "example :file:`log_2020-06-26_15-34-19.log`."
 msgstr ""
 
@@ -320,7 +320,7 @@ msgstr ""
 #: ../../plugins-files/audio-midi-files/overview.rst:7
 #: ../../scripting/overview.rst:7 ../../theming/overview.rst:10
 #: ../../tracks/overview.rst:7 ../../tracks/tracklist.rst:10
-#: ../../zrythm-interface/overview.rst:7
+#: ../../shitstudio-interface/overview.rst:7
 msgid "Overview"
 msgstr "Visione d’insieme"
 
@@ -336,11 +336,11 @@ msgid ""
 "These 12 chords are linked to the chords in the :ref:`Chord Editor <editing/"
 "chord-editor:Chord Editor>`."
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Facendo doppio click su un accordo verrò avviato il selettore di accordo che "
 "ti permetterà di cambiarlo.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../chords-and-scales/chord-pad.rst:23
 #: ../../getting-started/getting-plugins.rst:85
@@ -350,7 +350,7 @@ msgstr ""
 
 #: ../../chords-and-scales/chord-pad.rst:25
 msgid ""
-"Zrythm comes with pre-installed chord presets, and it also allows you to "
+"Shitstudio comes with pre-installed chord presets, and it also allows you to "
 "generate chord presets from scales, or even save your own."
 msgstr ""
 
@@ -360,7 +360,7 @@ msgstr ""
 
 #: ../../chords-and-scales/chord-pad.rst:32
 msgid ""
-"A list of preset packs and presets is found in the :ref:`Right Panel <zrythm-"
+"A list of preset packs and presets is found in the :ref:`Right Panel <shitstudio-"
 "interface/right-panel:Right Panel>` under :guilabel:`Chord Preset Browser`."
 msgstr ""
 
@@ -384,10 +384,10 @@ msgstr ""
 #, fuzzy
 msgid "Auditioning"
 msgstr ""
-"#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Mixaggio"
 
 #: ../../chords-and-scales/chord-pad.rst:50
@@ -404,7 +404,7 @@ msgstr ""
 
 #: ../../chords-and-scales/chord-pad.rst:58
 msgid ""
-"Zrythm comes with some standard packs that cannot be renamed or deleted."
+"Shitstudio comes with some standard packs that cannot be renamed or deleted."
 msgstr ""
 
 #: ../../chords-and-scales/chord-pad.rst:62
@@ -585,7 +585,7 @@ msgstr ""
 
 #: ../../configuration/device-setup.rst:15
 msgid ""
-"Zrythm will auto-connect to the devices specified in the :ref:`Preferences "
+"Shitstudio will auto-connect to the devices specified in the :ref:`Preferences "
 "<configuration/preferences:Preferences>` and make these devices available "
 "in :ref:`track inputs <tracks/inspector-page:Inputs>` and other places."
 msgstr ""
@@ -596,7 +596,7 @@ msgstr ""
 
 #: ../../configuration/device-setup.rst:25
 msgid ""
-"Zrythm exposes ports to JACK (or PipeWire) when using the JACK audio and "
+"Shitstudio exposes ports to JACK (or PipeWire) when using the JACK audio and "
 "MIDI backend. These ports can be viewed using a tool like `Qjackctl <https://"
 "qjackctl.sourceforge.io/>`_."
 msgstr ""
@@ -607,14 +607,14 @@ msgstr ""
 
 #: ../../configuration/device-setup.rst:35
 msgid ""
-"Zrythm will manage hardware connections on its own, so users are not "
+"Shitstudio will manage hardware connections on its own, so users are not "
 "expected to have to use such a patchbay to route MIDI/audio devices, however "
-"such a tool can be used to route signals from other apps into Zrythm to "
-"record their output, or to route the output of Zrythm into other JACK apps."
+"such a tool can be used to route signals from other apps into Shitstudio to "
+"record their output, or to route the output of Shitstudio into other JACK apps."
 msgstr ""
 
 #: ../../configuration/device-setup.rst:42
-msgid "Any connections made externally will not be remembered by Zrythm."
+msgid "Any connections made externally will not be remembered by Shitstudio."
 msgstr ""
 
 #: ../../configuration/device-setup.rst:46
@@ -627,7 +627,7 @@ msgstr ""
 
 #: ../../configuration/device-setup.rst:51
 msgid ""
-"MIDI device controls can be mapped to controls inside Zrythm (on controls "
+"MIDI device controls can be mapped to controls inside Shitstudio (on controls "
 "that support it). After enabling a device in the :ref:`Preferences "
 "<configuration/preferences:Preferences>`, a mapping can be created by right-"
 "clicking on eligible controls and selecting :guilabel:`MIDI learn`."
@@ -660,7 +660,7 @@ msgstr ""
 #: ../../configuration/device-setup.rst:78
 msgid ""
 "Device mappings (bindings) can be found under the :guilabel:`Bindings` tab "
-"in the :ref:`main panel <zrythm-interface/main-panel:Main Panel>`."
+"in the :ref:`main panel <shitstudio-interface/main-panel:Main Panel>`."
 msgstr ""
 
 #: ../../configuration/device-setup.rst:86
@@ -680,13 +680,13 @@ msgstr ""
 
 #: ../../configuration/preferences.rst:11
 #: ../../plugins-files/audio-midi-files/file-browser.rst:99
-#: ../../zrythm-interface/main-toolbar.rst:61
+#: ../../shitstudio-interface/main-toolbar.rst:61
 msgid "Preferences"
 msgstr "Preferenze"
 
 #: ../../configuration/preferences.rst:13
 msgid ""
-"Zrythm has a Preferences dialog containing all of the global settings that "
+"Shitstudio has a Preferences dialog containing all of the global settings that "
 "can be accessed by clicking the gear icon or with :kbd:`Control-,`"
 msgstr ""
 
@@ -703,18 +703,18 @@ msgid ""
 msgstr ""
 
 #: ../../configuration/preferences.rst:27
-msgid "Zrythm must be restarted for some changes to take effect."
+msgid "Shitstudio must be restarted for some changes to take effect."
 msgstr ""
 
 #: ../../configuration/preferences.rst:29
 #, fuzzy
 msgid ""
-"Zrythm stores these preferences using the GSettings mechanism, which comes "
+"Shitstudio stores these preferences using the GSettings mechanism, which comes "
 "with the ``gsettings`` command for changing settings from the command line, "
 "or the optional GUI tool `dconf-editor <https://wiki.gnome.org/Apps/"
 "DconfEditor>`_."
 msgstr ""
-"Zrythm conserva tutte le sue configurazioni utilizzando il meccanismo "
+"Shitstudio conserva tutte le sue configurazioni utilizzando il meccanismo "
 "GSettings, che è disponibile nel comando `gsettings <https://developer.gnome."
 "org/gio/stable/gsettings-tool.html>`_ che permette di cambiare le "
 "impostazioni dalla linea di comando o per mezzo dello strumento facoltativo "
@@ -725,17 +725,17 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Normally, you shouldn't need to access any of these settings this way and it "
-"is not recommended to edit them this way as Zrythm validates some settings "
-"before it saves them (Zrythm also uses some settings internally), but this "
+"is not recommended to edit them this way as Shitstudio validates some settings "
+"before it saves them (Shitstudio also uses some settings internally), but this "
 "can be useful for debugging problems."
 msgstr ""
 "Generalmente non dovresti aver bisogno di accedere a nessuna di queste "
 "impostazioni in quanto la maggior parte di esse si trova all'interno "
-"dell'interfaccia di Zrythm e non è consigliato modificarle poiché Zrythm "
+"dell'interfaccia di Shitstudio e non è consigliato modificarle poiché Shitstudio "
 "modifica alcune di queste impostazioni prima di salvarle o ne utilizza "
 "alcune internamente. In alcuni casi, comunque, potresti volerle cambiare "
 "manualmente per qualche ragione - per esempio se il tuo backend selezionato "
-"fa crashare Zrythm."
+"fa crashare Shitstudio."
 
 #: ../../configuration/preferences.rst:42
 #: ../../plugins-files/audio-midi-files/file-browser.rst:70
@@ -765,13 +765,13 @@ msgstr ""
 
 #: ../../configuration/preferences.rst:61
 #, fuzzy
-msgid "Zrythm User Path"
-msgstr "Percorso di Zrythm"
+msgid "Shitstudio User Path"
+msgstr "Percorso di Shitstudio"
 
 #: ../../configuration/preferences.rst:63
 msgid ""
-"This is the path where Zrythm will save user data, such as projects, "
-"temporary files, presets and exported audio. The default is :file:`zrythm` "
+"This is the path where Shitstudio will save user data, such as projects, "
+"temporary files, presets and exported audio. The default is :file:`shitstudio` "
 "under"
 msgstr ""
 
@@ -790,15 +790,15 @@ msgstr ""
 #, fuzzy
 msgid "Backend Selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../configuration/preferences.rst:76
 msgid ""
 "The audio/MIDI backend in under :menuselection:`General --> Engine` controls "
-"which audio engine implementation Zrythm will use to receive input from and "
+"which audio engine implementation Shitstudio will use to receive input from and "
 "send output to devices. :term:`JACK`/JACK MIDI is the recommended backend "
 "combination on all systems."
 msgstr ""
@@ -815,7 +815,7 @@ msgid ""
 msgstr ""
 
 #: ../../configuration/preferences.rst:92
-msgid "Zrythm will ignore input from any devices not explicitly enabled."
+msgid "Shitstudio will ignore input from any devices not explicitly enabled."
 msgstr ""
 
 #: ../../configuration/preferences.rst:95
@@ -832,14 +832,14 @@ msgstr ""
 
 #: ../../configuration/preferences.rst:103
 msgid ""
-"The undo history is saved inside Zrythm projects, so you can still undo even "
-"after you load the project in a new instance of Zrythm."
+"The undo history is saved inside Shitstudio projects, so you can still undo even "
+"after you load the project in a new instance of Shitstudio."
 msgstr ""
 
 #: ../../configuration/preferences.rst:107
 msgid ""
 "Consider this functionality temporary/short-term. Do not rely long-term on "
-"this functionality as Zrythm may drop the undo history when upgrading "
+"this functionality as Shitstudio may drop the undo history when upgrading "
 "projects to newer versions (due to compatibility reasons, or to fix bugs)."
 msgstr ""
 
@@ -856,7 +856,7 @@ msgstr ""
 
 #: ../../configuration/preferences.rst:117
 msgid ""
-"Zrythm can save backups automatically while working on a project. You can "
+"Shitstudio can save backups automatically while working on a project. You can "
 "specify the interval to do this, in minutes, under :menuselection:`Projects "
 "--> General`. To disable auto-save, set the interval to 0."
 msgstr ""
@@ -878,24 +878,24 @@ msgstr "Ripristina alle impostazioni di fabbrica"
 
 #: ../../configuration/preferences.rst:132
 msgid ""
-"There is an option to reset Zrythm to its default settings under :"
+"There is an option to reset Shitstudio to its default settings under :"
 "menuselection:`General --> Other`."
 msgstr ""
 
 #: ../../configuration/preferences.rst:135
 msgid ""
-"This behaves similarly to :option:`zrythm --reset-to-factory` on the command "
+"This behaves similarly to :option:`shitstudio --reset-to-factory` on the command "
 "line."
 msgstr ""
 
 #: ../../configuration/shortcuts.rst:7
-#: ../../zrythm-interface/main-toolbar.rst:63
+#: ../../shitstudio-interface/main-toolbar.rst:63
 #, fuzzy
 msgid "Shortcuts"
 msgstr ""
-"#-#-#-#-#  appendix.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  appendix.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Tasti rapidi"
 
 #: ../../configuration/shortcuts.rst:9
@@ -907,27 +907,27 @@ msgstr ""
 #, fuzzy
 msgid "Global Shortcuts"
 msgstr ""
-"#-#-#-#-#  appendix.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  appendix.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Tasti rapidi"
 
 #: ../../configuration/shortcuts.rst:18
 #, fuzzy
 msgid "Arranger Shortcuts"
 msgstr ""
-"#-#-#-#-#  appendix.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  appendix.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Tasti rapidi"
 
 #: ../../configuration/shortcuts.rst:24
 #, fuzzy
 msgid "Custom Shortcuts"
 msgstr ""
-"#-#-#-#-#  appendix.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  appendix.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Tasti rapidi"
 
 #: ../../configuration/shortcuts.rst:26
@@ -964,7 +964,7 @@ msgstr ""
 
 #: ../../contributing/overview.rst:20
 msgid ""
-"You are welcome to help us improve the looks and usability of the Zrythm "
+"You are welcome to help us improve the looks and usability of the Shitstudio "
 "website. Please get in touch with us to discuss."
 msgstr ""
 
@@ -974,7 +974,7 @@ msgstr ""
 
 #: ../../contributing/overview.rst:26
 msgid ""
-"Zrythm is CSS themable and also makes use of many icons, some customized and "
+"Shitstudio is CSS themable and also makes use of many icons, some customized and "
 "some borrowed from other themes. If you would like to contribute artwork "
 "such as icons you can start by creating your own themes and icons as "
 "discussed in :ref:`theming/overview:Icon Themes` and :ref:`theming/overview:"
@@ -988,21 +988,21 @@ msgstr ""
 #: ../../contributing/overview.rst:35
 #, fuzzy
 msgid ""
-"You are welcome to join us in testing the latest features in Zrythm and "
-"reporting bugs and feedback on `GitLab <https://gitlab.zrythm.org/zrythm/"
-"zrythm/-/issues>`_."
+"You are welcome to join us in testing the latest features in Shitstudio and "
+"reporting bugs and feedback on `GitLab <https://gitlab.shitstudio.org/shitstudio/"
+"shitstudio/-/issues>`_."
 msgstr ""
-"#-#-#-#-#  contributing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"Sei il benvenuto a unirti per testare le ultime funzionalità di Zrythm e "
-"segnalare bug e riscontri su `Redmine <https://redmine.zrythm.org/projects/"
-"zrythm/issues>`_.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  contributing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"Sei il benvenuto a unirti per testare le ultime funzionalità di Shitstudio e "
+"segnalare bug e riscontri su `Redmine <https://redmine.shitstudio.org/projects/"
+"shitstudio/issues>`_.\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../contributing/overview.rst:39
 msgid ""
 "The latest development branch for new features is ``development`` in our "
-"`git repository <https://gitlab.zrythm.org/zrythm/zrythm>`_."
+"`git repository <https://gitlab.shitstudio.org/shitstudio/shitstudio>`_."
 msgstr ""
 
 #: ../../contributing/overview.rst:43
@@ -1013,9 +1013,9 @@ msgstr ""
 #, fuzzy
 msgid "Editing this Manual"
 msgstr ""
-"#-#-#-#-#  contributing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  contributing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Visualizza il manuale utente."
 
 #: ../../contributing/overview.rst:47
@@ -1035,19 +1035,19 @@ msgstr ""
 
 #: ../../contributing/overview.rst:56
 msgid ""
-"Zrythm is available for translation at `Weblate <https://hosted.weblate.org/"
-"engage/zrythm/?utm_source=widget>`_."
+"Shitstudio is available for translation at `Weblate <https://hosted.weblate.org/"
+"engage/shitstudio/?utm_source=widget>`_."
 msgstr ""
-"È possibile tradurre Zrythm su `Weblate <https://hosted.weblate.org/engage/"
-"zrythm/?utm_source=widget>`_."
+"È possibile tradurre Shitstudio su `Weblate <https://hosted.weblate.org/engage/"
+"shitstudio/?utm_source=widget>`_."
 
 #: ../../contributing/overview.rst:59
 #, fuzzy
 msgid ""
-"The Zrythm translation project contains the translations for the Zrythm "
+"The Shitstudio translation project contains the translations for the Shitstudio "
 "program, the website, the accounts site, and sections of this manual."
 msgstr ""
-"Il progetto di traduzione di Zrythm contiene le traduzioni del programma, "
+"Il progetto di traduzione di Shitstudio contiene le traduzioni del programma, "
 "del sito così come sezioni di questo manuale."
 
 #: ../../contributing/overview.rst:63
@@ -1060,7 +1060,7 @@ msgstr ""
 
 #: ../../contributing/overview.rst:70
 msgid ""
-"Zrythm contains terminology similar to existing audio software. You may find "
+"Shitstudio contains terminology similar to existing audio software. You may find "
 "it useful to borrow terms from them. See the `Cubase Pro Artist manual "
 "<https://steinberg.help/cubase_pro_artist/v9/fr/>`_ for example (replace "
 "`fr` in the URL with your language code)."
@@ -1070,9 +1070,9 @@ msgstr ""
 #, fuzzy
 msgid "User Manual"
 msgstr ""
-"#-#-#-#-#  contributing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  contributing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Visualizza il manuale utente."
 
 #: ../../contributing/overview.rst:78
@@ -1136,30 +1136,30 @@ msgstr ""
 
 #: ../../contributing/overview.rst:157
 #, fuzzy
-msgid "`LiberaPay <https://liberapay.com/Zrythm>`_"
+msgid "`LiberaPay <https://liberapay.com/Shitstudio>`_"
 msgstr ""
-"#-#-#-#-#  contributing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"`LiberaPay <https://liberapay.com/Zrythm>`_\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  contributing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"`LiberaPay <https://liberapay.com/Shitstudio>`_\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../contributing/overview.rst:158
 #, fuzzy
-msgid "`PayPal <https://paypal.me/zrythm>`_"
+msgid "`PayPal <https://paypal.me/shitstudio>`_"
 msgstr ""
-"#-#-#-#-#  contributing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"`PayPal <https://paypal.me/zrythm>`_\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  contributing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"`PayPal <https://paypal.me/shitstudio>`_\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../contributing/overview.rst:159
 #, fuzzy
-msgid "`Open Collective <https://opencollective.com/zrythm>`_"
+msgid "`Open Collective <https://opencollective.com/shitstudio>`_"
 msgstr ""
-"#-#-#-#-#  contributing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"`Open Collective <https://opencollective.com/zrythm>`_\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  contributing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"`Open Collective <https://opencollective.com/shitstudio>`_\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../contributing/overview.rst:161
 msgid "We also accept cryptocurrency donations at the following addresses:"
@@ -1167,11 +1167,11 @@ msgstr ""
 
 #: ../../contributing/overview.rst:170
 msgid ""
-"Alternatively, you can `purchase a Zrythm installer <https://www.zrythm.org/"
+"Alternatively, you can `purchase a Shitstudio installer <https://www.shitstudio.org/"
 "en/download.html>`_."
 msgstr ""
-"In alternativa puoi `comprare un file di installazione di Zrythm <https://"
-"www.zrythm.org/en/download.html>`_."
+"In alternativa puoi `comprare un file di installazione di Shitstudio <https://"
+"www.shitstudio.org/en/download.html>`_."
 
 #: ../../contributing/reporting-bugs.rst:7
 #, fuzzy
@@ -1221,7 +1221,7 @@ msgid "steps to reproduce the problem"
 msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:27
-msgid "OS and Zrythm version information"
+msgid "OS and Shitstudio version information"
 msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:28
@@ -1255,7 +1255,7 @@ msgstr ""
 msgid ""
 "You should include as many details as possible to help us understand and "
 "reproduce the problem, otherwise we can't do anything about it. `Here is an "
-"example <https://gitlab.zrythm.org/zrythm/zrythm/-/issues/4202>`_ of a good "
+"example <https://gitlab.shitstudio.org/shitstudio/shitstudio/-/issues/4202>`_ of a good "
 "bug description:"
 msgstr ""
 
@@ -1313,17 +1313,17 @@ msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:72
 #, fuzzy
-msgid "Zrythm freezes"
-msgstr "zrythm"
+msgid "Shitstudio freezes"
+msgstr "shitstudio"
 
 #: ../../contributing/reporting-bugs.rst:75
-msgid "OS and Zrythm Version Information"
+msgid "OS and Shitstudio Version Information"
 msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:77
 msgid ""
-"You can copy the Zrythm version from the About dialog or (preferred) use "
-"the :option:`--version option <zrythm --version>` when launching Zrythm in a "
+"You can copy the Shitstudio version from the About dialog or (preferred) use "
+"the :option:`--version option <shitstudio --version>` when launching Shitstudio in a "
 "terminal."
 msgstr ""
 
@@ -1363,7 +1363,7 @@ msgid ""
 msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:109
-msgid "List of Zrythm issues"
+msgid "List of Shitstudio issues"
 msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:111
@@ -1436,7 +1436,7 @@ msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:147
 msgid ""
-"In this case Zrythm will display a bug report dialog. Please follow the "
+"In this case Shitstudio will display a bug report dialog. Please follow the "
 "instructions in this dialog to report the issue."
 msgstr ""
 
@@ -1447,7 +1447,7 @@ msgstr "Curve"
 
 #: ../../contributing/reporting-bugs.rst:153
 msgid ""
-"If Zrythm crashed, then a bug report dialog may not be shown or the log file "
+"If Shitstudio crashed, then a bug report dialog may not be shown or the log file "
 "may not contain enough information to help us fix the issue. In this case, "
 "please follow the steps below to generate a core dump or a backtrace."
 msgstr ""
@@ -1468,7 +1468,7 @@ msgid ""
 "The following steps apply to systemd users (the vast majority of GNU/Linux "
 "users). For non-systemd users, you can usually obtain the core file in the "
 "current directory after running the first 2 commands below and running "
-"Zrythm until it crashes."
+"Shitstudio until it crashes."
 msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:171
@@ -1481,7 +1481,7 @@ msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:183
 msgid ""
-"Run Zrythm and make it crash. An intermediate core dump file should now be "
+"Run Shitstudio and make it crash. An intermediate core dump file should now be "
 "generated in :file:`/var/lib/systemd/coredump`. Use ``coredumpctl`` to "
 "verify:"
 msgstr ""
@@ -1546,8 +1546,8 @@ msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:240
 msgid ""
-"Then, run :file:`C:\\Program Files\\Zrythm\\bin\\zrythm_debug_gdb.exe` and "
-"make it crash. When Zrythm crashes, you will see a Dr. Mingw window appear "
+"Then, run :file:`C:\\Program Files\\Shitstudio\\bin\\shitstudio_debug_gdb.exe` and "
+"make it crash. When Shitstudio crashes, you will see a Dr. Mingw window appear "
 "on the screen with error details."
 msgstr ""
 
@@ -1572,7 +1572,7 @@ msgid "Credits"
 msgstr ""
 
 #: ../../credits/intro.rst:7
-msgid "This section lists the original contributors to Zrythm project."
+msgid "This section lists the original contributors to Shitstudio project."
 msgstr ""
 
 #: ../../credits/intro.rst:11
@@ -1639,9 +1639,9 @@ msgstr ""
 #, fuzzy
 msgid "Part selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../editing/audio-editor.rst:26
@@ -1711,7 +1711,7 @@ msgstr "Editor di automazione"
 #: ../../editing/automation-editor.rst:18
 msgid ""
 "The automation arranger contains automation points drawn as circles and "
-"curves connecting them. During playback, Zrythm will interpolate the value "
+"curves connecting them. During playback, Shitstudio will interpolate the value "
 "of the control being automated based on the curve."
 msgstr ""
 
@@ -1765,7 +1765,7 @@ msgid "Pulse wave."
 msgstr ""
 
 #: ../../editing/automation-editor.rst:42 ../../editing/editor-toolbars.rst:256
-#: ../../zrythm-interface/right-panel.rst:24
+#: ../../shitstudio-interface/right-panel.rst:24
 msgid "Todo"
 msgstr ""
 
@@ -1834,7 +1834,7 @@ msgstr "Annulla/Rifai"
 
 #: ../../editing/common-operations.rst:15
 msgid ""
-"Most actions in Zrythm are undoable, which means that you can go back to the "
+"Most actions in Shitstudio are undoable, which means that you can go back to the "
 "state before that action was made, or you can come back to a state that "
 "you've undone from."
 msgstr ""
@@ -1842,8 +1842,8 @@ msgstr ""
 #: ../../editing/common-operations.rst:20
 msgid ""
 "For example, if you create a MIDI note and press undo, the MIDI note will be "
-"deleted (Zrythm goes back into the state where the MIDI note did not exist). "
-"Pressing the :guilabel:`Redo` button in the :ref:`main toolbar <zrythm-"
+"deleted (Shitstudio goes back into the state where the MIDI note did not exist). "
+"Pressing the :guilabel:`Redo` button in the :ref:`main toolbar <shitstudio-"
 "interface/main-toolbar:Main Toolbar>` will create the note again, and you "
 "can go back between :guilabel:`Undo` and :guilabel:`Redo` as many times as "
 "you want."
@@ -1859,8 +1859,8 @@ msgstr ""
 #, fuzzy
 msgid "Undoing multiple actions"
 msgstr ""
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Proprietà del plugin"
 
 #: ../../editing/common-operations.rst:37
@@ -2007,7 +2007,7 @@ msgstr ""
 
 #: ../../editing/common-operations.rst:123
 msgid ""
-"Zrythm also supports two-finger scroll on mousepads (like on laptops) to pan "
+"Shitstudio also supports two-finger scroll on mousepads (like on laptops) to pan "
 "views."
 msgstr ""
 
@@ -2029,8 +2029,8 @@ msgstr ""
 #: ../../editing/edit-tools.rst:9
 msgid ""
 "When working in each editor or arranger, you will most likely be using the "
-"cursor tools provided by Zrythm to create, edit and delete objects. Each "
-"cursor signifies a separate tool, and Zrythm offers the following tools."
+"cursor tools provided by Shitstudio to create, edit and delete objects. Each "
+"cursor signifies a separate tool, and Shitstudio offers the following tools."
 msgstr ""
 
 #: ../../editing/edit-tools.rst:19
@@ -2218,10 +2218,10 @@ msgstr ""
 #, fuzzy
 msgid "Cutting a region"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Editor di automazione\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/edit-tools.rst:149
 #, fuzzy
@@ -2238,10 +2238,10 @@ msgstr ""
 #, fuzzy
 msgid "Edit Tool"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Barra degli strumenti dell'editor\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/edit-tools.rst:154
 msgid ""
@@ -2306,10 +2306,10 @@ msgstr ""
 #, fuzzy
 msgid "Audition Tool"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Controlli aggiuntivi\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/edit-tools.rst:201
 msgid ""
@@ -2327,9 +2327,9 @@ msgstr "Controlli aggiuntivi"
 #, fuzzy
 msgid "Toolbar Options"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Barra degli strumenti principale"
 
 #: ../../editing/editor-toolbars.rst:9
@@ -2550,7 +2550,7 @@ msgstr ""
 
 #: ../../editing/editor-toolbars.rst:99
 msgid ""
-"Zrythm includes functionality for forcing the playhead to remain inside the "
+"Shitstudio includes functionality for forcing the playhead to remain inside the "
 "visibile area during playback."
 msgstr ""
 
@@ -2626,10 +2626,10 @@ msgstr ""
 #, fuzzy
 msgid "Event Viewers"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Visione d’insieme\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/editor-toolbars.rst:138
 msgid ""
@@ -2642,10 +2642,10 @@ msgstr ""
 #, fuzzy
 msgid "Timeline event viewer"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Visione d’insieme\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/editor-toolbars.rst:147
 msgid "Sorting"
@@ -2661,10 +2661,10 @@ msgstr ""
 #, fuzzy
 msgid "Editing"
 msgstr ""
-"#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Mixaggio"
 
 #: ../../editing/editor-toolbars.rst:155
@@ -2681,9 +2681,9 @@ msgstr ""
 #, fuzzy
 msgid "Object Selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../editing/editor-toolbars.rst:167
@@ -2908,7 +2908,7 @@ msgstr "Ascolta le note"
 
 #: ../../editing/editor-toolbars.rst:264
 msgid ""
-"By default, Zrythm will only display MIDI notes in the selected region. "
+"By default, Shitstudio will only display MIDI notes in the selected region. "
 "Clicking the mask buton will *ghost* (display with less opacity) MIDI notes "
 "from other regions in the same track."
 msgstr ""
@@ -2932,10 +2932,10 @@ msgstr "Editor di automazione"
 #, fuzzy
 msgid "Automation Functions"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Editor di automazione\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/editor-toolbars.rst:281
 msgid ""
@@ -3041,7 +3041,7 @@ msgstr ""
 #: ../../editing/editor-toolbars.rst:329
 msgid ""
 "Once you've made your changes to the file, close the external app and press "
-"OK. Zrythm will then apply your changes to the selected audio part."
+"OK. Shitstudio will then apply your changes to the selected audio part."
 msgstr ""
 
 #: ../../editing/editor-toolbars.rst:333
@@ -3134,11 +3134,11 @@ msgid ""
 "The vertical zoom level can be changed by holding down :kbd:`Ctrl` and :kbd:"
 "`Shift` and scrolling."
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Il livello di zoom si può cambiare tenendo premuto :zbutton:`Ctrl` e :"
 "zbutton:`Shift` e scorrendo.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/piano-roll.rst:70
 msgid "MIDI Arranger"
@@ -3155,7 +3155,7 @@ msgstr ""
 #: ../../editing/piano-roll.rst:79
 msgid ""
 "The MIDI arranger contains MIDI notes drawn as rectangles from their start "
-"position to their end position. Zrythm will send a MIDI note on signal when "
+"position to their end position. Shitstudio will send a MIDI note on signal when "
 "the start position of a note is reached, and a note off signal when the end "
 "position of a note is reached."
 msgstr ""
@@ -3207,7 +3207,7 @@ msgstr ""
 
 #: ../../editing/timeline.rst:12
 msgid ""
-"Editing in the timeline is the most common workflow inside Zrythm. The "
+"Editing in the timeline is the most common workflow inside Shitstudio. The "
 "timeline section consists of the :ref:`tracklist <tracks/tracklist:"
 "Tracklist>` on the left and the ruler/arranger on the right, along with a "
 "timeline-specific toolbar at the top."
@@ -3296,9 +3296,9 @@ msgstr ""
 #, fuzzy
 msgid "Range Selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../editing/timeline.rst:67
@@ -3312,9 +3312,9 @@ msgstr ""
 #, fuzzy
 msgid "Range selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../editing/timeline.rst:78
@@ -3392,11 +3392,11 @@ msgid ""
 "Double-clicking an audio region will bring up the :ref:`audio editor "
 "<editing/audio-editor:Audio Editor>`."
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Facendo doppio click su un accordo verrò avviato il selettore di accordo che "
 "ti permetterà di cambiarlo.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:137
 msgid "MIDI Regions"
@@ -3427,20 +3427,20 @@ msgid ""
 "Double-clicking a MIDI region will bring up the :ref:`piano roll <editing/"
 "piano-roll:Piano Roll>`."
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Facendo doppio click su un accordo verrò avviato il selettore di accordo che "
 "ti permetterà di cambiarlo.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:157
 #, fuzzy
 msgid "Automation Regions"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Editor di automazione\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:158
 msgid "Automation regions contain automation events."
@@ -3450,10 +3450,10 @@ msgstr ""
 #, fuzzy
 msgid "Automation region"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Editor di automazione\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:165
 msgid "Automation regions appear inside automation lanes."
@@ -3469,11 +3469,11 @@ msgid ""
 "Double-clicking an automation region will bring up the :ref:`automation "
 "editor <editing/automation-editor:Automation Editor>`."
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Facendo doppio click su un accordo verrò avviato il selettore di accordo che "
 "ti permetterà di cambiarlo.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:177
 msgid "Chord regions"
@@ -3502,11 +3502,11 @@ msgid ""
 "Double-clicking a chord region will bring up the :ref:`chord editor <editing/"
 "chord-editor:Chord Editor>`."
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Facendo doppio click su un accordo verrò avviato il selettore di accordo che "
 "ti permetterà di cambiarlo.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:197 ../../tracks/track-types.rst:55
 msgid "Markers"
@@ -3617,10 +3617,10 @@ msgstr ""
 #, fuzzy
 msgid "Fade context menu"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Menù contestuale\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:285
 msgid "Fade Types"
@@ -3642,19 +3642,19 @@ msgstr "Lineare"
 #, fuzzy
 msgid "Exponential"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Esponente\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:305
 #, fuzzy
 msgid "Elliptic (Superellipse)"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Superellisse\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:312
 msgid ""
@@ -3683,10 +3683,10 @@ msgstr ""
 #, fuzzy
 msgid "Editor Ruler"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Barra degli strumenti dell'editor\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:334
 msgid "The editor ruler is similar to the timeline ruler."
@@ -3696,10 +3696,10 @@ msgstr ""
 #, fuzzy
 msgid "Editor ruler"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Barra degli strumenti dell'editor\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:341
 msgid ""
@@ -3711,10 +3711,10 @@ msgstr ""
 #, fuzzy
 msgid "Editor Ruler Indicators"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Barra degli strumenti dell'editor\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:348
 #, fuzzy
@@ -3771,10 +3771,10 @@ msgstr ""
 #, fuzzy
 msgid "Regions in the Editor Ruler"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Barra degli strumenti dell'editor\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../editing/timeline.rst:369
 msgid ""
@@ -3793,7 +3793,7 @@ msgstr ""
 #: ../../exporting/audio-and-midi.rst:11
 msgid ""
 "The Export dialog below is used to export the project or part of the project "
-"into audio or MIDI files. It can be accessed by clicking :ref:`zrythm-"
+"into audio or MIDI files. It can be accessed by clicking :ref:`shitstudio-"
 "interface/main-toolbar:Export`."
 msgstr ""
 
@@ -3801,9 +3801,9 @@ msgstr ""
 #, fuzzy
 msgid "Export dialog"
 msgstr ""
-"#-#-#-#-#  exporting.po (Zrythm 0.5)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  exporting.po (Shitstudio 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Riporta un bug"
 
 #: ../../exporting/audio-and-midi.rst:22
@@ -3911,9 +3911,9 @@ msgstr ""
 #, fuzzy
 msgid "Exported files"
 msgstr ""
-"#-#-#-#-#  exporting.po (Zrythm 0.5)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  exporting.po (Shitstudio 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Esporta come"
 
 #: ../../exporting/intro.rst:7
@@ -3926,14 +3926,14 @@ msgstr ""
 
 #: ../../exporting/routing-graph.rst:10
 msgid ""
-"Zrythm allows you to export its routing graph. This is useful for debugging "
-"and also helps visualizing the internals of Zrythm."
+"Shitstudio allows you to export its routing graph. This is useful for debugging "
+"and also helps visualizing the internals of Shitstudio."
 msgstr ""
 
 #: ../../exporting/routing-graph.rst:14
 msgid ""
 "To export the routing graph, Select the :guilabel:`Export Graph` option in "
-"the hamburger menu in the :doc:`../zrythm-interface/main-toolbar`. The "
+"the hamburger menu in the :doc:`../shitstudio-interface/main-toolbar`. The "
 "routing graph can be exported as either a PNG image or a .dot graph."
 msgstr ""
 
@@ -3958,14 +3958,14 @@ msgid "About"
 msgstr ""
 
 #: ../../getting-started/faq.rst:21
-msgid "What is Zrythm?"
+msgid "What is Shitstudio?"
 msgstr ""
 
 #: ../../getting-started/faq.rst:23
 msgid ""
-"Zrythm is software for composing, recording, editing, arranging, mixing and "
+"Shitstudio is software for composing, recording, editing, arranging, mixing and "
 "mastering audio and MIDI data. Such software is commonly referred to as a "
-"digital audio workstation (DAW). Zrythm provides all the tools needed to "
+"digital audio workstation (DAW). Shitstudio provides all the tools needed to "
 "create entire tracks."
 msgstr ""
 
@@ -3976,7 +3976,7 @@ msgstr ""
 #: ../../getting-started/faq.rst:31
 #, fuzzy
 msgid "Zee-rhythm."
-msgstr "zrythm"
+msgstr "shitstudio"
 
 #: ../../getting-started/faq.rst:72
 msgid "Is it free?"
@@ -3984,8 +3984,8 @@ msgstr ""
 
 #: ../../getting-started/faq.rst:74
 msgid ""
-"Zrythm is free as in *freedom* (:term:`Free software`). If you purchase a "
-"binary from us, there is a cost involved but you can also get Zrythm for "
+"Shitstudio is free as in *freedom* (:term:`Free software`). If you purchase a "
+"binary from us, there is a cost involved but you can also get Shitstudio for "
 "free as in *free beer* if you build it yourself or get it from a "
 "distribution."
 msgstr ""
@@ -3997,7 +3997,7 @@ msgstr ""
 #: ../../getting-started/faq.rst:82
 msgid ""
 "When all bugfixes and feature implementations under the `Version 1 milestone "
-"<https://gitlab.zrythm.org/zrythm/zrythm/-/issues?milestone_title=v1>`_ are "
+"<https://gitlab.shitstudio.org/shitstudio/shitstudio/-/issues?milestone_title=v1>`_ are "
 "completed."
 msgstr ""
 
@@ -4043,25 +4043,25 @@ msgstr ""
 
 #: ../../getting-started/faq.rst:109
 msgid ""
-"Zrythm contains code under AGPL/GPL which requires all source code "
+"Shitstudio contains code under AGPL/GPL which requires all source code "
 "(including source code of used libraries) to be disclosed, and therefore it "
 "is illegal to provide builds with ASIO support."
 msgstr ""
 
 #: ../../getting-started/faq.rst:114
 msgid ""
-"However, Zrythm supports the JACK and RtAudio backends, which optionally "
+"However, Shitstudio supports the JACK and RtAudio backends, which optionally "
 "support ASIO. As we cannot distribute these libraries with ASIO support "
-"along with Zrythm, you must obtain them yourself (for example by building "
-"them from source with ASIO support) and make Zrythm use those."
+"along with Shitstudio, you must obtain them yourself (for example by building "
+"them from source with ASIO support) and make Shitstudio use those."
 msgstr ""
 
 #: ../../getting-started/faq.rst:120
 msgid ""
-"Zrythm with ASIO support is NON-DISTRIBUTABLE. You may NOT copy or "
+"Shitstudio with ASIO support is NON-DISTRIBUTABLE. You may NOT copy or "
 "distribute builds including ASIO support to anyone else. The build is "
 "strictly for your own personal (private or commercial) use. For the same "
-"reasons, the Zrythm team cannot distribute builds of Zrythm including ASIO "
+"reasons, the Shitstudio team cannot distribute builds of Shitstudio including ASIO "
 "support."
 msgstr ""
 
@@ -4074,20 +4074,20 @@ msgstr "Ottenere plugin, strumenti e campioni"
 #, fuzzy
 msgid "Plugins"
 msgstr ""
-"#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Tipi di plugin"
 
 #: ../../getting-started/getting-plugins.rst:14
 #, fuzzy
 msgid ""
-"Zrythm ships with a few bundled plugins to help users get started, but users "
+"Shitstudio ships with a few bundled plugins to help users get started, but users "
 "can also download and install their own plugins that suit their preferences."
 msgstr ""
-"Zrythm viene fornito con alcuni plugin per aiutare gli utenti a cominciare, "
+"Shitstudio viene fornito con alcuni plugin per aiutare gli utenti a cominciare, "
 "ma ci si aspetta che questi scarichino e installino i propri in base alle "
 "rispettive esigenze."
 
@@ -4239,13 +4239,13 @@ msgstr ""
 
 #: ../../getting-started/installation.rst:15
 msgid ""
-"You can install the latest version of Zrythm for your distro or operating "
-"system using an installer from the `Download <https://www.zrythm.org/en/"
+"You can install the latest version of Shitstudio for your distro or operating "
+"system using an installer from the `Download <https://www.shitstudio.org/en/"
 "download.html>`_ page on our website."
 msgstr ""
-"Puoi installare l'ultima versione di Zrythm per la tua distribuzione o "
+"Puoi installare l'ultima versione di Shitstudio per la tua distribuzione o "
 "sistema operativo utilizzando l'installatore dalla pagina di `Download "
-"<https://www.zrythm.org/en/download.html>`_ sul nostro sito."
+"<https://www.shitstudio.org/en/download.html>`_ sul nostro sito."
 
 #: ../../getting-started/installation.rst:21
 msgid ""
@@ -4264,8 +4264,8 @@ msgstr ""
 
 #: ../../getting-started/installation.rst:31
 msgid ""
-"On Windows, Zrythm will only work when installed in the default path. "
-"Installing Zrythm to external hard drives or setting the Zrythm user path to "
+"On Windows, Shitstudio will only work when installed in the default path. "
+"Installing Shitstudio to external hard drives or setting the Shitstudio user path to "
 "external hard drives is not supported."
 msgstr ""
 
@@ -4274,7 +4274,7 @@ msgid "Flatpak"
 msgstr "Flatpak"
 
 #: ../../getting-started/installation.rst:37
-msgid "Zrythm is available on `Flathub`_ under the ID `org.zrythm.Zrythm`_."
+msgid "Shitstudio is available on `Flathub`_ under the ID `org.shitstudio.Shitstudio`_."
 msgstr ""
 
 #: ../../getting-started/installation.rst:41
@@ -4284,10 +4284,10 @@ msgstr ""
 #: ../../getting-started/installation.rst:42
 #, fuzzy
 msgid ""
-"If Zrythm is available in your distro's repositories, you can also install "
+"If Shitstudio is available in your distro's repositories, you can also install "
 "it from there."
 msgstr ""
-"Se la tua distribuzione fornisce un pacchetto di Zrythm puoi anche "
+"Se la tua distribuzione fornisce un pacchetto di Shitstudio puoi anche "
 "installarlo da lì."
 
 #: ../../getting-started/installation.rst:46
@@ -4296,9 +4296,9 @@ msgstr ""
 
 #: ../../getting-started/installation.rst:47
 msgid ""
-"You can build Zrythm from source, either using a `source distribution "
-"tarball <https://www.zrythm.org/releases/>`_ or `git <https://gitlab.zrythm."
-"org/zrythm/zrythm/>`_."
+"You can build Shitstudio from source, either using a `source distribution "
+"tarball <https://www.shitstudio.org/releases/>`_ or `git <https://gitlab.shitstudio."
+"org/shitstudio/shitstudio/>`_."
 msgstr ""
 
 #: ../../getting-started/installation.rst:51
@@ -4310,110 +4310,110 @@ msgstr ""
 msgid "Getting Started"
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:9
+#: ../../getting-started/running-shitstudio.rst:9
 #, fuzzy
-msgid "Running Zrythm"
+msgid "Running Shitstudio"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
-"zrythm"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"shitstudio"
 
-#: ../../getting-started/running-zrythm.rst:12
+#: ../../getting-started/running-shitstudio.rst:12
 msgid "Initial Configuration"
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:14
+#: ../../getting-started/running-shitstudio.rst:14
 msgid ""
-"When you first run Zrythm, it will display a dialog that lets you configure "
-"the basic settings that Zrythm will use. These include the :ref:`Zrythm user "
-"path <configuration/preferences:Zrythm User Path>` and the language of the "
+"When you first run Shitstudio, it will display a dialog that lets you configure "
+"the basic settings that Shitstudio will use. These include the :ref:`Shitstudio user "
+"path <configuration/preferences:Shitstudio User Path>` and the language of the "
 "user interface."
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:23
+#: ../../getting-started/running-shitstudio.rst:23
 msgid "Initial configuration dialog"
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:31
+#: ../../getting-started/running-shitstudio.rst:31
 msgid "Language"
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:26
+#: ../../getting-started/running-shitstudio.rst:26
 msgid ""
-"Zrythm lets you choose the language of the interface. The interface is "
+"Shitstudio lets you choose the language of the interface. The interface is "
 "already translated in `multiple languages <https://hosted.weblate.org/"
-"projects/zrythm/#languages>`_, so choose the language you are most "
+"projects/shitstudio/#languages>`_, so choose the language you are most "
 "comfortable in."
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:31
+#: ../../getting-started/running-shitstudio.rst:31
 msgid "You must have a locale enabled for the language you want to use."
 msgstr ""
 "Devi avere la localizzazione abilitata per la lingua che vuoi utilizzare."
 
-#: ../../getting-started/running-zrythm.rst:34
+#: ../../getting-started/running-shitstudio.rst:34
 msgid "Path"
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:34
+#: ../../getting-started/running-shitstudio.rst:34
 msgid ""
-"This is the :ref:`Zrythm user path <configuration/preferences:Zrythm User "
+"This is the :ref:`Shitstudio user path <configuration/preferences:Shitstudio User "
 "Path>`."
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:36
+#: ../../getting-started/running-shitstudio.rst:36
 msgid "More settings are available in the :ref:`preferences`."
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:40
+#: ../../getting-started/running-shitstudio.rst:40
 #, fuzzy
 msgid "Plugin Scan"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Tipi di plugin"
 
-#: ../../getting-started/running-zrythm.rst:41
+#: ../../getting-started/running-shitstudio.rst:41
 msgid ""
-"When the first run wizard is completed, Zrythm will start :doc:`scanning for "
+"When the first run wizard is completed, Shitstudio will start :doc:`scanning for "
 "plugins <../plugins-files/plugins/scanning>`."
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:49
+#: ../../getting-started/running-shitstudio.rst:49
 #, fuzzy
 msgid "Project Selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
-#: ../../getting-started/running-zrythm.rst:50
+#: ../../getting-started/running-shitstudio.rst:50
 msgid ""
-"Finally, Zrythm will ask you to :doc:`load or create a project <../projects/"
-"saving-loading>` and then the :doc:`main interface <../zrythm-interface/"
+"Finally, Shitstudio will ask you to :doc:`load or create a project <../projects/"
+"saving-loading>` and then the :doc:`main interface <../shitstudio-interface/"
 "overview>` will show up."
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:59
+#: ../../getting-started/running-shitstudio.rst:59
 #: ../../projects/saving-loading.rst:21
 #, fuzzy
 msgid "Project selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
-#: ../../getting-started/running-zrythm.rst:64
+#: ../../getting-started/running-shitstudio.rst:64
 #, fuzzy
 msgid "Main interface"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Interfaccia"
 
 #: ../../getting-started/system-requirements.rst:7
@@ -4426,7 +4426,7 @@ msgstr ""
 
 #: ../../getting-started/system-requirements.rst:12
 msgid ""
-"Zrythm aims to support all platforms, however due to lack of resources we "
+"Shitstudio aims to support all platforms, however due to lack of resources we "
 "focus on the most used ones. See the matrix below for support status of each "
 "platform."
 msgstr ""
@@ -4535,9 +4535,9 @@ msgstr ""
 #, fuzzy
 msgid "Backend Support"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../getting-started/system-requirements.rst:63
@@ -4617,10 +4617,10 @@ msgstr ""
 #, fuzzy
 msgid "WindowsMME"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Windows & MacOS\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../getting-started/system-requirements.rst:102
 msgid "ALSA Sequencer (RtMidi)"
@@ -4638,9 +4638,9 @@ msgstr ""
 #, fuzzy
 msgid "Recommendations"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Commenti dell'utente."
 
 #: ../../getting-started/system-requirements.rst:113
@@ -4653,11 +4653,11 @@ msgid ""
 "For smooth operation, we recommend using a CPU with at least 2GHz clock "
 "speed and at least 4 cores in total."
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Per un'operatività fluida è raccomandato utilizzare un processore con almeno "
 "2GHz di velocità e almeno 4 core in totale.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../getting-started/system-requirements.rst:116
 #: ../../tracks/inspector-page.rst:167
@@ -4667,18 +4667,18 @@ msgstr ""
 #: ../../getting-started/system-requirements.rst:116
 msgid ""
 "It is recommended to have at least 16 inches of monitor space to work "
-"efficiently with Zrythm."
+"efficiently with Shitstudio."
 msgstr ""
-"Per lavorare efficientemente con Zrythm è raccomandato avere uno schermo di "
+"Per lavorare efficientemente con Shitstudio è raccomandato avere uno schermo di "
 "almeno 16 pollici."
 
 #: ../../getting-started/system-requirements.rst:119
 #, fuzzy
 msgid "Audio interface"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Interfaccia"
 
 #: ../../getting-started/system-requirements.rst:119
@@ -4704,7 +4704,7 @@ msgstr "Per provare rapidamente melodie o registrare."
 #, python-format
 msgid ""
 "When using the :term:`JACK` backend, JACK needs to be set up and configured "
-"before running Zrythm. You will find lots of information online about how to "
+"before running Shitstudio. You will find lots of information online about how to "
 "configure JACK, such as `Demystifying JACK - A Beginners Guide to Getting "
 "Started with JACK <https://linuxaudio.github.io/libremusicproduction/html/"
 "articles/demystifying-jack-%E2%80%93-beginners-guide-getting-started-jack."
@@ -4717,7 +4717,7 @@ msgstr ""
 
 #: ../../getting-started/system-requirements.rst:136
 msgid ""
-"Zrythm requires memory locking privileges for reliable, dropout-free "
+"Shitstudio requires memory locking privileges for reliable, dropout-free "
 "operation. In short, if data is not locked into memory, it can be swapped by "
 "the kernel, causing xruns when attempting to access the data."
 msgstr ""
@@ -4728,7 +4728,7 @@ msgstr ""
 
 #: ../../getting-started/system-requirements.rst:140
 msgid ""
-"Zrythm requires realtime scheduling privileges for reliable, dropout-free "
+"Shitstudio requires realtime scheduling privileges for reliable, dropout-free "
 "operation. Realtime (RT) scheduling is a feature that enables applications "
 "to meet timing deadlines more reliably."
 msgstr ""
@@ -4752,7 +4752,7 @@ msgstr ""
 
 #: ../../getting-started/system-requirements.rst:155
 msgid ""
-"On startup, Zrythm will attempt to increase the maximum limit of files it "
+"On startup, Shitstudio will attempt to increase the maximum limit of files it "
 "can open. You should give your user enough permissions to allow this."
 msgstr ""
 
@@ -4812,7 +4812,7 @@ msgstr ""
 #: ../../glossary/intro.rst:32
 msgid ""
 "A `plugin host <https://kx.studio/Applications:Carla>`_ that provides a "
-"library Zrythm uses to load some plugins. Plugins loaded through Carla can "
+"library Shitstudio uses to load some plugins. Plugins loaded through Carla can "
 "be bridged to separate processes."
 msgstr ""
 
@@ -4987,7 +4987,7 @@ msgstr ""
 #: ../../glossary/intro.rst:128
 msgid ""
 "A plugin is an external module that provides audio processing capabilities "
-"to Zrythm, such as an :term:`SFZ` instrument or an :term:`LV2` reverb plugin."
+"to Shitstudio, such as an :term:`SFZ` instrument or an :term:`LV2` reverb plugin."
 msgstr ""
 
 #: ../../glossary/intro.rst:132
@@ -5065,7 +5065,7 @@ msgstr ""
 
 #: ../../glossary/intro.rst:171
 msgid ""
-"A buffer overrun or underrun. This means that Zrythm was either not fast "
+"A buffer overrun or underrun. This means that Shitstudio was either not fast "
 "enough to deliver data to the backend or not fast enough to process incoming "
 "data from the backend. Usually XRUNs are audible as crackles or pops. XRUNs "
 "usually occur when when the audio engine's buffer size is too low and the "
@@ -5075,21 +5075,21 @@ msgid ""
 msgstr ""
 
 #: ../../index.rst:9
-msgid "Zrythm"
-msgstr "Zrythm"
+msgid "Shitstudio"
+msgstr "Shitstudio"
 
 #: ../../index.rst:11
 #, fuzzy
-msgid "Welcome to the Zrythm manual."
+msgid "Welcome to the Shitstudio manual."
 msgstr ""
-"#-#-#-#-#  index.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  index.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Visualizza il manuale utente."
 
 #: ../../index.rst:28 ../../index.rst:71
 msgid ""
-"*Zrythm and the Zrythm logo are registered trademarks of Alexandros "
+"*Shitstudio and the Shitstudio logo are registered trademarks of Alexandros "
 "Theodotou in the United Kingdom.*"
 msgstr ""
 
@@ -5099,16 +5099,16 @@ msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:14
 msgid ""
-"Zrythm comes with a few utilities below that can be used from the :term:"
+"Shitstudio comes with a few utilities below that can be used from the :term:"
 "`CLI`."
 msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:18
-msgid "zrythm"
-msgstr "zrythm"
+msgid "shitstudio"
+msgstr "shitstudio"
 
 #: ../../invoking-from-command-line/intro.rst:19
-msgid "Zrythm executable."
+msgid "Shitstudio executable."
 msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:25
@@ -5121,7 +5121,7 @@ msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:33
 msgid ""
-"Print all the user settings. Can be combined with :option:`zrythm --pretty` "
+"Print all the user settings. Can be combined with :option:`shitstudio --pretty` "
 "to get pretty-printed output, like below."
 msgstr ""
 
@@ -5131,9 +5131,9 @@ msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:44
 msgid ""
-"Only affects the settings printed with :option:`zrythm -p`. This will *not* "
-"affect any files in the :ref:`Zrythm user path <configuration/preferences:"
-"Zrythm User Path>`."
+"Only affects the settings printed with :option:`shitstudio -p`. This will *not* "
+"affect any files in the :ref:`Shitstudio user path <configuration/preferences:"
+"Shitstudio User Path>`."
 msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:49
@@ -5161,18 +5161,18 @@ msgid "Print version information."
 msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:68
-msgid "Prints the Zrythm version."
+msgid "Prints the Shitstudio version."
 msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:71
-msgid "zrythm_launch"
+msgid "shitstudio_launch"
 msgstr ""
 
 #: ../../invoking-from-command-line/intro.rst:72
 msgid ""
-"Wrapper over :program:`zrythm` that sets the correct paths before launching "
-"Zrythm. All of the options for :program:`zrythm` can also be passed to :"
-"program:`zrythm_launch`."
+"Wrapper over :program:`shitstudio` that sets the correct paths before launching "
+"Shitstudio. All of the options for :program:`shitstudio` can also be passed to :"
+"program:`shitstudio_launch`."
 msgstr ""
 
 #: ../../mixing/intro.rst:9
@@ -5313,9 +5313,9 @@ msgstr ""
 
 #: ../../mixing/routing.rst:40
 msgid ""
-"Some other DAWs use the term `bus` to refer to what Zrythm refers to as "
+"Some other DAWs use the term `bus` to refer to what Shitstudio refers to as "
 "`group`. Please keep this in mind if you are coming from other DAWs as they "
-"are different things in Zrythm."
+"are different things in Shitstudio."
 msgstr ""
 
 #: ../../mixing/routing.rst:46 ../../routing/connections.rst:48
@@ -5335,7 +5335,7 @@ msgstr "Modulatori"
 #: ../../modulators/intro.rst:10
 msgid ""
 "Modulators are any plugins that have at least one :term:`CV` output port. "
-"These CV ports can be routed to any automatable parameter inside Zrythm. For "
+"These CV ports can be routed to any automatable parameter inside Shitstudio. For "
 "example, you can route an LFO to a filter cutoff parameter to modulate its "
 "value."
 msgstr ""
@@ -5346,7 +5346,7 @@ msgstr ""
 
 #: ../../modulators/intro.rst:18
 msgid ""
-"Zrythm has a modulators tab in the bottom panel that can hold any number of "
+"Shitstudio has a modulators tab in the bottom panel that can hold any number of "
 "modulators and a fixed number of macro knobs."
 msgstr ""
 
@@ -5394,10 +5394,10 @@ msgstr ""
 #, fuzzy
 msgid "Adding Inputs"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Editor di automazione\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../modulators/intro.rst:61
 msgid ""
@@ -5555,7 +5555,7 @@ msgid "Position"
 msgstr ""
 
 #: ../../playback-and-recording/overview.rst:26
-msgid "Zrythm uses the following format for positions:"
+msgid "Shitstudio uses the following format for positions:"
 msgstr ""
 
 #: ../../playback-and-recording/overview.rst:32
@@ -5778,7 +5778,7 @@ msgstr ""
 #: ../../playback-and-recording/transport-controls.rst:30
 msgid ""
 "The metronome samples can be overridden by placing your own samples in your "
-"Zrythm directory. This is a TODO feature."
+"Shitstudio directory. This is a TODO feature."
 msgstr ""
 
 #: ../../playback-and-recording/transport-controls.rst:34
@@ -5880,7 +5880,7 @@ msgstr ""
 
 #: ../../playback-and-recording/transport-controls.rst:74
 msgid ""
-"Zrythm can sync to `JACK transport <https://jackaudio.org/api/transport-"
+"Shitstudio can sync to `JACK transport <https://jackaudio.org/api/transport-"
 "design.html>`_ or become the JACK transport master. These options are "
 "available by right-clicking the playhead position display when using the "
 "JACK audio backend and will be remembered across projects."
@@ -5918,7 +5918,7 @@ msgstr ""
 
 #: ../../plugins-files/audio-midi-files/file-browser.rst:28
 msgid ""
-"Zrythm provides a predefined bookmark for the user's :file:`Home` directory."
+"Shitstudio provides a predefined bookmark for the user's :file:`Home` directory."
 msgstr ""
 
 #: ../../plugins-files/audio-midi-files/file-browser.rst:31
@@ -6040,9 +6040,9 @@ msgstr ""
 #, fuzzy
 msgid "Show Unsupported Files"
 msgstr ""
-"#-#-#-#-#  exporting.po (Zrythm 0.5)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  exporting.po (Shitstudio 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Esporta come"
 
 #: ../../plugins-files/audio-midi-files/file-browser.rst:108
@@ -6135,10 +6135,10 @@ msgstr ""
 #, fuzzy
 msgid "Tracklist/Mixer Context Menu"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Menù contestuale\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../plugins-files/audio-midi-files/file-browser.rst:167
 msgid ""
@@ -6155,7 +6155,7 @@ msgid "Audio & MIDI Files"
 msgstr ""
 
 #: ../../plugins-files/audio-midi-files/overview.rst:9
-msgid "Zrythm allows importing the following MIDI and audio file formats."
+msgid "Shitstudio allows importing the following MIDI and audio file formats."
 msgstr ""
 
 #: ../../plugins-files/audio-midi-files/overview.rst:12
@@ -6184,7 +6184,7 @@ msgstr ""
 
 #: ../../plugins-files/audio-midi-files/overview.rst:25
 msgid ""
-"Zrythm supports :abbr:`SMF (Standard MIDI File)` files of type 0 and type 1. "
+"Shitstudio supports :abbr:`SMF (Standard MIDI File)` files of type 0 and type 1. "
 "Each type is explained below for reference."
 msgstr ""
 
@@ -6273,7 +6273,7 @@ msgstr ""
 
 #: ../../plugins-files/plugins/inspector-page.rst:46
 msgid ""
-"Ports can be routed to other ports anywhere within Zrythm by double clicking "
+"Ports can be routed to other ports anywhere within Shitstudio by double clicking "
 "on them."
 msgstr ""
 
@@ -6336,7 +6336,7 @@ msgid "Filter by plugin manufacturer/author."
 msgstr ""
 
 #: ../../plugins-files/plugins/plugin-browser.rst:32
-msgid "Built-in plugins can be found under `Zrythm DAW` here."
+msgid "Built-in plugins can be found under `Shitstudio DAW` here."
 msgstr ""
 
 #: ../../plugins-files/plugins/plugin-browser.rst:35
@@ -6379,15 +6379,15 @@ msgid ""
 "See :ref:`plugin-types` for more information about the various types of "
 "plugins there are."
 msgstr ""
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Oltre a quanto sopra, puoi filtrare i plugin in base al loro tipo. Vedi: "
 "ref: `plugin-types` per maggiori informazioni sui vari tipi di plugin.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Oltre a quanto sopra, puoi filtrare i plugin in base al loro tipo. Vedi: "
 "ref: `plugin-types` per maggiori informazioni sui vari tipi di plugin.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
 
 #: ../../plugins-files/plugins/plugin-browser.rst:61
 msgid "Keyword Search"
@@ -6401,9 +6401,9 @@ msgstr ""
 #, fuzzy
 msgid "Collections"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../plugins-files/plugins/plugin-browser.rst:69
@@ -6417,8 +6417,8 @@ msgstr ""
 #, fuzzy
 msgid "Plugin collections"
 msgstr ""
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Proprietà del plugin"
 
 #: ../../plugins-files/plugins/plugin-browser.rst:77
@@ -6494,31 +6494,31 @@ msgstr ""
 #, fuzzy
 msgid "Plugin Overview"
 msgstr ""
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Visione d’insieme\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Visione d’insieme\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
 
 #: ../../plugins-files/plugins/plugin-info.rst:9
 msgid ""
-"There are various :term:`plugin <Plugin>` formats supported by Zrythm, "
+"There are various :term:`plugin <Plugin>` formats supported by Shitstudio, "
 "covered in :ref:`scanning-plugins`."
 msgstr ""
 
 #: ../../plugins-files/plugins/plugin-info.rst:13
 #, fuzzy
-msgid "In Zrythm, :term:`SFZ`/:term:`SF2` are also used as plugins."
+msgid "In Shitstudio, :term:`SFZ`/:term:`SF2` are also used as plugins."
 msgstr ""
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
-"In Zrythm anche SFZ/SF2 sono usati come plugin.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
-"In Zrythm anche SFZ/SF2 sono usati come plugin.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
+"In Shitstudio anche SFZ/SF2 sono usati come plugin.\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
+"In Shitstudio anche SFZ/SF2 sono usati come plugin.\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
 
 #: ../../plugins-files/plugins/plugin-info.rst:18
 msgid "Plugin Types"
@@ -6572,8 +6572,8 @@ msgstr ""
 
 #: ../../plugins-files/plugins/plugin-info.rst:44
 msgid ""
-"Zrythm looks inside the plugin's metadata to determine what type the plugin "
-"is. If that is not enough, Zrythm makes a decision based on the number of "
+"Shitstudio looks inside the plugin's metadata to determine what type the plugin "
+"is. If that is not enough, Shitstudio makes a decision based on the number of "
 "audio, MIDI, control and CV input and output ports a plugin has."
 msgstr ""
 
@@ -6585,8 +6585,8 @@ msgstr ""
 
 #: ../../plugins-files/plugins/plugin-info.rst:56
 msgid ""
-"Zrythm first creates all plugins with the following special control ports. "
-"After these ports are created, Zrythm appends the rest of the plugin's ports."
+"Shitstudio first creates all plugins with the following special control ports. "
+"After these ports are created, Shitstudio appends the rest of the plugin's ports."
 msgstr ""
 
 #: ../../plugins-files/plugins/plugin-info.rst:62
@@ -6641,8 +6641,8 @@ msgstr ""
 
 #: ../../plugins-files/plugins/plugin-window.rst:28
 msgid ""
-"By default, plugins are instantiated in a separate process from Zrythm so "
-"that Zrythm doesn't crash if a plugin misbehaves (Zrythm calls this "
+"By default, plugins are instantiated in a separate process from Shitstudio so "
+"that Shitstudio doesn't crash if a plugin misbehaves (Shitstudio calls this "
 "*bridging*). However, this has the side effect that :term:`DSP` is not as "
 "fast as it could be (although fast enough in most cases), because there is "
 "cross-process communication."
@@ -6650,7 +6650,7 @@ msgstr ""
 
 #: ../../plugins-files/plugins/plugin-window.rst:33
 msgid ""
-"Sometimes, you may want to manually tell Zrythm to open plugins in a "
+"Sometimes, you may want to manually tell Shitstudio to open plugins in a "
 "specific way. You can find the options available for each plugin by right "
 "clicking on the plugin in the :ref:`plugin-browser`."
 msgstr ""
@@ -6661,7 +6661,7 @@ msgstr ""
 
 #: ../../plugins-files/plugins/plugin-window.rst:43
 msgid ""
-"Zrythm will remember the last setting used for each plugin and automatically "
+"Shitstudio will remember the last setting used for each plugin and automatically "
 "apply it when you choose to instantiate that plugin from the plugin browser "
 "in the future."
 msgstr ""
@@ -6672,8 +6672,8 @@ msgstr "Ricerca di plugin"
 
 #: ../../plugins-files/plugins/scanning.rst:11
 msgid ""
-"Zrythm will scan for plugins on startup and will remember those plugins "
-"until it is closed. Zrythm supports `CLAP`_, :term:`LV2`, :term:`VST2`, :"
+"Shitstudio will scan for plugins on startup and will remember those plugins "
+"until it is closed. Shitstudio supports `CLAP`_, :term:`LV2`, :term:`VST2`, :"
 "term:`VST3`, :term:`LADSPA`, :term:`DSSI` and :term:`AU` plugins."
 msgstr ""
 
@@ -6683,31 +6683,31 @@ msgid ""
 ":term:`SFZ` and :term:`SF2` instruments are also supported, and they are "
 "treated as instrument plugins."
 msgstr ""
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Anche gli strumenti SFZ e SF2 sono supportati e vengono scansionati come "
 "plugin strumenti.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Anche gli strumenti SFZ e SF2 sono supportati e vengono scansionati come "
 "plugin strumenti.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
 
 #: ../../plugins-files/plugins/scanning.rst:18
 #, fuzzy
 msgid ""
 "Plugin scanning can be disabled by setting the :envvar:"
-"`ZRYTHM_SKIP_PLUGIN_SCAN` environment variable."
+"`SHITSTUDIO_SKIP_PLUGIN_SCAN` environment variable."
 msgstr ""
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "La scansione dei plugin può essere disabilitata passando "
-"``NO_SCAN_PLUGINS=1`` durante l'esecuzione di Zrythm.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"``NO_SCAN_PLUGINS=1`` durante l'esecuzione di Shitstudio.\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "La scansione dei plugin può essere disabilitata passando "
-"``NO_SCAN_PLUGINS=1`` durante l'esecuzione di Zrythm.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
+"``NO_SCAN_PLUGINS=1`` durante l'esecuzione di Shitstudio.\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
 
 #: ../../plugins-files/plugins/scanning.rst:22
 #, fuzzy
@@ -6716,9 +6716,9 @@ msgstr "Percorso"
 
 #: ../../plugins-files/plugins/scanning.rst:24
 msgid ""
-"Zrythm will scan for plugins in the plugin search paths specified in the :"
+"Shitstudio will scan for plugins in the plugin search paths specified in the :"
 "ref:`preferences <configuration/preferences:Preferences>`. If the search "
-"path is left empty, Zrythm will scan for plugins in the standard paths "
+"path is left empty, Shitstudio will scan for plugins in the standard paths "
 "according to the specifications of each plugin format (if any)."
 msgstr ""
 
@@ -6733,14 +6733,14 @@ msgstr ""
 #, fuzzy
 msgid "Plugin Cache"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Tipi di plugin"
 
 #: ../../plugins-files/plugins/scanning.rst:37
 msgid ""
-"Zrythm will remember scanned plugins and save this information in :ref:`the "
+"Shitstudio will remember scanned plugins and save this information in :ref:`the "
 "cached plugin descriptors file <appendix/files-and-directories:Cached Plugin "
 "Descriptors>`."
 msgstr ""
@@ -6765,15 +6765,15 @@ msgid ""
 "file:`/Library/Audio/Plug-Ins/Components` for system plugins and :file:`~/"
 "Library/Audio/Plug-Ins/Components` for user plugins."
 msgstr ""
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Su MacOS, gli AU verranno scansionati nella loro posizione predefinita ``/"
 "Library/Audio/Plug-Ins/Components``.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Su MacOS, gli AU verranno scansionati nella loro posizione predefinita ``/"
 "Library/Audio/Plug-Ins/Components``.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
 
 #: ../../plugins-files/plugins/scanning.rst:49
 msgid "SFZ/SF2 Scan"
@@ -6786,15 +6786,15 @@ msgid ""
 "and subdirectories specified in the :ref:`preferences <configuration/"
 "preferences:Preferences>`."
 msgstr ""
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Gli strumenti SFZ e SF2 verranno scansionati in tutte le cartelle e "
 "sottocartelle specificate in: ref: `vst-path`.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
-"#-#-#-#-#  plugins-files.po (Zrythm 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  plugins-files.po (Shitstudio 0.5)  #-#-#-#-#\n"
 "Gli strumenti SFZ e SF2 verranno scansionati in tutte le cartelle e "
 "sottocartelle specificate in: ref: `vst-path`.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
 
 #: ../../plugins-files/plugins/scanning.rst:55
 msgid "About Flatpak"
@@ -6802,13 +6802,13 @@ msgstr ""
 
 #: ../../plugins-files/plugins/scanning.rst:57
 msgid ""
-"When using Zrythm as a Flatpak, only Flatpak plugins should be used (i.e., "
+"When using Shitstudio as a Flatpak, only Flatpak plugins should be used (i.e., "
 "plugins using the `Linux Audio base extension`_)."
 msgstr ""
 
 #: ../../plugins-files/plugins/scanning.rst:60
 msgid ""
-"While Zrythm allows the user to use plugins not packaged as Flatpaks, this "
+"While Shitstudio allows the user to use plugins not packaged as Flatpaks, this "
 "is not recommended and we do not offer support if it causes issues."
 msgstr ""
 
@@ -6828,7 +6828,7 @@ msgstr ""
 
 #: ../../projects/project-structure.rst:9
 msgid ""
-"In Zrythm, work is saved inside :term:`projects <Project>`. Projects consist "
+"In Shitstudio, work is saved inside :term:`projects <Project>`. Projects consist "
 "of a directory with a project file describing the project along with "
 "additional files and directories used by the project, such as audio files "
 "and plugin states."
@@ -6853,7 +6853,7 @@ msgstr ""
 
 #: ../../projects/project-structure.rst:28
 msgid ""
-"Zrythm will keep backups automatically by default during autosave. You can "
+"Shitstudio will keep backups automatically by default during autosave. You can "
 "change the autosave interval or turn it off in the :ref:`preferences "
 "<configuration/preferences:Preferences>`."
 msgstr ""
@@ -6862,9 +6862,9 @@ msgstr ""
 #, fuzzy
 msgid "Project Directory"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../projects/project-structure.rst:108
@@ -6873,9 +6873,9 @@ msgstr ""
 
 #: ../../projects/project-structure.rst:109
 msgid ""
-"Zrythm project files (``project.zpj``) are `zstd <https://facebook.github.io/"
+"Shitstudio project files (``project.zpj``) are `zstd <https://facebook.github.io/"
 "zstd/>`_-compressed `JSON <https://www.json.org/>`_ files (the project file "
-"`MIME type <https://en.wikipedia.org/wiki/MIME>`_ ``x-zrythm-project`` is an "
+"`MIME type <https://en.wikipedia.org/wiki/MIME>`_ ``x-shitstudio-project`` is an "
 "alias of ``application/zstd``)."
 msgstr ""
 
@@ -6891,7 +6891,7 @@ msgstr "Modifica dell'audio."
 #: ../../projects/project-structure.rst:123
 msgid ""
 "The audio pool (:file:`pool` directory) contains all audio files currently "
-"used by the project. Zrythm will automatically delete unused files during "
+"used by the project. Shitstudio will automatically delete unused files during "
 "save."
 msgstr ""
 
@@ -6906,7 +6906,7 @@ msgstr ""
 #: ../../projects/project-structure.rst:133
 msgid ""
 "Project format is not expected to change in a breaking way. When we make "
-"changes to the project format, Zrythm will auto-convert old projects to the "
+"changes to the project format, Shitstudio will auto-convert old projects to the "
 "new format."
 msgstr ""
 
@@ -6920,12 +6920,12 @@ msgstr ""
 
 #: ../../projects/saving-loading.rst:14
 msgid ""
-"When Zrythm launches, it will ask you to select a project to load from a "
+"When Shitstudio launches, it will ask you to select a project to load from a "
 "list of recent projects or from a path, or to create a new one."
 msgstr ""
 
 #: ../../projects/saving-loading.rst:23
-msgid "When you select a project, Zrythm will load it."
+msgid "When you select a project, Shitstudio will load it."
 msgstr ""
 
 #: ../../projects/saving-loading.rst:25
@@ -6951,8 +6951,8 @@ msgstr "Impostazioni generali del progetto."
 #: ../../projects/saving-loading.rst:39
 msgid ""
 "A blank template is available, and you can create your own templates by "
-"copying a project directory under :file:`templates` in the :ref:`Zrythm user "
-"path <configuration/preferences:Zrythm User Path>`."
+"copying a project directory under :file:`templates` in the :ref:`Shitstudio user "
+"path <configuration/preferences:Shitstudio User Path>`."
 msgstr ""
 
 #: ../../projects/saving-loading.rst:42
@@ -6967,7 +6967,7 @@ msgid ""
 msgstr ""
 
 #: ../../projects/saving-loading.rst:48
-msgid "When saving projects, Zrythm expects you to give it a directory."
+msgid "When saving projects, Shitstudio expects you to give it a directory."
 msgstr ""
 
 #: ../../projects/saving-loading.rst:51
@@ -6976,8 +6976,8 @@ msgstr ""
 
 #: ../../projects/saving-loading.rst:53
 msgid ""
-"Zrythm has an option to auto-save the current project as a back-up. When "
-"launching Zrythm and selecting to load your project, Zrythm will let you "
+"Shitstudio has an option to auto-save the current project as a back-up. When "
+"launching Shitstudio and selecting to load your project, Shitstudio will let you "
 "know if there are newer back-ups of that project and ask you if you want to "
 "load them instead."
 msgstr ""
@@ -6996,9 +6996,9 @@ msgstr ""
 #, fuzzy
 msgid "Connections"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../routing/connections.rst:12
@@ -7012,7 +7012,7 @@ msgstr "Connessioni"
 
 #: ../../routing/connections.rst:17
 msgid ""
-"Zrythm allows the user to connect almost any port to any other port, as long "
+"Shitstudio allows the user to connect almost any port to any other port, as long "
 "as they are compatible. For example, you can route an LFO's CV output to a "
 "filter plugin's cutoff parameter."
 msgstr ""
@@ -7066,7 +7066,7 @@ msgstr "Connessioni"
 #: ../../routing/connections.rst:66
 msgid ""
 "Connections can be managed in the Connections tab in the :ref:`main manel "
-"<zrythm-interface/main-panel:Main Panel>`."
+"<shitstudio-interface/main-panel:Main Panel>`."
 msgstr ""
 
 #: ../../routing/connections.rst:73
@@ -7116,8 +7116,8 @@ msgstr ""
 #: ../../routing/connections.rst:98
 msgid ""
 "It may be helpful to be able to view the routing graph when making "
-"connections. We plan to add this functionality into Zrythm in the future, "
-"but for now Zrythm allows you to export the whole routing graph as an image, "
+"connections. We plan to add this functionality into Shitstudio in the future, "
+"but for now Shitstudio allows you to export the whole routing graph as an image, "
 "so you can view it externally."
 msgstr ""
 
@@ -7129,15 +7129,15 @@ msgstr ""
 #, fuzzy
 msgid "Monitor Section"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../routing/monitor-section.rst:8
 msgid ""
 "The monitor section is used to edit global settings related to mixing and "
-"routing signals. It is found inside the :ref:`Right Panel <zrythm-interface/"
+"routing signals. It is found inside the :ref:`Right Panel <shitstudio-interface/"
 "right-panel:Right Panel>`."
 msgstr ""
 
@@ -7145,9 +7145,9 @@ msgstr ""
 #, fuzzy
 msgid "Monitor section"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../routing/monitor-section.rst:19
@@ -7202,7 +7202,7 @@ msgstr ""
 
 #: ../../routing/monitor-section.rst:42
 msgid ""
-"In Zrythm, what you actually hear through your speakers is not the output of "
+"In Shitstudio, what you actually hear through your speakers is not the output of "
 "the master track, but the monitor output. The master track routes its output "
 "to this special processor that processes the signal before sending the "
 "output to the speakers."
@@ -7280,7 +7280,7 @@ msgstr ""
 
 #: ../../routing/ports.rst:14
 msgid ""
-"Ports are the main building blocks used to route signals throughout Zrythm. "
+"Ports are the main building blocks used to route signals throughout Shitstudio. "
 "A port does not process anything on its own, and is usually part of a "
 "`processor`, like a plugin or track."
 msgstr ""
@@ -7371,7 +7371,7 @@ msgstr ""
 msgid ""
 "In the above example, the output audio port ``TP Stereo out L`` is connected "
 "to the input audio port ``Ch Pre-Fader in L``. This connection is created "
-"automatically by Zrythm internally."
+"automatically by Shitstudio internally."
 msgstr ""
 
 #: ../../scripting/api/actions channel_send_action.rst:6
@@ -7520,23 +7520,23 @@ msgstr ""
 msgid "Returns the undo manager for the project."
 msgstr ""
 
-#: ../../scripting/api/zrythm.rst:6
-msgid "Return the Zrythm version as a string."
+#: ../../scripting/api/shitstudio.rst:6
+msgid "Return the Shitstudio version as a string."
 msgstr ""
 
-#: ../../scripting/api/zrythm.rst:10
+#: ../../scripting/api/shitstudio.rst:10
 msgid "Return the PluginManager instance."
 msgstr ""
 
-#: ../../scripting/api/zrythm.rst:14
+#: ../../scripting/api/shitstudio.rst:14
 msgid "Return the currently loaded Project instance."
 msgstr ""
 
-#: ../../scripting/api/zrythm.rst:18
+#: ../../scripting/api/shitstudio.rst:18
 msgid "Returns a NULL pointer."
 msgstr ""
 
-#: ../../scripting/api/zrythm.rst:22
+#: ../../scripting/api/shitstudio.rst:22
 msgid "Writes the message to the log."
 msgstr ""
 
@@ -7573,7 +7573,7 @@ msgstr ""
 
 #: ../../scripting/overview.rst:12
 msgid ""
-"Zrythm used to offer scripting capabilities using GNU Guile. This "
+"Shitstudio used to offer scripting capabilities using GNU Guile. This "
 "functionality has been disabled and is considered deprecated. We will be "
 "migrating to a different framework for scripting - likely libpeas-based. "
 "Ideas and suggestions are welcome."
@@ -7591,9 +7591,9 @@ msgstr ""
 
 #: ../../scripting/overview.rst:22
 msgid ""
-"Zrythm offers a scripting interface implemented using `GNU Guile <https://"
+"Shitstudio offers a scripting interface implemented using `GNU Guile <https://"
 "www.gnu.org/software/guile/>`_ that supports multiple scripting languages. "
-"Zrythm currently supports the following scripting languages:"
+"Shitstudio currently supports the following scripting languages:"
 msgstr ""
 
 #: ../../scripting/overview.rst:29
@@ -7639,7 +7639,7 @@ msgstr ""
 #: ../../scripting/scripting-interface.rst:9
 msgid ""
 "Clicking the :guilabel:`Scripting Interface` button in the :ref:`Main "
-"Toolbar <zrythm-interface/main-toolbar:Main Toolbar>` will bring up the "
+"Toolbar <shitstudio-interface/main-toolbar:Main Toolbar>` will bring up the "
 "scripting interface dialog."
 msgstr ""
 
@@ -7647,9 +7647,9 @@ msgstr ""
 #, fuzzy
 msgid "Scripting interface"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Interfaccia"
 
 #: ../../scripting/scripting-interface.rst:19
@@ -7685,21 +7685,21 @@ msgstr ""
 
 #: ../../theming/overview.rst:12
 msgid ""
-"Zrythm aims to allow extensive theming support, however it is considered "
+"Shitstudio aims to allow extensive theming support, however it is considered "
 "experimental at this stage."
 msgstr ""
 
 #: ../../theming/overview.rst:14
 msgid ""
-"You can override many defaults that Zrythm uses by placing things in your :"
-"ref:`user path <configuration/preferences:Zrythm User Path>`."
+"You can override many defaults that Shitstudio uses by placing things in your :"
+"ref:`user path <configuration/preferences:Shitstudio User Path>`."
 msgstr ""
 
 #: ../../theming/overview.rst:17
 msgid ""
-"The `Zrythm installation directory` refers to where Zrythm was installed in. "
-"This is normally :file:`/opt/zrythm-<your version>` on GNU/Linux and MacOS, "
-"and :file:`C:\\\\Program Files\\\\Zrythm` on Windows."
+"The `Shitstudio installation directory` refers to where Shitstudio was installed in. "
+"This is normally :file:`/opt/shitstudio-<your version>` on GNU/Linux and MacOS, "
+"and :file:`C:\\\\Program Files\\\\Shitstudio` on Windows."
 msgstr ""
 
 #: ../../theming/overview.rst:25
@@ -7708,20 +7708,20 @@ msgstr ""
 
 #: ../../theming/overview.rst:27
 msgid ""
-"You can override the GTK theme that Zrythm uses along with much of the color "
+"You can override the GTK theme that Shitstudio uses along with much of the color "
 "scheme in a special CSS file. It is a good idea to start by copying the "
-"theme from your Zrythm installation directory (normally :file:`/usr/share/"
-"zrythm/themes/zrythm-theme.css` on GNU/Linux and :file:`share/zrythm/themes/"
-"zrythm-theme.css` in the installation path on Windows or the Application "
+"theme from your Shitstudio installation directory (normally :file:`/usr/share/"
+"shitstudio/themes/shitstudio-theme.css` on GNU/Linux and :file:`share/shitstudio/themes/"
+"shitstudio-theme.css` in the installation path on Windows or the Application "
 "contents on MacOS."
 msgstr ""
 
 #: ../../theming/overview.rst:36
 msgid ""
 "You should create a file called :file:`theme.css` under the :file:`themes` "
-"directory in your Zrythm directory. For example, if your Zrythm directory "
-"is :file:`/home/me/zrythm`, you should create a file at :file:`/home/me/"
-"zrythm/themes/theme.css`."
+"directory in your Shitstudio directory. For example, if your Shitstudio directory "
+"is :file:`/home/me/shitstudio`, you should create a file at :file:`/home/me/"
+"shitstudio/themes/theme.css`."
 msgstr ""
 
 #: ../../theming/overview.rst:41
@@ -7764,7 +7764,7 @@ msgstr ""
 msgid ""
 "Icon theming is deprecated and will not be supported until we figure out a "
 "nice way to do it. The following text still applies to some extent, however "
-"most icons used inside Zrythm are bundled inside the Zrythm executable and "
+"most icons used inside Shitstudio are bundled inside the Shitstudio executable and "
 "are not themable at the moment."
 msgstr ""
 
@@ -7777,27 +7777,27 @@ msgstr ""
 
 #: ../../theming/overview.rst:63
 msgid ""
-"The icon theme that Zrythm uses is freedesktop-compliant, so it can be "
+"The icon theme that Shitstudio uses is freedesktop-compliant, so it can be "
 "easily overridden."
 msgstr ""
 
 #: ../../theming/overview.rst:66
 msgid ""
-"To override the Zrythm icon theme with your own icon theme, you need to "
-"create a directory similar to :file:`share/zrythm/themes/icons/zrythm-dark` "
-"under your Zrythm installation directory."
+"To override the Shitstudio icon theme with your own icon theme, you need to "
+"create a directory similar to :file:`share/shitstudio/themes/icons/shitstudio-dark` "
+"under your Shitstudio installation directory."
 msgstr ""
 
 #: ../../theming/overview.rst:71
 msgid ""
-"For example, if your Zrythm directory is :file:`/home/me/zrythm`, you should "
-"create a directory at :file:`/home/me/zrythm/themes/icons/zrythm-dark` with "
+"For example, if your Shitstudio directory is :file:`/home/me/shitstudio`, you should "
+"create a directory at :file:`/home/me/shitstudio/themes/icons/shitstudio-dark` with "
 "an :file:`index.theme` file and the icons you wish to override."
 msgstr ""
 
 #: ../../theming/overview.rst:77
 msgid ""
-"An easy way to do it is by copying the directory that Zrythm comes with and "
+"An easy way to do it is by copying the directory that Shitstudio comes with and "
 "replacing the icons with your own."
 msgstr ""
 
@@ -8046,10 +8046,10 @@ msgstr ""
 #, fuzzy
 msgid "Audio Inputs"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Editor di automazione\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../tracks/inspector-page.rst:73
 msgid "Audio inputs on an audio track"
@@ -8063,10 +8063,10 @@ msgstr ""
 #, fuzzy
 msgid "Left audio input port to listen to"
 msgstr ""
-"#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Una lista di controller audio a cui autoconnettersi.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../tracks/inspector-page.rst:77
 msgid "Right Input"
@@ -8232,7 +8232,7 @@ msgstr ""
 #: ../../tracks/inspector-page.rst:175
 msgid ""
 "See the :ref:`Routing chapter <routing/intro:Routing>` for more info on how "
-"Zrythm handles signals."
+"Shitstudio handles signals."
 msgstr ""
 
 #: ../../tracks/inspector-page.rst:177
@@ -8292,7 +8292,7 @@ msgstr ""
 
 #: ../../tracks/overview.rst:38
 msgid ""
-"In Zrythm, group tracks are used for grouping signals (direct routing), FX/"
+"In Shitstudio, group tracks are used for grouping signals (direct routing), FX/"
 "bus tracks are used for effects/sends, and folder tracks (coming soon) are  "
 "used for putting tracks under the same folder and performing common "
 "operations."
@@ -8300,7 +8300,7 @@ msgstr ""
 
 #: ../../tracks/overview.rst:45
 msgid ""
-"Moreover, Zrythm uses Instrument tracks for instrument plugins, such as "
+"Moreover, Shitstudio uses Instrument tracks for instrument plugins, such as "
 "synthesizers, and MIDI tracks for MIDI plugins, such as a MIDI arpegiator."
 msgstr ""
 
@@ -8316,9 +8316,9 @@ msgstr ""
 #, fuzzy
 msgid "Track interface"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Interfaccia"
 
 #: ../../tracks/overview.rst:60
@@ -8392,9 +8392,9 @@ msgstr ""
 #, fuzzy
 msgid "Track Selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../tracks/track-operations.rst:14
@@ -8477,18 +8477,18 @@ msgstr ""
 #, fuzzy
 msgid "Track context menu"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Menù contestuale\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../tracks/track-operations.rst:70
 #, fuzzy
 msgid "Edit Section"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../tracks/track-operations.rst:73
@@ -8552,9 +8552,9 @@ msgstr "Selezioni"
 #, fuzzy
 msgid "Append Track Objects to Selection"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../tracks/track-operations.rst:95
@@ -8569,9 +8569,9 @@ msgstr ""
 #, fuzzy
 msgid "Bounce Section"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../tracks/track-operations.rst:102
@@ -8594,9 +8594,9 @@ msgstr ""
 #, fuzzy
 msgid "Channel Section"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../tracks/track-operations.rst:110
@@ -8646,18 +8646,18 @@ msgstr ""
 #, fuzzy
 msgid "Automation Section"
 msgstr ""
-"#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Editor di automazione\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #: ../../tracks/track-operations.rst:126
 #, fuzzy
 msgid "Show Used Lanes"
 msgstr ""
-"#-#-#-#-#  exporting.po (Zrythm 0.5)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  exporting.po (Shitstudio 0.5)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Esporta come"
 
 #: ../../tracks/track-operations.rst:127
@@ -8677,7 +8677,7 @@ msgid "Track Types"
 msgstr ""
 
 #: ../../tracks/track-types.rst:9
-msgid "Zrythm has the following types of Tracks."
+msgid "Shitstudio has the following types of Tracks."
 msgstr ""
 
 #: ../../tracks/track-types.rst:11
@@ -8798,9 +8798,9 @@ msgstr ""
 #, fuzzy
 msgid "Audio FX track"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Interfaccia"
 
 #: ../../tracks/track-types.rst:112
@@ -8972,7 +8972,7 @@ msgstr ""
 
 #: ../../tracks/track-types.rst:234
 msgid ""
-"The master track is a special type of Audio Group Track that Zrythm uses to "
+"The master track is a special type of Audio Group Track that Shitstudio uses to "
 "route the resulting audio signal after all the processing is done to the "
 "audio backend."
 msgstr ""
@@ -8989,7 +8989,7 @@ msgstr ""
 msgid ""
 "The modulator track is a special track that is used for global modulators "
 "like LFOs and macro knobs that can be assigned to any automatable control "
-"inside Zrythm."
+"inside Shitstudio."
 msgstr ""
 
 #: ../../tracks/track-types.rst:254
@@ -9112,7 +9112,7 @@ msgid ""
 msgstr ""
 
 #: ../../tracks/tracklist.rst:32
-msgid "Zrythm pins the Chord and Marker tracks by default."
+msgid "Shitstudio pins the Chord and Marker tracks by default."
 msgstr ""
 
 #: ../../tracks/tracklist.rst:35
@@ -9169,105 +9169,105 @@ msgstr ""
 #, fuzzy
 msgid "Auto-select"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Menù del progetto"
 
 #: ../../tracks/tracklist.rst:63
 msgid "Select tracks when their regions are clicked/selected."
 msgstr ""
 
-#: ../../zrythm-interface/bottom-panel.rst:9
+#: ../../shitstudio-interface/bottom-panel.rst:9
 msgid "Bottom Panel"
 msgstr "Pannello inferiore"
 
-#: ../../zrythm-interface/bottom-panel.rst:14
+#: ../../shitstudio-interface/bottom-panel.rst:14
 #, fuzzy
 msgid "Bottom panel"
 msgstr "Pannello inferiore"
 
-#: ../../zrythm-interface/bottom-panel.rst:16
+#: ../../shitstudio-interface/bottom-panel.rst:16
 msgid ""
 "The bottom panel consists of the following views, each explained in its own "
 "section."
 msgstr ""
 
-#: ../../zrythm-interface/bottom-panel.rst:19
+#: ../../shitstudio-interface/bottom-panel.rst:19
 msgid ":ref:`Editor <editing/timeline:Editing Region Contents>`"
 msgstr ""
 
-#: ../../zrythm-interface/bottom-panel.rst:20
+#: ../../shitstudio-interface/bottom-panel.rst:20
 msgid ":ref:`Mixer <mixing>`"
 msgstr ""
 
-#: ../../zrythm-interface/bottom-panel.rst:21
+#: ../../shitstudio-interface/bottom-panel.rst:21
 msgid ":ref:`Modulators <modulators/intro:Modulators>`"
 msgstr ""
 
-#: ../../zrythm-interface/bottom-panel.rst:22
+#: ../../shitstudio-interface/bottom-panel.rst:22
 msgid ":ref:`Chord Pad <chords-and-scales/chord-pad:Chord Pad>`"
 msgstr ""
 
-#: ../../zrythm-interface/intro.rst:7
+#: ../../shitstudio-interface/intro.rst:7
 msgid "Interface"
 msgstr "Interfaccia"
 
-#: ../../zrythm-interface/left-panel.rst:9
+#: ../../shitstudio-interface/left-panel.rst:9
 msgid "Left Panel"
 msgstr "Pannello di sinistra"
 
-#: ../../zrythm-interface/left-panel.rst:14
+#: ../../shitstudio-interface/left-panel.rst:14
 #, fuzzy
 msgid "Left panel"
 msgstr "Pannello di sinistra"
 
-#: ../../zrythm-interface/left-panel.rst:16
+#: ../../shitstudio-interface/left-panel.rst:16
 msgid ""
 "The left panel consists of the following views, each explained in its own "
 "section."
 msgstr ""
 
-#: ../../zrythm-interface/left-panel.rst:19
+#: ../../shitstudio-interface/left-panel.rst:19
 msgid ":ref:`Track Inspector <track-inspector>`"
 msgstr ""
 
-#: ../../zrythm-interface/left-panel.rst:20
+#: ../../shitstudio-interface/left-panel.rst:20
 msgid ""
 ":ref:`Plugin Inspector <plugins-files/plugins/inspector-page:Inspector Page>`"
 msgstr ""
 
-#: ../../zrythm-interface/main-panel.rst:9
+#: ../../shitstudio-interface/main-panel.rst:9
 msgid "Main Panel"
 msgstr ""
 
-#: ../../zrythm-interface/main-panel.rst:14
+#: ../../shitstudio-interface/main-panel.rst:14
 msgid "Main panel"
 msgstr ""
 
-#: ../../zrythm-interface/main-panel.rst:16
+#: ../../shitstudio-interface/main-panel.rst:16
 msgid ""
 "The main panel consists of the following views, each explained in its own "
 "section."
 msgstr ""
 
-#: ../../zrythm-interface/main-panel.rst:19
+#: ../../shitstudio-interface/main-panel.rst:19
 msgid ":ref:`Timeline <editing/timeline:Timeline>`"
 msgstr ""
 
-#: ../../zrythm-interface/main-panel.rst:20
+#: ../../shitstudio-interface/main-panel.rst:20
 msgid ":ref:`Port Connections <routing/connections:Managing Connections>`"
 msgstr ""
 
-#: ../../zrythm-interface/main-panel.rst:21
+#: ../../shitstudio-interface/main-panel.rst:21
 msgid ":ref:`MIDI CC Bindings <configuration/device-setup:MIDI Bindings>`"
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:9
+#: ../../shitstudio-interface/main-toolbar.rst:9
 msgid "Main Toolbar"
 msgstr "Barra degli strumenti principale"
 
-#: ../../zrythm-interface/main-toolbar.rst:11
+#: ../../shitstudio-interface/main-toolbar.rst:11
 msgid ""
 "The main toolbar contains global actions, such as saving and loading a "
 "project or opening the preferences window."
@@ -9276,84 +9276,84 @@ msgstr ""
 "salvataggio e il caricamento di un progetto o l'apertura della finestra "
 "delle preferenze."
 
-#: ../../zrythm-interface/main-toolbar.rst:16
+#: ../../shitstudio-interface/main-toolbar.rst:16
 #, fuzzy
 msgid "Main toolbar"
 msgstr "Barra degli strumenti principale"
 
-#: ../../zrythm-interface/main-toolbar.rst:18
+#: ../../shitstudio-interface/main-toolbar.rst:18
 msgid ""
 "The name of the project is displayed at the center, with the project path "
 "shown below it."
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:22
+#: ../../shitstudio-interface/main-toolbar.rst:22
 msgid "Main Menu"
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:27
+#: ../../shitstudio-interface/main-toolbar.rst:27
 msgid "Main menu"
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:29
+#: ../../shitstudio-interface/main-toolbar.rst:29
 #, fuzzy
 msgid "The main menu in the toolbar includes the following actions."
 msgstr "Il piano roll contiene i seguenti controlli aggiuntivi."
 
-#: ../../zrythm-interface/main-toolbar.rst:32
+#: ../../shitstudio-interface/main-toolbar.rst:32
 #, fuzzy
 msgid "Project Management"
 msgstr "Menù del progetto"
 
-#: ../../zrythm-interface/main-toolbar.rst:33
+#: ../../shitstudio-interface/main-toolbar.rst:33
 #, fuzzy
 msgid "Open a Project"
 msgstr "Carica un progetto."
 
-#: ../../zrythm-interface/main-toolbar.rst:34
+#: ../../shitstudio-interface/main-toolbar.rst:34
 #, fuzzy
 msgid "Open an existing project."
 msgstr "Crea un nuovo progetto."
 
-#: ../../zrythm-interface/main-toolbar.rst:35
+#: ../../shitstudio-interface/main-toolbar.rst:35
 #, fuzzy
 msgid "Create New Project"
 msgstr "Crea un nuovo progetto."
 
-#: ../../zrythm-interface/main-toolbar.rst:36
+#: ../../shitstudio-interface/main-toolbar.rst:36
 msgid "Create a new project."
 msgstr "Crea un nuovo progetto."
 
-#: ../../zrythm-interface/main-toolbar.rst:37
+#: ../../shitstudio-interface/main-toolbar.rst:37
 msgid "Save"
 msgstr "Salva"
 
-#: ../../zrythm-interface/main-toolbar.rst:38
+#: ../../shitstudio-interface/main-toolbar.rst:38
 msgid "Save the current project at its current location."
 msgstr "Salva il progetto corrente nella sua posizione attuale."
 
-#: ../../zrythm-interface/main-toolbar.rst:40
+#: ../../shitstudio-interface/main-toolbar.rst:40
 msgid "Save As"
 msgstr "Salva come"
 
-#: ../../zrythm-interface/main-toolbar.rst:40
+#: ../../shitstudio-interface/main-toolbar.rst:40
 msgid "Save the current project at a new location."
 msgstr "Salva il progetto corrente in una nuova posizione."
 
-#: ../../zrythm-interface/main-toolbar.rst:42
+#: ../../shitstudio-interface/main-toolbar.rst:42
 msgid "For more information about projects, see the :ref:`projects` chapter."
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:46
+#: ../../shitstudio-interface/main-toolbar.rst:46
 #, fuzzy
 msgid "Export"
 msgstr "Esporta come"
 
-#: ../../zrythm-interface/main-toolbar.rst:48
+#: ../../shitstudio-interface/main-toolbar.rst:48
 msgid "Export As"
 msgstr "Esporta come"
 
-#: ../../zrythm-interface/main-toolbar.rst:48
+#: ../../shitstudio-interface/main-toolbar.rst:48
 msgid ""
 "Export the project as audio or MIDI. See :ref:`export-audio-and-midi` for "
 "more details."
@@ -9361,187 +9361,187 @@ msgstr ""
 "Esporta il progetto come audio o MIDI. Vedere :ref:`export-audio-and-midi` "
 "per maggiori dettagli."
 
-#: ../../zrythm-interface/main-toolbar.rst:52
+#: ../../shitstudio-interface/main-toolbar.rst:52
 msgid "Export Graph"
 msgstr "Esporta grafico"
 
-#: ../../zrythm-interface/main-toolbar.rst:51
+#: ../../shitstudio-interface/main-toolbar.rst:51
 msgid ""
 "Export the routing graph as an image or .dot graph. See :ref:`export-routing-"
 "graph` for more details."
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:55
+#: ../../shitstudio-interface/main-toolbar.rst:55
 #, fuzzy
 msgid "View"
 msgstr "Visione d’insieme"
 
-#: ../../zrythm-interface/main-toolbar.rst:57
+#: ../../shitstudio-interface/main-toolbar.rst:57
 msgid "Fullscreen"
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:57
+#: ../../shitstudio-interface/main-toolbar.rst:57
 msgid "Toggle fullscreen mode."
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:60
+#: ../../shitstudio-interface/main-toolbar.rst:60
 msgid "Other"
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:62
+#: ../../shitstudio-interface/main-toolbar.rst:62
 msgid "Show the :ref:`preferences dialog <preferences>`."
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:64
+#: ../../shitstudio-interface/main-toolbar.rst:64
 msgid "Show all the available keyboard shortcuts."
 msgstr ""
 
-#: ../../zrythm-interface/main-toolbar.rst:67
+#: ../../shitstudio-interface/main-toolbar.rst:67
 #, fuzzy
-msgid "About Zrythm"
-msgstr "zrythm"
+msgid "About Shitstudio"
+msgstr "shitstudio"
 
-#: ../../zrythm-interface/main-toolbar.rst:66
+#: ../../shitstudio-interface/main-toolbar.rst:66
 #, fuzzy
-msgid "Display information about Zrythm."
+msgid "Display information about Shitstudio."
 msgstr ""
 "Visualizza le informazioni su ciascuna nota MIDI nell'arrangiatore MIDI."
 
-#: ../../zrythm-interface/overview.rst:9
-msgid "The Zrythm interface is split into various sub-modules."
-msgstr "L'interfaccia di Zrythm è suddivisa in vari sotto-moduli."
+#: ../../shitstudio-interface/overview.rst:9
+msgid "The Shitstudio interface is split into various sub-modules."
+msgstr "L'interfaccia di Shitstudio è suddivisa in vari sotto-moduli."
 
-#: ../../zrythm-interface/overview.rst:15
+#: ../../shitstudio-interface/overview.rst:15
 #, fuzzy
 msgid "Annotated user interface"
 msgstr ""
-"#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Interfaccia"
 
-#: ../../zrythm-interface/overview.rst:17
+#: ../../shitstudio-interface/overview.rst:17
 msgid "Each sub-module is explained in its own section."
 msgstr "Ogni sotto-modulo è spiegato nella propria sezione."
 
-#: ../../zrythm-interface/overview.rst:19
+#: ../../shitstudio-interface/overview.rst:19
 msgid ":ref:`main-toolbar` (1)"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:20
+#: ../../shitstudio-interface/overview.rst:20
 msgid ":ref:`main-panel` (2)"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:21
+#: ../../shitstudio-interface/overview.rst:21
 msgid ":ref:`left-panel` (3)"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:22
+#: ../../shitstudio-interface/overview.rst:22
 msgid ":ref:`bottom-panel` (4)"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:23
+#: ../../shitstudio-interface/overview.rst:23
 msgid ":ref:`right-panel` (5)"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:24
+#: ../../shitstudio-interface/overview.rst:24
 msgid ":ref:`transport-bar` (6)"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:27
+#: ../../shitstudio-interface/overview.rst:27
 #, fuzzy
 msgid "Managing Panels"
 msgstr "Connessioni"
 
-#: ../../zrythm-interface/overview.rst:29
+#: ../../shitstudio-interface/overview.rst:29
 msgid ""
 "The left, right and bottom panels can be toggled using their corresponding "
 "toggle buttons in the :ref:`main toolbar <main-toolbar>` and :ref:`transport "
 "bar <transport-bar>`."
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:35
+#: ../../shitstudio-interface/overview.rst:35
 #, fuzzy
 msgid "Left panel toggle"
 msgstr "Pannello di sinistra"
 
-#: ../../zrythm-interface/overview.rst:37
+#: ../../shitstudio-interface/overview.rst:37
 msgid ""
 "Panels contain multiple *views*, each of which is made visible by clicking "
 "on its corresponding tab."
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:43
+#: ../../shitstudio-interface/overview.rst:43
 msgid "Panel tabs"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:46
+#: ../../shitstudio-interface/overview.rst:46
 msgid "Detaching Views"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:47
+#: ../../shitstudio-interface/overview.rst:47
 msgid ""
 "Views in each panel are detachable. To detach a view into its own separate "
 "window, click and drag its tab icon to the 3rd button that appears in the "
 "middle of the panel."
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:52
+#: ../../shitstudio-interface/overview.rst:52
 msgid "Detaching the timeline view"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:54
+#: ../../shitstudio-interface/overview.rst:54
 #, fuzzy
 msgid "The view will be detached into a new window."
 msgstr ""
-"#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+"#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 "Questo verrà aggiunto all'Interfaccia Utente presto.\n"
-"#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-"#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+"#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
-#: ../../zrythm-interface/overview.rst:59
+#: ../../shitstudio-interface/overview.rst:59
 msgid "Detached timeline view"
 msgstr ""
 
-#: ../../zrythm-interface/right-panel.rst:9
+#: ../../shitstudio-interface/right-panel.rst:9
 msgid "Right Panel"
 msgstr ""
 
-#: ../../zrythm-interface/right-panel.rst:14
+#: ../../shitstudio-interface/right-panel.rst:14
 msgid "Right panel"
 msgstr ""
 
-#: ../../zrythm-interface/right-panel.rst:16
+#: ../../shitstudio-interface/right-panel.rst:16
 msgid ""
 "The right panel consists of the following views, each explained in its own "
 "section."
 msgstr ""
 
-#: ../../zrythm-interface/right-panel.rst:19
+#: ../../shitstudio-interface/right-panel.rst:19
 msgid ":ref:`Plugin Browser <plugin-browser>`"
 msgstr ""
 
-#: ../../zrythm-interface/right-panel.rst:20
+#: ../../shitstudio-interface/right-panel.rst:20
 msgid ":ref:`File Browser <file-browser>`"
 msgstr ""
 
-#: ../../zrythm-interface/right-panel.rst:21
+#: ../../shitstudio-interface/right-panel.rst:21
 msgid ":ref:`Monitor Section <routing/monitor-section:Monitor Section>`"
 msgstr ""
 
-#: ../../zrythm-interface/right-panel.rst:22
+#: ../../shitstudio-interface/right-panel.rst:22
 msgid ":ref:`Chord Preset Browser <chords-and-scales/chord-pad:Presets>`"
 msgstr ""
 
-#: ../../zrythm-interface/right-panel.rst:24
+#: ../../shitstudio-interface/right-panel.rst:24
 msgid "Write and point to correct chord preset browser sections."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:9
+#: ../../shitstudio-interface/transport-bar.rst:9
 msgid "Transport Bar"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:11
+#: ../../shitstudio-interface/transport-bar.rst:11
 msgid ""
 "The transport bar contains information about the audio engine, :ref:`the BPM "
 "and time signature <playback-and-recording/bpm-and-time-signatures:BPM and "
@@ -9549,70 +9549,70 @@ msgid ""
 "transport-controls:Transport Controls>`. and various indicators."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:19
+#: ../../shitstudio-interface/transport-bar.rst:19
 msgid "Transport bar"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:22
+#: ../../shitstudio-interface/transport-bar.rst:22
 msgid "Backend Information"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:23
+#: ../../shitstudio-interface/transport-bar.rst:23
 msgid ""
 "Information about the currently selected backend and options is visible in "
 "the bottom left corner."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:29
+#: ../../shitstudio-interface/transport-bar.rst:29
 msgid "Backend info"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:31
+#: ../../shitstudio-interface/transport-bar.rst:31
 msgid ""
 "If the backend supports it, the buffer size can be changed live by clicking "
 "the :guilabel:`change` button."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:35
+#: ../../shitstudio-interface/transport-bar.rst:35
 msgid ""
 "If the backend supports it, the engine can be temporarily disabled by "
 "clicking the :guilabel:`Disable` button."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:40
+#: ../../shitstudio-interface/transport-bar.rst:40
 #, fuzzy
 msgid "Indicators"
 msgstr "Modulatori"
 
-#: ../../zrythm-interface/transport-bar.rst:42
+#: ../../shitstudio-interface/transport-bar.rst:42
 msgid "MIDI In"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:43
+#: ../../shitstudio-interface/transport-bar.rst:43
 msgid "Shows the :term:`MIDI` activity of auto-connected MIDI devices."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:44
+#: ../../shitstudio-interface/transport-bar.rst:44
 msgid "Oscilloscope"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:45
+#: ../../shitstudio-interface/transport-bar.rst:45
 msgid "Shows the real-time audio waveform from the master output."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:46
+#: ../../shitstudio-interface/transport-bar.rst:46
 msgid "Spectrum Analyzer"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:47
+#: ../../shitstudio-interface/transport-bar.rst:47
 msgid "Shows the real-time audio spectrum of the master output."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:53
+#: ../../shitstudio-interface/transport-bar.rst:53
 msgid "CPU/DSP Usage"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:49
+#: ../../shitstudio-interface/transport-bar.rst:49
 #, python-format
 msgid ""
 "Displays the current CPU % usage at the top and the current DSP % usage at "
@@ -9634,10 +9634,10 @@ msgstr ""
 
 #~ msgid "Automation arranger"
 #~ msgstr ""
-#~ "#-#-#-#-#  editing.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  editing.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "Editor di automazione\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid "Chord Arranger"
 #~ msgstr "Arrangiatore di accordi"
@@ -9656,9 +9656,9 @@ msgstr ""
 
 #~ msgid "Common sections"
 #~ msgstr ""
-#~ "#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 #~ "Menù del progetto"
 
 #~ msgid "All editor toolbars include the following sections."
@@ -9697,9 +9697,9 @@ msgstr ""
 
 #~ msgid "Object merge options"
 #~ msgstr ""
-#~ "#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 #~ "Menù del progetto"
 
 #~ msgid "Audio Region Options"
@@ -9707,17 +9707,17 @@ msgstr ""
 
 #~ msgid "Merge Selections"
 #~ msgstr ""
-#~ "#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 #~ "Menù del progetto"
 
 #~ msgid ""
-#~ "Zrythm can import MIDI and audio files into the project. The files can be "
+#~ "Shitstudio can import MIDI and audio files into the project. The files can be "
 #~ "imported by dragging and dropping from your computer or from the :doc:"
 #~ "`file browser <file-browser>` into a track."
 #~ msgstr ""
-#~ "Zrythm può importare file MIDI e audio nel progetto. I file possono "
+#~ "Shitstudio può importare file MIDI e audio nel progetto. I file possono "
 #~ "essere importati trascinandoli e rilasciandoli dal computer o da :ref:"
 #~ "`file-browser` in una traccia."
 
@@ -9738,9 +9738,9 @@ msgstr ""
 
 #~ msgid "Project template selection"
 #~ msgstr ""
-#~ "#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 #~ "Menù del progetto"
 
 #~ msgid "BPM and Time Signature"
@@ -9795,8 +9795,8 @@ msgstr ""
 #~ msgid "Show the latest changelog."
 #~ msgstr "Mostra la lista degli ultimi cambiamenti."
 
-#~ msgid "Donate to Zrythm through LiberaPay."
-#~ msgstr "Dona a Zrythm attraverso LiberaPay."
+#~ msgid "Donate to Shitstudio through LiberaPay."
+#~ msgstr "Dona a Shitstudio attraverso LiberaPay."
 
 #~ msgid "Report a Bug"
 #~ msgstr "Riporta un bug"
@@ -9835,15 +9835,15 @@ msgstr ""
 #~ msgstr "Scansione LV2"
 
 #~ msgid ""
-#~ "Zrythm will scan for LV2 plugins in the `standard paths specified here "
+#~ "Shitstudio will scan for LV2 plugins in the `standard paths specified here "
 #~ "<https://lv2plug.in/pages/filesystem-hierarchy-standard.html>`_."
 #~ msgstr ""
-#~ "Zrythm cercherà i plugin VST nei percorsi specificati in :ref:`vst-paths`."
+#~ "Shitstudio cercherà i plugin VST nei percorsi specificati in :ref:`vst-paths`."
 
 #~ msgid ""
-#~ "On Flatpak builds, Zrythm will scan for LV2 plugins in the following "
+#~ "On Flatpak builds, Shitstudio will scan for LV2 plugins in the following "
 #~ "paths."
-#~ msgstr "Zrythm cercherà i plug-in VST2 nei seguenti percorsi,"
+#~ msgstr "Shitstudio cercherà i plug-in VST2 nei seguenti percorsi,"
 
 #~ msgid "VST2/VST3 Scan"
 #~ msgstr "Scansione VST2/VST3"
@@ -9851,35 +9851,35 @@ msgstr ""
 #~ msgid "GNU/Linux and FreeBSD"
 #~ msgstr "GNU/Linux e FreeBSD"
 
-#~ msgid "Zrythm will scan for VST2 plugins in the following paths,"
-#~ msgstr "Zrythm cercherà i plug-in VST2 nei seguenti percorsi,"
+#~ msgid "Shitstudio will scan for VST2 plugins in the following paths,"
+#~ msgstr "Shitstudio cercherà i plug-in VST2 nei seguenti percorsi,"
 
 #~ msgid ""
-#~ "On Flatpak builds, Zrythm will scan for VST2 plugins in the following "
+#~ "On Flatpak builds, Shitstudio will scan for VST2 plugins in the following "
 #~ "paths"
-#~ msgstr "Zrythm cercherà i plug-in VST2 nei seguenti percorsi,"
+#~ msgstr "Shitstudio cercherà i plug-in VST2 nei seguenti percorsi,"
 
 #~ msgid ""
-#~ "Zrythm will scan for VST plugins in the paths specified in the :ref:"
+#~ "Shitstudio will scan for VST plugins in the paths specified in the :ref:"
 #~ "`preferences <configuration/preferences:Preferences>`."
 #~ msgstr ""
-#~ "Zrythm cercherà i plugin VST nei percorsi specificati in :ref:`vst-paths`."
+#~ "Shitstudio cercherà i plugin VST nei percorsi specificati in :ref:`vst-paths`."
 
-#~ msgid "Zrythm will scan for DSSI plugins in the following paths,"
-#~ msgstr "Zrythm cercherà i plug-in VST2 nei seguenti percorsi,"
-
-#~ msgid ""
-#~ "On Flatpak builds, Zrythm will scan for DSSI plugins in the following "
-#~ "paths."
-#~ msgstr "Zrythm cercherà i plug-in VST2 nei seguenti percorsi,"
-
-#~ msgid "Zrythm will scan for LADSPA plugins in the following paths,"
-#~ msgstr "Zrythm cercherà i plug-in VST2 nei seguenti percorsi,"
+#~ msgid "Shitstudio will scan for DSSI plugins in the following paths,"
+#~ msgstr "Shitstudio cercherà i plug-in VST2 nei seguenti percorsi,"
 
 #~ msgid ""
-#~ "On Flatpak builds, Zrythm will scan for LADSPA plugins in the following "
+#~ "On Flatpak builds, Shitstudio will scan for DSSI plugins in the following "
 #~ "paths."
-#~ msgstr "Zrythm cercherà i plug-in VST2 nei seguenti percorsi,"
+#~ msgstr "Shitstudio cercherà i plug-in VST2 nei seguenti percorsi,"
+
+#~ msgid "Shitstudio will scan for LADSPA plugins in the following paths,"
+#~ msgstr "Shitstudio cercherà i plug-in VST2 nei seguenti percorsi,"
+
+#~ msgid ""
+#~ "On Flatpak builds, Shitstudio will scan for LADSPA plugins in the following "
+#~ "paths."
+#~ msgstr "Shitstudio cercherà i plug-in VST2 nei seguenti percorsi,"
 
 #~ msgid ""
 #~ "If JACK is not available on your system, we recommend RtAudio and RtMidi."
@@ -9921,12 +9921,12 @@ msgstr ""
 #~ msgid ""
 #~ "ALSA MIDI devices might need to be bridged to JACK using :term:`a2jmidid`."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "A seconda delle tue impostazioni i dispositivi MIDI potrebbero "
 #~ "necessitare di essere interfacciati tramite JACK utilizzando "
 #~ "``a2jmidid``.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid ""
 #~ "Each section in the preferences dialog is explained in the following "
@@ -9945,12 +9945,12 @@ msgstr ""
 #~ "The audio backend to use. The available backends are JACK, RtAudio and "
 #~ "SDL2. We recommend using :term:`JACK` when possible, otherwise RtAudio."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "Il backend audio da usare. I backend disponibili sono: JACK, RtAudio e "
 #~ "SDL2. Raccomandiamo di utilizzare JACK quando possibile, diversamente "
 #~ "RtAudio.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid ""
 #~ "The MIDI backend to use. The available backends are JACK MIDI, RtMidi and "
@@ -9969,17 +9969,17 @@ msgstr ""
 
 #~ msgid "A list of audio inputs to auto-connect to."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "Una lista di controller audio a cui autoconnettersi.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid ":term:`Plugin` settings."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "Impostazioni del plugin.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid "Keep window on top"
 #~ msgstr "Mantieni la finestra in cima"
@@ -9999,37 +9999,37 @@ msgstr ""
 
 #~ msgid "The search paths to scan for :term:`VST2` plugins in."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "I percorsi in cui cercare gli strumenti SF2.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid "SFZ instruments"
 #~ msgstr "Strumenti SFZ"
 
 #~ msgid "The search paths to scan for :term:`SFZ` instruments in."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "I percorsi in cui cercare gli strumenti SFZ.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid "SF2 instruments"
 #~ msgstr "Strumenti SF2"
 
 #~ msgid "The search paths to scan for :term:`SF2` instruments in."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "I percorsi in cui cercare gli strumenti SF2.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid ":term:`DSP` settings."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "Impostazioni generali.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid "Automation editing."
 #~ msgstr "Modifica dell'automazione."
@@ -10049,10 +10049,10 @@ msgstr ""
 
 #~ msgid "General (Project)"
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "Impostazioni generali del progetto.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid "Autosave interval"
 #~ msgstr "Intervallo di salvataggio automatico"
@@ -10082,18 +10082,18 @@ msgstr ""
 
 #~ msgid ""
 #~ "For a list of supported languages and their translation status, or to "
-#~ "translate Zrythm into your language, see `Weblate <https://hosted.weblate."
-#~ "org/projects/zrythm/>`_."
+#~ "translate Shitstudio into your language, see `Weblate <https://hosted.weblate."
+#~ "org/projects/shitstudio/>`_."
 #~ msgstr ""
-#~ "#-#-#-#-#  configuration.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  configuration.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "Per una lista delle lingue supportate e il loro stato di traduzione "
-#~ "vedere `Weblate <https://hosted.weblate.org/projects/zrythm/>`_.\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "vedere `Weblate <https://hosted.weblate.org/projects/shitstudio/>`_.\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
-#~ msgid "Some of these settings require a restart of Zrythm to take effect."
+#~ msgid "Some of these settings require a restart of Shitstudio to take effect."
 #~ msgstr ""
-#~ "Alcune di queste opzioni necessitato un riavvio di Zrythm per avere "
+#~ "Alcune di queste opzioni necessitato un riavvio di Shitstudio per avere "
 #~ "effetto."
 
 #~ msgid "The plugin inspector shows various options for the selected plugin."
@@ -10102,26 +10102,26 @@ msgstr ""
 
 #~ msgid "**Debian Stable & Testing** - amd64"
 #~ msgstr ""
-#~ "#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "**Debian 9 & 10** - amd64\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid "The installers above fully support Windows 64bit and MacOS."
 #~ msgstr "L'installatore sopra supporta interamente Windows 64bit e MacOS."
 
 #~ msgid "**Ubuntu 18.04, 20.04 & 20.10** - amd64"
 #~ msgstr ""
-#~ "#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
 #~ "**Debian 9 & 10** - amd64\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 
 #~ msgid "Port"
 #~ msgstr ""
-#~ "#-#-#-#-#  getting-started.po (Zrythm 0.4)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (Zrythm 1.0.0-alpha.7)  #-#-#-#-#\n"
-#~ "#-#-#-#-#  zrythm-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  getting-started.po (Shitstudio 0.4)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (Shitstudio 1.0.0-alpha.7)  #-#-#-#-#\n"
+#~ "#-#-#-#-#  shitstudio-manual.po (PROJECT VERSION)  #-#-#-#-#\n"
 #~ "Porte"
 
 #~ msgid "User comments."
@@ -10149,18 +10149,18 @@ msgstr ""
 #~ msgid "This will clear ALL your settings."
 #~ msgstr "Questo cancellerà TUTTE le tue impostazioni."
 
-#~ msgid "For most users, everything can be accomplished from within Zrythm."
+#~ msgid "For most users, everything can be accomplished from within Shitstudio."
 #~ msgstr ""
 #~ "Per la maggior parte degli utenti tutto può essere realizzato all'interno "
-#~ "di Zrythm."
+#~ "di Shitstudio."
 
 #~ msgid ""
-#~ "In the usual Composing -> Mixing -> Mastering workflow, Zrythm puts the "
+#~ "In the usual Composing -> Mixing -> Mastering workflow, Shitstudio puts the "
 #~ "most focus on the Composing part. It allows musicians to quickly lay down "
 #~ "and process their musical ideas without taking too much time for "
 #~ "unnecessary work."
 #~ msgstr ""
-#~ "Nel consueto processo di composizione-> mixing-> mastering, Zrythm mette "
+#~ "Nel consueto processo di composizione-> mixing-> mastering, Shitstudio mette "
 #~ "il massimo focus sulla parte di composizione. Esso consente ai musicisti "
 #~ "di stabilire rapidamente e elaborare le loro idee musicali senza prendere "
 #~ "troppo tempo per il lavoro inutile."
@@ -10175,11 +10175,11 @@ msgstr ""
 #~ msgstr "**OpenSUSE Tumbleweed** - x86_64"
 
 #~ msgid ""
-#~ "You can also install Zrythm from `freshports <https://www.freshports.org/"
-#~ "audio/zrythm/>`_."
+#~ "You can also install Shitstudio from `freshports <https://www.freshports.org/"
+#~ "audio/shitstudio/>`_."
 #~ msgstr ""
-#~ "Puoi anche installare Zrythm da `freshports <https://www.freshports.org/"
-#~ "audio/zrythm/>`_."
+#~ "Puoi anche installare Shitstudio da `freshports <https://www.freshports.org/"
+#~ "audio/shitstudio/>`_."
 
 #~ msgid "This feature is not available at the moment."
 #~ msgstr "Questa funzione non è disponibile al momento."

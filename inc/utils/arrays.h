@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 #ifndef __UTILS_ARRAYS_H__

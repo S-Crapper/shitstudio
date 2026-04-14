@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 #include "dsp/region.h"
@@ -12,7 +12,7 @@
 #include "utils/error.h"
 #include "utils/flags.h"
 #include "utils/gtk.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>

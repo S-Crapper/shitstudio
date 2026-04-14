@@ -1,10 +1,10 @@
-# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 # Install precompiled .css if available or compile
 # and install .scss
 css_theme_names = [
-  'zrythm', #'fruity',
+  'shitstudio', #'fruity',
   ]
 foreach css_theme_name : css_theme_names
   css_theme_file = '@0@-theme.css'.format (css_theme_name)

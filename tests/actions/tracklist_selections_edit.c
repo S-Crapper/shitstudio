@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "actions/undoable_action.h"
@@ -17,7 +17,7 @@
 #include "project.h"
 #include "utils/color.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -383,7 +383,7 @@ __test_edit_tracks (bool with_carla)
     EditTracksActionType i = EDIT_TRACK_ACTION_TYPE_SOLO;
     i <= EDIT_TRACK_ACTION_TYPE_ICON; i++)
     {
-      test_helper_zrythm_init ();
+      test_helper_shitstudio_init ();
 
       /* stop dummy audio engine processing so we can
        * process manually */
@@ -401,7 +401,7 @@ __test_edit_tracks (bool with_carla)
         i, LSP_COMPRESSOR_BUNDLE, LSP_COMPRESSOR_URI, false, with_carla);
 #endif
 
-      test_helper_zrythm_cleanup ();
+      test_helper_shitstudio_cleanup ();
     }
 }
 
@@ -418,7 +418,7 @@ static void
 test_edit_midi_direct_out_to_ins (void)
 {
 #ifdef HAVE_HELM
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create the instrument track */
   test_plugin_manager_create_tracks_from_plugin (
@@ -466,7 +466,7 @@ test_edit_midi_direct_out_to_ins (void)
   g_assert_true (IS_TRACK (direct_out));
   g_assert_true (direct_out == ins_track);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -474,7 +474,7 @@ static void
 test_edit_multi_track_direct_out (void)
 {
 #ifdef HAVE_HELM
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create 2 instrument tracks */
   test_plugin_manager_create_tracks_from_plugin (
@@ -542,14 +542,14 @@ test_edit_multi_track_direct_out (void)
   g_assert_true (direct_out == audio_group);
   g_assert_true (direct_out2 == audio_group);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
 static void
 test_rename_midi_track_with_events (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create a MIDI track from a file */
   char ** midi_files = io_get_files_in_dir_ending_in (
@@ -585,13 +585,13 @@ test_rename_midi_track_with_events (void)
   transport_request_roll (TRANSPORT, true);
   engine_wait_n_cycles (AUDIO_ENGINE, 3);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_rename_track_with_send (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create an audio group */
   Track * audio_group =
@@ -629,7 +629,7 @@ test_rename_track_with_send (void)
   undo_manager_redo (UNDO_MANAGER, NULL);
   undo_manager_redo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

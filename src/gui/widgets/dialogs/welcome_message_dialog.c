@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2022-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2022-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "gui/widgets/dialogs/welcome_message_dialog.h"
 #include "utils/gtk.h"
 #include "utils/resources.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 
@@ -23,7 +23,7 @@ welcome_message_dialog_new (GtkWindow * parent)
   g_string_append (gstr, "<big><b>%s</b></big>\n\n");
 
   char * getting_started_guide = g_strdup_printf (
-    _ ("If this is your first time using Zrythm, "
+    _ ("If this is your first time using Shitstudio, "
        "we suggest going through the 'Getting "
        "Started' section in the %suser manual%s."),
     "<a href=\"" USER_MANUAL_URL "\">", "</a>");
@@ -31,7 +31,7 @@ welcome_message_dialog_new (GtkWindow * parent)
 
 #if !defined(INSTALLER_VER) || defined(TRIAL_VER)
   char * donations = g_strdup_printf (
-    _ ("%sZrythm relies on donations and purchases "
+    _ ("%sShitstudio relies on donations and purchases "
        "to sustain development%s. If you enjoy the "
        "software, please consider %sdonating%s or "
        "%sbuying an installer%s."),
@@ -46,9 +46,9 @@ welcome_message_dialog_new (GtkWindow * parent)
     gstr, "<b>%s</b>: %s\n\n", _ ("Flatpak users"),
     _ ("The PipeWire version of this Flatpak "
        "runtime has a known bug that may cause errors "
-       "when starting Zrythm. "
+       "when starting Shitstudio. "
        "We recommend setting a fixed buffer size "
-       "for Zrythm in your PipeWire config to avoid "
+       "for Shitstudio in your PipeWire config to avoid "
        "this."));
 
   g_string_append_printf (
@@ -64,7 +64,7 @@ welcome_message_dialog_new (GtkWindow * parent)
   /* trademark info */
 #if !defined(HAVE_CUSTOM_NAME) || !defined(HAVE_CUSTOM_LOGO_AND_SPLASH)
   char * trademarks = g_strdup_printf (
-    _ ("Zrythm and the Zrythm logo are "
+    _ ("Shitstudio and the Shitstudio logo are "
        "%strademarks of Alexandros Theodotou%s."),
     "<a href=\"" TRADEMARK_POLICY_URL "\">", "</a>");
   g_string_append_printf (gstr, "\n\n%s", trademarks);
@@ -76,8 +76,8 @@ welcome_message_dialog_new (GtkWindow * parent)
   AdwMessageDialog * dialog =
     ADW_MESSAGE_DIALOG (adw_message_dialog_new (NULL, _ ("Welcome"), NULL));
   adw_message_dialog_format_body_markup (
-    dialog, str, _ ("Welcome to the Zrythm DAW"));
-  gtk_window_set_icon_name (GTK_WINDOW (dialog), "zrythm");
+    dialog, str, _ ("Welcome to the Shitstudio DAW"));
+  gtk_window_set_icon_name (GTK_WINDOW (dialog), "shitstudio");
 
   adw_message_dialog_add_responses (
     ADW_MESSAGE_DIALOG (dialog), "ok", _ ("_OK"), NULL);

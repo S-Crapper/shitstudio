@@ -28,6 +28,6 @@ for building gtk4 on Windows.
 Thanks to Company, xclaesse, dcbaker and lazka for explanations.
 
 <!---
-SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
+SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
 SPDX-License-Identifier: FSFAP
 -->

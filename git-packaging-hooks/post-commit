@@ -62,7 +62,7 @@ $changelog_msg"
      # rebuild, install, and verify
      set -e
      tmp_builddir="tmp_builddir"
-     tmp_installdir="/tmp/zrythm/tmp_installdir"
+     tmp_installdir="/tmp/shitstudio/tmp_installdir"
      #TraceStep "re-configuring meson"
      rm -rf $tmp_builddir > /dev/null
      for compiler in clang gcc; do
@@ -224,7 +224,7 @@ then (($IS_AMEND_COMMIT)) && exit 0
      ## download and verify github "tag release" tarball and PKGBUILD
      TraceStep "downloading remote tarball, PKGBUILD, and signatures"
 
-     _tarball_url="https://git.zrythm.org/cgit/$UPSTREAM_NAME/snapshot/$UPSTREAM_NAME-$VERSION_STRING.tar.gz"
+     _tarball_url="https://git.shitstudio.org/cgit/$UPSTREAM_NAME/snapshot/$UPSTREAM_NAME-$VERSION_STRING.tar.gz"
       TraceStep "$_tarball_url"
      curl $CURL_FETCH_ARGS "$_tarball_url"
      TARBALL_MD5SUM="$(   md5sum     $TARBALL_FILE | cut --delimiter=' ' --fields=1)"

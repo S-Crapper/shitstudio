@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #ifndef __SCHEMAS_AUDIO_PORT_CONNECTIONS_MANAGER_H__
 #define __SCHEMAS_AUDIO_PORT_CONNECTIONS_MANAGER_H__

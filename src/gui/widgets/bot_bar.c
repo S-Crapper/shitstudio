@@ -1,6 +1,6 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2024 Miró Allard <miro.allard@pm.me>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -8,7 +8,7 @@
  * Bottomest widget holding a status bar.
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/engine.h"
 #include "dsp/engine_jack.h"
@@ -35,7 +35,7 @@
 #include "utils/resources.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>

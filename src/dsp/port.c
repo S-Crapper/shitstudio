@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <inttypes.h>
 #include <math.h>
@@ -39,7 +39,7 @@
 #include "utils/mpmc_queue.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <gtk/gtk.h>
 
@@ -1264,7 +1264,7 @@ ports_disconnect (Port ** ports, int num_ports, int deleting)
     return;
 
   /* can only be called from the gtk thread */
-  g_return_if_fail (ZRYTHM_APP_IS_GTK_THREAD);
+  g_return_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD);
 
   /* go through each port */
   for (int i = 0; i < num_ports; i++)
@@ -1545,7 +1545,7 @@ expose_to_rtmidi (Port * self, int expose)
 #    else
               RTMIDI_API_LINUX_ALSA,
 #    endif
-              "Zrythm",
+              "Shitstudio",
               AUDIO_ENGINE->midi_buf_size);
 
           /* don't ignore any messages */
@@ -1990,7 +1990,7 @@ port_forward_control_change_event (Port * self)
         }
       else if (self->id.flags & PORT_FLAG_AMPLITUDE)
         {
-          if (ZRYTHM_HAVE_UI)
+          if (SHITSTUDIO_HAVE_UI)
             g_return_if_fail (track->channel->widget);
           fader_update_volume_and_fader_val (track->channel->fader);
           EVENTS_PUSH (ET_CHANNEL_FADER_VAL_CHANGED, track->channel);
@@ -2143,7 +2143,7 @@ port_get_control_value (Port * self, const bool normalize)
 
   /* verify that plugin exists if plugin control */
   if (
-    ZRYTHM_TESTING && port_is_in_active_project (self)
+    SHITSTUDIO_TESTING && port_is_in_active_project (self)
     && self->id.flags & PORT_FLAG_PLUGIN_CONTROL)
     {
       Plugin * pl = port_get_plugin (self, 1);
@@ -2289,7 +2289,7 @@ port_process (Port * port, const EngineProcessTimeInfo time_nfo, const bool noro
      && (id.flags2 & PORT_FLAG2_PREFADER || id.flags2 & PORT_FLAG2_POSTFADER))
     || (owner_type == PORT_OWNER_TYPE_PLUGIN && id.plugin_id.slot_type == PLUGIN_SLOT_INSTRUMENT))
     {
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         track = port_get_track (port, true);
       else
         track = port->track;
@@ -2898,7 +2898,7 @@ port_process (Port * port, const EngineProcessTimeInfo time_nfo, const bool noro
               "%s",
               id.label);
           }
-        if (ZRYTHM_TESTING && at)
+        if (SHITSTUDIO_TESTING && at)
           {
             AutomationTrack * found_at =
               automation_track_find_from_port (port, NULL, true);
@@ -3274,7 +3274,7 @@ port_get_track (const Port * const self, int warn_if_fail)
   Track * track = NULL;
   if (self->id.track_name_hash != 0)
     {
-      g_return_val_if_fail (ZRYTHM && TRACKLIST, NULL);
+      g_return_val_if_fail (SHITSTUDIO && TRACKLIST, NULL);
 
       track =
         tracklist_find_track_by_name_hash (TRACKLIST, self->id.track_name_hash);

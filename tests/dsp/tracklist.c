@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include <math.h>
 
@@ -9,12 +9,12 @@
 #include "dsp/tracklist.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #include <locale.h>
 
@@ -49,7 +49,7 @@ create_automation_region (int track_pos)
 static void
 test_swap_with_automation_regions (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   track_create_with_action (
     TRACK_TYPE_AUDIO, NULL, NULL, PLAYHEAD, TRACKLIST->num_tracks, 1, -1, NULL,
@@ -86,13 +86,13 @@ test_swap_with_automation_regions (void)
   undo_manager_redo (UNDO_MANAGER, NULL);
   undo_manager_redo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_handle_drop_empty_midi_file (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char * path =
     g_build_filename (TESTS_SRCDIR, "empty_midi_file_type1.mid", NULL);
@@ -104,7 +104,7 @@ test_handle_drop_empty_midi_file (void)
     TRACKLIST, NULL, file, NULL, NULL, -1, PLAYHEAD, NULL, &err);
   g_assert_false (success);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

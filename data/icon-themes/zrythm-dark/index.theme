@@ -1,9 +1,9 @@
-# SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 [Icon Theme]
-Name=Zrythm Dark
-Comment=Zrythm Dark by the Zrythm authors
+Name=Shitstudio Dark
+Comment=Shitstudio Dark by the Shitstudio authors
 Inherits=default
 Directories=scalable/actions,scalable/apps,scalable/devices,scalable/emotes,scalable/mimetypes,scalable/places,scalable/status,scalable/tracktypes
 

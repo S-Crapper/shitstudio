@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -31,7 +31,7 @@ typedef struct Port     Port;
 
 #define UI_MAX_CURSORS 400
 
-#define UI_CACHES (zrythm_app->ui_caches)
+#define UI_CACHES (shitstudio_app->ui_caches)
 #define UI_COLORS (&UI_CACHES->colors)
 
 /* copied from css */
@@ -469,9 +469,9 @@ ui_show_message_full (
   ...) G_GNUC_PRINTF (3, 4);
 
 #define UI_ACTIVE_WINDOW_OR_NULL \
-  (gtk_application_get_active_window (GTK_APPLICATION (zrythm_app)) \
+  (gtk_application_get_active_window (GTK_APPLICATION (shitstudio_app)) \
      ? GTK_WIDGET ( \
-         gtk_application_get_active_window (GTK_APPLICATION (zrythm_app))) \
+         gtk_application_get_active_window (GTK_APPLICATION (shitstudio_app))) \
      : NULL)
 
 /**

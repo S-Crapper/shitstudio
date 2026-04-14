@@ -8,7 +8,7 @@ All notable changes to this project will be documented in this file.
 
 ## [1.0.0] - 2024-11-21
 ### Changed
-- Desktop file: use Zrythm instead of Zrythm RC
+- Desktop file: use Shitstudio instead of Shitstudio RC
 
 ## [1.0.0-rc.2] - 2024-10-03
 ### Added
@@ -20,7 +20,7 @@ All notable changes to this project will be documented in this file.
 - Stop using some deprecated GTK API
 - Add more error checking for plugin protocol
 - Appdata: add branding colors and VCS URL
-- Desktop file: use Zrythm RC instead of Zrythm beta
+- Desktop file: use Shitstudio RC instead of Shitstudio beta
 
 ### Fixed
 - Fix taking address of temporary array error
@@ -41,7 +41,7 @@ All notable changes to this project will be documented in this file.
 - Use new Carla discovery API for scanning plugins
 - Use pulse mode in greeter progress bar
 - Regenerate bundled faust plugins
-- Change Zrythm theme priority to APPLICATION instead of USER
+- Change Shitstudio theme priority to APPLICATION instead of USER
 
 ### Fixed
 - Fix segfault when max tracks limit is reached on trial version
@@ -153,7 +153,7 @@ All notable changes to this project will be documented in this file.
 - CSS theme: Specify named colors `@window_bg_color` and `@dialog_bg_color` instead of coloring specific widget backgrounds
 - Debugging: don't set signal handlers when running from valgrind
 - Update Chinese (Simplified), Japanese, Hindi, Catalan translations
-- Install Zrythm icon as org.zrythm.Zrythm.svg instead of zrythm.svg
+- Install Shitstudio icon as org.shitstudio.Shitstudio.svg instead of shitstudio.svg
 - User manual: document `--audio-backend` and `--midi-backend` CLI options
 
 ### Fixed
@@ -191,10 +191,10 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 - Fix error when copy-pasting audio regions after a BPM change (#4993)
-- Zrythm is now fully REUSE 3.0 compliant (fixed license issues reported by `reuse lint`)
+- Shitstudio is now fully REUSE 3.0 compliant (fixed license issues reported by `reuse lint`)
 
 ### Removed
-- Remove Zrythm logo from header bar
+- Remove Shitstudio logo from header bar
 - Remove some buttons that used to be in the main and secondary toolbars
 - Remove scripting interface button (out of scope for v1)
 - Remove dependency on breeze icons
@@ -296,7 +296,7 @@ All notable changes to this project will be documented in this file.
 
 ## [1.0.0-beta.5.2.1] - 2023-12-19
 ### Added
-- Allow copy-pasting objects from other Zrythm instances
+- Allow copy-pasting objects from other Shitstudio instances
 - Add vertical scrollbars to the timeline and piano roll (#4139)
 
 ### Changed
@@ -319,7 +319,7 @@ All notable changes to this project will be documented in this file.
 - Show more helpful error messages when wrong values are given (#4843)
 - Change prev/next marker shortcuts to PageUp/PageDown (#4814)
 - Recorded automation points will now be automatically flattened (#4755)
-- Don't force X11 mode on Wayland (Zrythm will now be a native Wayland app on Wayland by default)
+- Don't force X11 mode on Wayland (Shitstudio will now be a native Wayland app on Wayland by default)
 
 ### Fixed
 - Fix duplicated automation points being created when recording automation (#4755)
@@ -361,7 +361,7 @@ All notable changes to this project will be documented in this file.
 - Rename track *Comments* section to *Notes*
 
 ### Fixed
-- Fix occasional segfault when project autosave callback gets called after Zrythm shuts down
+- Fix occasional segfault when project autosave callback gets called after Shitstudio shuts down
 - Fix track inspector not being updated when adding a new track
 
 ## [1.0.0-beta.4.13.6] - 2023-09-12
@@ -384,7 +384,7 @@ All notable changes to this project will be documented in this file.
 - Port some usage of deprecated GtkTreeView to GtkListView/GtkColumnView
 - Change audio effect icon in plugin browser
 - Cache visible automation tracks to avoid searching for them every time (optimization)
-- Update some URLs to point to new zrythm.org services
+- Update some URLs to point to new shitstudio.org services
 - Make some dialogs async
 - Code formatting: change allowed column limit to 80 and enable PenaltyBreakOpenParenthesis
 - Subprojects: use libadwaita fork that points to appstream fork with fixes for MacOS/Windows
@@ -482,7 +482,7 @@ All notable changes to this project will be documented in this file.
 - Add option to append all track/lane objects to the current selection
 - Add tracklist preferences button with option to disable auto-arm
 - Add Crescendo, Flam, Flip H/V, Portato, Staccato, Legato, Strum MIDI functions
-- Implement MIDI clock (output) for syncing to Zrythm
+- Implement MIDI clock (output) for syncing to Shitstudio
 - Build: add requirements.txt for managing Python dependencies (for building docs, etc.)
 
 ### Changed
@@ -775,13 +775,13 @@ All notable changes to this project will be documented in this file.
 - Preferences: refresh the audio device selector instantly when changing the audio backend
 - Improve naming of default chord presets
 - Merge "Plugin" and "Other" plugin categories
-- Use "Zrythm beta" as the desktop file name in installer versions
+- Use "Shitstudio beta" as the desktop file name in installer versions
 - Use audio & MIDI region snapshots during playback instead of live data (allows editing regions while transport is rolling)
 
 ### Fixed
 - Fix first MIDI note skipped when bouncing to audio
 - Fix occasional error when closing a project
-- Fix Zrythm potentially not getting notified of buffer size changes on JACK/PipeWire
+- Fix Shitstudio potentially not getting notified of buffer size changes on JACK/PipeWire
 - Fix RtAudio devices being wrong in the preferences when choosing a different RtAudio backend
 - Fix region loop end point stopping moving instead of being clamped when moved past the start point
 
@@ -890,12 +890,12 @@ All notable changes to this project will be documented in this file.
 ### Changed
 - Don't allow moving the playhead while recording
 - Don't show red peak on MIDI meters
-- Windows MME: only print debug messages if `ZRYTHM_DEBUG` is set
+- Windows MME: only print debug messages if `SHITSTUDIO_DEBUG` is set
 - Update Spanish, Russian, French, Catalan, Chinese (Simplified), Chinese (Traditional) translations
 - Stop SIGSEGV handler from being called multiple times
 - Support `LC_ALL` from the environment
 - Move track visibility toggles to new track filtering popover
-- Avoid showing bug report dialogs for known issues that are not Zrythm bugs
+- Avoid showing bug report dialogs for known issues that are not Shitstudio bugs
 
 ### Fixed
 - Fix error when splitting a large audio clip
@@ -1010,7 +1010,7 @@ All notable changes to this project will be documented in this file.
 - Simplify check for unsaved changes (only look at last performed action)
 - Update French, Chinese (Simplified), Portuguese, Catalan translations
 - User manual: update some sections
-- User manual: change PDF author to 'The Zrythm contributors'
+- User manual: change PDF author to 'The Shitstudio contributors'
 - Hardcode standard LV2 paths for all OSes
 - Update screenshot URL in metainfo
 
@@ -1128,7 +1128,7 @@ All notable changes to this project will be documented in this file.
 - Fix non-fatal error when importing empty MIDI files
 
 ### Removed
-- Remove message that says Zrythm is in alpha
+- Remove message that says Shitstudio is in alpha
 
 ## [1.0.0-beta.1.0.1] - 2022-03-16
 ### Added
@@ -1294,10 +1294,10 @@ All notable changes to this project will be documented in this file.
 - Hardcode Flatpak plugin paths
 - Make region icon sizes smaller
 - Print chord names in chord regions in timeline
-- Use GtkCenterBox for bottom bar (makes Zrythm usable on small screen sizes)
+- Use GtkCenterBox for bottom bar (makes Shitstudio usable on small screen sizes)
 - Select listview items on right click
 - Port file auditioner instrument dropdown to GtkDropDown
-- Unset `GTK_THEME` on startup (only support Zrythm themes)
+- Unset `GTK_THEME` on startup (only support Shitstudio themes)
 - Update Catalan, French, Chinese (Simplified), Portuguese, German translations
 - Do not block buttons below toast widget
 - Do not allow setting loop end marker at or before loop start marker
@@ -1325,7 +1325,7 @@ All notable changes to this project will be documented in this file.
 - Don't block when running various dialogs
 - Carla: use timeout instead of tick callback for running UIs
 - Carla: clear GTK GL context before opening UIs
-- `zrythm_launch`: Ignore `LD_LIBRARY_PATH` and `GSETTINGS_SCHEMA_DIR` exports when using flatpak
+- `shitstudio_launch`: Ignore `LD_LIBRARY_PATH` and `GSETTINGS_SCHEMA_DIR` exports when using flatpak
 
 ### Fixed
 - Silence GTK DND error on X11 (known GTK bug)
@@ -1356,7 +1356,7 @@ All notable changes to this project will be documented in this file.
 ### Fixed
 - Fix "please restart" dialog being transient for preferences window instead of main window
 - Fix snap to grid button not being togglable
-- Fix `zrythm_launch` on MacOS (use `DYLD_LIBRARY_PATH`)
+- Fix `shitstudio_launch` on MacOS (use `DYLD_LIBRARY_PATH`)
 - Fix loop dashed line being incorrectly drawn at the start of regions
 - Fix spacing of plugin/file browser filter buttons
 - Add exception for bug report dialog for known GTK bug
@@ -1382,14 +1382,14 @@ All notable changes to this project will be documented in this file.
 - Updated plugin browser filter section
 - Change UI toolkit from GTK3 to GTK4
 - Bump version requirements for some dependencies
-- Use `LD_LIBRARY_PATH` to override library paths in `zrythm_launch`
+- Use `LD_LIBRARY_PATH` to override library paths in `shitstudio_launch`
 - Run all plugins via Carla
 - Port most widget drawing from cairo (software rendering) to GTK snapshot API (OpenGL)
 - Show toast messages when backups are saved instead of showing a blocking popup
 - Use SCSS to compile CSS theme
 - Allow DSEG font loading directly from file
 - Update Indonesian, Ukrainian, Greek, Italian, Spanish, Slovenian, French, Turkish, Portuguese (Brazil), Portuguese, Chinese (Simplified), Russian translations
-- Use libdir option for Zrythm lib directory instead of 'lib'
+- Use libdir option for Shitstudio lib directory instead of 'lib'
 - Port some widgets to new GTK4 alternatives
 - Use meson dictionary to generate list of languages
 - Use Carla patchbay variant instead of rack for loading plugins to support CV ports
@@ -1399,7 +1399,7 @@ All notable changes to this project will be documented in this file.
 - Redraw rulers and arrangers on every frame
 - Recalculate DSP graph when reallocating engine ports
 - Use `int_fast64_t` and `uint_fast64_t` for large DSP numbers instead of `long` for better cross-platform compatibility
-- Set Carla plugin window parent on Windows so the plugin window stays on top of Zrythm
+- Set Carla plugin window parent on Windows so the plugin window stays on top of Shitstudio
 - Do not attempt to run `diff` to check for changes when closing the project
 
 ### Fixed
@@ -1464,7 +1464,7 @@ All notable changes to this project will be documented in this file.
 - Show message when attempting to delete undeletable tracks
 
 ### Changed
-- Always use carla discovery binary installed with zrythm
+- Always use carla discovery binary installed with shitstudio
 - Only change BPM/time signature when starting DSP processing (queue BPM/time signature changes)
 - Update zix utils
 - Use fallback image if failed to get screenshot for bug report
@@ -1514,7 +1514,7 @@ All notable changes to this project will be documented in this file.
 - Only allow merging unlooped regions
 - Make vertical range selection space in timeline smaller
 - Do not throw error if waveform widget does not have R channel data to draw
-- Change env variable from `NO_SCAN_PLUGINS` to `ZRYTHM_SKIP_PLUGIN_SCAN`
+- Change env variable from `NO_SCAN_PLUGINS` to `SHITSTUDIO_SKIP_PLUGIN_SCAN`
 - Do not reallocate memory for all ports when changing block length
 - Make drum mode a per-track setting instead of per-project
 
@@ -1655,7 +1655,7 @@ All notable changes to this project will be documented in this file.
 ## [1.0.0-alpha.22.0.1] - 2021-08-01
 ### Added
 - Add Turkish translation
-- Install `zrythm_lv2apply`
+- Install `shitstudio_lv2apply`
 - Allow renaming track lanes
 - Allow applying audio functions on audio regions from the timeline
 - Add nudge actions
@@ -1788,7 +1788,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Update Chinese (Simplified), Russian, Ukrainian, Polish translations
-- Install org.zrythm.Zrythm.desktop instead of zrythm.desktop
+- Install org.shitstudio.Shitstudio.desktop instead of shitstudio.desktop
 - Various DSP/UI optimizations
 
 ### Fixed
@@ -1822,7 +1822,7 @@ All notable changes to this project will be documented in this file.
 - Fix crash when undoing deletion of multiple inserts
 - Fix audio track inputs not being available after loading a project
 - Fix bounced regions not starting at start marker when bouncing tracks
-- Fix error when attempting to open plugins with carla when zrythm is built without carla support
+- Fix error when attempting to open plugins with carla when shitstudio is built without carla support
 
 ## [1.0.0-alpha.17.1.3] - 2021-06-02
 ### Added
@@ -1876,7 +1876,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Update Portuguese, Chinese (Simplified), Ukrainian translations
-- Install `zrythm_launch` on Mac
+- Install `shitstudio_launch` on Mac
 - Change insert/remove range button icons
 
 ### Fixed
@@ -1991,7 +1991,7 @@ All notable changes to this project will be documented in this file.
 - Only add control ports to processing graph if they have sources or automation
 - Don't allow more than max MIDI events in the same processing cycle when processing carla plugins
 - Make graph calculation faster (use port's automation track cache instead of searching)
-- Skip SIGTRAP in `zrythm_gdb`
+- Skip SIGTRAP in `shitstudio_gdb`
 - Show error popup if failed to lock down unlimited memory
 - Don't allow setting audio region loop end beyond clip frames
 - JACK: show error message when failing to connect to system ports
@@ -2024,7 +2024,7 @@ All notable changes to this project will be documented in this file.
 - Fix bounced audio skipping first MIDI note
 - Fix lag when right-clicking on plugins in the plugin browser
 - Fix endless note being played at end of MIDI region
-- Fix Zrythm enabled/gain controls not working in LV2 generic UIs
+- Fix Shitstudio enabled/gain controls not working in LV2 generic UIs
 
 ### Removed
 - Remove GOVERNANCE document
@@ -2068,7 +2068,7 @@ All notable changes to this project will be documented in this file.
 - Only read log domains from the environment once
 - Internal refactor of plugin ports: merge lv2-only port logic with generic ports
 - Handle control type properly for carla-based plugins (logarithmic, integer, etc.)
-- Install carla binaries in lib/zrythm/carla instead of bin
+- Install carla binaries in lib/shitstudio/carla instead of bin
 - Wait for all DSP threads to become idle during startup
 - Update Chinese (Simplified), Norwegian Bokmal, Japanese, French translations
 - Split plugin preferences from plugin descriptors and save plugin preferences in plugin-settings.yaml
@@ -2107,7 +2107,7 @@ All notable changes to this project will be documented in this file.
 - Show notification when new version is out on official builds
 - User manual: add info about memory locking and open file limits in system requirements
 - User manual: implement lexer for `tree` command output in project section
-- User manual: document `ZRYTHM_DSP_THREADS` in environment vars page
+- User manual: document `SHITSTUDIO_DSP_THREADS` in environment vars page
 
 ### Changed
 - Enable static analysis when strict flags enabled
@@ -2115,7 +2115,7 @@ All notable changes to this project will be documented in this file.
 - Add NONNULL attribute to functions to enforce checks at compile time
 - Lower number of log lines in error dialog to 100
 - Localize pre-startup output (eg, `--help` output)
-- User manual: convert toc dumps to overview pages in configuration/getting started/projects/zrythm interface chapters
+- User manual: convert toc dumps to overview pages in configuration/getting started/projects/shitstudio interface chapters
 - User manual: rewrite project structure page
 - Use aligned memory allocation in LV2 event buffer
 
@@ -2123,7 +2123,7 @@ All notable changes to this project will be documented in this file.
 - Temporarily disable JACK transport during export (fixes freeze when running as a JACK client)
 - Fix stack overflow in meter logic and live waveform widget
 - Fix error when changing JACK transport BPM from another app while being a client
-- Fix use of `[[` in `zrythm_launch` script
+- Fix use of `[[` in `shitstudio_launch` script
 - Fix memory corruption when using latest LV2
 - Fix warnings when building with `-Doptimization=3`
 
@@ -2158,7 +2158,7 @@ All notable changes to this project will be documented in this file.
 - Fix error when selecting nothing with erase tool in automation editor
 - Fix crash when opening project with non-found carla plugin
 - Fix crash when closing a project containing plugins that failed to initialize
-- Fix locales mismatch between GSettings schema and Zrythm UI
+- Fix locales mismatch between GSettings schema and Shitstudio UI
 - Fix data not being moved properly when disconnecting ports
 
 ## [1.0.0-alpha.12.0.1] - 2021-02-20
@@ -2189,13 +2189,13 @@ All notable changes to this project will be documented in this file.
 ### Added
 - Allow sending to plugin sidechain inputs (pg:sideChainOf)
 - Add horizontal scrollbar to modulators tab
-- Install `zrythm_lldb` on MacOS
+- Install `shitstudio_lldb` on MacOS
 
 ### Changed
 - Deactivate engine before closing main window
 - Update Portuguese (Brazil), Russian, Chinese (Simplified), Persian translations
 - Only redraw meters if values changed
-- `--gdb` and `--valgrind` options moved to shell scripts `zrythm_gdb` and `zrythm_valgrind`
+- `--gdb` and `--valgrind` options moved to shell scripts `shitstudio_gdb` and `shitstudio_valgrind`
 - Use GOptionEntry to parse command line args
 - Remove empty tracks when importing a MIDI file
 - Update lv2/lilv/sratom/serd/sord wraps
@@ -2226,7 +2226,7 @@ All notable changes to this project will be documented in this file.
 - Update Portuguese (Brazil), Greek, Chinese (Simplified) translations
 - Allow dropping MIDI files into existing tracks
 - Optimize track edit actions: do not clone tracks for simple actions
-- Propagate changes from/to LV2 ports designated as lv2:enabled to/from the zrythm-provided enabled port
+- Propagate changes from/to LV2 ports designated as lv2:enabled to/from the shitstudio-provided enabled port
 - Delegate process bypassing to plugin if lv2:enabled-designated port is present
 - Only send LV2 control val change event to UI if the value changed
 
@@ -2453,7 +2453,7 @@ All notable changes to this project will be documented in this file.
 ## [1.0.0-alpha.3.0.1] - 2020-09-28
 ### Added
 - Add hardware processor for controlling input hardware ports (can now record with RtAudio/RtMidi)
-- Write to zrythm.log under the system's temporary dir until the actual log file is initialized
+- Write to shitstudio.log under the system's temporary dir until the actual log file is initialized
 
 ### Changed
 - Update Japanese, Portuguese (BR), French, German, Chinese (Traditional), Swedish, Russian, Dutch, Spanish, Afrikaans, Greek translations
@@ -2473,7 +2473,7 @@ All notable changes to this project will be documented in this file.
 - Support VST and LADSPA shells (libraries that contain multiple plugins)
 - Add better error handling when opening plugin UIs
 - Remember arranger zoom levels with projects
-- Allow passing arguments to `zrythm_launch`
+- Allow passing arguments to `shitstudio_launch`
 - Remember user choice when right-clicking on a plugin to instantiate it
 - User manual: Add Glossary, Command Line and Environment pages
 - Add `af_ZA` locale
@@ -2539,7 +2539,7 @@ All notable changes to this project will be documented in this file.
 - Use whereami to get absolute executable path (for passing to addr2line)
 - Disable plugins that fail to instantiate when loading projects
 - Skip MIDI events not 3 bytes long
-- Add glib log domain (so that `G_MESSAGES_DEBUG=zrythm` works)
+- Add glib log domain (so that `G_MESSAGES_DEBUG=shitstudio` works)
 - Close RtMidi ports before attempting to open
 - Only send data to JACK ports if they have connections
 - Show warning when using JACK audio/MIDI backend with non-JACK audio/MIDI backend
@@ -2719,7 +2719,7 @@ All notable changes to this project will be documented in this file.
 - Add authors to credits section in the manual
 - Add Guile API for creating sends between tracks, connecting ports between a plugin and a track, and creating tracks as undoable actions
 - Add Guile test runner
-- Add Trademark Policy for Zrythm wordmark and logo
+- Add Trademark Policy for Shitstudio wordmark and logo
 - Add option to override the program name
 
 ### Changed
@@ -2744,7 +2744,7 @@ All notable changes to this project will be documented in this file.
 - Fix crash when creating a new plugin fails
 - Fix MIDI note offs not being sent at the right time when moving MIDI notes
 - Fix issues with initialization of undoable actions when loading projects
-- Fix crash when closing Zrythm after resizing an automation region
+- Fix crash when closing Shitstudio after resizing an automation region
 - Fix automation tracks not being cloned properly
 - Fix crash when undoing track deletion with automation
 - Fix automation regions not properly duplicated when duplicating tracks
@@ -2769,7 +2769,7 @@ All notable changes to this project will be documented in this file.
 - Move mute and solo ports from track to fader
 - Add initial processor to routing graph
 - Routing code refactor: split to smaller files and simplify
-- ZrythmApp refactor: split code to Zrythm and ZrythmApp
+- ShitstudioApp refactor: split code to Shitstudio and ShitstudioApp
 - Events code refactor: split to Event and EventManager
 - Other refactoring to allocate/free resources properly
 - Update French, Portuguese, Norwegian translations
@@ -2777,7 +2777,7 @@ All notable changes to this project will be documented in this file.
 - Disable region draw caching
 - Use cyaml v1.1.0 or above for precise float/double serialization
 - UI: make channel slots and sends shorter
-- Allow multiple Zrythm instances to be opened
+- Allow multiple Shitstudio instances to be opened
 - Use the same naming scheme as native plugin UIs for carla plugin UI titles
 - Audio regions are now created at the playhead when creating new tracks
 - Use `get_state`/`set_state` for saving/loading the plugin state for carla plugins
@@ -2863,7 +2863,7 @@ All notable changes to this project will be documented in this file.
 - Auto-generate list of translators for about dialog from the TRANSLATORS file
 - Cache drawing of audio regions to prevent freezes when multiple regions are on the screen
 - Update build instructions for Windows
-- Use zstd to compress Zrythm project files
+- Use zstd to compress Shitstudio project files
 
 ### Removed
 - Remove cached positions from arranger objects
@@ -2913,7 +2913,7 @@ All notable changes to this project will be documented in this file.
 - Use meson features instead of booleans for optional dependencies
 - Generate preferences window automatically
 - Use system locale on first run
-- Change default Zrythm path to XDG data home specification
+- Change default Shitstudio path to XDG data home specification
 - Change libcyaml dependency version to allow newer versions
 - Update Japanese, Galician, German, Spanish, Chinese translations
 
@@ -2930,7 +2930,7 @@ All notable changes to this project will be documented in this file.
 - Add MIDI FX section in track inspector
 - Add comment field in track inspector (WIP)
 - Remember reveal status of track inspector sections
-- Zrythm is now user themable on XDG base dir-compliant systems (`$XDG_CONFIG_HOME/zrythm/theme.css`)
+- Shitstudio is now user themable on XDG base dir-compliant systems (`$XDG_CONFIG_HOME/shitstudio/theme.css`)
 - Add button to export routing graph as image or dot graph
 - Add MIDI pitch bend and modwheel automatables to MIDI-capable tracks
 
@@ -2939,7 +2939,7 @@ All notable changes to this project will be documented in this file.
 - Instruments go on a special slot instread of in the inserts
 - Don't allow plugins with non-matching output type in channel slots
 - Channel sends now work as single stereo/MIDI bundle instead of separate ports
-- Zrythm theme is now installed externally instead of bundled as a resource
+- Shitstudio theme is now installed externally instead of bundled as a resource
 - Bug reports now include last few lines of log
 - Process automation when the control port is processed instead of collectively at the start of each cycle
 
@@ -3142,7 +3142,7 @@ All notable changes to this project will be documented in this file.
 - Fix metronome playback being triggered at negative offsets causing crashes
 
 ## [0.7.367] - 2020-01-13
-- Update Zrythm logo
+- Update Shitstudio logo
 - Wrap backtrace on crash inside scrolled window
 - Convert MIDI channel of input events to the track's channel when playing live
 - Add VST descriptor caching to make scanning faster
@@ -3173,7 +3173,7 @@ All notable changes to this project will be documented in this file.
 - Fix crash when opening a project created with a different backend
 - Fix a few functions returning invalid memory
 - Fix crash during graph validation when connecting ports
-- Fix UI events wrongly being fired after the Zrythm window closes (causing mini-crashes on exit)
+- Fix UI events wrongly being fired after the Shitstudio window closes (causing mini-crashes on exit)
 - Fix crash when resizing automation regions
 - Fix timeline minimap incorrectly changing the editor zoom level
 - Fix crashes during audio recording
@@ -3184,7 +3184,7 @@ All notable changes to this project will be documented in this file.
 - Update French, Portuguese and German translations
 
 ## [0.7.270] - 2019-12-21
-- Make Zrythm icon more symmetric
+- Make Shitstudio icon more symmetric
 - Auto-stretch audio regions when changing BPM
 - Make position calculations more accurate
 - Handle recording in the GUI thread instead of the RT thread
@@ -3228,7 +3228,7 @@ All notable changes to this project will be documented in this file.
 ## [0.7.093] - 2019-11-03
 - Add ability to pin and unpin tracks
 - Allow copy paste of MIDI notes and chords
-- Allow creating a new project while Zrythm is running
+- Allow creating a new project while Shitstudio is running
 - Allow binding of MIDI CC messages to controls
 - Add some tests for arranger selection actions
 - Add meson option to run stoat
@@ -3240,7 +3240,7 @@ All notable changes to this project will be documented in this file.
 - Show local position in the editor during playback
 - Huge code refactor of arranger objects
 - Automation curves are now merged into automation points
-- Pass control change events to LV2 plugin UIs when changing from inside Zrythm
+- Pass control change events to LV2 plugin UIs when changing from inside Shitstudio
 - Refactor of region drawing code
 - Refactor of lv2 plugin code
 - Fix generic UIs not getting updated when control values change during automation
@@ -3264,8 +3264,8 @@ All notable changes to this project will be documented in this file.
 ## [0.7.002] - 2019-10-14
 - Use a lock-free queue while processing instead of a mutex
 - Add caching where pango is used to draw text
-- Add `ZRYTHM_DSP_THREADS`, `NO_SCAN_PLUGINS` and `ZRYTHM_DEBUG` environment variables
-- Add .zpx and .zpj extensions for Zrythm projects and packages
+- Add `SHITSTUDIO_DSP_THREADS`, `NO_SCAN_PLUGINS` and `SHITSTUDIO_DEBUG` environment variables
+- Add .zpx and .zpj extensions for Shitstudio projects and packages
 - Add option (on by default) to keep plugin windows on top
 - Move file browser to popup window instead of right panel
 - Show plugin scan progress
@@ -3342,7 +3342,7 @@ All notable changes to this project will be documented in this file.
 - Add stricter compilation flags for normal builds
 - Fix song export
 - Fix loading backup projects containing plugins
-- Fix loading a project while Zrythm is already running
+- Fix loading a project while Shitstudio is already running
 - Fix allowing to select projects that don't exist in the project assistant
 - Add additional checks for the pre-release scripts
 - Use installed suil if available instead of local one
@@ -3352,9 +3352,9 @@ All notable changes to this project will be documented in this file.
 ## [0.6.384] - 2019-09-14
 - Switch from AGPL to GFDL for the user manual
 - Add option to resize regions normally or to resize-loop
-- Add warning when loading a project made with a different version of Zrythm
+- Add warning when loading a project made with a different version of Shitstudio
 - When creating a new project, immediately save it
-- Add check for failure in the selected backends when launching Zrythm and revert to dummy backends
+- Add check for failure in the selected backends when launching Shitstudio and revert to dummy backends
 - Print the actual MIDI message when an unknown message is received
 - Append a number to the filename to be exported if a file already exists
 - Fix piano roll key press events not getting propagated to the channel
@@ -3376,7 +3376,7 @@ All notable changes to this project will be documented in this file.
 - Add functionality to open the directory after exporting
 - Add popup to choose to load the backup if it is newer than the loaded project
 - Add dialog for choosing parent directory and name when creating new projects
-- Move panel toggles to the top of zrythm
+- Move panel toggles to the top of shitstudio
 - Fix requiring GTK 3.24 for no good reason
 - Update German, Portuguese, Norwegian, Polish, French, Japanese translations
 
@@ -3387,9 +3387,9 @@ All notable changes to this project will be documented in this file.
 - Changed status bar to show audio engine info instead of tips
 - Add song start and end markers
 - Remember left and right panel divider positions
-- Add Zrythm path to preferences dialog
+- Add Shitstudio path to preferences dialog
 - Add export progress dialog
-- Install mime type for Zrythm projects
+- Install mime type for Shitstudio projects
 - Fix saving and loading of simple projects
 - Fix piano roll not getting full height
 - Fix some arrangers not getting their full width when zoomed
@@ -3462,7 +3462,7 @@ All notable changes to this project will be documented in this file.
 - New chord editor
 - New automation editor
 - Change meter font and install it properly (should fix missing font in previous versions)
-- Added some post-install commands to make sure Zrythm is installed properly
+- Added some post-install commands to make sure Shitstudio is installed properly
 - Add region split functionality (WIP)
 - Add quick quantize/full quantize functionality (regions only for now)
 - Add metronome
@@ -3581,7 +3581,7 @@ All notable changes to this project will be documented in this file.
 - Change region appearance to show name inside dark background
 - Added clang build to CI
 - Show other regions in the piano roll (continuous view)
-- New UI for developer docs (https://docs.zrythm.org)
+- New UI for developer docs (https://docs.shitstudio.org)
 - Use tabbed (notebook) toolbar instead of standard File/Edit/etc. #79
 - Merge new French translations
 - Add timeline selections info bar (WIP)
@@ -3597,7 +3597,7 @@ All notable changes to this project will be documented in this file.
 - Created expander box widget for use in the inspector/channel strip
 
 ## [0.4.139] - 2019-05-10
-- Major changes in some internals of Zrythm (expect regressions)
+- Major changes in some internals of Shitstudio (expect regressions)
 - Most actions are now undoable
 - Don't send UI updates to LV2 plugins until they get initialized (fixes Helm warnings)
 - Plugins in the Mixer are now selectable and movable/duplicatable
@@ -3608,7 +3608,7 @@ All notable changes to this project will be documented in this file.
 - Fix #242 compilation error on FreeBSD
 - Made regions and midi notes prettier
 - Fix numerous bugs
-- Output logs to a file in zrythm main folder
+- Output logs to a file in shitstudio main folder
 - Multiple regions can now be resized simultaneously
 - Minor bugfixes for MacOS
 
@@ -3654,7 +3654,7 @@ All notable changes to this project will be documented in this file.
 - Fix random widget warnings for timeline arranger
 - Fix #186 clang failing build for discarding qualifiers
 - Fail on configure if libtool/gettext not found
-- Zrythm now opens maximized
+- Shitstudio now opens maximized
 - Fix icon and window name for plugin windows
 - Minor fixes
 - Fix crashing/dangling events when closing plugin (tested with fabla)
@@ -3688,7 +3688,7 @@ All notable changes to this project will be documented in this file.
 - Add option to auto-connect selected MIDI controllers on startup
 - Fix #154 piano roll not reattaching to correct track
 - Fix #73 LV2 parameters trembling when changed in their UIs
-- Add intro menu when Zrythm is first run
+- Add intro menu when Shitstudio is first run
 
 ## [0.2.059] - 2019-03-29
 - Fix crashing on saving project (after saving as once)

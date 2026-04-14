@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -36,8 +36,8 @@
 #include "utils/string.h"
 #include "utils/symap.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -252,7 +252,7 @@ on_dnd_drop (
           uris = g_strv_builder_end (uris_builder);
         }
 
-      if (!zrythm_app_check_and_show_trial_limit_error (zrythm_app))
+      if (!shitstudio_app_check_and_show_trial_limit_error (shitstudio_app))
         {
           GError * err = NULL;
           bool     success = tracklist_import_files (
@@ -272,7 +272,7 @@ on_dnd_drop (
         {
           PluginSetting * setting = plugin_setting_new_default (pd);
 
-          if (!zrythm_app_check_and_show_trial_limit_error (zrythm_app))
+          if (!shitstudio_app_check_and_show_trial_limit_error (shitstudio_app))
             {
               plugin_setting_activate (setting);
             }
@@ -344,7 +344,7 @@ on_dnd_drop (
                 "contains uncopyable track");
               return false;
             }
-          if (!zrythm_app_check_and_show_trial_limit_error (zrythm_app))
+          if (!shitstudio_app_check_and_show_trial_limit_error (shitstudio_app))
             {
               ret = tracklist_selections_action_perform_copy (
                 TRACKLIST_SELECTIONS, PORT_CONNECTIONS_MGR, pos, &err);

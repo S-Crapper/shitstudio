@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 # copy locales to builddir
 copy_locales_targets = []
@@ -8,7 +8,7 @@ copy_locales_targets = []
 # run the manual_gettext target to generate missing .po files
 foreach lang, lang_str : locales
   if msgfmt.found () and lang != 'en'
-    po_file = 'zrythm-manual.po'
+    po_file = 'shitstudio-manual.po'
     po_file_parent = lang / 'LC_MESSAGES'
     po_file_path = lang / 'LC_MESSAGES' / po_file
 

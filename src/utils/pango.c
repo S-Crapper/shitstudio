@@ -1,14 +1,14 @@
 /*
- * SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "utils/pango.h"
 #include "utils/string.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <fontconfig/fontconfig.h>
 #include <pango/pangoft2.h>
@@ -28,8 +28,8 @@ z_pango_create_layout_from_description (
     {
       FcConfig * fc_config = FcConfigCreate ();
 
-      /* add fonts/zrythm dir to find DSEG font */
-      char * fontdir = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_FONTSDIR);
+      /* add fonts/shitstudio dir to find DSEG font */
+      char * fontdir = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_FONTSDIR);
       FcConfigAppFontAddDir (fc_config, (const unsigned char *) fontdir);
       g_free (fontdir);
       FcConfigBuildFonts (fc_config);

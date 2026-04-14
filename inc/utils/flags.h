@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
  *
  * Flags.
  *
- * Z_F = Zrythm Flag.
+ * Z_F = Shitstudio Flag.
  */
 
 #ifndef __UTILS_FLAGS_H__
@@ -312,8 +312,8 @@
 #define F_AUDITIONER 1
 #define F_NOT_AUDITIONER 0
 
-#define ZRYTHM_F_NOTIFY 1
-#define ZRYTHM_F_NO_NOTIFY 0
+#define SHITSTUDIO_F_NOTIFY 1
+#define SHITSTUDIO_F_NO_NOTIFY 0
 
 #define Z_F_COPY 1
 #define Z_F_NO_COPY 0

@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 test_instrument_cdata = configuration_data ()
 if os_windows
@@ -31,7 +31,7 @@ test_instrument_lv2 = shared_library (
 test_lv2_plugin_libs += test_instrument_lv2
 test_lv2_plugins += {
   'name': 'test-instrument',
-  'uri': 'https://lv2.zrythm.org/test-instrument',
+  'uri': 'https://lv2.shitstudio.org/test-instrument',
   'bundle': meson.current_build_dir (),
   'lib': test_instrument_lv2,
   }

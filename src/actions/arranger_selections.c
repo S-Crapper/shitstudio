@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/arranger_selections.h"
 #include "dsp/audio_region.h"
@@ -23,7 +23,7 @@
 #include "utils/math.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -118,7 +118,7 @@ set_selections (
       sel = arranger_selections_clone (_sel);
     }
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       arranger_selections_verify (_sel);
       if (_sel != sel)
@@ -1388,7 +1388,7 @@ do_or_undo_duplicate_or_link (
   arranger_selections_sort_by_indices (self->sel_after, !_do);
   GPtrArray * objs_arr = g_ptr_array_new ();
   arranger_selections_get_all_objects (self->sel_after, objs_arr);
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       arranger_selections_verify (self->sel_after);
     }
@@ -1918,7 +1918,7 @@ do_or_undo_create_or_delete (
     }
 
   /* if first time creating the object, save the length for use by SnapGrid */
-  if (ZRYTHM_HAVE_UI && self->first_run && create && _do && objs_arr->len == 1)
+  if (SHITSTUDIO_HAVE_UI && self->first_run && create && _do && objs_arr->len == 1)
     {
       ArrangerObject * obj = (ArrangerObject *) g_ptr_array_index (objs_arr, 0);
       obj = arranger_object_find (obj);

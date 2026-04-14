@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Theming
@@ -9,34 +9,34 @@ Theming
 Overview
 --------
 
-.. important:: Zrythm aims to allow extensive theming support, however it is considered experimental at this stage.
+.. important:: Shitstudio aims to allow extensive theming support, however it is considered experimental at this stage.
 
-You can override many defaults that Zrythm uses by
-placing things in your :ref:`user path <configuration/preferences:Zrythm User Path>`.
+You can override many defaults that Shitstudio uses by
+placing things in your :ref:`user path <configuration/preferences:Shitstudio User Path>`.
 
-The `Zrythm installation directory` refers to where
-Zrythm was installed in. This is normally
-:file:`/opt/zrythm-<your version>` on GNU/Linux and MacOS, and
-:file:`C:\\Program Files\\Zrythm` on Windows.
+The `Shitstudio installation directory` refers to where
+Shitstudio was installed in. This is normally
+:file:`/opt/shitstudio-<your version>` on GNU/Linux and MacOS, and
+:file:`C:\\Program Files\\Shitstudio` on Windows.
 
 .. :file:`Resources` under the the Application contents on MacOS.
 
 CSS
 ---
 
-You can override the GTK theme that Zrythm uses along with
+You can override the GTK theme that Shitstudio uses along with
 much of the color scheme in a special CSS file. It is
-a good idea to start by copying the theme from your Zrythm
+a good idea to start by copying the theme from your Shitstudio
 installation directory
-(normally :file:`/usr/share/zrythm/themes/zrythm-theme.css` on
-GNU/Linux and :file:`share/zrythm/themes/zrythm-theme.css` in
+(normally :file:`/usr/share/shitstudio/themes/shitstudio-theme.css` on
+GNU/Linux and :file:`share/shitstudio/themes/shitstudio-theme.css` in
 the installation path on Windows or the Application contents
 on MacOS.
 
 You should create a file called :file:`theme.css` under the
-:file:`themes` directory in your Zrythm directory. For example,
-if your Zrythm directory is :file:`/home/me/zrythm`, you should
-create a file at :file:`/home/me/zrythm/themes/theme.css`.
+:file:`themes` directory in your Shitstudio directory. For example,
+if your Shitstudio directory is :file:`/home/me/shitstudio`, you should
+create a file at :file:`/home/me/shitstudio/themes/theme.css`.
 
 .. warning:: This is highly experimental and many things are subject to change.
 
@@ -55,26 +55,26 @@ Icon Themes
 -----------
 
 .. important:: Icon theming is deprecated and will not be supported until we figure out a nice way to do it.
-   The following text still applies to some extent, however most icons used inside Zrythm are bundled inside the Zrythm executable and are not themable at the moment.
+   The following text still applies to some extent, however most icons used inside Shitstudio are bundled inside the Shitstudio executable and are not themable at the moment.
 
    Moreover, the following functionality is inherited from GTK, however
    it is likely that GTK/Freedesktop will change how icon theming works in the future, so we only mention it for reference.
 
-The icon theme that Zrythm uses is freedesktop-compliant,
+The icon theme that Shitstudio uses is freedesktop-compliant,
 so it can be easily overridden.
 
-To override the Zrythm icon theme with your own icon theme,
+To override the Shitstudio icon theme with your own icon theme,
 you need to create a directory similar to
-:file:`share/zrythm/themes/icons/zrythm-dark`
-under your Zrythm installation directory.
+:file:`share/shitstudio/themes/icons/shitstudio-dark`
+under your Shitstudio installation directory.
 
 For example,
-if your Zrythm directory is :file:`/home/me/zrythm`, you should
+if your Shitstudio directory is :file:`/home/me/shitstudio`, you should
 create a directory at
-:file:`/home/me/zrythm/themes/icons/zrythm-dark` with an
+:file:`/home/me/shitstudio/themes/icons/shitstudio-dark` with an
 :file:`index.theme` file and the icons you wish to override.
 
-An easy way to do it is by copying the directory that Zrythm
+An easy way to do it is by copying the directory that Shitstudio
 comes with and replacing the icons with your own.
 
 A more elegant way to do it is by following the

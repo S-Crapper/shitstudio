@@ -1,13 +1,13 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2018-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2024 Miró Allard <miro.allard@pm.me>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #ifndef __GUI_WIDGETS_MAIN_WINDOW_H__
 #define __GUI_WIDGETS_MAIN_WINDOW_H__
 
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <adwaita.h>
 #include <gtk/gtk.h>
@@ -25,7 +25,7 @@ typedef struct _ToolboxWidget     ToolboxWidget;
 typedef struct _CenterDockWidget  CenterDockWidget;
 typedef struct _BotBarWidget      BotBarWidget;
 typedef struct _TopBarWidget      TopBarWidget;
-typedef struct _ZrythmApp         ZrythmApp;
+typedef struct _ShitstudioApp         ShitstudioApp;
 typedef struct ArrangerSelections ArrangerSelections;
 
 /**
@@ -34,15 +34,15 @@ typedef struct ArrangerSelections ArrangerSelections;
  * @{
  */
 
-#define MAIN_WINDOW zrythm_app->main_window
+#define MAIN_WINDOW shitstudio_app->main_window
 #define MW MAIN_WINDOW
 
 /**
- * The main window of Zrythm.
+ * The main window of Shitstudio.
  *
  * Inherits from GtkApplicationWindow, meaning that
  * it is the parent of all other sub-windows of
- * Zrythm.
+ * Shitstudio.
  */
 typedef struct _MainWindowWidget
 {
@@ -86,7 +86,7 @@ typedef struct _MainWindowWidget
  * app data.
  */
 MainWindowWidget *
-main_window_widget_new (ZrythmApp * app);
+main_window_widget_new (ShitstudioApp * app);
 
 void
 main_window_widget_refresh_undo_redo_buttons (MainWindowWidget * self);

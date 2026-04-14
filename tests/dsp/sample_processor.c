@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2021-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/track.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -18,7 +18,7 @@
 static void
 test_queue_file (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop engine to process manually */
   test_project_stop_dummy_engine ();
@@ -67,14 +67,14 @@ test_queue_file (void)
   supported_file_free (file);
   g_free (filepath);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_queue_midi_and_roll_transport (void)
 {
 #ifdef HAVE_HELM
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop dummy audio engine processing so we can
    * process manually */
@@ -106,7 +106,7 @@ test_queue_midi_and_roll_transport (void)
 
   supported_file_free (file);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 

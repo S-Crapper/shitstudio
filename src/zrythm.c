@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifndef _WOE32
 #  include <sys/mman.h>
@@ -39,8 +39,8 @@
 #include "utils/string.h"
 #include "utils/symap.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -50,67 +50,67 @@
 
 typedef enum
 {
-  Z_ZRYTHM_ERROR_CANNOT_GET_LATEST_RELEASE,
-} ZZrythmError;
+  Z_SHITSTUDIO_ERROR_CANNOT_GET_LATEST_RELEASE,
+} ZShitstudioError;
 
-#define Z_ZRYTHM_ERROR z_zrythm_error_quark ()
+#define Z_SHITSTUDIO_ERROR z_shitstudio_error_quark ()
 GQuark
-z_zrythm_error_quark (void);
-G_DEFINE_QUARK (z - zrythm - error - quark, z_zrythm_error)
+z_shitstudio_error_quark (void);
+G_DEFINE_QUARK (z - shitstudio - error - quark, z_shitstudio_error)
 
-/** This is declared extern in zrythm.h. */
-Zrythm * zrythm = NULL;
+/** This is declared extern in shitstudio.h. */
+Shitstudio * shitstudio = NULL;
 
 /**
  * FIXME move somewhere else.
  */
 void
-zrythm_add_to_recent_projects (Zrythm * self, const char * _filepath)
+shitstudio_add_to_recent_projects (Shitstudio * self, const char * _filepath)
 {
   /* if we are at max
    * projects */
-  if (ZRYTHM->num_recent_projects == MAX_RECENT_PROJECTS)
+  if (SHITSTUDIO->num_recent_projects == MAX_RECENT_PROJECTS)
     {
       /* free the last one and delete it */
-      g_free (ZRYTHM->recent_projects[MAX_RECENT_PROJECTS - 1]);
+      g_free (SHITSTUDIO->recent_projects[MAX_RECENT_PROJECTS - 1]);
       array_delete (
-        ZRYTHM->recent_projects, ZRYTHM->num_recent_projects,
-        ZRYTHM->recent_projects[ZRYTHM->num_recent_projects - 1]);
+        SHITSTUDIO->recent_projects, SHITSTUDIO->num_recent_projects,
+        SHITSTUDIO->recent_projects[SHITSTUDIO->num_recent_projects - 1]);
     }
 
   char * filepath = g_strdup (_filepath);
 
   array_insert (
-    ZRYTHM->recent_projects, ZRYTHM->num_recent_projects, 0, filepath);
+    SHITSTUDIO->recent_projects, SHITSTUDIO->num_recent_projects, 0, filepath);
 
   /* set last element to NULL because the call
    * takes a NULL terminated array */
-  ZRYTHM->recent_projects[ZRYTHM->num_recent_projects] = NULL;
+  SHITSTUDIO->recent_projects[SHITSTUDIO->num_recent_projects] = NULL;
 
   g_settings_set_strv (
     S_GENERAL, "recent-projects",
-    (const char * const *) ZRYTHM->recent_projects);
+    (const char * const *) SHITSTUDIO->recent_projects);
 }
 
 void
-zrythm_remove_recent_project (char * filepath)
+shitstudio_remove_recent_project (char * filepath)
 {
   /* FIXME use GStrvBuilder */
-  for (int i = 0; i < ZRYTHM->num_recent_projects; i++)
+  for (int i = 0; i < SHITSTUDIO->num_recent_projects; i++)
     {
-      const char * recent_project = ZRYTHM->recent_projects[i];
+      const char * recent_project = SHITSTUDIO->recent_projects[i];
       g_return_if_fail (recent_project);
       if (string_is_equal (filepath, recent_project))
         {
           array_delete (
-            ZRYTHM->recent_projects, ZRYTHM->num_recent_projects,
-            ZRYTHM->recent_projects[i]);
+            SHITSTUDIO->recent_projects, SHITSTUDIO->num_recent_projects,
+            SHITSTUDIO->recent_projects[i]);
 
-          ZRYTHM->recent_projects[ZRYTHM->num_recent_projects] = NULL;
+          SHITSTUDIO->recent_projects[SHITSTUDIO->num_recent_projects] = NULL;
 
           g_settings_set_strv (
             S_GENERAL, "recent-projects",
-            (const char * const *) ZRYTHM->recent_projects);
+            (const char * const *) SHITSTUDIO->recent_projects);
         }
     }
 }
@@ -123,7 +123,7 @@ zrythm_remove_recent_project (char * filepath)
  * @param with_v Include a starting "v".
  */
 char *
-zrythm_get_version (bool with_v)
+shitstudio_get_version (bool with_v)
 {
   const char * ver = PACKAGE_VERSION;
 
@@ -151,9 +151,9 @@ zrythm_get_version (bool with_v)
  *   additional system info (for bug reports).
  */
 void
-zrythm_get_version_with_capabilities (char * buf, bool include_system_info)
+shitstudio_get_version_with_capabilities (char * buf, bool include_system_info)
 {
-  char * ver = zrythm_get_version (0);
+  char * ver = shitstudio_get_version (0);
 
   GString * gstr = g_string_new (NULL);
 
@@ -225,7 +225,7 @@ zrythm_get_version_with_capabilities (char * buf, bool include_system_info)
   if (include_system_info)
     {
       g_string_append (gstr, "\n");
-      char * system_nfo = zrythm_get_system_info ();
+      char * system_nfo = shitstudio_get_system_info ();
       g_string_append (gstr, system_nfo);
       g_free (system_nfo);
     }
@@ -242,7 +242,7 @@ zrythm_get_version_with_capabilities (char * buf, bool include_system_info)
  * reports).
  */
 char *
-zrythm_get_system_info (void)
+shitstudio_get_system_info (void)
 {
   GString * gstr = g_string_new (NULL);
 
@@ -282,13 +282,13 @@ zrythm_get_system_info (void)
 }
 
 /**
- * Returns whether the current Zrythm version is a
+ * Returns whether the current Shitstudio version is a
  * release version.
  *
  * @note This only does regex checking.
  */
 bool
-zrythm_is_release (bool official)
+shitstudio_is_release (bool official)
 {
 #ifndef INSTALLER_VER
   if (official)
@@ -301,7 +301,7 @@ zrythm_is_release (bool official)
 }
 
 char *
-zrythm_fetch_latest_release_ver_finish (GAsyncResult * result, GError ** error)
+shitstudio_fetch_latest_release_ver_finish (GAsyncResult * result, GError ** error)
 {
   return z_curl_get_page_contents_finish (result, error);
 }
@@ -312,12 +312,12 @@ zrythm_fetch_latest_release_ver_finish (GAsyncResult * result, GError ** error)
  * @param callback_data Data to pass to @p callback.
  */
 void
-zrythm_fetch_latest_release_ver_async (
+shitstudio_fetch_latest_release_ver_async (
   GAsyncReadyCallback callback,
   gpointer            callback_data)
 {
   z_curl_get_page_contents_async (
-    "https://www.zrythm.org/zrythm-version.txt", 8, callback, callback_data);
+    "https://www.shitstudio.org/shitstudio-version.txt", 8, callback, callback_data);
 }
 
 /**
@@ -325,14 +325,14 @@ zrythm_fetch_latest_release_ver_async (
  * release.
  */
 bool
-zrythm_is_latest_release (const char * remote_latest_release)
+shitstudio_is_latest_release (const char * remote_latest_release)
 {
   return string_is_equal (remote_latest_release, PACKAGE_VERSION);
 }
 
 /**
  * Returns the prefix or in the case of windows
- * the root dir (C/program files/zrythm) or in the
+ * the root dir (C/program files/shitstudio) or in the
  * case of macos the bundle path.
  *
  * In all cases, "share" is expected to be found
@@ -341,7 +341,7 @@ zrythm_is_latest_release (const char * remote_latest_release)
  * @return A newly allocated string.
  */
 char *
-zrythm_get_prefix (void)
+shitstudio_get_prefix (void)
 {
 #if defined(_WOE32) && defined(INSTALLER_VER)
   return io_get_registry_string_val ("InstallPath");
@@ -351,17 +351,17 @@ zrythm_get_prefix (void)
   g_return_val_if_fail (ret == 0, NULL);
   return io_path_get_parent_dir (bundle_path);
 #elif defined(APPIMAGE_BUILD)
-  g_return_val_if_fail (zrythm_app->appimage_runtime_path, NULL);
-  return g_build_filename (zrythm_app->appimage_runtime_path, "usr", NULL);
+  g_return_val_if_fail (shitstudio_app->appimage_runtime_path, NULL);
+  return g_build_filename (shitstudio_app->appimage_runtime_path, "usr", NULL);
 #else
   return g_strdup (PREFIX);
 #endif
 }
 
 /**
- * Gets the zrythm directory, either from the
+ * Gets the shitstudio directory, either from the
  * settings if non-empty, or the default
- * ($XDG_DATA_DIR/zrythm).
+ * ($XDG_DATA_DIR/shitstudio).
  *
  * @param force_default Ignore the settings and get
  *   the default dir.
@@ -369,30 +369,30 @@ zrythm_get_prefix (void)
  * Must be free'd by caller.
  */
 char *
-zrythm_get_user_dir (bool force_default)
+shitstudio_get_user_dir (bool force_default)
 {
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
-      if (!ZRYTHM->testing_dir)
+      if (!SHITSTUDIO->testing_dir)
         {
-          ZRYTHM->testing_dir = g_dir_make_tmp ("zrythm_test_dir_XXXXXX", NULL);
+          SHITSTUDIO->testing_dir = g_dir_make_tmp ("shitstudio_test_dir_XXXXXX", NULL);
         }
-      g_debug ("returning user dir: %s", ZRYTHM->testing_dir);
-      return g_strdup (ZRYTHM->testing_dir);
+      g_debug ("returning user dir: %s", SHITSTUDIO->testing_dir);
+      return g_strdup (SHITSTUDIO->testing_dir);
     }
 
   char * dir = NULL;
   if (SETTINGS && S_P_GENERAL_PATHS)
     {
-      dir = g_settings_get_string (S_P_GENERAL_PATHS, "zrythm-dir");
+      dir = g_settings_get_string (S_P_GENERAL_PATHS, "shitstudio-dir");
     }
   else
     {
       GSettings * settings =
-        g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".preferences.general.paths");
+        g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".preferences.general.paths");
       g_return_val_if_fail (settings, NULL);
 
-      dir = g_settings_get_string (settings, "zrythm-dir");
+      dir = g_settings_get_string (settings, "shitstudio-dir");
 
       g_object_unref (settings);
     }
@@ -400,112 +400,112 @@ zrythm_get_user_dir (bool force_default)
   if (force_default || strlen (dir) == 0)
     {
       g_free (dir);
-      dir = g_build_filename (g_get_user_data_dir (), "zrythm", NULL);
+      dir = g_build_filename (g_get_user_data_dir (), "shitstudio", NULL);
     }
 
   return dir;
 }
 
 /**
- * Returns the default user "zrythm" dir.
+ * Returns the default user "shitstudio" dir.
  *
  * This is used when resetting or when the
  * dir is not selected by the user yet.
  */
 char *
-zrythm_get_default_user_dir (void)
+shitstudio_get_default_user_dir (void)
 {
-  return zrythm_get_user_dir (true);
+  return shitstudio_get_user_dir (true);
 }
 
 /**
- * Returns a Zrythm directory specified by
+ * Returns a Shitstudio directory specified by
  * \ref type.
  *
  * @return A newly allocated string.
  */
 char *
-zrythm_get_dir (ZrythmDirType type)
+shitstudio_get_dir (ShitstudioDirType type)
 {
   char * res = NULL;
 
   /* handle system dirs */
-  if (type < ZRYTHM_DIR_USER_TOP)
+  if (type < SHITSTUDIO_DIR_USER_TOP)
     {
-      char * prefix = zrythm_get_prefix ();
+      char * prefix = shitstudio_get_prefix ();
 
       switch (type)
         {
-        case ZRYTHM_DIR_SYSTEM_PREFIX:
+        case SHITSTUDIO_DIR_SYSTEM_PREFIX:
           res = g_strdup (prefix);
           break;
-        case ZRYTHM_DIR_SYSTEM_BINDIR:
+        case SHITSTUDIO_DIR_SYSTEM_BINDIR:
           res = g_build_filename (prefix, "bin", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_PARENT_DATADIR:
+        case SHITSTUDIO_DIR_SYSTEM_PARENT_DATADIR:
           res = g_build_filename (prefix, "share", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_PARENT_LIBDIR:
+        case SHITSTUDIO_DIR_SYSTEM_PARENT_LIBDIR:
           res = g_build_filename (prefix, LIBDIR_NAME, NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_ZRYTHM_LIBDIR:
+        case SHITSTUDIO_DIR_SYSTEM_SHITSTUDIO_LIBDIR:
           {
             char * parent_path =
-              zrythm_get_dir (ZRYTHM_DIR_SYSTEM_PARENT_LIBDIR);
-            res = g_build_filename (parent_path, "zrythm", NULL);
+              shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_PARENT_LIBDIR);
+            res = g_build_filename (parent_path, "shitstudio", NULL);
           }
           break;
-        case ZRYTHM_DIR_SYSTEM_BUNDLED_PLUGINSDIR:
+        case SHITSTUDIO_DIR_SYSTEM_BUNDLED_PLUGINSDIR:
           {
             char * parent_path =
-              zrythm_get_dir (ZRYTHM_DIR_SYSTEM_ZRYTHM_LIBDIR);
+              shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_SHITSTUDIO_LIBDIR);
             res = g_build_filename (parent_path, "lv2", NULL);
           }
           break;
-        case ZRYTHM_DIR_SYSTEM_LOCALEDIR:
+        case SHITSTUDIO_DIR_SYSTEM_LOCALEDIR:
           res = g_build_filename (prefix, "share", "locale", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_SOURCEVIEW_LANGUAGE_SPECS_DIR:
+        case SHITSTUDIO_DIR_SYSTEM_SOURCEVIEW_LANGUAGE_SPECS_DIR:
           res = g_build_filename (
             prefix, "share", "gtksourceview-5", "language-specs", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_BUNDLED_SOURCEVIEW_LANGUAGE_SPECS_DIR:
+        case SHITSTUDIO_DIR_SYSTEM_BUNDLED_SOURCEVIEW_LANGUAGE_SPECS_DIR:
           res = g_build_filename (
-            prefix, "share", "zrythm", "gtksourceview-5", "language-specs",
+            prefix, "share", "shitstudio", "gtksourceview-5", "language-specs",
             NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_ZRYTHM_DATADIR:
-          res = g_build_filename (prefix, "share", "zrythm", NULL);
+        case SHITSTUDIO_DIR_SYSTEM_SHITSTUDIO_DATADIR:
+          res = g_build_filename (prefix, "share", "shitstudio", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_SAMPLESDIR:
-          res = g_build_filename (prefix, "share", "zrythm", "samples", NULL);
+        case SHITSTUDIO_DIR_SYSTEM_SAMPLESDIR:
+          res = g_build_filename (prefix, "share", "shitstudio", "samples", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_SCRIPTSDIR:
-          res = g_build_filename (prefix, "share", "zrythm", "scripts", NULL);
+        case SHITSTUDIO_DIR_SYSTEM_SCRIPTSDIR:
+          res = g_build_filename (prefix, "share", "shitstudio", "scripts", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_THEMESDIR:
-          res = g_build_filename (prefix, "share", "zrythm", "themes", NULL);
+        case SHITSTUDIO_DIR_SYSTEM_THEMESDIR:
+          res = g_build_filename (prefix, "share", "shitstudio", "themes", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_THEMES_CSS_DIR:
+        case SHITSTUDIO_DIR_SYSTEM_THEMES_CSS_DIR:
           {
-            char * parent_path = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_THEMESDIR);
+            char * parent_path = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_THEMESDIR);
             res = g_build_filename (parent_path, "css", NULL);
           }
           break;
-        case ZRYTHM_DIR_SYSTEM_THEMES_ICONS_DIR:
+        case SHITSTUDIO_DIR_SYSTEM_THEMES_ICONS_DIR:
           {
-            char * parent_path = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_THEMESDIR);
+            char * parent_path = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_THEMESDIR);
             res = g_build_filename (parent_path, "icons", NULL);
           }
           break;
-        case ZRYTHM_DIR_SYSTEM_SPECIAL_LV2_PLUGINS_DIR:
-          res = g_build_filename (prefix, "share", "zrythm", "lv2", NULL);
+        case SHITSTUDIO_DIR_SYSTEM_SPECIAL_LV2_PLUGINS_DIR:
+          res = g_build_filename (prefix, "share", "shitstudio", "lv2", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_FONTSDIR:
-          res = g_build_filename (prefix, "share", "fonts", "zrythm", NULL);
+        case SHITSTUDIO_DIR_SYSTEM_FONTSDIR:
+          res = g_build_filename (prefix, "share", "fonts", "shitstudio", NULL);
           break;
-        case ZRYTHM_DIR_SYSTEM_TEMPLATES:
-          res = g_build_filename (prefix, "share", "zrythm", "templates", NULL);
+        case SHITSTUDIO_DIR_SYSTEM_TEMPLATES:
+          res = g_build_filename (prefix, "share", "shitstudio", "templates", NULL);
           break;
         default:
           break;
@@ -516,41 +516,41 @@ zrythm_get_dir (ZrythmDirType type)
   /* handle user dirs */
   else
     {
-      char * user_dir = zrythm_get_user_dir (false);
+      char * user_dir = shitstudio_get_user_dir (false);
 
       switch (type)
         {
-        case ZRYTHM_DIR_USER_TOP:
+        case SHITSTUDIO_DIR_USER_TOP:
           res = g_strdup (user_dir);
           break;
-        case ZRYTHM_DIR_USER_PROJECTS:
-          res = g_build_filename (user_dir, ZRYTHM_PROJECTS_DIR, NULL);
+        case SHITSTUDIO_DIR_USER_PROJECTS:
+          res = g_build_filename (user_dir, SHITSTUDIO_PROJECTS_DIR, NULL);
           break;
-        case ZRYTHM_DIR_USER_TEMPLATES:
+        case SHITSTUDIO_DIR_USER_TEMPLATES:
           res = g_build_filename (user_dir, "templates", NULL);
           break;
-        case ZRYTHM_DIR_USER_LOG:
+        case SHITSTUDIO_DIR_USER_LOG:
           res = g_build_filename (user_dir, "log", NULL);
           break;
-        case ZRYTHM_DIR_USER_SCRIPTS:
+        case SHITSTUDIO_DIR_USER_SCRIPTS:
           res = g_build_filename (user_dir, "scripts", NULL);
           break;
-        case ZRYTHM_DIR_USER_THEMES:
+        case SHITSTUDIO_DIR_USER_THEMES:
           res = g_build_filename (user_dir, "themes", NULL);
           break;
-        case ZRYTHM_DIR_USER_THEMES_CSS:
+        case SHITSTUDIO_DIR_USER_THEMES_CSS:
           res = g_build_filename (user_dir, "themes", "css", NULL);
           break;
-        case ZRYTHM_DIR_USER_THEMES_ICONS:
+        case SHITSTUDIO_DIR_USER_THEMES_ICONS:
           res = g_build_filename (user_dir, "themes", "icons", NULL);
           break;
-        case ZRYTHM_DIR_USER_PROFILING:
+        case SHITSTUDIO_DIR_USER_PROFILING:
           res = g_build_filename (user_dir, "profiling", NULL);
           break;
-        case ZRYTHM_DIR_USER_GDB:
+        case SHITSTUDIO_DIR_USER_GDB:
           res = g_build_filename (user_dir, "gdb", NULL);
           break;
-        case ZRYTHM_DIR_USER_BACKTRACE:
+        case SHITSTUDIO_DIR_USER_BACKTRACE:
           res = g_build_filename (user_dir, "backtraces", NULL);
           break;
         default:
@@ -570,7 +570,7 @@ zrythm_get_dir (ZrythmDirType type)
  * @return Whether successful.
  */
 bool
-zrythm_init_user_dirs_and_files (Zrythm * self, GError ** error)
+shitstudio_init_user_dirs_and_files (Shitstudio * self, GError ** error)
 {
   g_message ("initing dirs and files");
   char *   dir;
@@ -578,7 +578,7 @@ zrythm_init_user_dirs_and_files (Zrythm * self, GError ** error)
   GError * err = NULL;
 
 #define MK_USER_DIR(x) \
-  dir = zrythm_get_dir (ZRYTHM_DIR_USER_##x); \
+  dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_##x); \
   g_return_val_if_fail (dir, false); \
   success = io_mkdir (dir, &err); \
   if (!success) \
@@ -607,22 +607,22 @@ zrythm_init_user_dirs_and_files (Zrythm * self, GError ** error)
  * Initializes the array of project templates.
  */
 void
-zrythm_init_templates (Zrythm * self)
+shitstudio_init_templates (Shitstudio * self)
 {
   g_message ("Initializing templates...");
 
   GStrvBuilder * builder = g_strv_builder_new ();
   {
-    char *  user_templates_dir = zrythm_get_dir (ZRYTHM_DIR_USER_TEMPLATES);
+    char *  user_templates_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_TEMPLATES);
     char ** user_templates = io_get_files_in_dir (user_templates_dir, true);
     g_free (user_templates_dir);
     g_return_if_fail (user_templates);
     g_strv_builder_addv (builder, (const char **) user_templates);
     g_strfreev (user_templates);
   }
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
-      char * system_templates_dir = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_TEMPLATES);
+      char * system_templates_dir = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_TEMPLATES);
       char ** system_templates =
         io_get_files_in_dir (system_templates_dir, true);
       g_free (system_templates_dir);
@@ -630,16 +630,16 @@ zrythm_init_templates (Zrythm * self)
       g_strv_builder_addv (builder, (const char **) system_templates);
       g_strfreev (system_templates);
     }
-  ZRYTHM->templates = g_strv_builder_end (builder);
-  g_return_if_fail (ZRYTHM->templates);
+  SHITSTUDIO->templates = g_strv_builder_end (builder);
+  g_return_if_fail (SHITSTUDIO->templates);
 
-  for (int i = 0; ZRYTHM->templates[i] != NULL; i++)
+  for (int i = 0; SHITSTUDIO->templates[i] != NULL; i++)
     {
-      const char * template = ZRYTHM->templates[i];
+      const char * template = SHITSTUDIO->templates[i];
       g_message ("Template found: %s", template);
       if (string_contains_substr (template, "demo_zsong01"))
         {
-          ZRYTHM->demo_template = g_strdup (template);
+          SHITSTUDIO->demo_template = g_strdup (template);
         }
     }
 
@@ -650,9 +650,9 @@ zrythm_init_templates (Zrythm * self)
  * Frees the instance and any unfreed members.
  */
 void
-zrythm_free (Zrythm * self)
+shitstudio_free (Shitstudio * self)
 {
-  g_message ("%s: deleting Zrythm instance...", __func__);
+  g_message ("%s: deleting Shitstudio instance...", __func__);
 
   object_free_w_func_and_null (project_free, self->project);
 
@@ -673,9 +673,9 @@ zrythm_free (Zrythm * self)
 
   object_free_w_func_and_null (g_strfreev, self->templates);
 
-  if (ZRYTHM == self)
+  if (SHITSTUDIO == self)
     {
-      ZRYTHM = NULL;
+      SHITSTUDIO = NULL;
     }
 
   object_zero_and_free (self);
@@ -684,23 +684,23 @@ zrythm_free (Zrythm * self)
 }
 
 /**
- * Creates a new Zrythm instance.
+ * Creates a new Shitstudio instance.
  *
- * @param have_ui Whether Zrythm is instantiated
+ * @param have_ui Whether Shitstudio is instantiated
  *   with a UI (false if headless).
  * @param testing Whether this is a unit test.
  */
-Zrythm *
-zrythm_new (const char * exe_path, bool have_ui, bool testing, bool optimized_dsp)
+Shitstudio *
+shitstudio_new (const char * exe_path, bool have_ui, bool testing, bool optimized_dsp)
 {
-  Zrythm * self = object_new (Zrythm);
-  ZRYTHM = self;
+  Shitstudio * self = object_new (Shitstudio);
+  SHITSTUDIO = self;
 
   self->rand = pcg_rand_new ();
 
   self->exe_path = g_strdup (exe_path);
 
-  self->version = zrythm_get_version (false);
+  self->version = shitstudio_get_version (false);
   self->have_ui = have_ui;
   self->testing = testing;
   self->use_optimized_dsp = optimized_dsp;

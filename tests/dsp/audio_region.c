@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/midi_region.h"
@@ -11,15 +11,15 @@
 #include "utils/flags.h"
 #include "utils/io.h"
 #include "utils/math.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_fill_stereo_ports (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   test_project_stop_dummy_engine ();
 
@@ -70,13 +70,13 @@ test_fill_stereo_ports (void)
 
   object_free_w_func_and_null (stereo_ports_free, ports);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_change_samplerate (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos;
   position_set_to_bar (&pos, 2);
@@ -98,7 +98,7 @@ test_change_samplerate (void)
   char * prj_file = g_build_filename (PROJECT->dir, PROJECT_FILE, NULL);
 
   /* adjust the samplerate to be given at startup */
-  zrythm_app->samplerate = (int) AUDIO_ENGINE->sample_rate * 2;
+  shitstudio_app->samplerate = (int) AUDIO_ENGINE->sample_rate * 2;
 
   object_free_w_func_and_null (project_free, PROJECT);
 
@@ -116,13 +116,13 @@ test_change_samplerate (void)
   /* process manually */
   engine_process (AUDIO_ENGINE, 256);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_load_project_with_selected_audio_region (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos;
   position_set_to_bar (&pos, 2);
@@ -143,7 +143,7 @@ test_load_project_with_selected_audio_region (void)
 
   test_project_save_and_reload ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -156,7 +156,7 @@ test_load_project_with_different_sample_rate (void)
       int samplerate_before = samplerates[i];
 
       /* create project @ 48000 Hz */
-      _test_helper_zrythm_init (false, samplerate_before, 0, false);
+      _test_helper_shitstudio_init (false, samplerate_before, 0, false);
 
       Position pos;
       position_set_to_bar (&pos, 2);
@@ -175,7 +175,7 @@ test_load_project_with_different_sample_rate (void)
         (ArrangerObject *) audio_track->lanes[0]->regions[0]);
 
       /* reload project @ 44100 Hz */
-      zrythm_app->samplerate = samplerates[i == 0 ? 1 : 0];
+      shitstudio_app->samplerate = samplerates[i == 0 ? 1 : 0];
       test_project_save_and_reload ();
 
       /* play the region */
@@ -190,13 +190,13 @@ test_load_project_with_different_sample_rate (void)
       engine_wait_n_cycles (AUDIO_ENGINE, 1);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_detect_bpm (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos;
   position_set_to_bar (&pos, 2);
@@ -219,7 +219,7 @@ test_detect_bpm (void)
   float bpm = audio_region_detect_bpm (r, NULL);
   g_assert_cmpfloat_with_epsilon (bpm, 186.233093f, 0.001f);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

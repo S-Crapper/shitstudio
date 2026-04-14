@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "io/serialization/extra.h"
 #include "schemas/project.h"
@@ -1665,7 +1665,7 @@ project_v5_serialize_to_json_str (const Project_v5 * prj, GError ** error)
 
   yyjson_mut_obj_add_int (doc, root, "formatMajor", 1);
   yyjson_mut_obj_add_int (doc, root, "formatMinor", 6);
-  yyjson_mut_obj_add_str (doc, root, "type", "ZrythmProject");
+  yyjson_mut_obj_add_str (doc, root, "type", "ShitstudioProject");
 
   yyjson_mut_obj_add_str (doc, root, "title", prj->title);
   yyjson_mut_obj_add_str (doc, root, "datetime", prj->datetime_str);

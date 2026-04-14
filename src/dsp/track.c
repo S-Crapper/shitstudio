@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <stdlib.h>
 
@@ -49,7 +49,7 @@
 #include "utils/objects.h"
 #include "utils/progress_info.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -533,7 +533,7 @@ track_clone (Track * track, GError ** error)
 
   /* check that source track is not affected
    * during unit tests */
-  if (ZRYTHM_TESTING && track_is_in_active_project (track))
+  if (SHITSTUDIO_TESTING && track_is_in_active_project (track))
     {
       track_validate (track);
     }
@@ -964,7 +964,7 @@ track_validate (Track * self)
         == self->channel->sends[0]->amount->id.track_name_hash,
       false);
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       /* verify port identifiers */
       GPtrArray * ports = g_ptr_array_new ();
@@ -2246,7 +2246,7 @@ track_remove_region (Track * self, ZRegion * region, bool fire_events, bool free
         }
     }
 
-  if (ZRYTHM_HAVE_UI && MAIN_WINDOW && !track_is_auditioner (self))
+  if (SHITSTUDIO_HAVE_UI && MAIN_WINDOW && !track_is_auditioner (self))
     {
       ArrangerObject * obj = (ArrangerObject *) region;
       ArrangerWidget * arranger = arranger_object_get_arranger (obj);
@@ -2523,7 +2523,7 @@ track_fill_events (
           ZRegion * r =
             tt == TRACK_TYPE_CHORD ? chord_regions[i] : lane->regions[i];
           ArrangerObject * r_obj = (ArrangerObject *) r;
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               g_return_if_fail (IS_REGION (r));
             }
@@ -3433,7 +3433,7 @@ track_create_with_action (
       return false;
     }
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       Track * track = tracklist_get_track (TRACKLIST, index);
       g_return_val_if_fail (IS_TRACK_AND_NONNULL (track), NULL);

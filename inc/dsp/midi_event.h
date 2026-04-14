@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __AUDIO_MIDI_EVENT_H__
 #define __AUDIO_MIDI_EVENT_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdint.h>
 #include <string.h>

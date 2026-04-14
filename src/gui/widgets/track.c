@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/audio_bus_track.h"
 #include "dsp/audio_group_track.h"
@@ -58,7 +58,7 @@
 #include "utils/string.h"
 #include "utils/symap.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -1279,7 +1279,7 @@ on_drag_update (
     {
       int drag_threshold;
       g_object_get (
-        zrythm_app->default_settings, "gtk-dnd-drag-threshold", &drag_threshold,
+        shitstudio_app->default_settings, "gtk-dnd-drag-threshold", &drag_threshold,
         NULL);
       if (fabs (offset_x) > drag_threshold || fabs (offset_y) > drag_threshold)
         {

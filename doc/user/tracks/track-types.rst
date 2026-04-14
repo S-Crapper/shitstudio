@@ -1,12 +1,12 @@
-.. SPDX-FileCopyrightText: © 2019, 2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019, 2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Track Types
 ===========
 
-Zrythm has the following types of Tracks.
+Shitstudio has the following types of Tracks.
 
 .. list-table:: Track types and characteristics
    :width: 100%
@@ -231,7 +231,7 @@ have one marker track and it cannot be deleted
 Master Track
 ------------
 
-The master track is a special type of Audio Group Track that Zrythm uses
+The master track is a special type of Audio Group Track that Shitstudio uses
 to route the resulting audio signal after all the processing is done to the
 audio backend.
 
@@ -246,7 +246,7 @@ Modulator Track
 The modulator track is a special track that is
 used for global modulators like LFOs and macro
 knobs that can be assigned to any automatable
-control inside Zrythm.
+control inside Shitstudio.
 
 .. figure:: /_static/img/modulator-track.png
    :align: center

@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: © 2020 Ryan Gonzalez <rymg19 at gmail dot com>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_PULSEAUDIO
 

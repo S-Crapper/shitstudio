@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2023-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <inttypes.h>
 #include <sys/stat.h>
@@ -29,7 +29,7 @@
 #include "utils/io.h"
 #include "utils/objects.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <adwaita.h>
 
@@ -119,7 +119,7 @@ static void
 recreate_main_window (void)
 {
   g_message ("recreating main window...");
-  MAIN_WINDOW = main_window_widget_new (zrythm_app);
+  MAIN_WINDOW = main_window_widget_new (shitstudio_app);
   g_warn_if_fail (
     MAIN_WINDOW->center_dock->main_notebook->timeline_panel->tracklist);
 }
@@ -155,7 +155,7 @@ static void
 setup_main_window (Project * self)
 {
   /* mimic behavior when starting the app */
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       g_message ("setting up main window...");
       event_manager_start_events (EVENT_MANAGER);
@@ -312,7 +312,7 @@ upgrade_schema (char ** yaml, int src_ver, GError ** error)
         new_prj->schema_version = 4;
         new_prj->title = old_prj->title;
         new_prj->datetime_str = datetime_get_current_as_string ();
-        new_prj->version = zrythm_get_version (false);
+        new_prj->version = shitstudio_get_version (false);
 
         /* upgrade */
         new_prj->tracklist = tracklist_upgrade_from_v1 (old_prj->tracklist);
@@ -382,7 +382,7 @@ upgrade_schema (char ** yaml, int src_ver, GError ** error)
         new_prj->schema_version = 5;
         new_prj->title = old_prj->title;
         new_prj->datetime_str = datetime_get_current_as_string ();
-        new_prj->version = zrythm_get_version (false);
+        new_prj->version = shitstudio_get_version (false);
 
         /* re-serialize */
         g_free (*yaml);
@@ -501,7 +501,7 @@ create_default (
 {
   g_message ("creating default project...");
 
-  bool have_ui = !headless && ZRYTHM_HAVE_UI;
+  bool have_ui = !headless && SHITSTUDIO_HAVE_UI;
 
   MainWindowWidget * mww = NULL;
   if (have_ui)
@@ -514,7 +514,7 @@ create_default (
     {
       project_free (self);
     }
-  self = project_new (ZRYTHM);
+  self = project_new (SHITSTUDIO);
 
   self->tracklist = tracklist_new (self, NULL);
 
@@ -712,7 +712,7 @@ save_and_activate_after_successful_load_or_create (
 static void
 replace_main_window (MainWindowWidget * mww)
 {
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       g_message ("recreating main window...");
       recreate_main_window ();
@@ -868,11 +868,11 @@ continue_load_from_file_after_open_backup_response (
       char * prev_pool_dir =
         g_build_filename (flow_mgr->dir, PROJECT_POOL_DIR, NULL);
       char * new_pool_dir =
-        g_build_filename (ZRYTHM->create_project_path, PROJECT_POOL_DIR, NULL);
+        g_build_filename (SHITSTUDIO->create_project_path, PROJECT_POOL_DIR, NULL);
       char * prev_plugins_dir =
         g_build_filename (flow_mgr->dir, PROJECT_PLUGINS_DIR, NULL);
       char * new_plugins_dir = g_build_filename (
-        ZRYTHM->create_project_path, PROJECT_PLUGINS_DIR, NULL);
+        SHITSTUDIO->create_project_path, PROJECT_PLUGINS_DIR, NULL);
       bool success = io_copy_dir (
         new_pool_dir, prev_pool_dir, F_NO_FOLLOW_SYMLINKS, F_RECURSIVE, &err);
       if (!success)
@@ -900,7 +900,7 @@ continue_load_from_file_after_open_backup_response (
       g_free (new_plugins_dir);
 
       g_free (flow_mgr->dir);
-      flow_mgr->dir = g_strdup (ZRYTHM->create_project_path);
+      flow_mgr->dir = g_strdup (SHITSTUDIO->create_project_path);
     }
 
   /* FIXME this is a hack, make sure none of this extra copying is needed */
@@ -927,7 +927,7 @@ continue_load_from_file_after_open_backup_response (
     }
 
   MainWindowWidget * mww = NULL;
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       g_message ("hiding prev window...");
       mww = hide_prev_main_window ();
@@ -974,7 +974,7 @@ on_failed_to_init_pool:
     AdwDialog * err_win = error_handle_prv (
       err, "%s", _ ("Failed to initialize the audio file pool"));
     g_signal_connect (
-      err_win, "closed", G_CALLBACK (zrythm_exit_response_callback), NULL);
+      err_win, "closed", G_CALLBACK (shitstudio_exit_response_callback), NULL);
     return;
   }
     }
@@ -1131,7 +1131,7 @@ load_from_file (
   if (!PROJECT)
     {
       /* create a temporary project struct */
-      PROJECT = project_new (ZRYTHM);
+      PROJECT = project_new (SHITSTUDIO);
     }
 
   g_free_and_null (PROJECT->dir);
@@ -1147,9 +1147,9 @@ load_from_file (
         {
           g_message ("newer backup found %s", PROJECT->backup_dir);
 
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
-              if (!ZRYTHM->open_newer_backup)
+              if (!SHITSTUDIO->open_newer_backup)
                 {
                   g_free (PROJECT->backup_dir);
                   PROJECT->backup_dir = NULL;
@@ -1188,7 +1188,7 @@ load_from_file_ready_cb (bool success, GError * error, void * user_data)
   if (!success)
     {
       GreeterWidget * greeter =
-        greeter_widget_new (zrythm_app, NULL, false, false);
+        greeter_widget_new (shitstudio_app, NULL, false, false);
       gtk_window_present (GTK_WINDOW (greeter));
 
       project_init_flow_manager_call_last_callback_fail (flow_mgr, error);
@@ -1249,7 +1249,7 @@ project_init_flow_manager_load_or_create_default_project (
     {
       GError *  err = NULL;
       Project * created_prj = create_default (
-        PROJECT, ZRYTHM->create_project_path, false, true, &err);
+        PROJECT, SHITSTUDIO->create_project_path, false, true, &err);
       if (!created_prj)
         {
           GError * error = NULL;

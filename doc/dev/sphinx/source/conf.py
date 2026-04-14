@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 #
 # Configuration file for the Sphinx documentation builder.
 #
@@ -21,9 +21,9 @@ sys.path.append(os.path.abspath('ext'))
 
 # -- Project information -----------------------------------------------------
 
-project = 'Zrythm'
-copyright = '2020, The Zrythm Contributors'
-author = 'The Zrythm Contributors'
+project = 'Shitstudio'
+copyright = '2020, The Shitstudio Contributors'
+author = 'The Shitstudio Contributors'
 
 # The short X.Y version
 version = '1.0.0-alpha.3.0.1'
@@ -44,7 +44,7 @@ extensions = [
 
 breathe_projects = { }
 
-breathe_default_project = 'Zrythm'
+breathe_default_project = 'Shitstudio'
 
 breathe_domain_by_extension = {
     'h': 'c',

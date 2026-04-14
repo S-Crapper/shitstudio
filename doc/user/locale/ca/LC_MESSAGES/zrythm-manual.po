@@ -1,17 +1,17 @@
-# Catalan translations for Zrythm package.
-# Copyright (C) 2018-2022 The Zrythm contributors
-# This file is distributed under the same license as the Zrythm package.
-# <alex@zrythm.org>, 2022.
+# Catalan translations for Shitstudio package.
+# Copyright (C) 2018-2022 The Shitstudio contributors
+# This file is distributed under the same license as the Shitstudio package.
+# <alex@shitstudio.org>, 2022.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Zrythm 1.0.0-alpha.28\n"
+"Project-Id-Version: Shitstudio 1.0.0-alpha.28\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-17 21:18+0900\n"
 "PO-Revision-Date: 2024-03-08 20:45+0000\n"
 "Last-Translator: Maite Guix <maite.guix@gmail.com>\n"
 "Language: ca\n"
-"Language-Team: Catalan <https://hosted.weblate.org/projects/zrythm/user-"
+"Language-Team: Catalan <https://hosted.weblate.org/projects/shitstudio/user-"
 "manual/ca/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "MIME-Version: 1.0\n"
@@ -26,25 +26,25 @@ msgstr "Variables d'entorn"
 #: ../../appendix/environment.rst:13
 #, fuzzy
 msgid ""
-"Zrythm understands the following environment variables. They can be "
+"Shitstudio understands the following environment variables. They can be "
 "configured in :file:`.bashrc` or a similar shell configuration file, the "
 "operating system's settings, or they can be passed directly when running :"
-"program:`zrythm` or :program:`zrythm_launch`, like: "
-"``ZRYTHM_SKIP_PLUGIN_SCAN=1 zrythm_launch``"
+"program:`shitstudio` or :program:`shitstudio_launch`, like: "
+"``SHITSTUDIO_SKIP_PLUGIN_SCAN=1 shitstudio_launch``"
 msgstr ""
-"Zrythm entén les següents variables d'entorn. Es poden configurar a :file:`."
+"Shitstudio entén les següents variables d'entorn. Es poden configurar a :file:`."
 "bashrc` o a un fitxer de configuració de la shell semblant, la configuració "
 "del sistema operatiu, o es poden passar directament quan s'executen :program:"
-"`zrythm` o :program:`zrythm_launch`, com a: ``LV2_PATH=/el meu/camí/"
-"personalitzat zrythm_launch``"
+"`shitstudio` o :program:`shitstudio_launch`, com a: ``LV2_PATH=/el meu/camí/"
+"personalitzat shitstudio_launch``"
 
 #: ../../appendix/environment.rst:21
 msgid "Set to 1 to disable plugin scanning."
 msgstr "Establir-ho a 1 per a inhabilitar l'exploració de complements."
 
 #: ../../appendix/environment.rst:23
-msgid "Example: ``ZRYTHM_SKIP_PLUGIN_SCAN=1``"
-msgstr "Exemple: ``ZRYTHM_SKIP_PLUGIN_SCAN=1``"
+msgid "Example: ``SHITSTUDIO_SKIP_PLUGIN_SCAN=1``"
+msgstr "Exemple: ``SHITSTUDIO_SKIP_PLUGIN_SCAN=1``"
 
 #: ../../appendix/environment.rst:28
 msgid "Number of DSP threads to use. Defaults to number of CPU cores - 1."
@@ -68,12 +68,12 @@ msgstr "Camí de l'usuari"
 #: ../../appendix/files-and-directories.rst:11
 #, fuzzy
 msgid ""
-"When Zrythm is launched for the first time, it will also ask you to select a "
-"directory for saving your user data. See :ref:`Zrythm user path "
-"<configuration/preferences:Zrythm User Path>` for details."
+"When Shitstudio is launched for the first time, it will also ask you to select a "
+"directory for saving your user data. See :ref:`Shitstudio user path "
+"<configuration/preferences:Shitstudio User Path>` for details."
 msgstr ""
-"Quan Zrythm s'iniciï per primera vegada, també et demanarà que seleccionis "
-"un directori per a desar les teves dades d'usuari. Consulta :term:`Zrythm "
+"Quan Shitstudio s'iniciï per primera vegada, també et demanarà que seleccionis "
+"un directori per a desar les teves dades d'usuari. Consulta :term:`Shitstudio "
 "user path` per a més detalls."
 
 #: ../../appendix/files-and-directories.rst:16
@@ -81,9 +81,9 @@ msgid "Installed Files"
 msgstr "Fitxers instal·lats"
 
 #: ../../appendix/files-and-directories.rst:17
-msgid "When Zrythm is installed, it installs the following files by default."
+msgid "When Shitstudio is installed, it installs the following files by default."
 msgstr ""
-"Quan Zrythm està instal·lat, instal·la els fitxers següents per defecte."
+"Quan Shitstudio està instal·lat, instal·la els fitxers següents per defecte."
 
 #: ../../appendix/files-and-directories.rst:21
 msgid "Desktop Entry"
@@ -95,12 +95,12 @@ msgid ""
 "freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html>`_ that "
 "describes how a particular program should be launched, how it appears in "
 "menus, etc. This is normally installed at :file:`/usr/share/applications/"
-"zrythm.desktop`."
+"shitstudio.desktop`."
 msgstr ""
 "Un `fitxer de configuració compatible amb freedesktop <https://"
 "specifications.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest."
 "html>`_ que descriu com s'ha de llançar un programa determinat, com apareix "
-"a menús, etc. Normalment s'instal·la a :file:`/usr/share/applications/zrythm."
+"a menús, etc. Normalment s'instal·la a :file:`/usr/share/applications/shitstudio."
 "desktop`."
 
 #: ../../appendix/files-and-directories.rst:29
@@ -110,12 +110,12 @@ msgstr "Esquema GLib"
 #: ../../appendix/files-and-directories.rst:30
 msgid ""
 "This file contains the schema for user configurations. It is normally "
-"installed at :file:`/usr/share/glib-2.0/schemas/org.zrythm.Zrythm.gschema."
+"installed at :file:`/usr/share/glib-2.0/schemas/org.shitstudio.Shitstudio.gschema."
 "xml`."
 msgstr ""
 "Aquest fitxer conté l'esquema per a les configuracions de l'usuari. "
-"Normalment s'instal·la a :file:`/usr/share/glib-2.0/schemas/org.zrythm."
-"Zrythm.gschema.xml`."
+"Normalment s'instal·la a :file:`/usr/share/glib-2.0/schemas/org.shitstudio."
+"Shitstudio.gschema.xml`."
 
 #: ../../appendix/files-and-directories.rst:35
 msgid "Desktop Icon"
@@ -124,10 +124,10 @@ msgstr "Icona de l'escriptori"
 #: ../../appendix/files-and-directories.rst:36
 msgid ""
 "This is used by the desktop environment. Normally installed at :file:`/usr/"
-"share/icons/hicolor/scalable/apps/zrythm.svg`."
+"share/icons/hicolor/scalable/apps/shitstudio.svg`."
 msgstr ""
 "Això és utilitzat per l'entorn d'escriptori. Normalment instal·lat a :file:`/"
-"usr/share/icons/hicolor/scalable/apps/zrythm.svg`."
+"usr/share/icons/hicolor/scalable/apps/shitstudio.svg`."
 
 #: ../../appendix/files-and-directories.rst:41
 msgid "Localization Files"
@@ -136,10 +136,10 @@ msgstr "Fitxers de localització"
 #: ../../appendix/files-and-directories.rst:42
 msgid ""
 "Localization files are installed under :file:`/usr/share/locale`. For "
-"example, :file:`/usr/share/locale/ko/LC_MESSAGES/zrythm.mo` for Korean."
+"example, :file:`/usr/share/locale/ko/LC_MESSAGES/shitstudio.mo` for Korean."
 msgstr ""
 "Els fitxers de localització estan instal·lats a :file:`/usr/share/locale`. "
-"Per exemple, :file:`/usr/share/locale/ko/LC_MESSAGES/zrythm.mo` per al coreà."
+"Per exemple, :file:`/usr/share/locale/ko/LC_MESSAGES/shitstudio.mo` per al coreà."
 
 #: ../../appendix/files-and-directories.rst:48
 #: ../../getting-started/getting-plugins.rst:100
@@ -148,11 +148,11 @@ msgstr "Mostres"
 
 #: ../../appendix/files-and-directories.rst:49
 msgid ""
-"Default audio samples used by Zrythm (such as the metronome). Normally "
-"installed under :file:`/usr/share/zrythm/samples`."
+"Default audio samples used by Shitstudio (such as the metronome). Normally "
+"installed under :file:`/usr/share/shitstudio/samples`."
 msgstr ""
-"Mostres d'àudio per defecte utilitzades per Zrythm (com el metrònom). "
-"Normalment instal·lat a :file:`/usr/share/zrythm/samples`."
+"Mostres d'àudio per defecte utilitzades per Shitstudio (com el metrònom). "
+"Normalment instal·lat a :file:`/usr/share/shitstudio/samples`."
 
 #: ../../appendix/files-and-directories.rst:54
 msgid "Fonts"
@@ -161,12 +161,12 @@ msgstr "Fonts"
 #: ../../appendix/files-and-directories.rst:55
 msgid ""
 "Unless your distribution provides packages for the required fonts, fonts "
-"required by Zrythm will normally be installed under :file:`/usr/share/fonts/"
-"zrythm`."
+"required by Shitstudio will normally be installed under :file:`/usr/share/fonts/"
+"shitstudio`."
 msgstr ""
 "A menys que la teva distribució proporcioni paquets per als tipus de lletra "
-"necessaris, els tipus de lletra requerits per Zrythm normalment "
-"s'instal·laran a :file:`/usr/share/fonts/zrythm`."
+"necessaris, els tipus de lletra requerits per Shitstudio normalment "
+"s'instal·laran a :file:`/usr/share/fonts/shitstudio`."
 
 #: ../../appendix/files-and-directories.rst:61
 msgid "GtkSourceView Stylesheets"
@@ -174,11 +174,11 @@ msgstr "Fulls d'estil GtkSourceView"
 
 #: ../../appendix/files-and-directories.rst:62
 msgid ""
-"Zrythm will install CSS stylesheets to be used by some text input widgets "
-"under :file:`/usr/share/zrythm/sourceview-styles`."
+"Shitstudio will install CSS stylesheets to be used by some text input widgets "
+"under :file:`/usr/share/shitstudio/sourceview-styles`."
 msgstr ""
-"Zrythm instal·larà fulls d'estil CSS per ser utilitzats per alguns ginys "
-"d'entrada de text a :file:`/usr/share/zrythm/sourceview-styles`."
+"Shitstudio instal·larà fulls d'estil CSS per ser utilitzats per alguns ginys "
+"d'entrada de text a :file:`/usr/share/shitstudio/sourceview-styles`."
 
 #: ../../appendix/files-and-directories.rst:67
 msgid "Themes"
@@ -187,20 +187,20 @@ msgstr "Temes"
 #: ../../appendix/files-and-directories.rst:68
 msgid ""
 "Default themes (including icon themes) will normally be installed under :"
-"file:`/usr/share/zrythm/themes`."
+"file:`/usr/share/shitstudio/themes`."
 msgstr ""
 "Els temes per defecte (inclosos els temes d'icones) normalment "
-"s'instal·laran a :file:`/usr/share/zrythm/themes`."
+"s'instal·laran a :file:`/usr/share/shitstudio/themes`."
 
 #: ../../appendix/files-and-directories.rst:72
 #, fuzzy
 msgid ""
-"Zrythm provides ways to override some of these files with user-specified "
-"files in the :ref:`Zrythm user path <configuration/preferences:Zrythm User "
+"Shitstudio provides ways to override some of these files with user-specified "
+"files in the :ref:`Shitstudio user path <configuration/preferences:Shitstudio User "
 "Path>`. See :ref:`theming/intro:Theming` for details."
 msgstr ""
-"Zrythm proporciona maneres de sobreescriure alguns d'aquests fitxers amb "
-"fitxers especificats per :term:`Zrythm user path`. Consulta :doc:`.. /"
+"Shitstudio proporciona maneres de sobreescriure alguns d'aquests fitxers amb "
+"fitxers especificats per :term:`Shitstudio user path`. Consulta :doc:`.. /"
 "theming/intro` per a més detalls."
 
 #: ../../appendix/files-and-directories.rst:78
@@ -215,11 +215,11 @@ msgstr "Descriptors de complements en memòria cau"
 #, fuzzy
 msgid ""
 "Plugin descriptor cache for faster scanning. This is found at :file:"
-"`cached_plugin_descriptors.yaml` under the :ref:`Zrythm user path "
-"<configuration/preferences:Zrythm User Path>`."
+"`cached_plugin_descriptors.yaml` under the :ref:`Shitstudio user path "
+"<configuration/preferences:Shitstudio User Path>`."
 msgstr ""
 "Memòria cau del descriptor de complements per a una exploració més ràpida. "
-"Això es troba a :file:`cached_plugin_descriptors.yaml` sota :term:`Zrythm "
+"Això es troba a :file:`cached_plugin_descriptors.yaml` sota :term:`Shitstudio "
 "user path`."
 
 #: ../../appendix/files-and-directories.rst:87
@@ -230,11 +230,11 @@ msgstr "Col·leccions de complements"
 #, fuzzy
 msgid ""
 "This file contains your plugin collections. It is found at :file:"
-"`plugin_collections.yaml` under the :ref:`Zrythm user path <configuration/"
-"preferences:Zrythm User Path>`."
+"`plugin_collections.yaml` under the :ref:`Shitstudio user path <configuration/"
+"preferences:Shitstudio User Path>`."
 msgstr ""
 "Aquest fitxer conté les teves col·leccions de complements. Es troba a :file:"
-"`plugin_collections.yaml` sota :term:`Zrythm user path`."
+"`plugin_collections.yaml` sota :term:`Shitstudio user path`."
 
 #: ../../appendix/files-and-directories.rst:94
 msgid "Plugin Settings"
@@ -243,14 +243,14 @@ msgstr "Paràmetres del complement"
 #: ../../appendix/files-and-directories.rst:95
 #, fuzzy
 msgid ""
-"Located at :file:`plugin-settings.yaml` under the :ref:`Zrythm user path "
-"<configuration/preferences:Zrythm User Path>`, this is a collection of per-"
+"Located at :file:`plugin-settings.yaml` under the :ref:`Shitstudio user path "
+"<configuration/preferences:Shitstudio User Path>`, this is a collection of per-"
 "plugin settings, such as whether to open the plugin with :term:`Carla`, the :"
 "ref:`bridge mode <plugins-files/plugins/plugin-window:Bridging>` to use and "
 "whether to use a :ref:`generic UI <plugins-files/plugins/plugin-window:"
 "Generic UIs>`."
 msgstr ""
-"Situat a :file:`plugin-settings.yaml` sota el :term:`Zrythm user path`, "
+"Situat a :file:`plugin-settings.yaml` sota el :term:`Shitstudio user path`, "
 "aquesta és una col·lecció de paràmetres dels complements, com ara si s'ha "
 "d'obrir el complement amb :term:`Carla`, el :ref:`mode pontat<plugins-files/"
 "plugins/plugin-window:Opening Plugins in Bridged Mode>` per a utilitzar i si "
@@ -259,10 +259,10 @@ msgstr ""
 
 #: ../../appendix/files-and-directories.rst:103
 msgid ""
-"This file is generated and maintained automatically by Zrythm and users are "
+"This file is generated and maintained automatically by Shitstudio and users are "
 "not expected to edit it."
 msgstr ""
-"Aquest fitxer és generat i mantingut automàticament per Zrythm i no s'espera "
+"Aquest fitxer és generat i mantingut automàticament per Shitstudio i no s'espera "
 "que els usuaris l'editin."
 
 #: ../../appendix/files-and-directories.rst:107
@@ -272,13 +272,13 @@ msgstr "Fitxer de registre"
 #: ../../appendix/files-and-directories.rst:108
 #, fuzzy
 msgid ""
-"Zrythm will write to a log file on each run inside the :file:`log` "
-"subdirectory under the :ref:`Zrythm user path <configuration/preferences:"
-"Zrythm User Path>`. The filename will contain the current date and time, for "
+"Shitstudio will write to a log file on each run inside the :file:`log` "
+"subdirectory under the :ref:`Shitstudio user path <configuration/preferences:"
+"Shitstudio User Path>`. The filename will contain the current date and time, for "
 "example :file:`log_2020-06-26_15-34-19.log`."
 msgstr ""
-"Zrythm escriurà a un fitxer de registre de cada execució dins el "
-"subdirectori :file:`log` sota el :term:`Zrythm user path`. El nom del fitxer "
+"Shitstudio escriurà a un fitxer de registre de cada execució dins el "
+"subdirectori :file:`log` sota el :term:`Shitstudio user path`. El nom del fitxer "
 "contindrà la data i l'hora actuals, per exemple :file:"
 "`log_2020-06-26_15-34-19.log`."
 
@@ -305,7 +305,7 @@ msgstr "Pad d'acords"
 #: ../../plugins-files/audio-midi-files/overview.rst:7
 #: ../../scripting/overview.rst:7 ../../theming/overview.rst:10
 #: ../../tracks/overview.rst:7 ../../tracks/tracklist.rst:10
-#: ../../zrythm-interface/overview.rst:7
+#: ../../shitstudio-interface/overview.rst:7
 msgid "Overview"
 msgstr "Resum"
 
@@ -335,10 +335,10 @@ msgstr "Predefinits"
 
 #: ../../chords-and-scales/chord-pad.rst:25
 msgid ""
-"Zrythm comes with pre-installed chord presets, and it also allows you to "
+"Shitstudio comes with pre-installed chord presets, and it also allows you to "
 "generate chord presets from scales, or even save your own."
 msgstr ""
-"Zrythm ve amb valors predefinits d'acords preinstal·lats i també et permet "
+"Shitstudio ve amb valors predefinits d'acords preinstal·lats i també et permet "
 "generar valors predefinits d'acords a partir d'escales o fins i tot desar "
 "els teus."
 
@@ -348,11 +348,11 @@ msgstr "Paquets predefinits"
 
 #: ../../chords-and-scales/chord-pad.rst:32
 msgid ""
-"A list of preset packs and presets is found in the :ref:`Right Panel <zrythm-"
+"A list of preset packs and presets is found in the :ref:`Right Panel <shitstudio-"
 "interface/right-panel:Right Panel>` under :guilabel:`Chord Preset Browser`."
 msgstr ""
 "Una llista de paquets i valors predefinits es troba al :ref:`quadre dret "
-"<zrythm-interface/right-panel:Right Panel>` a :guilabel:`Chord Preset "
+"<shitstudio-interface/right-panel:Right Panel>` a :guilabel:`Chord Preset "
 "Browser`."
 
 #: ../../chords-and-scales/chord-pad.rst:39
@@ -395,9 +395,9 @@ msgstr "Paquets estàndard"
 
 #: ../../chords-and-scales/chord-pad.rst:58
 msgid ""
-"Zrythm comes with some standard packs that cannot be renamed or deleted."
+"Shitstudio comes with some standard packs that cannot be renamed or deleted."
 msgstr ""
-"Zrythm inclou alguns paquets estàndard que no es poden canviar de nom ni "
+"Shitstudio inclou alguns paquets estàndard que no es poden canviar de nom ni "
 "suprimir."
 
 #: ../../chords-and-scales/chord-pad.rst:62
@@ -604,11 +604,11 @@ msgstr "Connectant dispositius MIDI i àudio"
 
 #: ../../configuration/device-setup.rst:15
 msgid ""
-"Zrythm will auto-connect to the devices specified in the :ref:`Preferences "
+"Shitstudio will auto-connect to the devices specified in the :ref:`Preferences "
 "<configuration/preferences:Preferences>` and make these devices available "
 "in :ref:`track inputs <tracks/inspector-page:Inputs>` and other places."
 msgstr ""
-"Zrythm es connectarà automàticament als dispositius especificats a :ref:"
+"Shitstudio es connectarà automàticament als dispositius especificats a :ref:"
 "`Preferències <configuration/preferences:Preferences>` i farà que aquests "
 "dispositius estiguin disponibles a les :ref:`entrades de pista <tracks/"
 "inspector-page:Inputs>` i altres llocs."
@@ -619,11 +619,11 @@ msgstr "JACK/PipeWire"
 
 #: ../../configuration/device-setup.rst:25
 msgid ""
-"Zrythm exposes ports to JACK (or PipeWire) when using the JACK audio and "
+"Shitstudio exposes ports to JACK (or PipeWire) when using the JACK audio and "
 "MIDI backend. These ports can be viewed using a tool like `Qjackctl <https://"
 "qjackctl.sourceforge.io/>`_."
 msgstr ""
-"Zrythm exposa els ports a JACK (o PipeWire) quan s'utilitza l'àudio JACK i "
+"Shitstudio exposa els ports a JACK (o PipeWire) quan s'utilitza l'àudio JACK i "
 "el rerefons MIDI. Aquests ports es poden veure amb una eina com `Qjackctl "
 "<https://qjackctl.sourceforge.io/>`_."
 
@@ -633,20 +633,20 @@ msgstr "Connexions de dispositius a Qjackctl"
 
 #: ../../configuration/device-setup.rst:35
 msgid ""
-"Zrythm will manage hardware connections on its own, so users are not "
+"Shitstudio will manage hardware connections on its own, so users are not "
 "expected to have to use such a patchbay to route MIDI/audio devices, however "
-"such a tool can be used to route signals from other apps into Zrythm to "
-"record their output, or to route the output of Zrythm into other JACK apps."
+"such a tool can be used to route signals from other apps into Shitstudio to "
+"record their output, or to route the output of Shitstudio into other JACK apps."
 msgstr ""
-"Zrythm gestionarà les connexions de maquinari per si mateix, de manera que "
+"Shitstudio gestionarà les connexions de maquinari per si mateix, de manera que "
 "no s'espera que els usuaris hagin d'utilitzar aquest patchbay per a "
 "encaminar dispositius MIDI/àudio, però aquesta eina es pot utilitzar per a "
-"encaminar senyals d'altres aplicacions a Zrythm per a gravar la seva sortida "
-"o encaminar la sortida de Zrythm a altres aplicacions JACK."
+"encaminar senyals d'altres aplicacions a Shitstudio per a gravar la seva sortida "
+"o encaminar la sortida de Shitstudio a altres aplicacions JACK."
 
 #: ../../configuration/device-setup.rst:42
-msgid "Any connections made externally will not be remembered by Zrythm."
-msgstr "Zrythm no recordarà cap connexió feta externament."
+msgid "Any connections made externally will not be remembered by Shitstudio."
+msgstr "Shitstudio no recordarà cap connexió feta externament."
 
 #: ../../configuration/device-setup.rst:46
 msgid "MIDI Bindings"
@@ -658,13 +658,13 @@ msgstr "Creació de vinculacions"
 
 #: ../../configuration/device-setup.rst:51
 msgid ""
-"MIDI device controls can be mapped to controls inside Zrythm (on controls "
+"MIDI device controls can be mapped to controls inside Shitstudio (on controls "
 "that support it). After enabling a device in the :ref:`Preferences "
 "<configuration/preferences:Preferences>`, a mapping can be created by right-"
 "clicking on eligible controls and selecting :guilabel:`MIDI learn`."
 msgstr ""
 "Els controls del dispositiu MIDI es poden assignar als controls dins de "
-"Zrythm (en els controls que ho admeten). Després d'habilitar un dispositiu "
+"Shitstudio (en els controls que ho admeten). Després d'habilitar un dispositiu "
 "a :ref:`Preferències <configuration/preferences:Preferences>`, es pot crear "
 "un mapa clicant amb el botó dret sobre els controls elegibles i "
 "seleccionant :guilabel:`MIDI learn`."
@@ -700,10 +700,10 @@ msgstr "Gestió de vinculacions"
 #: ../../configuration/device-setup.rst:78
 msgid ""
 "Device mappings (bindings) can be found under the :guilabel:`Bindings` tab "
-"in the :ref:`main panel <zrythm-interface/main-panel:Main Panel>`."
+"in the :ref:`main panel <shitstudio-interface/main-panel:Main Panel>`."
 msgstr ""
 "Els mapes de dispositius (enllaços) es poden trobar a la pestanya :guilabel:"
-"`Bindings` al :ref:`quadre principal <zrythm-interface/main-panel:Main "
+"`Bindings` al :ref:`quadre principal <shitstudio-interface/main-panel:Main "
 "Panel>`."
 
 #: ../../configuration/device-setup.rst:86
@@ -723,17 +723,17 @@ msgstr "Configuració"
 
 #: ../../configuration/preferences.rst:11
 #: ../../plugins-files/audio-midi-files/file-browser.rst:99
-#: ../../zrythm-interface/main-toolbar.rst:61
+#: ../../shitstudio-interface/main-toolbar.rst:61
 msgid "Preferences"
 msgstr "Preferències"
 
 #: ../../configuration/preferences.rst:13
 #, fuzzy
 msgid ""
-"Zrythm has a Preferences dialog containing all of the global settings that "
+"Shitstudio has a Preferences dialog containing all of the global settings that "
 "can be accessed by clicking the gear icon or with :kbd:`Control-,`"
 msgstr ""
-"Zrythm té un diàleg de preferències que conté tots els paràmetres globals "
+"Shitstudio té un diàleg de preferències que conté tots els paràmetres globals "
 "als quals es pot accedir en clicar la icona de roda dentada o amb :kbd:"
 "`Control-Shift-p`"
 
@@ -754,18 +754,18 @@ msgstr ""
 
 #: ../../configuration/preferences.rst:27
 #, fuzzy
-msgid "Zrythm must be restarted for some changes to take effect."
-msgstr "Zrythm s'ha de reiniciar perquè els canvis tinguin efecte."
+msgid "Shitstudio must be restarted for some changes to take effect."
+msgstr "Shitstudio s'ha de reiniciar perquè els canvis tinguin efecte."
 
 #: ../../configuration/preferences.rst:29
 #, fuzzy
 msgid ""
-"Zrythm stores these preferences using the GSettings mechanism, which comes "
+"Shitstudio stores these preferences using the GSettings mechanism, which comes "
 "with the ``gsettings`` command for changing settings from the command line, "
 "or the optional GUI tool `dconf-editor <https://wiki.gnome.org/Apps/"
 "DconfEditor>`_."
 msgstr ""
-"Zrythm emmagatzema la major part de la seva configuració mitjançant el "
+"Shitstudio emmagatzema la major part de la seva configuració mitjançant el "
 "mecanisme GSettings, que ve amb l'ordre ``gsettings`` per a canviar la "
 "configuració des de la línia d'ordres, o l'eina GUI opcional `dconf-editor "
 "<https://wiki.gnome.org/Apps/DconfEditor>`_."
@@ -774,13 +774,13 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Normally, you shouldn't need to access any of these settings this way and it "
-"is not recommended to edit them this way as Zrythm validates some settings "
-"before it saves them (Zrythm also uses some settings internally), but this "
+"is not recommended to edit them this way as Shitstudio validates some settings "
+"before it saves them (Shitstudio also uses some settings internally), but this "
 "can be useful for debugging problems."
 msgstr ""
 "Normalment, no hauríes d'accedir a cap d'aquests paràmetres, ja que la "
-"majoria es troben a la IU de Zrythm, i no es recomana editar-los, ja que "
-"Zrythm valida alguns paràmetres abans de desar-los o utilitzar-los "
+"majoria es troben a la IU de Shitstudio, i no es recomana editar-los, ja que "
+"Shitstudio valida alguns paràmetres abans de desar-los o utilitzar-los "
 "internament."
 
 #: ../../configuration/preferences.rst:42
@@ -815,19 +815,19 @@ msgstr ""
 
 #: ../../configuration/preferences.rst:61
 #, fuzzy
-msgid "Zrythm User Path"
-msgstr "Camí d'usuari de Zrythm"
+msgid "Shitstudio User Path"
+msgstr "Camí d'usuari de Shitstudio"
 
 #: ../../configuration/preferences.rst:63
 #, fuzzy
 msgid ""
-"This is the path where Zrythm will save user data, such as projects, "
-"temporary files, presets and exported audio. The default is :file:`zrythm` "
+"This is the path where Shitstudio will save user data, such as projects, "
+"temporary files, presets and exported audio. The default is :file:`shitstudio` "
 "under"
 msgstr ""
-"El camí on Zrythm desarà les dades de l'usuari, com ara projectes, fitxers "
+"El camí on Shitstudio desarà les dades de l'usuari, com ara projectes, fitxers "
 "temporals, predefinits i àudio exportat. El valor per defecte és :file:"
-"`zrythm` sota"
+"`shitstudio` sota"
 
 #: ../../configuration/preferences.rst:66
 msgid ""
@@ -851,12 +851,12 @@ msgstr "Selecció de rerefons"
 #: ../../configuration/preferences.rst:76
 msgid ""
 "The audio/MIDI backend in under :menuselection:`General --> Engine` controls "
-"which audio engine implementation Zrythm will use to receive input from and "
+"which audio engine implementation Shitstudio will use to receive input from and "
 "send output to devices. :term:`JACK`/JACK MIDI is the recommended backend "
 "combination on all systems."
 msgstr ""
 "El rerefons d'àudio/MIDI a :menuselection:`General --> Engine` controla "
-"quina implementació del motor d'àudio utilitzarà Zrythm per a rebre entrada "
+"quina implementació del motor d'àudio utilitzarà Shitstudio per a rebre entrada "
 "i enviar sortida als dispositius. :term:`JACK`/JACK MIDI és la combinació de "
 "rerefons recomanada en tots els sistemes."
 
@@ -876,9 +876,9 @@ msgstr ""
 "Engine`."
 
 #: ../../configuration/preferences.rst:92
-msgid "Zrythm will ignore input from any devices not explicitly enabled."
+msgid "Shitstudio will ignore input from any devices not explicitly enabled."
 msgstr ""
-"Zrythm ignorarà l'entrada de qualsevol dispositiu que no estigui habilitat "
+"Shitstudio ignorarà l'entrada de qualsevol dispositiu que no estigui habilitat "
 "explícitament."
 
 #: ../../configuration/preferences.rst:95
@@ -898,17 +898,17 @@ msgstr ""
 
 #: ../../configuration/preferences.rst:103
 msgid ""
-"The undo history is saved inside Zrythm projects, so you can still undo even "
-"after you load the project in a new instance of Zrythm."
+"The undo history is saved inside Shitstudio projects, so you can still undo even "
+"after you load the project in a new instance of Shitstudio."
 msgstr ""
-"L'historial de desfer es desa dins de projectes Zrythm, de manera que encara "
+"L'historial de desfer es desa dins de projectes Shitstudio, de manera que encara "
 "pots desfer fins i tot després de carregar el projecte en una nova instància "
-"de Zrythm."
+"de Shitstudio."
 
 #: ../../configuration/preferences.rst:107
 msgid ""
 "Consider this functionality temporary/short-term. Do not rely long-term on "
-"this functionality as Zrythm may drop the undo history when upgrading "
+"this functionality as Shitstudio may drop the undo history when upgrading "
 "projects to newer versions (due to compatibility reasons, or to fix bugs)."
 msgstr ""
 
@@ -928,11 +928,11 @@ msgstr "Desament de còpia de seguretat"
 
 #: ../../configuration/preferences.rst:117
 msgid ""
-"Zrythm can save backups automatically while working on a project. You can "
+"Shitstudio can save backups automatically while working on a project. You can "
 "specify the interval to do this, in minutes, under :menuselection:`Projects "
 "--> General`. To disable auto-save, set the interval to 0."
 msgstr ""
-"Zrythm pot desar còpies de seguretat automàticament mentre treballa en un "
+"Shitstudio pot desar còpies de seguretat automàticament mentre treballa en un "
 "projecte. Pots especificar l'interval per fer-ho, en minuts, a :"
 "menuselection:`Projects --> General`. Per a desactivar l'emmagatzematge "
 "automàtic, posa l'interval a 0."
@@ -955,22 +955,22 @@ msgstr "Restablir els paràmetres de fàbrica"
 
 #: ../../configuration/preferences.rst:132
 msgid ""
-"There is an option to reset Zrythm to its default settings under :"
+"There is an option to reset Shitstudio to its default settings under :"
 "menuselection:`General --> Other`."
 msgstr ""
-"Hi ha una opció per a restablir Zrythm a la seva configuració predeterminada "
+"Hi ha una opció per a restablir Shitstudio a la seva configuració predeterminada "
 "a :menuselection:`General --> Other`."
 
 #: ../../configuration/preferences.rst:135
 #, fuzzy
 msgid ""
-"This behaves similarly to :option:`zrythm --reset-to-factory` on the command "
+"This behaves similarly to :option:`shitstudio --reset-to-factory` on the command "
 "line."
 msgstr ""
-"Això es comporta de manera semblant a :option:`zrythm --reset-to-factory`."
+"Això es comporta de manera semblant a :option:`shitstudio --reset-to-factory`."
 
 #: ../../configuration/shortcuts.rst:7
-#: ../../zrythm-interface/main-toolbar.rst:63
+#: ../../shitstudio-interface/main-toolbar.rst:63
 msgid "Shortcuts"
 msgstr "Dreceres"
 
@@ -1033,11 +1033,11 @@ msgstr "Disseny web"
 
 #: ../../contributing/overview.rst:20
 msgid ""
-"You are welcome to help us improve the looks and usability of the Zrythm "
+"You are welcome to help us improve the looks and usability of the Shitstudio "
 "website. Please get in touch with us to discuss."
 msgstr ""
 "Et convidem a ajudar-nos a millorar l'aspecte i la usabilitat del lloc web "
-"de Zrythm. Posa't en contacte amb nosaltres per a discutir-ho."
+"de Shitstudio. Posa't en contacte amb nosaltres per a discutir-ho."
 
 #: ../../contributing/overview.rst:25
 msgid "Artwork and Themes"
@@ -1046,13 +1046,13 @@ msgstr "Obres d'art i temes"
 #: ../../contributing/overview.rst:26
 #, fuzzy
 msgid ""
-"Zrythm is CSS themable and also makes use of many icons, some customized and "
+"Shitstudio is CSS themable and also makes use of many icons, some customized and "
 "some borrowed from other themes. If you would like to contribute artwork "
 "such as icons you can start by creating your own themes and icons as "
 "discussed in :ref:`theming/overview:Icon Themes` and :ref:`theming/overview:"
 "CSS`."
 msgstr ""
-"Zrythm és utilitzable CSS i també fa ús de moltes icones, algunes "
+"Shitstudio és utilitzable CSS i també fa ús de moltes icones, algunes "
 "personalitzades i algunes manllevades d'altres temes. Si vols contribuir amb "
 "obres d'art com ara icones, pots començar creant els teus propis temes i "
 "icones tal com es discuteix a :ref:`icon-themes` i :ref:`css`."
@@ -1064,23 +1064,23 @@ msgstr "Provant"
 #: ../../contributing/overview.rst:35
 #, fuzzy
 msgid ""
-"You are welcome to join us in testing the latest features in Zrythm and "
-"reporting bugs and feedback on `GitLab <https://gitlab.zrythm.org/zrythm/"
-"zrythm/-/issues>`_."
+"You are welcome to join us in testing the latest features in Shitstudio and "
+"reporting bugs and feedback on `GitLab <https://gitlab.shitstudio.org/shitstudio/"
+"shitstudio/-/issues>`_."
 msgstr ""
 "Et convidem a unir-te a nosaltres per a provar les últimes funcionalitats de "
-"Zrythm i informar d'errors i comentaris a `Sourcehut <https://todo.sr.ht/"
+"Shitstudio i informar d'errors i comentaris a `Sourcehut <https://todo.sr.ht/"
 "~alextee>`_."
 
 #: ../../contributing/overview.rst:39
 #, fuzzy
 msgid ""
 "The latest development branch for new features is ``development`` in our "
-"`git repository <https://gitlab.zrythm.org/zrythm/zrythm>`_."
+"`git repository <https://gitlab.shitstudio.org/shitstudio/shitstudio>`_."
 msgstr ""
 "L'última branca de desenvolupament per a noves funcionalitats és "
-"``development `` en el nostre `git repository <https://git.zrythm.org/zrythm/"
-"zrythm>`_."
+"``development `` en el nostre `git repository <https://git.shitstudio.org/shitstudio/"
+"shitstudio>`_."
 
 #: ../../contributing/overview.rst:43
 msgid ":ref:`contributing/reporting-bugs:Reporting Bugs`"
@@ -1109,18 +1109,18 @@ msgstr "Traducció"
 
 #: ../../contributing/overview.rst:56
 msgid ""
-"Zrythm is available for translation at `Weblate <https://hosted.weblate.org/"
-"engage/zrythm/?utm_source=widget>`_."
+"Shitstudio is available for translation at `Weblate <https://hosted.weblate.org/"
+"engage/shitstudio/?utm_source=widget>`_."
 msgstr ""
-"Zrythm està disponible per a la seva traducció a `Weblate <https://hosted."
-"weblate.org/engage/zrythm/?utm_source=widget>`_."
+"Shitstudio està disponible per a la seva traducció a `Weblate <https://hosted."
+"weblate.org/engage/shitstudio/?utm_source=widget>`_."
 
 #: ../../contributing/overview.rst:59
 msgid ""
-"The Zrythm translation project contains the translations for the Zrythm "
+"The Shitstudio translation project contains the translations for the Shitstudio "
 "program, the website, the accounts site, and sections of this manual."
 msgstr ""
-"El projecte de traducció Zrythm conté les traduccions del programa Zrythm, "
+"El projecte de traducció Shitstudio conté les traduccions del programa Shitstudio, "
 "el lloc web, el lloc de comptes i seccions d'aquest manual."
 
 #: ../../contributing/overview.rst:63
@@ -1137,12 +1137,12 @@ msgstr ""
 
 #: ../../contributing/overview.rst:70
 msgid ""
-"Zrythm contains terminology similar to existing audio software. You may find "
+"Shitstudio contains terminology similar to existing audio software. You may find "
 "it useful to borrow terms from them. See the `Cubase Pro Artist manual "
 "<https://steinberg.help/cubase_pro_artist/v9/fr/>`_ for example (replace "
 "`fr` in the URL with your language code)."
 msgstr ""
-"Zrythm conté una terminologia semblant al programari d'àudio existent. És "
+"Shitstudio conté una terminologia semblant al programari d'àudio existent. És "
 "possible que et resulti útil demanar termes en préstec. Consulta el manual "
 "`Cubase Pro Artist manual <https://steinberg.help/cubase_pro_artist/v9/fr/"
 ">`_ per exemple (substituint `fr` a la URL amb el teu codi d'idioma)."
@@ -1227,16 +1227,16 @@ msgstr ""
 "petita o gran és apreciada i ajuda a mantenir el desenvolupament continu:"
 
 #: ../../contributing/overview.rst:157
-msgid "`LiberaPay <https://liberapay.com/Zrythm>`_"
-msgstr "`LiberaPay <https://liberapay.com/Zrythm>`_"
+msgid "`LiberaPay <https://liberapay.com/Shitstudio>`_"
+msgstr "`LiberaPay <https://liberapay.com/Shitstudio>`_"
 
 #: ../../contributing/overview.rst:158
-msgid "`PayPal <https://paypal.me/zrythm>`_"
-msgstr "`PayPal <https://paypal.me/zrythm>`_"
+msgid "`PayPal <https://paypal.me/shitstudio>`_"
+msgstr "`PayPal <https://paypal.me/shitstudio>`_"
 
 #: ../../contributing/overview.rst:159
-msgid "`Open Collective <https://opencollective.com/zrythm>`_"
-msgstr "`Open Collective <https://opencollective.com/zrythm>`_"
+msgid "`Open Collective <https://opencollective.com/shitstudio>`_"
+msgstr "`Open Collective <https://opencollective.com/shitstudio>`_"
 
 #: ../../contributing/overview.rst:161
 msgid "We also accept cryptocurrency donations at the following addresses:"
@@ -1244,10 +1244,10 @@ msgstr "També acceptem donacions de criptomoneda a les següents adreces:"
 
 #: ../../contributing/overview.rst:170
 msgid ""
-"Alternatively, you can `purchase a Zrythm installer <https://www.zrythm.org/"
+"Alternatively, you can `purchase a Shitstudio installer <https://www.shitstudio.org/"
 "en/download.html>`_."
 msgstr ""
-"Alternativament, pots `comprar un instal·lador Zrythm <https://www.zrythm."
+"Alternativament, pots `comprar un instal·lador Shitstudio <https://www.shitstudio."
 "org/en/download.html>`_."
 
 #: ../../contributing/reporting-bugs.rst:7
@@ -1302,8 +1302,8 @@ msgid "steps to reproduce the problem"
 msgstr "passos per a reproduir el problema"
 
 #: ../../contributing/reporting-bugs.rst:27
-msgid "OS and Zrythm version information"
-msgstr "Informació de la versió del sistema operatiu i la del Zrythm"
+msgid "OS and Shitstudio version information"
+msgstr "Informació de la versió del sistema operatiu i la del Shitstudio"
 
 #: ../../contributing/reporting-bugs.rst:28
 msgid "last 100 lines of the log file"
@@ -1341,12 +1341,12 @@ msgstr "Descripció del problema"
 msgid ""
 "You should include as many details as possible to help us understand and "
 "reproduce the problem, otherwise we can't do anything about it. `Here is an "
-"example <https://gitlab.zrythm.org/zrythm/zrythm/-/issues/4202>`_ of a good "
+"example <https://gitlab.shitstudio.org/shitstudio/shitstudio/-/issues/4202>`_ of a good "
 "bug description:"
 msgstr ""
 "Hauríes d'incloure el màxim de detalls possibles per ajudar-nos a entendre i "
 "reproduir el problema, en cas contrari no podrem fer-hi res. `Aquí tens un "
-"exemple <https://gitlab.zrythm.org/zrythm/zrythm/-/issues/4202>`_ d'una bona "
+"exemple <https://gitlab.shitstudio.org/shitstudio/shitstudio/-/issues/4202>`_ d'una bona "
 "descripció d'error:"
 
 #: ../../contributing/reporting-bugs.rst:51
@@ -1410,21 +1410,21 @@ msgid "Delete the 2nd note"
 msgstr "Suprimir la connexió"
 
 #: ../../contributing/reporting-bugs.rst:72
-msgid "Zrythm freezes"
-msgstr "Executable Zrythm"
+msgid "Shitstudio freezes"
+msgstr "Executable Shitstudio"
 
 #: ../../contributing/reporting-bugs.rst:75
-msgid "OS and Zrythm Version Information"
-msgstr "Informació de la versió del sistema operatiu i la del Zrythm"
+msgid "OS and Shitstudio Version Information"
+msgstr "Informació de la versió del sistema operatiu i la del Shitstudio"
 
 #: ../../contributing/reporting-bugs.rst:77
 msgid ""
-"You can copy the Zrythm version from the About dialog or (preferred) use "
-"the :option:`--version option <zrythm --version>` when launching Zrythm in a "
+"You can copy the Shitstudio version from the About dialog or (preferred) use "
+"the :option:`--version option <shitstudio --version>` when launching Shitstudio in a "
 "terminal."
 msgstr ""
-"Pots copiar la versió de Zrythm des del diàleg Quant a o (preferit) "
-"utilitzar l'opció :option:`--version <zrythm --version>` quan iniciïs Zrythm "
+"Pots copiar la versió de Shitstudio des del diàleg Quant a o (preferit) "
+"utilitzar l'opció :option:`--version <shitstudio --version>` quan iniciïs Shitstudio "
 "en un terminal."
 
 #: ../../contributing/reporting-bugs.rst:83
@@ -1471,7 +1471,7 @@ msgid ""
 msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:109
-msgid "List of Zrythm issues"
+msgid "List of Shitstudio issues"
 msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:111
@@ -1545,10 +1545,10 @@ msgstr "Errors lleus"
 
 #: ../../contributing/reporting-bugs.rst:147
 msgid ""
-"In this case Zrythm will display a bug report dialog. Please follow the "
+"In this case Shitstudio will display a bug report dialog. Please follow the "
 "instructions in this dialog to report the issue."
 msgstr ""
-"En aquest cas, Zrythm mostrarà un diàleg d'informe d'error. Si us plau, "
+"En aquest cas, Shitstudio mostrarà un diàleg d'informe d'error. Si us plau, "
 "segueix les instruccions d'aquest diàleg per a informar del problema."
 
 #: ../../contributing/reporting-bugs.rst:151
@@ -1558,11 +1558,11 @@ msgstr "Corbes"
 
 #: ../../contributing/reporting-bugs.rst:153
 msgid ""
-"If Zrythm crashed, then a bug report dialog may not be shown or the log file "
+"If Shitstudio crashed, then a bug report dialog may not be shown or the log file "
 "may not contain enough information to help us fix the issue. In this case, "
 "please follow the steps below to generate a core dump or a backtrace."
 msgstr ""
-"Si Zrythm falla, és possible que no es mostri un diàleg d'informe d'error o "
+"Si Shitstudio falla, és possible que no es mostri un diàleg d'informe d'error o "
 "que el fitxer de registre no contingui prou informació per ajudar-nos a "
 "solucionar el problema. En aquest cas, si us plau, segueix els passos "
 "següents per a generar un abocament de nucli o una traça inversa."
@@ -1586,12 +1586,12 @@ msgid ""
 "The following steps apply to systemd users (the vast majority of GNU/Linux "
 "users). For non-systemd users, you can usually obtain the core file in the "
 "current directory after running the first 2 commands below and running "
-"Zrythm until it crashes."
+"Shitstudio until it crashes."
 msgstr ""
 "Els passos següents s'apliquen als usuaris de systemd (la gran majoria dels "
 "usuaris de GNU/Linux). Per als usuaris que no són de sistema, normalment "
 "poden obtenir el fitxer principal al directori actual després d'executar les "
-"2 primeres ordres a continuació i executar Zrythm fins que es bloquegi."
+"2 primeres ordres a continuació i executar Shitstudio fins que es bloquegi."
 
 #: ../../contributing/reporting-bugs.rst:171
 msgid "First, enable core dumps:"
@@ -1604,11 +1604,11 @@ msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:183
 msgid ""
-"Run Zrythm and make it crash. An intermediate core dump file should now be "
+"Run Shitstudio and make it crash. An intermediate core dump file should now be "
 "generated in :file:`/var/lib/systemd/coredump`. Use ``coredumpctl`` to "
 "verify:"
 msgstr ""
-"Executa Zrythm i fes que s'estavelli. Ara s'hauria de generar un fitxer "
+"Executa Shitstudio i fes que s'estavelli. Ara s'hauria de generar un fitxer "
 "d'abocament del nucli intermedi a :file:`/var/lib/systemd/coredump`. "
 "Utilitza ``coredumpctl`` per a verificar:"
 
@@ -1677,8 +1677,8 @@ msgstr ""
 
 #: ../../contributing/reporting-bugs.rst:240
 msgid ""
-"Then, run :file:`C:\\Program Files\\Zrythm\\bin\\zrythm_debug_gdb.exe` and "
-"make it crash. When Zrythm crashes, you will see a Dr. Mingw window appear "
+"Then, run :file:`C:\\Program Files\\Shitstudio\\bin\\shitstudio_debug_gdb.exe` and "
+"make it crash. When Shitstudio crashes, you will see a Dr. Mingw window appear "
 "on the screen with error details."
 msgstr ""
 
@@ -1703,9 +1703,9 @@ msgid "Credits"
 msgstr "Crèdits"
 
 #: ../../credits/intro.rst:7
-msgid "This section lists the original contributors to Zrythm project."
+msgid "This section lists the original contributors to Shitstudio project."
 msgstr ""
-"Aquesta secció enumera els col·laboradors originals del projecte Zrythm."
+"Aquesta secció enumera els col·laboradors originals del projecte Shitstudio."
 
 #: ../../credits/intro.rst:11
 msgid "Authors"
@@ -1850,11 +1850,11 @@ msgstr "Editor d'automatització"
 #: ../../editing/automation-editor.rst:18
 msgid ""
 "The automation arranger contains automation points drawn as circles and "
-"curves connecting them. During playback, Zrythm will interpolate the value "
+"curves connecting them. During playback, Shitstudio will interpolate the value "
 "of the control being automated based on the curve."
 msgstr ""
 "L'arranjador d'automatització conté punts d'automatització dibuixats com a "
-"cercles i corbes que els connecten. Durant la reproducció, Zrythm "
+"cercles i corbes que els connecten. Durant la reproducció, Shitstudio "
 "interpolarà el valor del control que s'està automatitzant en funció de la "
 "corba."
 
@@ -1909,7 +1909,7 @@ msgid "Pulse wave."
 msgstr "Ona de pulsació."
 
 #: ../../editing/automation-editor.rst:42 ../../editing/editor-toolbars.rst:256
-#: ../../zrythm-interface/right-panel.rst:24
+#: ../../shitstudio-interface/right-panel.rst:24
 msgid "Todo"
 msgstr "Pendent"
 
@@ -1988,11 +1988,11 @@ msgstr "Desfer / refer"
 #: ../../editing/common-operations.rst:15
 #, fuzzy
 msgid ""
-"Most actions in Zrythm are undoable, which means that you can go back to the "
+"Most actions in Shitstudio are undoable, which means that you can go back to the "
 "state before that action was made, or you can come back to a state that "
 "you've undone from."
 msgstr ""
-"La majoria de les accions a Zrythm es poden desfer, el que significa que "
+"La majoria de les accions a Shitstudio es poden desfer, el que significa que "
 "pots tornar a l'estat abans que es fes aquesta acció, o pots tornar a un "
 "estat del qual desfàs."
 
@@ -2000,14 +2000,14 @@ msgstr ""
 #, fuzzy
 msgid ""
 "For example, if you create a MIDI note and press undo, the MIDI note will be "
-"deleted (Zrythm goes back into the state where the MIDI note did not exist). "
-"Pressing the :guilabel:`Redo` button in the :ref:`main toolbar <zrythm-"
+"deleted (Shitstudio goes back into the state where the MIDI note did not exist). "
+"Pressing the :guilabel:`Redo` button in the :ref:`main toolbar <shitstudio-"
 "interface/main-toolbar:Main Toolbar>` will create the note again, and you "
 "can go back between :guilabel:`Undo` and :guilabel:`Redo` as many times as "
 "you want."
 msgstr ""
 "Per exemple, si crees una nota MIDI i prems Desfer, es suprimirà la nota "
-"MIDI (Zrythm torna a l'estat on la nota MIDI no existia). Prement el botó :"
+"MIDI (Shitstudio torna a l'estat on la nota MIDI no existia). Prement el botó :"
 "guilabel:`Redo` es tornarà a crear la nota, i pots tornar entre :guilabel:"
 "`Undo` i :guilabel:`Redo` tantes vegades com vulguis."
 
@@ -2191,7 +2191,7 @@ msgstr ""
 
 #: ../../editing/common-operations.rst:123
 msgid ""
-"Zrythm also supports two-finger scroll on mousepads (like on laptops) to pan "
+"Shitstudio also supports two-finger scroll on mousepads (like on laptops) to pan "
 "views."
 msgstr ""
 
@@ -2213,12 +2213,12 @@ msgstr "Eines d'edició"
 #: ../../editing/edit-tools.rst:9
 msgid ""
 "When working in each editor or arranger, you will most likely be using the "
-"cursor tools provided by Zrythm to create, edit and delete objects. Each "
-"cursor signifies a separate tool, and Zrythm offers the following tools."
+"cursor tools provided by Shitstudio to create, edit and delete objects. Each "
+"cursor signifies a separate tool, and Shitstudio offers the following tools."
 msgstr ""
 "Quan treballis en cada editor o arranjador, és probable que utilitzis les "
-"eines de cursor proporcionades per Zrythm per a crear, editar i suprimir "
-"objectes. Cada cursor significa una eina separada, i Zrythm ofereix les "
+"eines de cursor proporcionades per Shitstudio per a crear, editar i suprimir "
+"objectes. Cada cursor significa una eina separada, i Shitstudio ofereix les "
 "eines següents."
 
 #: ../../editing/edit-tools.rst:19
@@ -2791,10 +2791,10 @@ msgstr "Seguiment del capçal de reproducció"
 
 #: ../../editing/editor-toolbars.rst:99
 msgid ""
-"Zrythm includes functionality for forcing the playhead to remain inside the "
+"Shitstudio includes functionality for forcing the playhead to remain inside the "
 "visibile area during playback."
 msgstr ""
-"Zrythm inclou una funcionalitat per a forçar el capçal de reproducció a "
+"Shitstudio inclou una funcionalitat per a forçar el capçal de reproducció a "
 "romandre dins l'àrea visible durant la reproducció."
 
 #: ../../editing/editor-toolbars.rst:106
@@ -3161,7 +3161,7 @@ msgstr "Escoltar les notes"
 
 #: ../../editing/editor-toolbars.rst:264
 msgid ""
-"By default, Zrythm will only display MIDI notes in the selected region. "
+"By default, Shitstudio will only display MIDI notes in the selected region. "
 "Clicking the mask buton will *ghost* (display with less opacity) MIDI notes "
 "from other regions in the same track."
 msgstr ""
@@ -3298,10 +3298,10 @@ msgstr "Pots seleccionar i copiar el camí al diàleg."
 #: ../../editing/editor-toolbars.rst:329
 msgid ""
 "Once you've made your changes to the file, close the external app and press "
-"OK. Zrythm will then apply your changes to the selected audio part."
+"OK. Shitstudio will then apply your changes to the selected audio part."
 msgstr ""
 "Un cop hagis fet els canvis al fitxer, tanca l'aplicació externa i prem OK. "
-"Aleshores, Zrythm aplicarà els teus canvis a la part d'àudio seleccionada."
+"Aleshores, Shitstudio aplicarà els teus canvis a la part d'àudio seleccionada."
 
 #: ../../editing/editor-toolbars.rst:333
 msgid ""
@@ -3421,12 +3421,12 @@ msgstr "Arranjador MIDI amb notes"
 #: ../../editing/piano-roll.rst:79
 msgid ""
 "The MIDI arranger contains MIDI notes drawn as rectangles from their start "
-"position to their end position. Zrythm will send a MIDI note on signal when "
+"position to their end position. Shitstudio will send a MIDI note on signal when "
 "the start position of a note is reached, and a note off signal when the end "
 "position of a note is reached."
 msgstr ""
 "L'arranjador MIDI conté notes MIDI dibuixades com rectangles des de la seva "
-"posició inicial fins a la seva posició final. Zrythm enviarà una nota MIDI "
+"posició inicial fins a la seva posició final. Shitstudio enviarà una nota MIDI "
 "al senyal quan s'assoleixi la posició d'inici d'una nota, i una nota fora "
 "del senyal quan s'assoleixi la posició final d'una nota."
 
@@ -3491,12 +3491,12 @@ msgstr "Línia de temps"
 #: ../../editing/timeline.rst:12
 #, fuzzy
 msgid ""
-"Editing in the timeline is the most common workflow inside Zrythm. The "
+"Editing in the timeline is the most common workflow inside Shitstudio. The "
 "timeline section consists of the :ref:`tracklist <tracks/tracklist:"
 "Tracklist>` on the left and the ruler/arranger on the right, along with a "
 "timeline-specific toolbar at the top."
 msgstr ""
-"L'edició a la línia de temps és el flux de treball més comú dins de Zrythm. "
+"L'edició a la línia de temps és el flux de treball més comú dins de Shitstudio. "
 "La secció de la línia de temps consta de la llista de cançons a l'esquerra i "
 "el regle/arranjador a la dreta, juntament amb una barra d'eines específica "
 "de la línia de temps a la part superior."
@@ -4096,11 +4096,11 @@ msgstr "Àudio i MIDI"
 #: ../../exporting/audio-and-midi.rst:11
 msgid ""
 "The Export dialog below is used to export the project or part of the project "
-"into audio or MIDI files. It can be accessed by clicking :ref:`zrythm-"
+"into audio or MIDI files. It can be accessed by clicking :ref:`shitstudio-"
 "interface/main-toolbar:Export`."
 msgstr ""
 "El diàleg Exportar s'utilitza per a exportar el projecte o part del projecte "
-"a fitxers d'àudio o MIDI. S'hi pot accedir clicant a :ref:`zrythm-interface/"
+"a fitxers d'àudio o MIDI. S'hi pot accedir clicant a :ref:`shitstudio-interface/"
 "main-toolbar:Export`."
 
 #: ../../exporting/audio-and-midi.rst:19
@@ -4240,20 +4240,20 @@ msgstr "Gràfic d’encaminament"
 
 #: ../../exporting/routing-graph.rst:10
 msgid ""
-"Zrythm allows you to export its routing graph. This is useful for debugging "
-"and also helps visualizing the internals of Zrythm."
+"Shitstudio allows you to export its routing graph. This is useful for debugging "
+"and also helps visualizing the internals of Shitstudio."
 msgstr ""
-"Zrythm et permet exportar el seu gràfic d'encaminament. Això és útil per a "
-"la depuració i també ajuda a visualitzar els interns de Zrythm."
+"Shitstudio et permet exportar el seu gràfic d'encaminament. Això és útil per a "
+"la depuració i també ajuda a visualitzar els interns de Shitstudio."
 
 #: ../../exporting/routing-graph.rst:14
 #, fuzzy
 msgid ""
 "To export the routing graph, Select the :guilabel:`Export Graph` option in "
-"the hamburger menu in the :doc:`../zrythm-interface/main-toolbar`. The "
+"the hamburger menu in the :doc:`../shitstudio-interface/main-toolbar`. The "
 "routing graph can be exported as either a PNG image or a .dot graph."
 msgstr ""
-"Fent clic al botó :guilabel:`Export Graph` al :doc:`../zrythm-interface/main-"
+"Fent clic al botó :guilabel:`Export Graph` al :doc:`../shitstudio-interface/main-"
 "toolbar` es mostrarà la següent selecció. El gràfic d'encaminament es pot "
 "exportar com una imatge PNG o un gràfic .dot."
 
@@ -4279,19 +4279,19 @@ msgid "About"
 msgstr "Sobre"
 
 #: ../../getting-started/faq.rst:21
-msgid "What is Zrythm?"
-msgstr "Què és Zrythm?"
+msgid "What is Shitstudio?"
+msgstr "Què és Shitstudio?"
 
 #: ../../getting-started/faq.rst:23
 msgid ""
-"Zrythm is software for composing, recording, editing, arranging, mixing and "
+"Shitstudio is software for composing, recording, editing, arranging, mixing and "
 "mastering audio and MIDI data. Such software is commonly referred to as a "
-"digital audio workstation (DAW). Zrythm provides all the tools needed to "
+"digital audio workstation (DAW). Shitstudio provides all the tools needed to "
 "create entire tracks."
 msgstr ""
-"Zrythm és un programari per a compondre, gravar, editar, organitzar, mesclar "
+"Shitstudio és un programari per a compondre, gravar, editar, organitzar, mesclar "
 "i masteritzar dades d'àudio i MIDI. Aquest programari s'anomena habitualment "
-"estacions de treball d'àudio digital (DAW). Zrythm ofereix totes les eines "
+"estacions de treball d'àudio digital (DAW). Shitstudio ofereix totes les eines "
 "necessàries per a crear pistes senceres."
 
 #: ../../getting-started/faq.rst:29
@@ -4308,13 +4308,13 @@ msgstr "És gratuït?"
 
 #: ../../getting-started/faq.rst:74
 msgid ""
-"Zrythm is free as in *freedom* (:term:`Free software`). If you purchase a "
-"binary from us, there is a cost involved but you can also get Zrythm for "
+"Shitstudio is free as in *freedom* (:term:`Free software`). If you purchase a "
+"binary from us, there is a cost involved but you can also get Shitstudio for "
 "free as in *free beer* if you build it yourself or get it from a "
 "distribution."
 msgstr ""
-"Zrythm és gratuït *freedom* (:term:`Free software`). Si ens compreu un "
-"binari, hi ha un cost, però també podeu obtenir Zrythm de forma gratuïta com "
+"Shitstudio és gratuït *freedom* (:term:`Free software`). Si ens compreu un "
+"binari, hi ha un cost, però també podeu obtenir Shitstudio de forma gratuïta com "
 "*cervesa gratuïta* si el creeu vosaltres mateixos o l'obteniu d'una "
 "distribució."
 
@@ -4325,7 +4325,7 @@ msgstr "Quan es llançarà la v1?"
 #: ../../getting-started/faq.rst:82
 msgid ""
 "When all bugfixes and feature implementations under the `Version 1 milestone "
-"<https://gitlab.zrythm.org/zrythm/zrythm/-/issues?milestone_title=v1>`_ are "
+"<https://gitlab.shitstudio.org/shitstudio/shitstudio/-/issues?milestone_title=v1>`_ are "
 "completed."
 msgstr ""
 
@@ -4378,39 +4378,39 @@ msgstr ""
 
 #: ../../getting-started/faq.rst:109
 msgid ""
-"Zrythm contains code under AGPL/GPL which requires all source code "
+"Shitstudio contains code under AGPL/GPL which requires all source code "
 "(including source code of used libraries) to be disclosed, and therefore it "
 "is illegal to provide builds with ASIO support."
 msgstr ""
-"Zrythm conté codi sota AGPL/GPL que requereix que es divulgui tot el codi "
+"Shitstudio conté codi sota AGPL/GPL que requereix que es divulgui tot el codi "
 "font (inclòs el codi font de les biblioteques usades) i, per tant, és "
 "il·legal proporcionar compilacions amb suport ASIO."
 
 #: ../../getting-started/faq.rst:114
 msgid ""
-"However, Zrythm supports the JACK and RtAudio backends, which optionally "
+"However, Shitstudio supports the JACK and RtAudio backends, which optionally "
 "support ASIO. As we cannot distribute these libraries with ASIO support "
-"along with Zrythm, you must obtain them yourself (for example by building "
-"them from source with ASIO support) and make Zrythm use those."
+"along with Shitstudio, you must obtain them yourself (for example by building "
+"them from source with ASIO support) and make Shitstudio use those."
 msgstr ""
-"Tanmateix, Zrythm admet els rerefons jack i RtAudio, que opcionalment "
+"Tanmateix, Shitstudio admet els rerefons jack i RtAudio, que opcionalment "
 "admeten ASIO. Com que no podem distribuir aquestes biblioteques amb suport "
-"ASIO juntament amb Zrythm, has d'obtenir-les tu mateix (per exemple "
-"construint-les des del codi font amb suport ASIO) i fer que Zrythm les "
+"ASIO juntament amb Shitstudio, has d'obtenir-les tu mateix (per exemple "
+"construint-les des del codi font amb suport ASIO) i fer que Shitstudio les "
 "utilitzi."
 
 #: ../../getting-started/faq.rst:120
 msgid ""
-"Zrythm with ASIO support is NON-DISTRIBUTABLE. You may NOT copy or "
+"Shitstudio with ASIO support is NON-DISTRIBUTABLE. You may NOT copy or "
 "distribute builds including ASIO support to anyone else. The build is "
 "strictly for your own personal (private or commercial) use. For the same "
-"reasons, the Zrythm team cannot distribute builds of Zrythm including ASIO "
+"reasons, the Shitstudio team cannot distribute builds of Shitstudio including ASIO "
 "support."
 msgstr ""
-"Zrythm amb suport ASIO no és DISTRIBUÏBLE. NO pots copiar ni distribuir "
+"Shitstudio amb suport ASIO no és DISTRIBUÏBLE. NO pots copiar ni distribuir "
 "compilacions, inclòs el suport d'ASIO a ningú més. La construcció és "
 "estrictament per al teu ús personal (privat o comercial). Per les mateixes "
-"raons, l'equip de Zrythm no pot distribuir compilacions de Zrythm, inclòs el "
+"raons, l'equip de Shitstudio no pot distribuir compilacions de Shitstudio, inclòs el "
 "suport d'ASIO."
 
 #: ../../getting-started/getting-plugins.rst:9
@@ -4424,10 +4424,10 @@ msgstr "Complements"
 
 #: ../../getting-started/getting-plugins.rst:14
 msgid ""
-"Zrythm ships with a few bundled plugins to help users get started, but users "
+"Shitstudio ships with a few bundled plugins to help users get started, but users "
 "can also download and install their own plugins that suit their preferences."
 msgstr ""
-"Zrythm s'envia amb uns quants complements inclosos per a ajudar els usuaris "
+"Shitstudio s'envia amb uns quants complements inclosos per a ajudar els usuaris "
 "a començar, però els usuaris també poden descarregar i instal·lar els seus "
 "propis complements que s'adaptin a les seves preferències."
 
@@ -4604,13 +4604,13 @@ msgstr "Instal·ladors"
 
 #: ../../getting-started/installation.rst:15
 msgid ""
-"You can install the latest version of Zrythm for your distro or operating "
-"system using an installer from the `Download <https://www.zrythm.org/en/"
+"You can install the latest version of Shitstudio for your distro or operating "
+"system using an installer from the `Download <https://www.shitstudio.org/en/"
 "download.html>`_ page on our website."
 msgstr ""
-"Pots instal·lar l'última versió de Zrythm per a la teva distribució o "
+"Pots instal·lar l'última versió de Shitstudio per a la teva distribució o "
 "sistema operatiu mitjançant un instal·lador des de la pàgina `Descàrregues "
-"<https://www.zrythm.org/en/download.html>` del nostre lloc web."
+"<https://www.shitstudio.org/en/download.html>` del nostre lloc web."
 
 #: ../../getting-started/installation.rst:21
 msgid ""
@@ -4631,21 +4631,21 @@ msgstr "Windows"
 
 #: ../../getting-started/installation.rst:31
 msgid ""
-"On Windows, Zrythm will only work when installed in the default path. "
-"Installing Zrythm to external hard drives or setting the Zrythm user path to "
+"On Windows, Shitstudio will only work when installed in the default path. "
+"Installing Shitstudio to external hard drives or setting the Shitstudio user path to "
 "external hard drives is not supported."
 msgstr ""
-"A Windows, Zrythm només funcionarà quan estigui instal·lat al camí "
-"predeterminat. No s'admet la instal·lació de Zrythm a discs durs externs o "
-"la configuració del camí d'usuari de Zrythm als discs durs externs."
+"A Windows, Shitstudio només funcionarà quan estigui instal·lat al camí "
+"predeterminat. No s'admet la instal·lació de Shitstudio a discs durs externs o "
+"la configuració del camí d'usuari de Shitstudio als discs durs externs."
 
 #: ../../getting-started/installation.rst:36
 msgid "Flatpak"
 msgstr "Flatpak"
 
 #: ../../getting-started/installation.rst:37
-msgid "Zrythm is available on `Flathub`_ under the ID `org.zrythm.Zrythm`_."
-msgstr "Zrythm està disponible a `Flathub`_ amb ID `org.zrythm.Zrythm`_."
+msgid "Shitstudio is available on `Flathub`_ under the ID `org.shitstudio.Shitstudio`_."
+msgstr "Shitstudio està disponible a `Flathub`_ amb ID `org.shitstudio.Shitstudio`_."
 
 #: ../../getting-started/installation.rst:41
 msgid "Distribution Repositories"
@@ -4653,10 +4653,10 @@ msgstr "Repositoris de distribució"
 
 #: ../../getting-started/installation.rst:42
 msgid ""
-"If Zrythm is available in your distro's repositories, you can also install "
+"If Shitstudio is available in your distro's repositories, you can also install "
 "it from there."
 msgstr ""
-"Si Zrythm està disponible als repositoris de la teva distribució, també pots "
+"Si Shitstudio està disponible als repositoris de la teva distribució, també pots "
 "instal·lar-lo des d'allà."
 
 #: ../../getting-started/installation.rst:46
@@ -4666,13 +4666,13 @@ msgstr "Construint des de la font"
 #: ../../getting-started/installation.rst:47
 #, fuzzy
 msgid ""
-"You can build Zrythm from source, either using a `source distribution "
-"tarball <https://www.zrythm.org/releases/>`_ or `git <https://gitlab.zrythm."
-"org/zrythm/zrythm/>`_."
+"You can build Shitstudio from source, either using a `source distribution "
+"tarball <https://www.shitstudio.org/releases/>`_ or `git <https://gitlab.shitstudio."
+"org/shitstudio/shitstudio/>`_."
 msgstr ""
-"Pots construir Zrythm des de la font, ja sigui utilitzant un `arxiu .tar de "
-"distribució de fonts <https://www.zrythm.org/releases/>`_ o `git <https://"
-"git.zrythm.org/zrythm/zrythm/>`_."
+"Pots construir Shitstudio des de la font, ja sigui utilitzant un `arxiu .tar de "
+"distribució de fonts <https://www.shitstudio.org/releases/>`_ o `git <https://"
+"git.shitstudio.org/shitstudio/shitstudio/>`_."
 
 #: ../../getting-started/installation.rst:51
 msgid ""
@@ -4685,97 +4685,97 @@ msgstr ""
 msgid "Getting Started"
 msgstr "Primers passos"
 
-#: ../../getting-started/running-zrythm.rst:9
-msgid "Running Zrythm"
-msgstr "Executant Zrythm"
+#: ../../getting-started/running-shitstudio.rst:9
+msgid "Running Shitstudio"
+msgstr "Executant Shitstudio"
 
-#: ../../getting-started/running-zrythm.rst:12
+#: ../../getting-started/running-shitstudio.rst:12
 msgid "Initial Configuration"
 msgstr "Configuració inicial"
 
-#: ../../getting-started/running-zrythm.rst:14
+#: ../../getting-started/running-shitstudio.rst:14
 #, fuzzy
 msgid ""
-"When you first run Zrythm, it will display a dialog that lets you configure "
-"the basic settings that Zrythm will use. These include the :ref:`Zrythm user "
-"path <configuration/preferences:Zrythm User Path>` and the language of the "
+"When you first run Shitstudio, it will display a dialog that lets you configure "
+"the basic settings that Shitstudio will use. These include the :ref:`Shitstudio user "
+"path <configuration/preferences:Shitstudio User Path>` and the language of the "
 "user interface."
 msgstr ""
-"Quan executis Zrythm per primera vegada, es mostrarà un diàleg que et "
-"permetrà configurar els paràmetres bàsics que utilitzarà Zrythm. Aquests "
-"inclouen el :term:`Zrythm user path` i l'idioma de la interfície d'usuari."
+"Quan executis Shitstudio per primera vegada, es mostrarà un diàleg que et "
+"permetrà configurar els paràmetres bàsics que utilitzarà Shitstudio. Aquests "
+"inclouen el :term:`Shitstudio user path` i l'idioma de la interfície d'usuari."
 
-#: ../../getting-started/running-zrythm.rst:23
+#: ../../getting-started/running-shitstudio.rst:23
 msgid "Initial configuration dialog"
 msgstr "Diàleg de configuració inicial"
 
-#: ../../getting-started/running-zrythm.rst:31
+#: ../../getting-started/running-shitstudio.rst:31
 msgid "Language"
 msgstr "Idioma"
 
-#: ../../getting-started/running-zrythm.rst:26
+#: ../../getting-started/running-shitstudio.rst:26
 msgid ""
-"Zrythm lets you choose the language of the interface. The interface is "
+"Shitstudio lets you choose the language of the interface. The interface is "
 "already translated in `multiple languages <https://hosted.weblate.org/"
-"projects/zrythm/#languages>`_, so choose the language you are most "
+"projects/shitstudio/#languages>`_, so choose the language you are most "
 "comfortable in."
 msgstr ""
-"Zrythm et permet triar l'idioma de la interfície. La interfície està "
-"traduïda a `múltiples idiomes <https://hosted.weblate.org/projects/zrythm/"
+"Shitstudio et permet triar l'idioma de la interfície. La interfície està "
+"traduïda a `múltiples idiomes <https://hosted.weblate.org/projects/shitstudio/"
 "#languages>`_, així que tria l'idioma en què et sents més còmode."
 
-#: ../../getting-started/running-zrythm.rst:31
+#: ../../getting-started/running-shitstudio.rst:31
 msgid "You must have a locale enabled for the language you want to use."
 msgstr ""
 "Has de tenir una configuració regional habilitada per a l'idioma que vols "
 "utilitzar."
 
-#: ../../getting-started/running-zrythm.rst:34
+#: ../../getting-started/running-shitstudio.rst:34
 msgid "Path"
 msgstr "Camí"
 
-#: ../../getting-started/running-zrythm.rst:34
+#: ../../getting-started/running-shitstudio.rst:34
 msgid ""
-"This is the :ref:`Zrythm user path <configuration/preferences:Zrythm User "
+"This is the :ref:`Shitstudio user path <configuration/preferences:Shitstudio User "
 "Path>`."
 msgstr ""
 
-#: ../../getting-started/running-zrythm.rst:36
+#: ../../getting-started/running-shitstudio.rst:36
 msgid "More settings are available in the :ref:`preferences`."
 msgstr "Hi ha més configuracions disponibles a :ref:`preferències`."
 
-#: ../../getting-started/running-zrythm.rst:40
+#: ../../getting-started/running-shitstudio.rst:40
 msgid "Plugin Scan"
 msgstr "Exploració de complements"
 
-#: ../../getting-started/running-zrythm.rst:41
+#: ../../getting-started/running-shitstudio.rst:41
 msgid ""
-"When the first run wizard is completed, Zrythm will start :doc:`scanning for "
+"When the first run wizard is completed, Shitstudio will start :doc:`scanning for "
 "plugins <../plugins-files/plugins/scanning>`."
 msgstr ""
-"Quan es completi l'assistent de primera execució, Zrythm començarà a :doc:"
+"Quan es completi l'assistent de primera execució, Shitstudio començarà a :doc:"
 "`buscar complements <../plugins-files/plugins/scanning>`."
 
-#: ../../getting-started/running-zrythm.rst:49
+#: ../../getting-started/running-shitstudio.rst:49
 msgid "Project Selection"
 msgstr "Selecció de projectes"
 
-#: ../../getting-started/running-zrythm.rst:50
+#: ../../getting-started/running-shitstudio.rst:50
 msgid ""
-"Finally, Zrythm will ask you to :doc:`load or create a project <../projects/"
-"saving-loading>` and then the :doc:`main interface <../zrythm-interface/"
+"Finally, Shitstudio will ask you to :doc:`load or create a project <../projects/"
+"saving-loading>` and then the :doc:`main interface <../shitstudio-interface/"
 "overview>` will show up."
 msgstr ""
-"Finalment, Zrythm et demanarà :doc:`carregar o crear un projecte <../"
+"Finalment, Shitstudio et demanarà :doc:`carregar o crear un projecte <../"
 "projects/saving-loading>` i després apareixerà la :doc:`interfície principal "
-"<../zrythm-interface/overview>`."
+"<../shitstudio-interface/overview>`."
 
-#: ../../getting-started/running-zrythm.rst:59
+#: ../../getting-started/running-shitstudio.rst:59
 #: ../../projects/saving-loading.rst:21
 msgid "Project selection"
 msgstr "Selecció de projectes"
 
-#: ../../getting-started/running-zrythm.rst:64
+#: ../../getting-started/running-shitstudio.rst:64
 msgid "Main interface"
 msgstr "Interfície principal"
 
@@ -4789,7 +4789,7 @@ msgstr ""
 
 #: ../../getting-started/system-requirements.rst:12
 msgid ""
-"Zrythm aims to support all platforms, however due to lack of resources we "
+"Shitstudio aims to support all platforms, however due to lack of resources we "
 "focus on the most used ones. See the matrix below for support status of each "
 "platform."
 msgstr ""
@@ -5016,10 +5016,10 @@ msgstr "Monitor"
 #: ../../getting-started/system-requirements.rst:116
 msgid ""
 "It is recommended to have at least 16 inches of monitor space to work "
-"efficiently with Zrythm."
+"efficiently with Shitstudio."
 msgstr ""
 "Es recomana tenir almenys un monitor 16 polzades per a treballar "
-"eficientment amb Zrythm."
+"eficientment amb Shitstudio."
 
 #: ../../getting-started/system-requirements.rst:119
 msgid "Audio interface"
@@ -5049,14 +5049,14 @@ msgstr ""
 #, python-format
 msgid ""
 "When using the :term:`JACK` backend, JACK needs to be set up and configured "
-"before running Zrythm. You will find lots of information online about how to "
+"before running Shitstudio. You will find lots of information online about how to "
 "configure JACK, such as `Demystifying JACK - A Beginners Guide to Getting "
 "Started with JACK <https://linuxaudio.github.io/libremusicproduction/html/"
 "articles/demystifying-jack-%E2%80%93-beginners-guide-getting-started-jack."
 "html>`_, so we will skip this part."
 msgstr ""
 "Quan s'utilitza el rerefons :term:`JACK`, el JACK s'ha d'arrencar i "
-"configurar abans d'executar Zrythm. Trobaràs molta informació en línia sobre "
+"configurar abans d'executar Shitstudio. Trobaràs molta informació en línia sobre "
 "com configurar JACK, com ara `Desmitificar JACK: una guia per a principiants "
 "per a començar amb JACK <https://linuxaudio.github.io/libremusicproduction/"
 "html/articles/demystifying-jack-1%E22%80%93-beginners-guide-getting-started-"
@@ -5068,11 +5068,11 @@ msgstr "Bloqueig de memòria"
 
 #: ../../getting-started/system-requirements.rst:136
 msgid ""
-"Zrythm requires memory locking privileges for reliable, dropout-free "
+"Shitstudio requires memory locking privileges for reliable, dropout-free "
 "operation. In short, if data is not locked into memory, it can be swapped by "
 "the kernel, causing xruns when attempting to access the data."
 msgstr ""
-"Zrythm requereix privilegis de bloqueig de memòria per a una operació fiable "
+"Shitstudio requereix privilegis de bloqueig de memòria per a una operació fiable "
 "i sense pèrdues. En resum, si les dades no estan bloquejades a la memòria, "
 "poden ser intercanviades pel nucli, causant xruns en intentar accedir a les "
 "dades."
@@ -5083,11 +5083,11 @@ msgstr "Planificació en temps real"
 
 #: ../../getting-started/system-requirements.rst:140
 msgid ""
-"Zrythm requires realtime scheduling privileges for reliable, dropout-free "
+"Shitstudio requires realtime scheduling privileges for reliable, dropout-free "
 "operation. Realtime (RT) scheduling is a feature that enables applications "
 "to meet timing deadlines more reliably."
 msgstr ""
-"Zrythm requereix privilegis de planificació en temps real per a un "
+"Shitstudio requereix privilegis de planificació en temps real per a un "
 "funcionament fiable i sense pèrdues. La planificació en temps real (RT) és "
 "una funcionalitat que permet a les aplicacions complir els terminis de "
 "manera més fiable."
@@ -5117,10 +5117,10 @@ msgstr "Límit de fitxers oberts"
 
 #: ../../getting-started/system-requirements.rst:155
 msgid ""
-"On startup, Zrythm will attempt to increase the maximum limit of files it "
+"On startup, Shitstudio will attempt to increase the maximum limit of files it "
 "can open. You should give your user enough permissions to allow this."
 msgstr ""
-"En iniciar-se, Zrythm intentarà augmentar el límit màxim de fitxers que pot "
+"En iniciar-se, Shitstudio intentarà augmentar el límit màxim de fitxers que pot "
 "obrir. Hauries de donar al teu usuari prou permisos per a permetre-ho."
 
 #: ../../glossary/intro.rst:9
@@ -5183,11 +5183,11 @@ msgstr "Carla"
 #: ../../glossary/intro.rst:32
 msgid ""
 "A `plugin host <https://kx.studio/Applications:Carla>`_ that provides a "
-"library Zrythm uses to load some plugins. Plugins loaded through Carla can "
+"library Shitstudio uses to load some plugins. Plugins loaded through Carla can "
 "be bridged to separate processes."
 msgstr ""
 "Un `amfitrió de complements <https://kx.studio/Applications:Carla>`_ que "
-"proporciona una biblioteca que Zrythm utilitza per a carregar alguns "
+"proporciona una biblioteca que Shitstudio utilitza per a carregar alguns "
 "complements. Els complements carregats a través de Carla poden pontar a "
 "processos separats."
 
@@ -5391,10 +5391,10 @@ msgstr "Complement"
 #: ../../glossary/intro.rst:128
 msgid ""
 "A plugin is an external module that provides audio processing capabilities "
-"to Zrythm, such as an :term:`SFZ` instrument or an :term:`LV2` reverb plugin."
+"to Shitstudio, such as an :term:`SFZ` instrument or an :term:`LV2` reverb plugin."
 msgstr ""
 "Un complement és un mòdul extern que proporciona capacitats de processament "
-"d'àudio al Zrythm, com ara un instrument :term:`SFZ` o un complement de "
+"d'àudio al Shitstudio, com ara un instrument :term:`SFZ` o un complement de "
 "reverberació :term:`LV2`."
 
 #: ../../glossary/intro.rst:132
@@ -5485,7 +5485,7 @@ msgstr "XRUN"
 
 #: ../../glossary/intro.rst:171
 msgid ""
-"A buffer overrun or underrun. This means that Zrythm was either not fast "
+"A buffer overrun or underrun. This means that Shitstudio was either not fast "
 "enough to deliver data to the backend or not fast enough to process incoming "
 "data from the backend. Usually XRUNs are audible as crackles or pops. XRUNs "
 "usually occur when when the audio engine's buffer size is too low and the "
@@ -5493,7 +5493,7 @@ msgid ""
 "cards cannot cope with small buffer sizes, so the buffer length should be "
 "increased to ease the work done by the sound card."
 msgstr ""
-"Una memòria intermèdia desbordada o infracarredada. Això vol dir que Zrythm "
+"Una memòria intermèdia desbordada o infracarredada. Això vol dir que Shitstudio "
 "no era prou ràpid per a lliurar dades al rerefons o no prou ràpid per "
 "processar les dades entrants del rerefons. Normalment els XRUNs són audibles "
 "com sibilacions o pops. Els XRUNs solen ocórrer quan la mida de la memòria "
@@ -5504,19 +5504,19 @@ msgstr ""
 "per a facilitar el treball realitzat per la targeta de so."
 
 #: ../../index.rst:9
-msgid "Zrythm"
-msgstr "Zrythm"
+msgid "Shitstudio"
+msgstr "Shitstudio"
 
 #: ../../index.rst:11
-msgid "Welcome to the Zrythm manual."
-msgstr "Benvinguts al manual de Zrythm."
+msgid "Welcome to the Shitstudio manual."
+msgstr "Benvinguts al manual de Shitstudio."
 
 #: ../../index.rst:28 ../../index.rst:71
 msgid ""
-"*Zrythm and the Zrythm logo are registered trademarks of Alexandros "
+"*Shitstudio and the Shitstudio logo are registered trademarks of Alexandros "
 "Theodotou in the United Kingdom.*"
 msgstr ""
-"*Zrythm i el logotip de Zrythm són marques registrades d'Alexandros "
+"*Shitstudio i el logotip de Shitstudio són marques registrades d'Alexandros "
 "Theodotou al Regne Unit.*"
 
 #: ../../invoking-from-command-line/intro.rst:12
@@ -5525,19 +5525,19 @@ msgstr "Línia d'ordres"
 
 #: ../../invoking-from-command-line/intro.rst:14
 msgid ""
-"Zrythm comes with a few utilities below that can be used from the :term:"
+"Shitstudio comes with a few utilities below that can be used from the :term:"
 "`CLI`."
 msgstr ""
-"Zrythm ve amb algunes utilitats a continuació que es poden utilitzar des de :"
+"Shitstudio ve amb algunes utilitats a continuació que es poden utilitzar des de :"
 "term:`CLI`."
 
 #: ../../invoking-from-command-line/intro.rst:18
-msgid "zrythm"
-msgstr "zrythm"
+msgid "shitstudio"
+msgstr "shitstudio"
 
 #: ../../invoking-from-command-line/intro.rst:19
-msgid "Zrythm executable."
-msgstr "Executable Zrythm."
+msgid "Shitstudio executable."
+msgstr "Executable Shitstudio."
 
 #: ../../invoking-from-command-line/intro.rst:25
 msgid "Print a list of available options."
@@ -5550,7 +5550,7 @@ msgstr "Imprimeix la sortida amb qualitat (si escau)."
 #: ../../invoking-from-command-line/intro.rst:33
 #, fuzzy
 msgid ""
-"Print all the user settings. Can be combined with :option:`zrythm --pretty` "
+"Print all the user settings. Can be combined with :option:`shitstudio --pretty` "
 "to get pretty-printed output, like below."
 msgstr ""
 "Imprimeix tots els paràmetres d'usuari. Es pot combinar amb :option:`--"
@@ -5563,12 +5563,12 @@ msgstr "Reinicialitza la configuració d'usuari als seus valors per defecte."
 #: ../../invoking-from-command-line/intro.rst:44
 #, fuzzy
 msgid ""
-"Only affects the settings printed with :option:`zrythm -p`. This will *not* "
-"affect any files in the :ref:`Zrythm user path <configuration/preferences:"
-"Zrythm User Path>`."
+"Only affects the settings printed with :option:`shitstudio -p`. This will *not* "
+"affect any files in the :ref:`Shitstudio user path <configuration/preferences:"
+"Shitstudio User Path>`."
 msgstr ""
 "Només afecta els paràmetres impresos amb :option:`-p`. Això *no* afectarà "
-"cap fitxer de :term:`Zrythm user path`."
+"cap fitxer de :term:`Shitstudio user path`."
 
 #: ../../invoking-from-command-line/intro.rst:49
 msgid "This will clear ALL your user settings."
@@ -5595,22 +5595,22 @@ msgid "Print version information."
 msgstr "Imprimir informació de la versió."
 
 #: ../../invoking-from-command-line/intro.rst:68
-msgid "Prints the Zrythm version."
-msgstr "Imprimeix la versió de Zrythm."
+msgid "Prints the Shitstudio version."
+msgstr "Imprimeix la versió de Shitstudio."
 
 #: ../../invoking-from-command-line/intro.rst:71
-msgid "zrythm_launch"
-msgstr "zrythm_launch"
+msgid "shitstudio_launch"
+msgstr "shitstudio_launch"
 
 #: ../../invoking-from-command-line/intro.rst:72
 msgid ""
-"Wrapper over :program:`zrythm` that sets the correct paths before launching "
-"Zrythm. All of the options for :program:`zrythm` can also be passed to :"
-"program:`zrythm_launch`."
+"Wrapper over :program:`shitstudio` that sets the correct paths before launching "
+"Shitstudio. All of the options for :program:`shitstudio` can also be passed to :"
+"program:`shitstudio_launch`."
 msgstr ""
-"Un embolcall al voltant de :program:`zrythm` que estableix els camins "
-"correctes abans de llançar Zrythm. Totes les opcions per a :program:`zrythm` "
-"també es pot passar a :program:`zrythm_launch`."
+"Un embolcall al voltant de :program:`shitstudio` que estableix els camins "
+"correctes abans de llançar Shitstudio. Totes les opcions per a :program:`shitstudio` "
+"també es pot passar a :program:`shitstudio_launch`."
 
 #: ../../mixing/intro.rst:9
 msgid "Mixing"
@@ -5775,13 +5775,13 @@ msgstr ""
 
 #: ../../mixing/routing.rst:40
 msgid ""
-"Some other DAWs use the term `bus` to refer to what Zrythm refers to as "
+"Some other DAWs use the term `bus` to refer to what Shitstudio refers to as "
 "`group`. Please keep this in mind if you are coming from other DAWs as they "
-"are different things in Zrythm."
+"are different things in Shitstudio."
 msgstr ""
-"Alguns altres DAW utilitzen el terme `bus` per a referir-se al que Zrythm es "
+"Alguns altres DAW utilitzen el terme `bus` per a referir-se al que Shitstudio es "
 "refereix com a `group`. Tingues això en compte si vens d'altres DAW, ja que "
-"són coses diferents a Zrythm."
+"són coses diferents a Shitstudio."
 
 #: ../../mixing/routing.rst:46 ../../routing/connections.rst:48
 msgid "Sidechaining"
@@ -5803,13 +5803,13 @@ msgstr "Moduladors"
 #: ../../modulators/intro.rst:10
 msgid ""
 "Modulators are any plugins that have at least one :term:`CV` output port. "
-"These CV ports can be routed to any automatable parameter inside Zrythm. For "
+"These CV ports can be routed to any automatable parameter inside Shitstudio. For "
 "example, you can route an LFO to a filter cutoff parameter to modulate its "
 "value."
 msgstr ""
 "Un modulador és qualsevol complement que tingui almenys un port de sortida :"
 "term:`CV`. Aquests ports CV es poden encaminar a qualsevol paràmetre "
-"automatitzable dins de Zrythm. Per exemple, pots encaminar un LFO a un "
+"automatitzable dins de Shitstudio. Per exemple, pots encaminar un LFO a un "
 "paràmetre de tall de filtre per a modular-ne el valor."
 
 #: ../../modulators/intro.rst:17
@@ -5818,10 +5818,10 @@ msgstr "Pestanya moduladors"
 
 #: ../../modulators/intro.rst:18
 msgid ""
-"Zrythm has a modulators tab in the bottom panel that can hold any number of "
+"Shitstudio has a modulators tab in the bottom panel that can hold any number of "
 "modulators and a fixed number of macro knobs."
 msgstr ""
-"Zrythm té una pestanya de moduladors al quadre inferior que pot contenir "
+"Shitstudio té una pestanya de moduladors al quadre inferior que pot contenir "
 "qualsevol nombre de moduladors i un nombre fix de rodetes macro."
 
 #: ../../modulators/intro.rst:25
@@ -6078,8 +6078,8 @@ msgid "Position"
 msgstr "Posició"
 
 #: ../../playback-and-recording/overview.rst:26
-msgid "Zrythm uses the following format for positions:"
-msgstr "Zrythm utilitza el format següent per a les posicions:"
+msgid "Shitstudio uses the following format for positions:"
+msgstr "Shitstudio utilitza el format següent per a les posicions:"
 
 #: ../../playback-and-recording/overview.rst:32
 msgid "Each sixteenth note is fixed to have 240 ticks."
@@ -6340,10 +6340,10 @@ msgstr ""
 #: ../../playback-and-recording/transport-controls.rst:30
 msgid ""
 "The metronome samples can be overridden by placing your own samples in your "
-"Zrythm directory. This is a TODO feature."
+"Shitstudio directory. This is a TODO feature."
 msgstr ""
 "Les mostres de metrònom es poden substituir col·locant les teves pròpies "
-"mostres al directori de Zrythm. Aquesta és una funcionalitat PENDENT."
+"mostres al directori de Shitstudio. Aquesta és una funcionalitat PENDENT."
 
 #: ../../playback-and-recording/transport-controls.rst:34
 msgid "Metronome options"
@@ -6454,12 +6454,12 @@ msgstr "Transport JACK"
 
 #: ../../playback-and-recording/transport-controls.rst:74
 msgid ""
-"Zrythm can sync to `JACK transport <https://jackaudio.org/api/transport-"
+"Shitstudio can sync to `JACK transport <https://jackaudio.org/api/transport-"
 "design.html>`_ or become the JACK transport master. These options are "
 "available by right-clicking the playhead position display when using the "
 "JACK audio backend and will be remembered across projects."
 msgstr ""
-"Zrythm pot sincronitzar-se amb `transport JACK <https://jackaudio.org/api/"
+"Shitstudio pot sincronitzar-se amb `transport JACK <https://jackaudio.org/api/"
 "transport-design.html>` o convertir-se en el mestre de transport JACK. "
 "Aquestes opcions estan disponibles clicant el botó dret a la pantalla de la "
 "posició del capçal de reproducció quan s'utilitza el rerefons d'àudio JACK i "
@@ -6503,7 +6503,7 @@ msgstr "Favorits estàndard"
 
 #: ../../plugins-files/audio-midi-files/file-browser.rst:28
 msgid ""
-"Zrythm provides a predefined bookmark for the user's :file:`Home` directory."
+"Shitstudio provides a predefined bookmark for the user's :file:`Home` directory."
 msgstr ""
 
 #: ../../plugins-files/audio-midi-files/file-browser.rst:31
@@ -6757,7 +6757,7 @@ msgid "Audio & MIDI Files"
 msgstr "Fitxers d'àudio i MIDI"
 
 #: ../../plugins-files/audio-midi-files/overview.rst:9
-msgid "Zrythm allows importing the following MIDI and audio file formats."
+msgid "Shitstudio allows importing the following MIDI and audio file formats."
 msgstr ""
 
 #: ../../plugins-files/audio-midi-files/overview.rst:12
@@ -6787,10 +6787,10 @@ msgstr "MP3"
 
 #: ../../plugins-files/audio-midi-files/overview.rst:25
 msgid ""
-"Zrythm supports :abbr:`SMF (Standard MIDI File)` files of type 0 and type 1. "
+"Shitstudio supports :abbr:`SMF (Standard MIDI File)` files of type 0 and type 1. "
 "Each type is explained below for reference."
 msgstr ""
-"Zrythm admet fitxers :abbr:`SMF (Standard MIDI File)` del tipus 0 i del "
+"Shitstudio admet fitxers :abbr:`SMF (Standard MIDI File)` del tipus 0 i del "
 "tipus 1. Cada tipus s'explica a continuació com a referència."
 
 #: ../../plugins-files/audio-midi-files/overview.rst:29
@@ -6895,10 +6895,10 @@ msgstr ""
 
 #: ../../plugins-files/plugins/inspector-page.rst:46
 msgid ""
-"Ports can be routed to other ports anywhere within Zrythm by double clicking "
+"Ports can be routed to other ports anywhere within Shitstudio by double clicking "
 "on them."
 msgstr ""
-"Els ports es poden encaminar a altres ports a qualsevol lloc de Zrythm fent "
+"Els ports es poden encaminar a altres ports a qualsevol lloc de Shitstudio fent "
 "doble clic sobre ells."
 
 #: ../../plugins-files/plugins/inspector-page.rst:49
@@ -6969,8 +6969,8 @@ msgid "Filter by plugin manufacturer/author."
 msgstr "Filtrar per fabricant/autor del complement."
 
 #: ../../plugins-files/plugins/plugin-browser.rst:32
-msgid "Built-in plugins can be found under `Zrythm DAW` here."
-msgstr "Els complements integrats es poden trobar aquí `Zrythm DAW`."
+msgid "Built-in plugins can be found under `Shitstudio DAW` here."
+msgstr "Els complements integrats es poden trobar aquí `Shitstudio DAW`."
 
 #: ../../plugins-files/plugins/plugin-browser.rst:35
 msgid "Category"
@@ -7134,15 +7134,15 @@ msgstr "Visió general dels complements"
 
 #: ../../plugins-files/plugins/plugin-info.rst:9
 msgid ""
-"There are various :term:`plugin <Plugin>` formats supported by Zrythm, "
+"There are various :term:`plugin <Plugin>` formats supported by Shitstudio, "
 "covered in :ref:`scanning-plugins`."
 msgstr ""
-"Hi ha diversos formats :term:`complement <Plugin>` compatibles amb Zrythm, "
+"Hi ha diversos formats :term:`complement <Plugin>` compatibles amb Shitstudio, "
 "tractats a :ref:`scanning-plugins`."
 
 #: ../../plugins-files/plugins/plugin-info.rst:13
-msgid "In Zrythm, :term:`SFZ`/:term:`SF2` are also used as plugins."
-msgstr "A Zrythm, :term:`SFZ`/:term:`SF2` també s'utilitzen com a complements."
+msgid "In Shitstudio, :term:`SFZ`/:term:`SF2` are also used as plugins."
+msgstr "A Shitstudio, :term:`SFZ`/:term:`SF2` també s'utilitzen com a complements."
 
 #: ../../plugins-files/plugins/plugin-info.rst:18
 msgid "Plugin Types"
@@ -7206,12 +7206,12 @@ msgstr ""
 
 #: ../../plugins-files/plugins/plugin-info.rst:44
 msgid ""
-"Zrythm looks inside the plugin's metadata to determine what type the plugin "
-"is. If that is not enough, Zrythm makes a decision based on the number of "
+"Shitstudio looks inside the plugin's metadata to determine what type the plugin "
+"is. If that is not enough, Shitstudio makes a decision based on the number of "
 "audio, MIDI, control and CV input and output ports a plugin has."
 msgstr ""
-"Zrythm cerca dins les metadades del complement per a determinar de quin "
-"tipus és. Si això no és suficient, Zrythm pren una decisió basada en la "
+"Shitstudio cerca dins les metadades del complement per a determinar de quin "
+"tipus és. Si això no és suficient, Shitstudio pren una decisió basada en la "
 "quantitat de ports d'entrada i sortida d'àudio, MIDI, control i CV que té el "
 "complement."
 
@@ -7225,11 +7225,11 @@ msgstr ""
 
 #: ../../plugins-files/plugins/plugin-info.rst:56
 msgid ""
-"Zrythm first creates all plugins with the following special control ports. "
-"After these ports are created, Zrythm appends the rest of the plugin's ports."
+"Shitstudio first creates all plugins with the following special control ports. "
+"After these ports are created, Shitstudio appends the rest of the plugin's ports."
 msgstr ""
-"Zrythm crea primer tots els complements amb els següents ports de control "
-"especials. Després de crear aquests ports, Zrythm afegeix la resta de ports "
+"Shitstudio crea primer tots els complements amb els següents ports de control "
+"especials. Després de crear aquests ports, Shitstudio afegeix la resta de ports "
 "del complement."
 
 #: ../../plugins-files/plugins/plugin-info.rst:62
@@ -7272,7 +7272,7 @@ msgid ""
 msgstr ""
 "Quan s'obre la IU del complement, es mostrarà una finestra com la següent, "
 "si el complement s'envia amb la seva pròpia IU. Aquesta finestra pot "
-"contenir afegits per Zrythm (com els menús`File` i `Presets`)."
+"contenir afegits per Shitstudio (com els menús`File` i `Presets`)."
 
 #: ../../plugins-files/plugins/plugin-window.rst:18
 msgid "Generic UIs"
@@ -7292,8 +7292,8 @@ msgstr "Pontar"
 
 #: ../../plugins-files/plugins/plugin-window.rst:28
 msgid ""
-"By default, plugins are instantiated in a separate process from Zrythm so "
-"that Zrythm doesn't crash if a plugin misbehaves (Zrythm calls this "
+"By default, plugins are instantiated in a separate process from Shitstudio so "
+"that Shitstudio doesn't crash if a plugin misbehaves (Shitstudio calls this "
 "*bridging*). However, this has the side effect that :term:`DSP` is not as "
 "fast as it could be (although fast enough in most cases), because there is "
 "cross-process communication."
@@ -7302,11 +7302,11 @@ msgstr ""
 #: ../../plugins-files/plugins/plugin-window.rst:33
 #, fuzzy
 msgid ""
-"Sometimes, you may want to manually tell Zrythm to open plugins in a "
+"Sometimes, you may want to manually tell Shitstudio to open plugins in a "
 "specific way. You can find the options available for each plugin by right "
 "clicking on the plugin in the :ref:`plugin-browser`."
 msgstr ""
-"De vegades, és possible que hagis de dir-li manualment al Zrythm que obri "
+"De vegades, és possible que hagis de dir-li manualment al Shitstudio que obri "
 "els complements d'una manera específica. Pots trobar les opcions disponibles "
 "per a cada complement clicant el botó dret al complement al :ref:`plugin-"
 "browser`."
@@ -7319,11 +7319,11 @@ msgstr "Obrir complements en mode pontat"
 #: ../../plugins-files/plugins/plugin-window.rst:43
 #, fuzzy
 msgid ""
-"Zrythm will remember the last setting used for each plugin and automatically "
+"Shitstudio will remember the last setting used for each plugin and automatically "
 "apply it when you choose to instantiate that plugin from the plugin browser "
 "in the future."
 msgstr ""
-"Zrythm recordarà l'última configuració utilitzada per a cada complement i "
+"Shitstudio recordarà l'última configuració utilitzada per a cada complement i "
 "l'aplicarà automàticament quan decideixis instanciar aquest complement des "
 "del :doc:`navegador de complements <../plugins-files/plugins/plugin-"
 "browser>`."
@@ -7335,12 +7335,12 @@ msgstr "Explorar complements"
 #: ../../plugins-files/plugins/scanning.rst:11
 #, fuzzy
 msgid ""
-"Zrythm will scan for plugins on startup and will remember those plugins "
-"until it is closed. Zrythm supports `CLAP`_, :term:`LV2`, :term:`VST2`, :"
+"Shitstudio will scan for plugins on startup and will remember those plugins "
+"until it is closed. Shitstudio supports `CLAP`_, :term:`LV2`, :term:`VST2`, :"
 "term:`VST3`, :term:`LADSPA`, :term:`DSSI` and :term:`AU` plugins."
 msgstr ""
-"Zrythm explorarà complements a l'inici i recordarà aquests complements fins "
-"que es tanqui. Zrythm admet :term:`LV2`, :term:`VST2`, :term:`VST3`, LADSPA, "
+"Shitstudio explorarà complements a l'inici i recordarà aquests complements fins "
+"que es tanqui. Shitstudio admet :term:`LV2`, :term:`VST2`, :term:`VST3`, LADSPA, "
 "DSSI i complements :term:`AU`. LV2 és l'estàndard recomanat."
 
 #: ../../plugins-files/plugins/scanning.rst:15
@@ -7356,10 +7356,10 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Plugin scanning can be disabled by setting the :envvar:"
-"`ZRYTHM_SKIP_PLUGIN_SCAN` environment variable."
+"`SHITSTUDIO_SKIP_PLUGIN_SCAN` environment variable."
 msgstr ""
 "L'exploració de complements es pot desactivar indicant :envvar:"
-"`ZRYTHM_SKIP_PLUGIN_SCAN` quan s'executa Zrythm."
+"`SHITSTUDIO_SKIP_PLUGIN_SCAN` quan s'executa Shitstudio."
 
 #: ../../plugins-files/plugins/scanning.rst:22
 #, fuzzy
@@ -7368,9 +7368,9 @@ msgstr "Camins"
 
 #: ../../plugins-files/plugins/scanning.rst:24
 msgid ""
-"Zrythm will scan for plugins in the plugin search paths specified in the :"
+"Shitstudio will scan for plugins in the plugin search paths specified in the :"
 "ref:`preferences <configuration/preferences:Preferences>`. If the search "
-"path is left empty, Zrythm will scan for plugins in the standard paths "
+"path is left empty, Shitstudio will scan for plugins in the standard paths "
 "according to the specifications of each plugin format (if any)."
 msgstr ""
 
@@ -7389,12 +7389,12 @@ msgstr "Exploració de complements"
 #: ../../plugins-files/plugins/scanning.rst:37
 #, fuzzy
 msgid ""
-"Zrythm will remember scanned plugins and save this information in :ref:`the "
+"Shitstudio will remember scanned plugins and save this information in :ref:`the "
 "cached plugin descriptors file <appendix/files-and-directories:Cached Plugin "
 "Descriptors>`."
 msgstr ""
-"Zrythm recordarà els complements VST explorats i guardarà aquesta informació "
-"en :file:`cached_plugin_descriptors.yaml` en el :term:`Zrythm user path`."
+"Shitstudio recordarà els complements VST explorats i guardarà aquesta informació "
+"en :file:`cached_plugin_descriptors.yaml` en el :term:`Shitstudio user path`."
 
 #: ../../plugins-files/plugins/scanning.rst:39
 msgid ""
@@ -7440,17 +7440,17 @@ msgstr "Quant a Flatpak"
 
 #: ../../plugins-files/plugins/scanning.rst:57
 msgid ""
-"When using Zrythm as a Flatpak, only Flatpak plugins should be used (i.e., "
+"When using Shitstudio as a Flatpak, only Flatpak plugins should be used (i.e., "
 "plugins using the `Linux Audio base extension`_)."
 msgstr ""
 
 #: ../../plugins-files/plugins/scanning.rst:60
 #, fuzzy
 msgid ""
-"While Zrythm allows the user to use plugins not packaged as Flatpaks, this "
+"While Shitstudio allows the user to use plugins not packaged as Flatpaks, this "
 "is not recommended and we do not offer support if it causes issues."
 msgstr ""
-"Tot i que Zrythm permet a l'usuari utilitzar complements no empaquetats com "
+"Tot i que Shitstudio permet a l'usuari utilitzar complements no empaquetats com "
 "Flatpaks utilitzant les variables d'entorn anteriors, això no es recomana i "
 "no oferim assistència si causa problemes."
 
@@ -7473,12 +7473,12 @@ msgstr "Estructura del projecte"
 
 #: ../../projects/project-structure.rst:9
 msgid ""
-"In Zrythm, work is saved inside :term:`projects <Project>`. Projects consist "
+"In Shitstudio, work is saved inside :term:`projects <Project>`. Projects consist "
 "of a directory with a project file describing the project along with "
 "additional files and directories used by the project, such as audio files "
 "and plugin states."
 msgstr ""
-"A Zrythm, el treball es guarda dins de :term:`projectes <Project>`. "
+"A Shitstudio, el treball es guarda dins de :term:`projectes <Project>`. "
 "Projectes consisteix en un directori amb un fitxer de projecte que descriu "
 "el projecte juntament amb fitxers i directoris addicionals utilitzats pel "
 "projecte, com ara fitxers d'àudio i estats dels complements."
@@ -7507,11 +7507,11 @@ msgstr ""
 
 #: ../../projects/project-structure.rst:28
 msgid ""
-"Zrythm will keep backups automatically by default during autosave. You can "
+"Shitstudio will keep backups automatically by default during autosave. You can "
 "change the autosave interval or turn it off in the :ref:`preferences "
 "<configuration/preferences:Preferences>`."
 msgstr ""
-"Zrythm mantindrà les còpies de seguretat automàticament per defecte durant "
+"Shitstudio mantindrà les còpies de seguretat automàticament per defecte durant "
 "el desat automàtic. Pots canviar l'interval de desat automàtic o desactivar-"
 "lo a :ref:`preferències <configuration/preferences:Preferences>`."
 
@@ -7525,9 +7525,9 @@ msgstr "Format del fitxer del projecte"
 
 #: ../../projects/project-structure.rst:109
 msgid ""
-"Zrythm project files (``project.zpj``) are `zstd <https://facebook.github.io/"
+"Shitstudio project files (``project.zpj``) are `zstd <https://facebook.github.io/"
 "zstd/>`_-compressed `JSON <https://www.json.org/>`_ files (the project file "
-"`MIME type <https://en.wikipedia.org/wiki/MIME>`_ ``x-zrythm-project`` is an "
+"`MIME type <https://en.wikipedia.org/wiki/MIME>`_ ``x-shitstudio-project`` is an "
 "alias of ``application/zstd``)."
 msgstr ""
 
@@ -7542,11 +7542,11 @@ msgstr "Agrupació d'àudio"
 #: ../../projects/project-structure.rst:123
 msgid ""
 "The audio pool (:file:`pool` directory) contains all audio files currently "
-"used by the project. Zrythm will automatically delete unused files during "
+"used by the project. Shitstudio will automatically delete unused files during "
 "save."
 msgstr ""
 "L'agrupació d'àudio (directori :file:`backups`) conté tots els fitxers "
-"d'àudio utilitzats actualment pel projecte. Zrythm suprimirà automàticament "
+"d'àudio utilitzats actualment pel projecte. Shitstudio suprimirà automàticament "
 "els fitxers no utilitzats durant el desament."
 
 #: ../../projects/project-structure.rst:127
@@ -7561,7 +7561,7 @@ msgstr "Gestió i compatibilitat de projectes"
 #: ../../projects/project-structure.rst:133
 msgid ""
 "Project format is not expected to change in a breaking way. When we make "
-"changes to the project format, Zrythm will auto-convert old projects to the "
+"changes to the project format, Shitstudio will auto-convert old projects to the "
 "new format."
 msgstr ""
 
@@ -7575,18 +7575,18 @@ msgstr "Carregar projectes"
 
 #: ../../projects/saving-loading.rst:14
 msgid ""
-"When Zrythm launches, it will ask you to select a project to load from a "
+"When Shitstudio launches, it will ask you to select a project to load from a "
 "list of recent projects or from a path, or to create a new one."
 msgstr ""
-"Quan s'iniciï Zrythm, et demanarà que seleccionis un projecte per a carregar "
+"Quan s'iniciï Shitstudio, et demanarà que seleccionis un projecte per a carregar "
 "d'una llista de projectes recents o d'un camí, o que en creis un de nou."
 
 #: ../../projects/saving-loading.rst:23
 #, fuzzy
-msgid "When you select a project, Zrythm will load it."
+msgid "When you select a project, Shitstudio will load it."
 msgstr ""
 "Quan seleccionis un projecte i facis clic a :guilabel:`&Open Selected`, "
-"Zrythm carregarà aquest projecte."
+"Shitstudio carregarà aquest projecte."
 
 #: ../../projects/saving-loading.rst:25
 #, fuzzy
@@ -7618,12 +7618,12 @@ msgstr "Creació de projecte nou"
 #, fuzzy
 msgid ""
 "A blank template is available, and you can create your own templates by "
-"copying a project directory under :file:`templates` in the :ref:`Zrythm user "
-"path <configuration/preferences:Zrythm User Path>`."
+"copying a project directory under :file:`templates` in the :ref:`Shitstudio user "
+"path <configuration/preferences:Shitstudio User Path>`."
 msgstr ""
 "Hi ha disponible una plantilla en blanc i pots crear les teves pròpies "
 "plantilles copiant un directori de projecte a :file:`templates` al :term:"
-"`Zrythm user path`."
+"`Shitstudio user path`."
 
 #: ../../projects/saving-loading.rst:42
 msgid "Saving Projects"
@@ -7641,8 +7641,8 @@ msgstr ""
 
 #: ../../projects/saving-loading.rst:48
 #, fuzzy
-msgid "When saving projects, Zrythm expects you to give it a directory."
-msgstr "En desar projectes, Zrythm espera que proporcionis un directori"
+msgid "When saving projects, Shitstudio expects you to give it a directory."
+msgstr "En desar projectes, Shitstudio espera que proporcionis un directori"
 
 #: ../../projects/saving-loading.rst:51
 msgid "Automatic Backups"
@@ -7650,14 +7650,14 @@ msgstr "Còpies de seguretat automàtiques"
 
 #: ../../projects/saving-loading.rst:53
 msgid ""
-"Zrythm has an option to auto-save the current project as a back-up. When "
-"launching Zrythm and selecting to load your project, Zrythm will let you "
+"Shitstudio has an option to auto-save the current project as a back-up. When "
+"launching Shitstudio and selecting to load your project, Shitstudio will let you "
 "know if there are newer back-ups of that project and ask you if you want to "
 "load them instead."
 msgstr ""
-"Zrythm té l'opció de desar automàticament el projecte actual com a còpia de "
-"suport. En iniciar Zrythm i seleccionar per a carregar el teu projecte, "
-"Zrythm t'informarà si hi ha noves còpies de suport d'aquest projecte i et "
+"Shitstudio té l'opció de desar automàticament el projecte actual com a còpia de "
+"suport. En iniciar Shitstudio i seleccionar per a carregar el teu projecte, "
+"Shitstudio t'informarà si hi ha noves còpies de suport d'aquest projecte i et "
 "preguntarà si les vols carregar."
 
 #: ../../projects/saving-loading.rst:61
@@ -7686,11 +7686,11 @@ msgstr "Connexions directes"
 
 #: ../../routing/connections.rst:17
 msgid ""
-"Zrythm allows the user to connect almost any port to any other port, as long "
+"Shitstudio allows the user to connect almost any port to any other port, as long "
 "as they are compatible. For example, you can route an LFO's CV output to a "
 "filter plugin's cutoff parameter."
 msgstr ""
-"Zrythm permet a l'usuari connectar gairebé qualsevol port a qualsevol altre "
+"Shitstudio permet a l'usuari connectar gairebé qualsevol port a qualsevol altre "
 "port, sempre que siguin compatibles. Per exemple, pots encaminar la sortida "
 "de CV d'un LFO al paràmetre de tall de filtre d'un complement."
 
@@ -7752,10 +7752,10 @@ msgstr "Gestió de connexions"
 #, fuzzy
 msgid ""
 "Connections can be managed in the Connections tab in the :ref:`main manel "
-"<zrythm-interface/main-panel:Main Panel>`."
+"<shitstudio-interface/main-panel:Main Panel>`."
 msgstr ""
 "Les connexions es poden gestionar a la pestanya Connexions del :ref:`Quadre "
-"principal <zrythm-interface/main-panel:Main Panel>`."
+"principal <shitstudio-interface/main-panel:Main Panel>`."
 
 #: ../../routing/connections.rst:73
 msgid "Managing connections"
@@ -7808,13 +7808,13 @@ msgstr "Suprimir la connexió"
 #: ../../routing/connections.rst:98
 msgid ""
 "It may be helpful to be able to view the routing graph when making "
-"connections. We plan to add this functionality into Zrythm in the future, "
-"but for now Zrythm allows you to export the whole routing graph as an image, "
+"connections. We plan to add this functionality into Shitstudio in the future, "
+"but for now Shitstudio allows you to export the whole routing graph as an image, "
 "so you can view it externally."
 msgstr ""
 "Pot ser útil poder veure el gràfic d'encaminament en fer connexions. Tenim "
-"previst afegir aquesta funcionalitat a Zrythm en el futur, però ara per ara "
-"Zrythm et permet exportar tot el gràfic d'encaminament com a imatge, de "
+"previst afegir aquesta funcionalitat a Shitstudio en el futur, però ara per ara "
+"Shitstudio et permet exportar tot el gràfic d'encaminament com a imatge, de "
 "manera que pots veure'l externament."
 
 #: ../../routing/connections.rst:104
@@ -7828,12 +7828,12 @@ msgstr "Secció monitor"
 #: ../../routing/monitor-section.rst:8
 msgid ""
 "The monitor section is used to edit global settings related to mixing and "
-"routing signals. It is found inside the :ref:`Right Panel <zrythm-interface/"
+"routing signals. It is found inside the :ref:`Right Panel <shitstudio-interface/"
 "right-panel:Right Panel>`."
 msgstr ""
 "La secció de monitor s'utilitza per a editar la configuració global "
 "relacionada amb la mescla i l'encaminament de senyals. Es troba dins de :ref:"
-"`Right Panel <zrythm-interface/right-panel:Right Panel>`."
+"`Right Panel <shitstudio-interface/right-panel:Right Panel>`."
 
 #: ../../routing/monitor-section.rst:16
 msgid "Monitor section"
@@ -7897,12 +7897,12 @@ msgstr "Sortida del monitor"
 
 #: ../../routing/monitor-section.rst:42
 msgid ""
-"In Zrythm, what you actually hear through your speakers is not the output of "
+"In Shitstudio, what you actually hear through your speakers is not the output of "
 "the master track, but the monitor output. The master track routes its output "
 "to this special processor that processes the signal before sending the "
 "output to the speakers."
 msgstr ""
-"A Zrythm, el que realment sents pels altaveus no és la sortida de la pista "
+"A Shitstudio, el que realment sents pels altaveus no és la sortida de la pista "
 "mestra, sinó la sortida del monitor. La pista mestra encamina la seva "
 "sortida a aquest processador especial que processa el senyal abans d'enviar "
 "la sortida als altaveus."
@@ -7988,11 +7988,11 @@ msgstr ""
 
 #: ../../routing/ports.rst:14
 msgid ""
-"Ports are the main building blocks used to route signals throughout Zrythm. "
+"Ports are the main building blocks used to route signals throughout Shitstudio. "
 "A port does not process anything on its own, and is usually part of a "
 "`processor`, like a plugin or track."
 msgstr ""
-"Els ports són els pilars per a encaminar senyals a través de Zrythm. Un port "
+"Els ports són els pilars per a encaminar senyals a través de Shitstudio. Un port "
 "no processa res per si mateix i normalment forma part d'un `processor`, com "
 "ara un complement o una pista."
 
@@ -8098,11 +8098,11 @@ msgstr "Gràfic de connexió de port per a una pista d'àudio"
 msgid ""
 "In the above example, the output audio port ``TP Stereo out L`` is connected "
 "to the input audio port ``Ch Pre-Fader in L``. This connection is created "
-"automatically by Zrythm internally."
+"automatically by Shitstudio internally."
 msgstr ""
 "En l'exemple anterior, el port d'àudio de sortida ``TP Stereo out L`` està "
 "connectat al port d'àudio d'entrada ``Ch Pre-Fader in L``. Aquesta connexió "
-"és creada automàticament per Zrythm internament."
+"és creada automàticament per Shitstudio internament."
 
 #: ../../scripting/api/actions channel_send_action.rst:6
 msgid "Creates an audio send connection as an undoable action."
@@ -8260,23 +8260,23 @@ msgstr "Retorna la llista de pistes del projecte."
 msgid "Returns the undo manager for the project."
 msgstr "Retorna el gestor de desfer del projecte."
 
-#: ../../scripting/api/zrythm.rst:6
-msgid "Return the Zrythm version as a string."
-msgstr "Retorna la versió de Zrythm com a cadena."
+#: ../../scripting/api/shitstudio.rst:6
+msgid "Return the Shitstudio version as a string."
+msgstr "Retorna la versió de Shitstudio com a cadena."
 
-#: ../../scripting/api/zrythm.rst:10
+#: ../../scripting/api/shitstudio.rst:10
 msgid "Return the PluginManager instance."
 msgstr "Retorna la instància PluginManager."
 
-#: ../../scripting/api/zrythm.rst:14
+#: ../../scripting/api/shitstudio.rst:14
 msgid "Return the currently loaded Project instance."
 msgstr "Retorna la instància del projecte carregada actualment."
 
-#: ../../scripting/api/zrythm.rst:18
+#: ../../scripting/api/shitstudio.rst:18
 msgid "Returns a NULL pointer."
 msgstr "Retorna un punter NULL."
 
-#: ../../scripting/api/zrythm.rst:22
+#: ../../scripting/api/shitstudio.rst:22
 msgid "Writes the message to the log."
 msgstr "Escriu el missatge al registre."
 
@@ -8315,7 +8315,7 @@ msgstr ""
 
 #: ../../scripting/overview.rst:12
 msgid ""
-"Zrythm used to offer scripting capabilities using GNU Guile. This "
+"Shitstudio used to offer scripting capabilities using GNU Guile. This "
 "functionality has been disabled and is considered deprecated. We will be "
 "migrating to a different framework for scripting - likely libpeas-based. "
 "Ideas and suggestions are welcome."
@@ -8333,13 +8333,13 @@ msgstr ""
 
 #: ../../scripting/overview.rst:22
 msgid ""
-"Zrythm offers a scripting interface implemented using `GNU Guile <https://"
+"Shitstudio offers a scripting interface implemented using `GNU Guile <https://"
 "www.gnu.org/software/guile/>`_ that supports multiple scripting languages. "
-"Zrythm currently supports the following scripting languages:"
+"Shitstudio currently supports the following scripting languages:"
 msgstr ""
-"Zrythm ofereix una interfície de script implementada amb `GNU Guile <https://"
+"Shitstudio ofereix una interfície de script implementada amb `GNU Guile <https://"
 "www.gnu.org/software/guile/>`_ que admet diversos llenguatges de script. "
-"Actualment, Zrythm admet els següents llenguatges de script:"
+"Actualment, Shitstudio admet els següents llenguatges de script:"
 
 #: ../../scripting/overview.rst:29
 msgid "`ECMAScript <https://en.wikipedia.org/wiki/ECMAScript>`_"
@@ -8391,11 +8391,11 @@ msgstr "Interfície de script"
 #: ../../scripting/scripting-interface.rst:9
 msgid ""
 "Clicking the :guilabel:`Scripting Interface` button in the :ref:`Main "
-"Toolbar <zrythm-interface/main-toolbar:Main Toolbar>` will bring up the "
+"Toolbar <shitstudio-interface/main-toolbar:Main Toolbar>` will bring up the "
 "scripting interface dialog."
 msgstr ""
 "Fent clic al botó :guilabel:`Scripting Interface` a la :ref:`Barra d'eines "
-"principal <zrythm-interface/main-toolbar:Main Toolbar>` s'obrirà el diàleg "
+"principal <shitstudio-interface/main-toolbar:Main Toolbar>` s'obrirà el diàleg "
 "de la interfície del script."
 
 #: ../../scripting/scripting-interface.rst:17
@@ -8440,29 +8440,29 @@ msgstr "Aparença"
 
 #: ../../theming/overview.rst:12
 msgid ""
-"Zrythm aims to allow extensive theming support, however it is considered "
+"Shitstudio aims to allow extensive theming support, however it is considered "
 "experimental at this stage."
 msgstr ""
 
 #: ../../theming/overview.rst:14
 #, fuzzy
 msgid ""
-"You can override many defaults that Zrythm uses by placing things in your :"
-"ref:`user path <configuration/preferences:Zrythm User Path>`."
+"You can override many defaults that Shitstudio uses by placing things in your :"
+"ref:`user path <configuration/preferences:Shitstudio User Path>`."
 msgstr ""
 "Només afecta els paràmetres impresos amb :option:`-p`. Això *no* afectarà "
-"cap fitxer de :term:`Zrythm user path`."
+"cap fitxer de :term:`Shitstudio user path`."
 
 #: ../../theming/overview.rst:17
 #, fuzzy
 msgid ""
-"The `Zrythm installation directory` refers to where Zrythm was installed in. "
-"This is normally :file:`/opt/zrythm-<your version>` on GNU/Linux and MacOS, "
-"and :file:`C:\\\\Program Files\\\\Zrythm` on Windows."
+"The `Shitstudio installation directory` refers to where Shitstudio was installed in. "
+"This is normally :file:`/opt/shitstudio-<your version>` on GNU/Linux and MacOS, "
+"and :file:`C:\\\\Program Files\\\\Shitstudio` on Windows."
 msgstr ""
-"El `Zrythm installation directory` es refereix al lloc on s'ha instal·lat "
-"Zrythm. Normalment es tracta de :file:`/usr` a GNU/Linux, :file:`C:\\"
-"\\Program Files\\\\Zrythm` a Windows i :file:`Resources` sota el contingut "
+"El `Shitstudio installation directory` es refereix al lloc on s'ha instal·lat "
+"Shitstudio. Normalment es tracta de :file:`/usr` a GNU/Linux, :file:`C:\\"
+"\\Program Files\\\\Shitstudio` a Windows i :file:`Resources` sota el contingut "
 "de l'aplicació al MacOS."
 
 #: ../../theming/overview.rst:25
@@ -8471,31 +8471,31 @@ msgstr "CSS"
 
 #: ../../theming/overview.rst:27
 msgid ""
-"You can override the GTK theme that Zrythm uses along with much of the color "
+"You can override the GTK theme that Shitstudio uses along with much of the color "
 "scheme in a special CSS file. It is a good idea to start by copying the "
-"theme from your Zrythm installation directory (normally :file:`/usr/share/"
-"zrythm/themes/zrythm-theme.css` on GNU/Linux and :file:`share/zrythm/themes/"
-"zrythm-theme.css` in the installation path on Windows or the Application "
+"theme from your Shitstudio installation directory (normally :file:`/usr/share/"
+"shitstudio/themes/shitstudio-theme.css` on GNU/Linux and :file:`share/shitstudio/themes/"
+"shitstudio-theme.css` in the installation path on Windows or the Application "
 "contents on MacOS."
 msgstr ""
-"Pots sobreescriure el tema GTK que utilitza Zrythm juntament amb gran part "
+"Pots sobreescriure el tema GTK que utilitza Shitstudio juntament amb gran part "
 "de l'esquema de color en un fitxer CSS especial. És una bona idea començar "
-"copiant el tema del directori d'instal·lació de Zrythm (normalment :file:`/"
-"usr/share/zrythm/themes/zrythm-theme.css` i :file:`share/zrythm/themes/"
-"zrythm-theme.css` en el camí d'instal·lació a Windows o el contingut de "
+"copiant el tema del directori d'instal·lació de Shitstudio (normalment :file:`/"
+"usr/share/shitstudio/themes/shitstudio-theme.css` i :file:`share/shitstudio/themes/"
+"shitstudio-theme.css` en el camí d'instal·lació a Windows o el contingut de "
 "l'aplicació al MacOS."
 
 #: ../../theming/overview.rst:36
 msgid ""
 "You should create a file called :file:`theme.css` under the :file:`themes` "
-"directory in your Zrythm directory. For example, if your Zrythm directory "
-"is :file:`/home/me/zrythm`, you should create a file at :file:`/home/me/"
-"zrythm/themes/theme.css`."
+"directory in your Shitstudio directory. For example, if your Shitstudio directory "
+"is :file:`/home/me/shitstudio`, you should create a file at :file:`/home/me/"
+"shitstudio/themes/theme.css`."
 msgstr ""
 "Hauries de crear un fitxer anomenat :file:`theme.css` sota el directori :"
-"file:`themes` al teu directori Zrythm. Per exemple, si el teu directori de "
-"Zrythm és :file:`/home/me/zrythm`, has de crear un fitxer a :file:`/home/me/"
-"zrythm/themes/theme.css`."
+"file:`themes` al teu directori Shitstudio. Per exemple, si el teu directori de "
+"Shitstudio és :file:`/home/me/shitstudio`, has de crear un fitxer a :file:`/home/me/"
+"shitstudio/themes/theme.css`."
 
 #: ../../theming/overview.rst:41
 msgid "This is highly experimental and many things are subject to change."
@@ -8542,7 +8542,7 @@ msgstr "Temes de les icones"
 msgid ""
 "Icon theming is deprecated and will not be supported until we figure out a "
 "nice way to do it. The following text still applies to some extent, however "
-"most icons used inside Zrythm are bundled inside the Zrythm executable and "
+"most icons used inside Shitstudio are bundled inside the Shitstudio executable and "
 "are not themable at the moment."
 msgstr ""
 
@@ -8555,38 +8555,38 @@ msgstr ""
 
 #: ../../theming/overview.rst:63
 msgid ""
-"The icon theme that Zrythm uses is freedesktop-compliant, so it can be "
+"The icon theme that Shitstudio uses is freedesktop-compliant, so it can be "
 "easily overridden."
 msgstr ""
-"El tema de les icones que utilitza Zrythm és compatible amb el freedesktop, "
+"El tema de les icones que utilitza Shitstudio és compatible amb el freedesktop, "
 "de manera que es pot substituir fàcilment."
 
 #: ../../theming/overview.rst:66
 msgid ""
-"To override the Zrythm icon theme with your own icon theme, you need to "
-"create a directory similar to :file:`share/zrythm/themes/icons/zrythm-dark` "
-"under your Zrythm installation directory."
+"To override the Shitstudio icon theme with your own icon theme, you need to "
+"create a directory similar to :file:`share/shitstudio/themes/icons/shitstudio-dark` "
+"under your Shitstudio installation directory."
 msgstr ""
-"Per a sobreescriure el tema de la icona de Zrythm amb el teu propi tema "
-"d'icones, has de crear un directori semblant a :file:`share/zrythm/themes/"
-"icons/zrythm-dark` sota el teu directori d'instal·lació de Zrythm."
+"Per a sobreescriure el tema de la icona de Shitstudio amb el teu propi tema "
+"d'icones, has de crear un directori semblant a :file:`share/shitstudio/themes/"
+"icons/shitstudio-dark` sota el teu directori d'instal·lació de Shitstudio."
 
 #: ../../theming/overview.rst:71
 msgid ""
-"For example, if your Zrythm directory is :file:`/home/me/zrythm`, you should "
-"create a directory at :file:`/home/me/zrythm/themes/icons/zrythm-dark` with "
+"For example, if your Shitstudio directory is :file:`/home/me/shitstudio`, you should "
+"create a directory at :file:`/home/me/shitstudio/themes/icons/shitstudio-dark` with "
 "an :file:`index.theme` file and the icons you wish to override."
 msgstr ""
-"Per exemple, si el teu directori de Zrythm és :file:`/home/me/zrythm`, has "
-"de crear un directori a :file:`/home/me/zrythm/themes/icons/zrythm-dark` amb "
+"Per exemple, si el teu directori de Shitstudio és :file:`/home/me/shitstudio`, has "
+"de crear un directori a :file:`/home/me/shitstudio/themes/icons/shitstudio-dark` amb "
 "un :file:`index.theme` i les icones que vols sobreescriure."
 
 #: ../../theming/overview.rst:77
 msgid ""
-"An easy way to do it is by copying the directory that Zrythm comes with and "
+"An easy way to do it is by copying the directory that Shitstudio comes with and "
 "replacing the icons with your own."
 msgstr ""
-"Una manera fàcil de fer-ho és copiant el directori que inclou Zrythm i "
+"Una manera fàcil de fer-ho és copiant el directori que inclou Shitstudio i "
 "substituint les icones per les teves."
 
 #: ../../theming/overview.rst:80
@@ -9100,7 +9100,7 @@ msgstr ""
 #: ../../tracks/inspector-page.rst:175
 msgid ""
 "See the :ref:`Routing chapter <routing/intro:Routing>` for more info on how "
-"Zrythm handles signals."
+"Shitstudio handles signals."
 msgstr ""
 
 #: ../../tracks/inspector-page.rst:177
@@ -9175,22 +9175,22 @@ msgstr ""
 
 #: ../../tracks/overview.rst:38
 msgid ""
-"In Zrythm, group tracks are used for grouping signals (direct routing), FX/"
+"In Shitstudio, group tracks are used for grouping signals (direct routing), FX/"
 "bus tracks are used for effects/sends, and folder tracks (coming soon) are  "
 "used for putting tracks under the same folder and performing common "
 "operations."
 msgstr ""
-"A Zrythm, les pistes de grup s'utilitzen per a agrupar senyals (encaminament "
+"A Shitstudio, les pistes de grup s'utilitzen per a agrupar senyals (encaminament "
 "directe), les pistes de FX/bus s'utilitzen per a efectes / enviaments, i les "
 "pistes en carpeta (aviat) s'utilitzen per a posar pistes sota la mateixa "
 "carpeta i realitzar operacions comunes."
 
 #: ../../tracks/overview.rst:45
 msgid ""
-"Moreover, Zrythm uses Instrument tracks for instrument plugins, such as "
+"Moreover, Shitstudio uses Instrument tracks for instrument plugins, such as "
 "synthesizers, and MIDI tracks for MIDI plugins, such as a MIDI arpegiator."
 msgstr ""
-"A més, Zrythm utilitza pistes d'instrument per a complements d'instrument, "
+"A més, Shitstudio utilitza pistes d'instrument per a complements d'instrument, "
 "com ara sintetitzadors, i pistes MIDI per a complements MIDI, com ara un "
 "arpegiador MIDI."
 
@@ -9574,8 +9574,8 @@ msgid "Track Types"
 msgstr "Tipus de pista"
 
 #: ../../tracks/track-types.rst:9
-msgid "Zrythm has the following types of Tracks."
-msgstr "Zrythm té els següents tipus de pistes."
+msgid "Shitstudio has the following types of Tracks."
+msgstr "Shitstudio té els següents tipus de pistes."
 
 #: ../../tracks/track-types.rst:11
 msgid "Track types and characteristics"
@@ -9903,11 +9903,11 @@ msgstr "Pista mestra"
 
 #: ../../tracks/track-types.rst:234
 msgid ""
-"The master track is a special type of Audio Group Track that Zrythm uses to "
+"The master track is a special type of Audio Group Track that Shitstudio uses to "
 "route the resulting audio signal after all the processing is done to the "
 "audio backend."
 msgstr ""
-"La pista mestra és un tipus especial de pista de grup d'àudio que Zrythm "
+"La pista mestra és un tipus especial de pista de grup d'àudio que Shitstudio "
 "utilitza per a encaminar el senyal d'àudio resultant després de fer tot el "
 "processament al rerefons d'àudio."
 
@@ -9923,11 +9923,11 @@ msgstr "Pista moduladora"
 msgid ""
 "The modulator track is a special track that is used for global modulators "
 "like LFOs and macro knobs that can be assigned to any automatable control "
-"inside Zrythm."
+"inside Shitstudio."
 msgstr ""
 "La pista del modulador és una pista especial que s'utilitza per a moduladors "
 "globals com els LFO i les rodetes macro que es poden assignar a qualsevol "
-"control automatitzat dins Zrythm."
+"control automatitzat dins Shitstudio."
 
 #: ../../tracks/track-types.rst:254
 msgid "Modulator track with automation for macro knob 1"
@@ -10072,7 +10072,7 @@ msgid ""
 msgstr ""
 
 #: ../../tracks/tracklist.rst:32
-msgid "Zrythm pins the Chord and Marker tracks by default."
+msgid "Shitstudio pins the Chord and Marker tracks by default."
 msgstr ""
 
 #: ../../tracks/tracklist.rst:35
@@ -10139,15 +10139,15 @@ msgstr "Selecció parcial"
 msgid "Select tracks when their regions are clicked/selected."
 msgstr ""
 
-#: ../../zrythm-interface/bottom-panel.rst:9
+#: ../../shitstudio-interface/bottom-panel.rst:9
 msgid "Bottom Panel"
 msgstr "Quadre inferior"
 
-#: ../../zrythm-interface/bottom-panel.rst:14
+#: ../../shitstudio-interface/bottom-panel.rst:14
 msgid "Bottom panel"
 msgstr "Quadre inferior"
 
-#: ../../zrythm-interface/bottom-panel.rst:16
+#: ../../shitstudio-interface/bottom-panel.rst:16
 msgid ""
 "The bottom panel consists of the following views, each explained in its own "
 "section."
@@ -10155,35 +10155,35 @@ msgstr ""
 "El quadre inferior consta de les vistes següents, cadascuna explicada en la "
 "seva pròpia secció."
 
-#: ../../zrythm-interface/bottom-panel.rst:19
+#: ../../shitstudio-interface/bottom-panel.rst:19
 msgid ":ref:`Editor <editing/timeline:Editing Region Contents>`"
 msgstr ""
 
-#: ../../zrythm-interface/bottom-panel.rst:20
+#: ../../shitstudio-interface/bottom-panel.rst:20
 msgid ":ref:`Mixer <mixing>`"
 msgstr ":ref:`Mesclador <mixing>`"
 
-#: ../../zrythm-interface/bottom-panel.rst:21
+#: ../../shitstudio-interface/bottom-panel.rst:21
 msgid ":ref:`Modulators <modulators/intro:Modulators>`"
 msgstr ":ref:`Moduladors <modulators/intro:Modulators>`"
 
-#: ../../zrythm-interface/bottom-panel.rst:22
+#: ../../shitstudio-interface/bottom-panel.rst:22
 msgid ":ref:`Chord Pad <chords-and-scales/chord-pad:Chord Pad>`"
 msgstr ":ref:`Pad d'acords <chords-and-scales/chord-pad:Chord Pad>`"
 
-#: ../../zrythm-interface/intro.rst:7
+#: ../../shitstudio-interface/intro.rst:7
 msgid "Interface"
 msgstr "Interfície"
 
-#: ../../zrythm-interface/left-panel.rst:9
+#: ../../shitstudio-interface/left-panel.rst:9
 msgid "Left Panel"
 msgstr "Quadre esquerre"
 
-#: ../../zrythm-interface/left-panel.rst:14
+#: ../../shitstudio-interface/left-panel.rst:14
 msgid "Left panel"
 msgstr "Quadre esquerre"
 
-#: ../../zrythm-interface/left-panel.rst:16
+#: ../../shitstudio-interface/left-panel.rst:16
 msgid ""
 "The left panel consists of the following views, each explained in its own "
 "section."
@@ -10191,26 +10191,26 @@ msgstr ""
 "El quadre esquerre consta de les vistes següents, cadascuna explicada en la "
 "seva pròpia secció."
 
-#: ../../zrythm-interface/left-panel.rst:19
+#: ../../shitstudio-interface/left-panel.rst:19
 msgid ":ref:`Track Inspector <track-inspector>`"
 msgstr ":ref:`Inspector de pistes <track-inspector>`"
 
-#: ../../zrythm-interface/left-panel.rst:20
+#: ../../shitstudio-interface/left-panel.rst:20
 msgid ""
 ":ref:`Plugin Inspector <plugins-files/plugins/inspector-page:Inspector Page>`"
 msgstr ""
 ":ref:`Inspector de complements<plugins-files/plugins/inspector-page:"
 "Inspector Page>`"
 
-#: ../../zrythm-interface/main-panel.rst:9
+#: ../../shitstudio-interface/main-panel.rst:9
 msgid "Main Panel"
 msgstr "Quadre principal"
 
-#: ../../zrythm-interface/main-panel.rst:14
+#: ../../shitstudio-interface/main-panel.rst:14
 msgid "Main panel"
 msgstr "Quadre principal"
 
-#: ../../zrythm-interface/main-panel.rst:16
+#: ../../shitstudio-interface/main-panel.rst:16
 msgid ""
 "The main panel consists of the following views, each explained in its own "
 "section."
@@ -10218,26 +10218,26 @@ msgstr ""
 "El quadre principal consta de les vistes següents, cadascuna explicada en la "
 "seva pròpia secció."
 
-#: ../../zrythm-interface/main-panel.rst:19
+#: ../../shitstudio-interface/main-panel.rst:19
 #, fuzzy
 msgid ":ref:`Timeline <editing/timeline:Timeline>`"
 msgstr ":ref:`Línia de temps <editing-timeline>`"
 
-#: ../../zrythm-interface/main-panel.rst:20
+#: ../../shitstudio-interface/main-panel.rst:20
 #, fuzzy
 msgid ":ref:`Port Connections <routing/connections:Managing Connections>`"
 msgstr ":ref:`Connexions <routing/connections:Managing Connections>`"
 
-#: ../../zrythm-interface/main-panel.rst:21
+#: ../../shitstudio-interface/main-panel.rst:21
 #, fuzzy
 msgid ":ref:`MIDI CC Bindings <configuration/device-setup:MIDI Bindings>`"
 msgstr ":ref:`Vinculacions <configuration/device-setup:MIDI Bindings>`"
 
-#: ../../zrythm-interface/main-toolbar.rst:9
+#: ../../shitstudio-interface/main-toolbar.rst:9
 msgid "Main Toolbar"
 msgstr "Barra d'eines principal"
 
-#: ../../zrythm-interface/main-toolbar.rst:11
+#: ../../shitstudio-interface/main-toolbar.rst:11
 msgid ""
 "The main toolbar contains global actions, such as saving and loading a "
 "project or opening the preferences window."
@@ -10245,12 +10245,12 @@ msgstr ""
 "La barra d'eines principal conté accions globals, com desar i carregar un "
 "projecte o obrir la finestra de preferències."
 
-#: ../../zrythm-interface/main-toolbar.rst:16
+#: ../../shitstudio-interface/main-toolbar.rst:16
 #, fuzzy
 msgid "Main toolbar"
 msgstr "Barra d'eines principal"
 
-#: ../../zrythm-interface/main-toolbar.rst:18
+#: ../../shitstudio-interface/main-toolbar.rst:18
 #, fuzzy
 msgid ""
 "The name of the project is displayed at the center, with the project path "
@@ -10258,77 +10258,77 @@ msgid ""
 msgstr ""
 "El nom del projecte es mostra al centre, amb el camí del projecte a sota."
 
-#: ../../zrythm-interface/main-toolbar.rst:22
+#: ../../shitstudio-interface/main-toolbar.rst:22
 #, fuzzy
 msgid "Main Menu"
 msgstr "Menú Visualitzar"
 
-#: ../../zrythm-interface/main-toolbar.rst:27
+#: ../../shitstudio-interface/main-toolbar.rst:27
 #, fuzzy
 msgid "Main menu"
 msgstr "Menú Visualitzar"
 
-#: ../../zrythm-interface/main-toolbar.rst:29
+#: ../../shitstudio-interface/main-toolbar.rst:29
 #, fuzzy
 msgid "The main menu in the toolbar includes the following actions."
 msgstr ""
 "La barra d'eines de l'editor d'automatització inclou les seccions "
 "addicionals següents."
 
-#: ../../zrythm-interface/main-toolbar.rst:32
+#: ../../shitstudio-interface/main-toolbar.rst:32
 msgid "Project Management"
 msgstr "Gestió de projectes"
 
-#: ../../zrythm-interface/main-toolbar.rst:33
+#: ../../shitstudio-interface/main-toolbar.rst:33
 #, fuzzy
 msgid "Open a Project"
 msgstr "Carrega un projecte."
 
-#: ../../zrythm-interface/main-toolbar.rst:34
+#: ../../shitstudio-interface/main-toolbar.rst:34
 #, fuzzy
 msgid "Open an existing project."
 msgstr "Creació de projectes"
 
-#: ../../zrythm-interface/main-toolbar.rst:35
+#: ../../shitstudio-interface/main-toolbar.rst:35
 #, fuzzy
 msgid "Create New Project"
 msgstr "Crea un projecte nou."
 
-#: ../../zrythm-interface/main-toolbar.rst:36
+#: ../../shitstudio-interface/main-toolbar.rst:36
 msgid "Create a new project."
 msgstr "Crea un projecte nou."
 
-#: ../../zrythm-interface/main-toolbar.rst:37
+#: ../../shitstudio-interface/main-toolbar.rst:37
 msgid "Save"
 msgstr "Desar"
 
-#: ../../zrythm-interface/main-toolbar.rst:38
+#: ../../shitstudio-interface/main-toolbar.rst:38
 msgid "Save the current project at its current location."
 msgstr "Desa el projecte actual a la seva ubicació actual."
 
-#: ../../zrythm-interface/main-toolbar.rst:40
+#: ../../shitstudio-interface/main-toolbar.rst:40
 msgid "Save As"
 msgstr "Desar com a"
 
-#: ../../zrythm-interface/main-toolbar.rst:40
+#: ../../shitstudio-interface/main-toolbar.rst:40
 msgid "Save the current project at a new location."
 msgstr "Desa el projecte actual en una ubicació nova."
 
-#: ../../zrythm-interface/main-toolbar.rst:42
+#: ../../shitstudio-interface/main-toolbar.rst:42
 msgid "For more information about projects, see the :ref:`projects` chapter."
 msgstr ""
 "Per a més informació sobre els projectes, consulta el capítol :ref:"
 "`projects`."
 
-#: ../../zrythm-interface/main-toolbar.rst:46
+#: ../../shitstudio-interface/main-toolbar.rst:46
 msgid "Export"
 msgstr "Exportar"
 
-#: ../../zrythm-interface/main-toolbar.rst:48
+#: ../../shitstudio-interface/main-toolbar.rst:48
 msgid "Export As"
 msgstr "Exportar com a"
 
-#: ../../zrythm-interface/main-toolbar.rst:48
+#: ../../shitstudio-interface/main-toolbar.rst:48
 msgid ""
 "Export the project as audio or MIDI. See :ref:`export-audio-and-midi` for "
 "more details."
@@ -10336,11 +10336,11 @@ msgstr ""
 "Exporta el projecte com a àudio o MIDI. Consulta :ref:`export-audio-and-"
 "midi` per a més detalls."
 
-#: ../../zrythm-interface/main-toolbar.rst:52
+#: ../../shitstudio-interface/main-toolbar.rst:52
 msgid "Export Graph"
 msgstr "Exportar gràfic"
 
-#: ../../zrythm-interface/main-toolbar.rst:51
+#: ../../shitstudio-interface/main-toolbar.rst:51
 msgid ""
 "Export the routing graph as an image or .dot graph. See :ref:`export-routing-"
 "graph` for more details."
@@ -10348,98 +10348,98 @@ msgstr ""
 "Exporta el gràfic d'encaminament com a imatge o gràfic .dot. Consulta :ref:"
 "`export-routing-graph` per a més detalls."
 
-#: ../../zrythm-interface/main-toolbar.rst:55
+#: ../../shitstudio-interface/main-toolbar.rst:55
 #, fuzzy
 msgid "View"
 msgstr "Resum"
 
-#: ../../zrythm-interface/main-toolbar.rst:57
+#: ../../shitstudio-interface/main-toolbar.rst:57
 msgid "Fullscreen"
 msgstr "Pantalla completa"
 
-#: ../../zrythm-interface/main-toolbar.rst:57
+#: ../../shitstudio-interface/main-toolbar.rst:57
 #, fuzzy
 msgid "Toggle fullscreen mode."
 msgstr "Commuta al mode pantalla completa."
 
-#: ../../zrythm-interface/main-toolbar.rst:60
+#: ../../shitstudio-interface/main-toolbar.rst:60
 msgid "Other"
 msgstr "Altres"
 
-#: ../../zrythm-interface/main-toolbar.rst:62
+#: ../../shitstudio-interface/main-toolbar.rst:62
 #, fuzzy
 msgid "Show the :ref:`preferences dialog <preferences>`."
 msgstr "Mostra el :ref:`diàleg de preferències <preferences>`."
 
-#: ../../zrythm-interface/main-toolbar.rst:64
+#: ../../shitstudio-interface/main-toolbar.rst:64
 msgid "Show all the available keyboard shortcuts."
 msgstr "Es mostren totes les dreceres de teclat disponibles."
 
-#: ../../zrythm-interface/main-toolbar.rst:67
+#: ../../shitstudio-interface/main-toolbar.rst:67
 #, fuzzy
-msgid "About Zrythm"
-msgstr "zrythm"
+msgid "About Shitstudio"
+msgstr "shitstudio"
 
-#: ../../zrythm-interface/main-toolbar.rst:66
+#: ../../shitstudio-interface/main-toolbar.rst:66
 #, fuzzy
-msgid "Display information about Zrythm."
+msgid "Display information about Shitstudio."
 msgstr "Mostra informació sobre cada objecte d'acord."
 
-#: ../../zrythm-interface/overview.rst:9
-msgid "The Zrythm interface is split into various sub-modules."
-msgstr "La interfície de Zrythm es divideix en diversos submòduls."
+#: ../../shitstudio-interface/overview.rst:9
+msgid "The Shitstudio interface is split into various sub-modules."
+msgstr "La interfície de Shitstudio es divideix en diversos submòduls."
 
-#: ../../zrythm-interface/overview.rst:15
+#: ../../shitstudio-interface/overview.rst:15
 #, fuzzy
 msgid "Annotated user interface"
 msgstr "Interfície principal"
 
-#: ../../zrythm-interface/overview.rst:17
+#: ../../shitstudio-interface/overview.rst:17
 msgid "Each sub-module is explained in its own section."
 msgstr "Cada submòdul s'explica en la seva pròpia secció."
 
-#: ../../zrythm-interface/overview.rst:19
+#: ../../shitstudio-interface/overview.rst:19
 msgid ":ref:`main-toolbar` (1)"
 msgstr ":ref:`main-toolbar` (1)"
 
-#: ../../zrythm-interface/overview.rst:20
+#: ../../shitstudio-interface/overview.rst:20
 msgid ":ref:`main-panel` (2)"
 msgstr ":ref:`main-panel` (2)"
 
-#: ../../zrythm-interface/overview.rst:21
+#: ../../shitstudio-interface/overview.rst:21
 msgid ":ref:`left-panel` (3)"
 msgstr ":ref:`left-panel` (3)"
 
-#: ../../zrythm-interface/overview.rst:22
+#: ../../shitstudio-interface/overview.rst:22
 msgid ":ref:`bottom-panel` (4)"
 msgstr ":ref:`bottom-panel` (4)"
 
-#: ../../zrythm-interface/overview.rst:23
+#: ../../shitstudio-interface/overview.rst:23
 msgid ":ref:`right-panel` (5)"
 msgstr ":ref:`right-panel` (5)"
 
-#: ../../zrythm-interface/overview.rst:24
+#: ../../shitstudio-interface/overview.rst:24
 msgid ":ref:`transport-bar` (6)"
 msgstr ":ref:`transport-bar` (6)"
 
-#: ../../zrythm-interface/overview.rst:27
+#: ../../shitstudio-interface/overview.rst:27
 #, fuzzy
 msgid "Managing Panels"
 msgstr "Quadre principal"
 
-#: ../../zrythm-interface/overview.rst:29
+#: ../../shitstudio-interface/overview.rst:29
 msgid ""
 "The left, right and bottom panels can be toggled using their corresponding "
 "toggle buttons in the :ref:`main toolbar <main-toolbar>` and :ref:`transport "
 "bar <transport-bar>`."
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:35
+#: ../../shitstudio-interface/overview.rst:35
 #, fuzzy
 msgid "Left panel toggle"
 msgstr "Quadre esquerre"
 
-#: ../../zrythm-interface/overview.rst:37
+#: ../../shitstudio-interface/overview.rst:37
 msgid ""
 "Panels contain multiple *views*, each of which is made visible by clicking "
 "on its corresponding tab."
@@ -10447,15 +10447,15 @@ msgstr ""
 "Els quadres contenen diverses *vistes*, cadascuna de les quals es fa visible "
 "fent clic a la pestanya corresponent."
 
-#: ../../zrythm-interface/overview.rst:43
+#: ../../shitstudio-interface/overview.rst:43
 msgid "Panel tabs"
 msgstr ""
 
-#: ../../zrythm-interface/overview.rst:46
+#: ../../shitstudio-interface/overview.rst:46
 msgid "Detaching Views"
 msgstr "Vistes separades"
 
-#: ../../zrythm-interface/overview.rst:47
+#: ../../shitstudio-interface/overview.rst:47
 #, fuzzy
 msgid ""
 "Views in each panel are detachable. To detach a view into its own separate "
@@ -10464,31 +10464,31 @@ msgid ""
 msgstr ""
 "Les vistes de cada quadre són desmuntables. Per a separar una vista a la "
 "seva pròpia finestra separada, fes clic i arrossega la seva pestanya fora de "
-"la finestra principal de Zrythm."
+"la finestra principal de Shitstudio."
 
-#: ../../zrythm-interface/overview.rst:52
+#: ../../shitstudio-interface/overview.rst:52
 #, fuzzy
 msgid "Detaching the timeline view"
 msgstr "Vista de la línia de temps separada"
 
-#: ../../zrythm-interface/overview.rst:54
+#: ../../shitstudio-interface/overview.rst:54
 #, fuzzy
 msgid "The view will be detached into a new window."
 msgstr "Això s'afegirà aviat a la IU."
 
-#: ../../zrythm-interface/overview.rst:59
+#: ../../shitstudio-interface/overview.rst:59
 msgid "Detached timeline view"
 msgstr "Vista de la línia de temps separada"
 
-#: ../../zrythm-interface/right-panel.rst:9
+#: ../../shitstudio-interface/right-panel.rst:9
 msgid "Right Panel"
 msgstr "Quadre dret"
 
-#: ../../zrythm-interface/right-panel.rst:14
+#: ../../shitstudio-interface/right-panel.rst:14
 msgid "Right panel"
 msgstr "Quadre dret"
 
-#: ../../zrythm-interface/right-panel.rst:16
+#: ../../shitstudio-interface/right-panel.rst:16
 msgid ""
 "The right panel consists of the following views, each explained in its own "
 "section."
@@ -10496,35 +10496,35 @@ msgstr ""
 "El quadre dret consta de les vistes següents, cadascuna explicada en la seva "
 "pròpia secció."
 
-#: ../../zrythm-interface/right-panel.rst:19
+#: ../../shitstudio-interface/right-panel.rst:19
 #, fuzzy
 msgid ":ref:`Plugin Browser <plugin-browser>`"
 msgstr ":ref:`Navegadors de complements <plugin-browser>`"
 
-#: ../../zrythm-interface/right-panel.rst:20
+#: ../../shitstudio-interface/right-panel.rst:20
 msgid ":ref:`File Browser <file-browser>`"
 msgstr ":ref:`Navegador de fitxers <file-browser>`"
 
-#: ../../zrythm-interface/right-panel.rst:21
+#: ../../shitstudio-interface/right-panel.rst:21
 msgid ":ref:`Monitor Section <routing/monitor-section:Monitor Section>`"
 msgstr ":ref:`Secció de monitors <routing/monitor-section:Monitor Section>`"
 
-#: ../../zrythm-interface/right-panel.rst:22
+#: ../../shitstudio-interface/right-panel.rst:22
 msgid ":ref:`Chord Preset Browser <chords-and-scales/chord-pad:Presets>`"
 msgstr ""
 ":ref:`Navegador d'acords predefinits <chords-and-scales/chord-pad:Presets>`"
 
-#: ../../zrythm-interface/right-panel.rst:24
+#: ../../shitstudio-interface/right-panel.rst:24
 #, fuzzy
 msgid "Write and point to correct chord preset browser sections."
 msgstr ""
 "Escriure i apuntar a la secció del navegador preestablert d'acords correcta."
 
-#: ../../zrythm-interface/transport-bar.rst:9
+#: ../../shitstudio-interface/transport-bar.rst:9
 msgid "Transport Bar"
 msgstr "Barra de transport"
 
-#: ../../zrythm-interface/transport-bar.rst:11
+#: ../../shitstudio-interface/transport-bar.rst:11
 msgid ""
 "The transport bar contains information about the audio engine, :ref:`the BPM "
 "and time signature <playback-and-recording/bpm-and-time-signatures:BPM and "
@@ -10532,15 +10532,15 @@ msgid ""
 "transport-controls:Transport Controls>`. and various indicators."
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:19
+#: ../../shitstudio-interface/transport-bar.rst:19
 msgid "Transport bar"
 msgstr "Barra de transport"
 
-#: ../../zrythm-interface/transport-bar.rst:22
+#: ../../shitstudio-interface/transport-bar.rst:22
 msgid "Backend Information"
 msgstr "Informació del rerefons"
 
-#: ../../zrythm-interface/transport-bar.rst:23
+#: ../../shitstudio-interface/transport-bar.rst:23
 msgid ""
 "Information about the currently selected backend and options is visible in "
 "the bottom left corner."
@@ -10548,11 +10548,11 @@ msgstr ""
 "La informació sobre el rerefons seleccionat i les opcions és visible a la "
 "cantonada inferior esquerra."
 
-#: ../../zrythm-interface/transport-bar.rst:29
+#: ../../shitstudio-interface/transport-bar.rst:29
 msgid "Backend info"
 msgstr "Informació del rerefons"
 
-#: ../../zrythm-interface/transport-bar.rst:31
+#: ../../shitstudio-interface/transport-bar.rst:31
 msgid ""
 "If the backend supports it, the buffer size can be changed live by clicking "
 "the :guilabel:`change` button."
@@ -10560,7 +10560,7 @@ msgstr ""
 "Si el rerefons ho admet, la mida del buffer es pot canviar en directe fent "
 "clic al botó :guilabel:`change`."
 
-#: ../../zrythm-interface/transport-bar.rst:35
+#: ../../shitstudio-interface/transport-bar.rst:35
 msgid ""
 "If the backend supports it, the engine can be temporarily disabled by "
 "clicking the :guilabel:`Disable` button."
@@ -10568,44 +10568,44 @@ msgstr ""
 "Si el rerefons ho admet, el motor es pot desactivar temporalment fent clic "
 "al botó :guilabel:`Disable`."
 
-#: ../../zrythm-interface/transport-bar.rst:40
+#: ../../shitstudio-interface/transport-bar.rst:40
 #, fuzzy
 msgid "Indicators"
 msgstr "Indicadors en viu"
 
-#: ../../zrythm-interface/transport-bar.rst:42
+#: ../../shitstudio-interface/transport-bar.rst:42
 msgid "MIDI In"
 msgstr "Entrada MIDI"
 
-#: ../../zrythm-interface/transport-bar.rst:43
+#: ../../shitstudio-interface/transport-bar.rst:43
 msgid "Shows the :term:`MIDI` activity of auto-connected MIDI devices."
 msgstr ""
 "Mostra l'activitat :term:`MIDI` dels dispositius MIDI connectats "
 "automàticament."
 
-#: ../../zrythm-interface/transport-bar.rst:44
+#: ../../shitstudio-interface/transport-bar.rst:44
 msgid "Oscilloscope"
 msgstr "Oscil·loscopi"
 
-#: ../../zrythm-interface/transport-bar.rst:45
+#: ../../shitstudio-interface/transport-bar.rst:45
 #, fuzzy
 msgid "Shows the real-time audio waveform from the master output."
 msgstr "Mostra la forma d'ona d'àudio de la sortida mestra."
 
-#: ../../zrythm-interface/transport-bar.rst:46
+#: ../../shitstudio-interface/transport-bar.rst:46
 msgid "Spectrum Analyzer"
 msgstr ""
 
-#: ../../zrythm-interface/transport-bar.rst:47
+#: ../../shitstudio-interface/transport-bar.rst:47
 #, fuzzy
 msgid "Shows the real-time audio spectrum of the master output."
 msgstr "Mostra la forma d'ona d'àudio de la sortida mestra."
 
-#: ../../zrythm-interface/transport-bar.rst:53
+#: ../../shitstudio-interface/transport-bar.rst:53
 msgid "CPU/DSP Usage"
 msgstr "Ús de CPU/DSP"
 
-#: ../../zrythm-interface/transport-bar.rst:49
+#: ../../shitstudio-interface/transport-bar.rst:49
 #, fuzzy, python-format
 msgid ""
 "Displays the current CPU % usage at the top and the current DSP % usage at "
@@ -10642,33 +10642,33 @@ msgstr ""
 
 #~ msgid ""
 #~ "Inside the theme file, you will find lots of colors defined using "
-#~ "``@define-color``. You can override these with your own colors and Zrythm "
+#~ "``@define-color``. You can override these with your own colors and Shitstudio "
 #~ "will use them where possible."
 #~ msgstr ""
 #~ "Dins el fitxer de tema, trobaràs molts colors definits amb ``@define-"
-#~ "color``. Pots substituir-los amb els teus propis colors i Zrythm els "
+#~ "color``. Pots substituir-los amb els teus propis colors i Shitstudio els "
 #~ "utilitzarà sempre que sigui possible."
 
 #~ msgid ""
-#~ "Zrythm aims to allow extensive theming support. You can override many "
-#~ "defaults that Zrythm uses by placing things in your Zrythm user "
+#~ "Shitstudio aims to allow extensive theming support. You can override many "
+#~ "defaults that Shitstudio uses by placing things in your Shitstudio user "
 #~ "directory. This directory can be found in the :ref:`preferences` and will "
-#~ "be referred to as `the Zrythm directory` in this chapter."
+#~ "be referred to as `the Shitstudio directory` in this chapter."
 #~ msgstr ""
-#~ "Zrythm té com a objectiu permetre un ampli suport temàtic. Pots "
-#~ "substituir molts valors predeterminats que utilitza Zrythm col·locant les "
-#~ "coses al directori d'usuari de Zrythm. Aquest directori es pot trobar a "
-#~ "la :ref:`preferences` i es denominarà `the Zrythm directory` en aquest "
+#~ "Shitstudio té com a objectiu permetre un ampli suport temàtic. Pots "
+#~ "substituir molts valors predeterminats que utilitza Shitstudio col·locant les "
+#~ "coses al directori d'usuari de Shitstudio. Aquest directori es pot trobar a "
+#~ "la :ref:`preferences` i es denominarà `the Shitstudio directory` en aquest "
 #~ "capítol."
 
 #~ msgid "User Media"
 #~ msgstr "Multimèdia d'usuaris"
 
 #~ msgid ""
-#~ "This chapter contains references to user-created media not part of Zrythm."
+#~ "This chapter contains references to user-created media not part of Shitstudio."
 #~ msgstr ""
 #~ "Aquest capítol conté referències a media creada per l'usuari que no "
-#~ "formen part de Zrythm."
+#~ "formen part de Shitstudio."
 
 #~ msgid "Mascot Idea"
 #~ msgstr "Idea de mascota"
@@ -10938,10 +10938,10 @@ msgstr ""
 #~ msgstr "Barra d'eines d'ajust"
 
 #~ msgid ""
-#~ "Zrythm will snap according to the options currently specified by the snap "
+#~ "Shitstudio will snap according to the options currently specified by the snap "
 #~ "toolbar buttons in each panel."
 #~ msgstr ""
-#~ "Zrythm s'ajustarà segons les opcions especificades actualment pels botons "
+#~ "Shitstudio s'ajustarà segons les opcions especificades actualment pels botons "
 #~ "de la barra d'eines d'ajust de cada quadre."
 
 #~ msgid "Snap to Grid"
@@ -11104,10 +11104,10 @@ msgstr ""
 #~ msgstr "Combina els objectes seleccionats en un sol objecte, si és possible"
 
 #~ msgid ""
-#~ "Zrythm provides standard bookmarks for :file:`Home` and :file:`Desktop`, "
+#~ "Shitstudio provides standard bookmarks for :file:`Home` and :file:`Desktop`, "
 #~ "which correspond to the home and desktop directories of the current user."
 #~ msgstr ""
-#~ "Zrythm proporciona favorits estàndard per a :file:`Home` i :file:"
+#~ "Shitstudio proporciona favorits estàndard per a :file:`Home` i :file:"
 #~ "`Desktop`, que corresponen als directoris d'inici i escriptori de "
 #~ "l'usuari actual."
 
@@ -11168,11 +11168,11 @@ msgstr ""
 #~ "part inferior dreta de la finestra principal."
 
 #~ msgid ""
-#~ "Zrythm can import MIDI and audio files into the project. The files can be "
+#~ "Shitstudio can import MIDI and audio files into the project. The files can be "
 #~ "imported by dragging and dropping from your computer or from the :doc:"
 #~ "`file browser <file-browser>` into a track."
 #~ msgstr ""
-#~ "Zrythm pot importar fitxers MIDI i àudio al projecte. Els fitxers es "
+#~ "Shitstudio pot importar fitxers MIDI i àudio al projecte. Els fitxers es "
 #~ "poden importar arrossegant i deixant anar des de l'ordinador o des del :"
 #~ "doc:`navegador de fitxers <file-browser>` en una pista."
 
@@ -11447,14 +11447,14 @@ msgstr ""
 #~ msgid "Viewing the Current Settings"
 #~ msgstr "Visualitzar els paràmetres actuals"
 
-#~ msgid "See :option:`zrythm --print-settings`."
-#~ msgstr "Consulta :option:`zrythm --print-settings`."
+#~ msgid "See :option:`shitstudio --print-settings`."
+#~ msgstr "Consulta :option:`shitstudio --print-settings`."
 
 #~ msgid ""
-#~ "See :option:`zrythm --reset-to-factory` and :ref:`configuration/"
+#~ "See :option:`shitstudio --reset-to-factory` and :ref:`configuration/"
 #~ "preferences:Reset to Factory Settings`."
 #~ msgstr ""
-#~ "Consulta :option:`zrythm --reset-to-factory` i :ref:`configuration/"
+#~ "Consulta :option:`shitstudio --reset-to-factory` i :ref:`configuration/"
 #~ "preferences:Reset to Factory Settings`."
 
 #~ msgid "Deleting a binding"
@@ -11467,11 +11467,11 @@ msgstr ""
 #~ msgstr "Quant a Wayland"
 
 #~ msgid ""
-#~ "Zrythm currently forces X11 (i.e., XWayland) when running on Wayland "
+#~ "Shitstudio currently forces X11 (i.e., XWayland) when running on Wayland "
 #~ "because almost all plugins on GNU/Linux are built against X11 and some "
 #~ "plugin UIs crash when running under Wayland directly."
 #~ msgstr ""
-#~ "Actualment, Zrythm obliga a utilitzar X11 (és a dir, XWayland) quan "
+#~ "Actualment, Shitstudio obliga a utilitzar X11 (és a dir, XWayland) quan "
 #~ "s'executa a Wayland perquè gairebé tots els complements de GNU/Linux es "
 #~ "construeixen amb X11 i algunes IU de complements es bloquegen quan "
 #~ "s'executen directament a Wayland."
@@ -11484,16 +11484,16 @@ msgstr ""
 #~ "`bridging<plugins-files/plugins/plugin-window:Bridging>`."
 
 #~ msgid ""
-#~ "If you are fine with this and prefer Zrythm to use pure Wayland you can "
+#~ "If you are fine with this and prefer Shitstudio to use pure Wayland you can "
 #~ "use the :envvar:`GDK_BACKEND` environment variable. You can either pass "
-#~ "this variable when running Zrythm from the terminal,"
+#~ "this variable when running Shitstudio from the terminal,"
 #~ msgstr ""
-#~ "Si això no us importa i prefereixes que Zrythm utilitzi Wayland purament, "
+#~ "Si això no us importa i prefereixes que Shitstudio utilitzi Wayland purament, "
 #~ "pots utilitzar la variable d'entorn :envvar:`GDK_BACKEND`. Pots passar "
-#~ "aquesta variable quan iniciïs Zrythm des del terminal,"
+#~ "aquesta variable quan iniciïs Shitstudio des del terminal,"
 
-#~ msgid "or you can edit the Desktop Entry for Zrythm."
-#~ msgstr "o pots editar l'entrada d'escriptori de Zrythm."
+#~ msgid "or you can edit the Desktop Entry for Shitstudio."
+#~ msgstr "o pots editar l'entrada d'escriptori de Shitstudio."
 
 #~ msgid ""
 #~ "`Gtk - 4.0: Using GTK with Wayland <https://docs.gtk.org/gtk4/wayland."
@@ -11508,12 +11508,12 @@ msgstr ""
 #~ msgid ""
 #~ "If you are using Wayland and your window manager already has the correct "
 #~ "scaling settings, you may be able to get the user interface scaled "
-#~ "correctly by having Zrythm running entirely in Wayland using :envvar:"
+#~ "correctly by having Shitstudio running entirely in Wayland using :envvar:"
 #~ "`GDK_BACKEND`."
 #~ msgstr ""
 #~ "Si utilitzes Wayland i el teu gestor de finestres ja té la configuració "
 #~ "d'escala correcta, és possible que puguis escalar correctament la "
-#~ "interfície d'usuari fent que Zrythm s'executi completament a Wayland "
+#~ "interfície d'usuari fent que Shitstudio s'executi completament a Wayland "
 #~ "utilitzant :envvar:`GDK_BACKEND`."
 
 #~ msgid ""
@@ -11532,8 +11532,8 @@ msgstr ""
 #~ "s'ignoraran els factors fraccionaris. Aquesta variable d'entorn també "
 #~ "s'ignora a les sessions de Mutter Wayland."
 
-#~ msgid "This is the :term:`Zrythm user path`."
-#~ msgstr "Aquest és el :term:`Zrythm user path`."
+#~ msgid "This is the :term:`Shitstudio user path`."
+#~ msgstr "Aquest és el :term:`Shitstudio user path`."
 
 #~ msgid ""
 #~ "A proprietary plugin standard, mainly used on MacOS. We recommend using :"
@@ -11543,23 +11543,23 @@ msgstr ""
 #~ "Es recomana utilitzar :term:`LV2`."
 
 #~ msgid ""
-#~ "Most plugins are instantiated in the same process as Zrythm. This has the "
+#~ "Most plugins are instantiated in the same process as Shitstudio. This has the "
 #~ "advantage that :term:`DSP` is very fast, however, some plugin UIs are not "
-#~ "compatible with Zrythm and need to be bridged (ie, run as separate "
+#~ "compatible with Shitstudio and need to be bridged (ie, run as separate "
 #~ "processes)."
 #~ msgstr ""
-#~ "La majoria dels complements s'instancien en el mateix procés que Zrythm. "
+#~ "La majoria dels complements s'instancien en el mateix procés que Shitstudio. "
 #~ "Això té l'avantatge que :term:`DSP` és molt ràpid, però, alguns IO del "
-#~ "complement no són compatibles amb Zrythm i necessiten pontar-se (és a "
+#~ "complement no són compatibles amb Shitstudio i necessiten pontar-se (és a "
 #~ "dir, executar-se com a processos separats)."
 
 #~ msgid ""
-#~ "When it is possible to bridge only the UI, Zrythm will do so, and this "
+#~ "When it is possible to bridge only the UI, Shitstudio will do so, and this "
 #~ "will not have any performance implications on DSP. If bridging the whole "
 #~ "plugin is required, this will have some performance implications, since "
 #~ "it is required to communicate with the plugin in another process."
 #~ msgstr ""
-#~ "Quan sigui possible pontar només la IU, Zrythm ho farà, i això no tindrà "
+#~ "Quan sigui possible pontar només la IU, Shitstudio ho farà, i això no tindrà "
 #~ "cap implicació de rendiment en DSP. Si es requereix pontar tot el "
 #~ "complement, això tindrà algunes implicacions de rendiment, ja que es "
 #~ "requereix comunicar-se amb el complement en un altre procés."
@@ -11574,24 +11574,24 @@ msgstr ""
 #~ msgstr "Obrint ZynAddSubFX en mode pontat"
 
 #~ msgid ""
-#~ "Zrythm projects created after the beta release are expected to be "
+#~ "Shitstudio projects created after the beta release are expected to be "
 #~ "compatible with later releases. If we discover an issue that requires "
-#~ "changing the project format, Zrythm will offer an option to upgrade older "
+#~ "changing the project format, Shitstudio will offer an option to upgrade older "
 #~ "projects."
 #~ msgstr ""
-#~ "S'espera que els projectes Zrythm creats després del llançament beta "
+#~ "S'espera que els projectes Shitstudio creats després del llançament beta "
 #~ "siguin compatibles amb versions posteriors. Si descobrim un problema que "
-#~ "requereix canviar el format del projecte, Zrythm oferirà una opció per a "
+#~ "requereix canviar el format del projecte, Shitstudio oferirà una opció per a "
 #~ "actualitzar projectes més antics."
 
 #~ msgid "Project template selection"
 #~ msgstr "Selecció de plantilla de projecte"
 
 #~ msgid ""
-#~ "After clicking :guilabel:`Create`, Zrythm will ask you for a parent "
+#~ "After clicking :guilabel:`Create`, Shitstudio will ask you for a parent "
 #~ "directory to save the project in and a title for the project."
 #~ msgstr ""
-#~ "Després de fer clic a :guilabel:`Create`, Zrythm et demanarà un directori "
+#~ "Després de fer clic a :guilabel:`Create`, Shitstudio et demanarà un directori "
 #~ "principal per a desar el projecte i el títol del projecte."
 
 #~ msgid ""
@@ -11689,10 +11689,10 @@ msgstr ""
 #~ msgstr "Carregar"
 
 #~ msgid ""
-#~ "The View menu contains controls to change the appearance of Zrythm and "
+#~ "The View menu contains controls to change the appearance of Shitstudio and "
 #~ "its various areas."
 #~ msgstr ""
-#~ "El menú Visualitzar conté controls per a canviar l'aparença de Zrythm i "
+#~ "El menú Visualitzar conté controls per a canviar l'aparença de Shitstudio i "
 #~ "les seves diferents àrees."
 
 #~ msgid "Toggle Status Bar"
@@ -11715,17 +11715,17 @@ msgstr ""
 #~ "xatejar i altres enllaços útils."
 
 #~ msgid ""
-#~ "View information about the running instance of Zrythm, such as version "
+#~ "View information about the running instance of Shitstudio, such as version "
 #~ "information, authors and copyright."
 #~ msgstr ""
-#~ "Consulta informació sobre la instància en execució de Zrythm, com ara la "
+#~ "Consulta informació sobre la instància en execució de Shitstudio, com ara la "
 #~ "informació de la versió, els autors i els drets d'autor."
 
 #~ msgid "Chat"
 #~ msgstr "Xat"
 
-#~ msgid "Join the Zrythm chatroom on Matrix."
-#~ msgstr "Uneix-te a la sala de xat Zrythm a Matrix."
+#~ msgid "Join the Shitstudio chatroom on Matrix."
+#~ msgstr "Uneix-te a la sala de xat Shitstudio a Matrix."
 
 #~ msgid "Manual"
 #~ msgstr "Manual"
@@ -11742,8 +11742,8 @@ msgstr ""
 #~ msgid "Donate"
 #~ msgstr "Donacions"
 
-#~ msgid "Donate to Zrythm through LiberaPay."
-#~ msgstr "Dona a Zrythm a través de LiberaPay."
+#~ msgid "Donate to Shitstudio through LiberaPay."
+#~ msgstr "Dona a Shitstudio a través de LiberaPay."
 
 #~ msgid "Report a Bug"
 #~ msgstr "Informar d'un error"
@@ -11777,10 +11777,10 @@ msgstr ""
 
 #~ msgid ""
 #~ "Shortcuts can be overridden by placing a file named :file:`shortcuts."
-#~ "yaml` under the :term:`Zrythm user path`."
+#~ "yaml` under the :term:`Shitstudio user path`."
 #~ msgstr ""
 #~ "Les dreceres es poden substituir col·locant un fitxer anomenat :file:"
-#~ "`shortcuts.yaml` sota :term:`Zrythm user path`."
+#~ "`shortcuts.yaml` sota :term:`Shitstudio user path`."
 
 #~ msgid "An example is given below."
 #~ msgstr "Un exemple a continuació."
@@ -11810,17 +11810,17 @@ msgstr ""
 #~ msgstr "Exploració LV2"
 
 #~ msgid ""
-#~ "Zrythm will scan for LV2 plugins in the `standard paths specified here "
+#~ "Shitstudio will scan for LV2 plugins in the `standard paths specified here "
 #~ "<https://lv2plug.in/pages/filesystem-hierarchy-standard.html>`_."
 #~ msgstr ""
-#~ "Zrythm buscarà complements LV2 als `camins estàndard especificats aquí "
+#~ "Shitstudio buscarà complements LV2 als `camins estàndard especificats aquí "
 #~ "<https://lv2plug.in/pages/filesystem-hierarchy-standard.html>`_."
 
 #~ msgid ""
-#~ "On Flatpak builds, Zrythm will scan for LV2 plugins in the following "
+#~ "On Flatpak builds, Shitstudio will scan for LV2 plugins in the following "
 #~ "paths."
 #~ msgstr ""
-#~ "A les construccions de Flatpak, Zrythm explorarà complements LV2 en els "
+#~ "A les construccions de Flatpak, Shitstudio explorarà complements LV2 en els "
 #~ "camins següents."
 
 #~ msgid "You can bypass this behavior by passing :envvar:`LV2_PATH`."
@@ -11832,24 +11832,24 @@ msgstr ""
 #~ msgid "GNU/Linux and FreeBSD"
 #~ msgstr "GNU/Linux i FreeBSD"
 
-#~ msgid "Zrythm will scan for VST2 plugins in the following paths,"
-#~ msgstr "Zrythm explorarà complements VST2 en els camins següents,"
+#~ msgid "Shitstudio will scan for VST2 plugins in the following paths,"
+#~ msgstr "Shitstudio explorarà complements VST2 en els camins següents,"
 
 #~ msgid "and VST3 plugins in the following paths."
 #~ msgstr "i complements VST3 en els camins següents."
 
 #~ msgid ""
 #~ "If your system uses a libdir other than ``lib`` (for example ``lib64``), "
-#~ "Zrythm will scan for plugins in both locations."
+#~ "Shitstudio will scan for plugins in both locations."
 #~ msgstr ""
 #~ "Si el teu sistema utilitza un libdir que no sigui ``lib`` (per exemple "
-#~ "``lib64``), Zrythm explorarà complements en ambdues ubicacions."
+#~ "``lib64``), Shitstudio explorarà complements en ambdues ubicacions."
 
 #~ msgid ""
-#~ "On Flatpak builds, Zrythm will scan for VST2 plugins in the following "
+#~ "On Flatpak builds, Shitstudio will scan for VST2 plugins in the following "
 #~ "paths"
 #~ msgstr ""
-#~ "A les construccions de Flatpak, Zrythm explorarà complements VST2 en els "
+#~ "A les construccions de Flatpak, Shitstudio explorarà complements VST2 en els "
 #~ "camins següents"
 
 #~ msgid ""
@@ -11860,18 +11860,18 @@ msgstr ""
 #~ "`VST3_PATH`, respectivament."
 
 #~ msgid ""
-#~ "Zrythm will scan for VST plugins in the paths specified in the :ref:"
+#~ "Shitstudio will scan for VST plugins in the paths specified in the :ref:"
 #~ "`preferences <configuration/preferences:Preferences>`."
 #~ msgstr ""
-#~ "Zrythm buscarà complements VST als camins especificats a :ref:"
+#~ "Shitstudio buscarà complements VST als camins especificats a :ref:"
 #~ "`preferències <configuration/preferences:Preferences>`."
 
 #~ msgid ""
-#~ "Zrythm will scan for VST plugins in the paths specified in `VST plug-in "
+#~ "Shitstudio will scan for VST plugins in the paths specified in `VST plug-in "
 #~ "locations on Mac OS X and macOS <https://helpcenter.steinberg.de/hc/en-us/"
 #~ "articles/115000171310>`_."
 #~ msgstr ""
-#~ "Zrythm explorarà complements VST en els camins especificats a `Ubicacions "
+#~ "Shitstudio explorarà complements VST en els camins especificats a `Ubicacions "
 #~ "dels complements VST a Mac OS X i macOS <https://helpcenter.steinberg.de/"
 #~ "hc/en-us/articles/115000171310>`_."
 
@@ -11881,27 +11881,27 @@ msgstr ""
 #~ msgid ":file:`/Library/Audio/Plug-Ins/VST3` for VST3"
 #~ msgstr ":file:`/Library/Audio/Plug-Ins/VST3` per al VST3"
 
-#~ msgid "Zrythm will scan for DSSI plugins in the following paths,"
-#~ msgstr "Zrythm explorarà complements DSSI en els camins següents,"
+#~ msgid "Shitstudio will scan for DSSI plugins in the following paths,"
+#~ msgstr "Shitstudio explorarà complements DSSI en els camins següents,"
 
 #~ msgid ""
-#~ "On Flatpak builds, Zrythm will scan for DSSI plugins in the following "
+#~ "On Flatpak builds, Shitstudio will scan for DSSI plugins in the following "
 #~ "paths."
 #~ msgstr ""
-#~ "A les construccions de Flatpak, Zrythm explorarà complements DSSI en els "
+#~ "A les construccions de Flatpak, Shitstudio explorarà complements DSSI en els "
 #~ "camins següents."
 
 #~ msgid "You can bypass this behavior by passing :envvar:`DSSI_PATH`."
 #~ msgstr "Pots evitar aquest comportament indicant :envvar:`DSSI_PATH`."
 
-#~ msgid "Zrythm will scan for LADSPA plugins in the following paths,"
-#~ msgstr "Zrythm explorarà complements LADSPA en els camins següents,"
+#~ msgid "Shitstudio will scan for LADSPA plugins in the following paths,"
+#~ msgstr "Shitstudio explorarà complements LADSPA en els camins següents,"
 
 #~ msgid ""
-#~ "On Flatpak builds, Zrythm will scan for LADSPA plugins in the following "
+#~ "On Flatpak builds, Shitstudio will scan for LADSPA plugins in the following "
 #~ "paths."
 #~ msgstr ""
-#~ "A les construccions de Flatpak, Zrythm explorarà complements LADSPA en "
+#~ "A les construccions de Flatpak, Shitstudio explorarà complements LADSPA en "
 #~ "els camins següents."
 
 #~ msgid "You can bypass this behavior by passing :envvar:`LADSPA_PATH`."
@@ -11918,56 +11918,56 @@ msgstr ""
 #~ "freedesktop.LinuxAudio.BaseExtension>`_)."
 
 #~ msgid ""
-#~ "Zrythm uses a custom `MIME <https://en.wikipedia.org/wiki/MIME>`_ type "
-#~ "``x-zrythm-project`` (which is an alias of ``application/zstd``) for its "
+#~ "Shitstudio uses a custom `MIME <https://en.wikipedia.org/wiki/MIME>`_ type "
+#~ "``x-shitstudio-project`` (which is an alias of ``application/zstd``) for its "
 #~ "project files (``project.zpj``). This is a `zstd <https://facebook.github."
 #~ "io/zstd/>`_-compressed `YAML <http://yaml.org/>`_ file that can be "
-#~ "decompressed (converted to YAML) for inspection using :option:`zrythm --"
+#~ "decompressed (converted to YAML) for inspection using :option:`shitstudio --"
 #~ "zpj-to-yaml`."
 #~ msgstr ""
-#~ "Zrythm utilitza un tipus personalitzat `MIME <https://en.wikipedia.org/"
-#~ "wiki/MIME>`_ tipus ``x-zrythm-project`` (que és un àlies de ``application/"
+#~ "Shitstudio utilitza un tipus personalitzat `MIME <https://en.wikipedia.org/"
+#~ "wiki/MIME>`_ tipus ``x-shitstudio-project`` (que és un àlies de ``application/"
 #~ "zstd``) per als seus fitxers de projecte (``project.zpj``). Es tracta "
 #~ "d'un fitxer `zstd <https://facebook.github.io/zstd/>`_-comprimit `YAML "
 #~ "<http://yaml.org/>`_ que es pot descomprimir (convertit a YAML) per a la "
-#~ "inspecció utilitzant :option:`zrythm --zpj-to-yaml`."
+#~ "inspecció utilitzant :option:`shitstudio --zpj-to-yaml`."
 
 #~ msgid "When all bugs and features marked as `v1rc` are completed:"
 #~ msgstr ""
 #~ "Quan s'hagin completat tots els errors i funcions marcades com a `v1rc`:"
 
-#~ msgid "https://todo.sr.ht/~alextee/zrythm-feature"
-#~ msgstr "https://todo.sr.ht/~alextee/zrythm-feature"
+#~ msgid "https://todo.sr.ht/~alextee/shitstudio-feature"
+#~ msgstr "https://todo.sr.ht/~alextee/shitstudio-feature"
 
-#~ msgid "https://todo.sr.ht/~alextee/zrythm-bug"
-#~ msgstr "https://todo.sr.ht/~alextee/zrythm-bug"
+#~ msgid "https://todo.sr.ht/~alextee/shitstudio-bug"
+#~ msgstr "https://todo.sr.ht/~alextee/shitstudio-bug"
 
 #~ msgid "the directory for local application data on Windows"
 #~ msgstr "el directori per a les dades de l'aplicació local al Windows"
 
-#~ msgid "`Zrythm DAW` here."
-#~ msgstr "Aquí `Zrythm DAW`."
+#~ msgid "`Shitstudio DAW` here."
+#~ msgstr "Aquí `Shitstudio DAW`."
 
 #~ msgid "Add this to the UI."
 #~ msgstr "Afegir a la IU."
 
 #~ msgid ""
-#~ "The Zrythm theme inherits from the `Matcha GTK theme <https://github.com/"
+#~ "The Shitstudio theme inherits from the `Matcha GTK theme <https://github.com/"
 #~ "vinceliuice/Matcha-gtk-theme>`_, so additional CSS rules may need to be "
 #~ "overridden."
 #~ msgstr ""
-#~ "El tema de Zrythm hereta del `Matcha GTK theme <https://github.com/"
+#~ "El tema de Shitstudio hereta del `Matcha GTK theme <https://github.com/"
 #~ "vinceliuice/Matcha-gtk-theme>`_, de manera que és possible que calgui "
 #~ "anul·lar regles CSS addicionals."
 
 #~ msgid ""
-#~ "Zrythm offers a scripting interface using the `GNU Guile language "
+#~ "Shitstudio offers a scripting interface using the `GNU Guile language "
 #~ "<https://www.gnu.org/software/guile/>`_, an implementation of `Scheme "
 #~ "<https://en.wikipedia.org/wiki/Scheme_%28programming_language%29>`_, "
 #~ "which is a dialect of `LISP <https://en.wikipedia.org/wiki/"
 #~ "Lisp_(programming_language)>`_."
 #~ msgstr ""
-#~ "Zrythm ofereix una interfície de scripting utilitzant el `GNU Guile "
+#~ "Shitstudio ofereix una interfície de scripting utilitzant el `GNU Guile "
 #~ "language <https://www.gnu.org/software/guile/>`_, una implementació "
 #~ "de`Scheme <https://en.wikipedia.org/wiki/"
 #~ "Scheme_%28programming_language%29>`_, que és un dialecte de `LISP "
@@ -11983,10 +11983,10 @@ msgstr ""
 #~ msgstr "Backend d'àudio/MIDI"
 
 #~ msgid ""
-#~ "Zrythm supports multiple audio and MIDI backend engines. :term:`JACK` is "
+#~ "Shitstudio supports multiple audio and MIDI backend engines. :term:`JACK` is "
 #~ "the recommended one for both."
 #~ msgstr ""
-#~ "Zrythm admet múltiples motors de backend d'àudio i MIDI. :term:`JACK` és "
+#~ "Shitstudio admet múltiples motors de backend d'àudio i MIDI. :term:`JACK` és "
 #~ "el recomanat per a tots dos."
 
 #~ msgid ""
@@ -12326,17 +12326,17 @@ msgstr ""
 #~ msgstr "Ajustar commutadors"
 
 #~ msgid ""
-#~ "These are not operational at the moment and Zrythm will snap by default. "
+#~ "These are not operational at the moment and Shitstudio will snap by default. "
 #~ "Use Shift to bypass snapping for now."
 #~ msgstr ""
-#~ "Aquests no estan operatius en aquest moment i Zrythm s'ajustarà per "
+#~ "Aquests no estan operatius en aquest moment i Shitstudio s'ajustarà per "
 #~ "defecte. Utilitza Maj per a evitar l'ajust per ara."
 
 #~ msgid ""
-#~ "When snapping, Zrythm will follow the settings specified by the snap/grid "
+#~ "When snapping, Shitstudio will follow the settings specified by the snap/grid "
 #~ "widget on each editor."
 #~ msgstr ""
-#~ "En ajustar, Zrythm seguirà els paràmetres especificats al giny d'ajust / "
+#~ "En ajustar, Shitstudio seguirà els paràmetres especificats al giny d'ajust / "
 #~ "quadrícula de cada editor."
 
 #~ msgid "Not used at the moment."
@@ -12574,10 +12574,10 @@ msgstr ""
 #~ "Veure :ref:`track-inspector` per a més detalls."
 
 #~ msgid ""
-#~ "Zrythm has the following types of Tracks, and they are explained further "
+#~ "Shitstudio has the following types of Tracks, and they are explained further "
 #~ "in their own sections."
 #~ msgstr ""
-#~ "Zrythm té els següents tipus de pistes, i s'expliquen més endavant en les "
+#~ "Shitstudio té els següents tipus de pistes, i s'expliquen més endavant en les "
 #~ "seves pròpies seccions."
 
 #~ msgid "Add page for Modulators and Tempo track."
@@ -12600,12 +12600,12 @@ msgstr ""
 #~ "de complements (veure :ref:`plugin-inspector-page`)."
 
 #~ msgid ""
-#~ "For at least the time being, Zrythm follows a rolling release model and "
+#~ "For at least the time being, Shitstudio follows a rolling release model and "
 #~ "project file structure is subject to change at each new release. No "
 #~ "compatibility will be maintained between version changes in order to give "
 #~ "more time to feature development and fixes."
 #~ msgstr ""
-#~ "Almenys de moment, Zrythm segueix un model de llançament rodant i "
+#~ "Almenys de moment, Shitstudio segueix un model de llançament rodant i "
 #~ "l'estructura del fitxer del projecte està subjecta a canvis a cada nova "
 #~ "versió. No es mantindrà cap compatibilitat entre els canvis de versió per "
 #~ "tal de donar més temps al desenvolupament i correccions de funcionalitats."
@@ -12614,46 +12614,46 @@ msgstr ""
 #~ "It may be possible to open projects from previous versions if there was "
 #~ "no change in the project file structure, but this is not guaranteed, so "
 #~ "if you would like to open a project made using a previous version please "
-#~ "install that version of Zrythm."
+#~ "install that version of Shitstudio."
 #~ msgstr ""
 #~ "Se poden obrir projectes de versions anteriors si no hi ha hagut cap "
 #~ "canvi en l'estructura del fitxer del projecte, però això no està "
 #~ "garantit, de manera que si vols obrir un projecte fet amb una versió "
-#~ "anterior, instal·la aquesta versió de Zrythm."
+#~ "anterior, instal·la aquesta versió de Shitstudio."
 
 #~ msgid ""
-#~ "Each project file will mention the version of Zrythm it was made with and "
+#~ "Each project file will mention the version of Shitstudio it was made with and "
 #~ "the date it was saved"
 #~ msgstr ""
-#~ "Cada fitxer del projecte esmentarà la versió de Zrythm amb la que es va "
+#~ "Cada fitxer del projecte esmentarà la versió de Shitstudio amb la que es va "
 #~ "fer i la data en què es va desar"
 
 #~ msgid ""
-#~ "In the menu above, if you select :guilabel:`Create new project`, Zrythm "
+#~ "In the menu above, if you select :guilabel:`Create new project`, Shitstudio "
 #~ "will ask you for a template to use for creating the new Project."
 #~ msgstr ""
-#~ "Al menú anterior, si selecciones :guilabel:`Create new project`, Zrythm "
+#~ "Al menú anterior, si selecciones :guilabel:`Create new project`, Shitstudio "
 #~ "et demanarà una plantilla que s'utilitzarà per a crear el projecte nou."
 
 #~ msgid ""
-#~ "Zrythm stores most of its configuration using the GSettings mechanism, "
+#~ "Shitstudio stores most of its configuration using the GSettings mechanism, "
 #~ "which comes with the `gsettings <https://developer.gnome.org/gio/stable/"
 #~ "gsettings-tool.html>`_ command for changing settings from the command "
 #~ "line, or the optional GUI tool `dconf-editor <https://wiki.gnome.org/Apps/"
 #~ "DconfEditor>`_."
 #~ msgstr ""
-#~ "Zrythm emmagatzema la major part de la seva configuració utilitzant el "
+#~ "Shitstudio emmagatzema la major part de la seva configuració utilitzant el "
 #~ "mecanisme GSettings, que ve amb l'ordre `gsettings <https://developer."
 #~ "gnome.org/gio/stable/gsettings-tool.html>`_ per a canviar els paràmetres "
 #~ "des de la línia d'ordres, o l'eina GUI opcional `dconf-editor <https://"
 #~ "wiki.gnome.org/Apps/DconfEditor>`_."
 
 #~ msgid ""
-#~ "Zrythm will auto-connect to the devices specified in :ref:`configuration/"
+#~ "Shitstudio will auto-connect to the devices specified in :ref:`configuration/"
 #~ "preferences:Engine` and make these devices available in the :ref:`track "
 #~ "inputs <tracks/inspector-page:Inputs>` (as below) and other places."
 #~ msgstr ""
-#~ "Zrythm es connectarà automàticament als dispositius especificats a :ref:"
+#~ "Shitstudio es connectarà automàticament als dispositius especificats a :ref:"
 #~ "`configuration/preferences:Engine` i farà que aquests dispositius "
 #~ "estiguin disponibles al :ref:`track inputs <tracks/inspector-page:"
 #~ "Inputs>` (com a continuació) i altres llocs."
@@ -12664,8 +12664,8 @@ msgstr ""
 #~ "És possible que els dispositius MIDI d'ALSA s'hagin de pontar a JACK "
 #~ "utilitzant :term:`a2jmidid`."
 
-#~ msgid "Zrythm will not remember connections made externally."
-#~ msgstr "Zrythm no recordarà les connexions fetes externament."
+#~ msgid "Shitstudio will not remember connections made externally."
+#~ msgstr "Shitstudio no recordarà les connexions fetes externament."
 
 #~ msgid ""
 #~ "Each section in the preferences dialog is explained in the following "
@@ -12716,11 +12716,11 @@ msgstr ""
 #~ msgid "Global paths."
 #~ msgstr "Camins globals."
 
-#~ msgid "Zrythm path"
-#~ msgstr "Camí a Zrythm"
+#~ msgid "Shitstudio path"
+#~ msgstr "Camí a Shitstudio"
 
-#~ msgid "The :term:`Zrythm user path`."
-#~ msgstr "El :term:`Zrythm user path`."
+#~ msgid "The :term:`Shitstudio user path`."
+#~ msgstr "El :term:`Shitstudio user path`."
 
 #~ msgid ":term:`Plugin` settings."
 #~ msgstr "Paràmetres del :term:`Plugin`."
@@ -12728,9 +12728,9 @@ msgstr ""
 #~ msgid "UIs"
 #~ msgstr "IU"
 
-#~ msgid "Show generic plugin UIs generated by Zrythm instead of custom ones."
+#~ msgid "Show generic plugin UIs generated by Shitstudio instead of custom ones."
 #~ msgstr ""
-#~ "Se mostren les IU del complement genèric generades per Zrythm en lloc de "
+#~ "Se mostren les IU del complement genèric generades per Shitstudio en lloc de "
 #~ "les personalitzades."
 
 #~ msgid "Open UI on instantiation"
@@ -12905,16 +12905,16 @@ msgstr ""
 
 #~ msgid ""
 #~ "For a list of supported languages and their translation status, or to "
-#~ "translate Zrythm into your language, see `Weblate <https://hosted.weblate."
-#~ "org/projects/zrythm/>`_."
+#~ "translate Shitstudio into your language, see `Weblate <https://hosted.weblate."
+#~ "org/projects/shitstudio/>`_."
 #~ msgstr ""
 #~ "Per a obtenir una llista d'idiomes admesos i el teu estat de traducció, o "
-#~ "per a traduir Zrythm al teu idioma, mira `Weblate <https://hosted.weblate."
-#~ "org/projects/zrythm/>`_."
+#~ "per a traduir Shitstudio al teu idioma, mira `Weblate <https://hosted.weblate."
+#~ "org/projects/shitstudio/>`_."
 
-#~ msgid "Some of these settings require a restart of Zrythm to take effect."
+#~ msgid "Some of these settings require a restart of Shitstudio to take effect."
 #~ msgstr ""
-#~ "Alguns d'aquests paràmetres requereixen un reinici de Zrythm per a tenir "
+#~ "Alguns d'aquests paràmetres requereixen un reinici de Shitstudio per a tenir "
 #~ "efecte."
 
 #~ msgid "See the :ref:`preferences` section for more information."
@@ -12958,12 +12958,12 @@ msgstr ""
 #~ msgstr "El rotlle de pianola es tracta amb detall a :ref:`piano-roll`."
 
 #~ msgid ""
-#~ "In Zrythm, automation is also enclosed in regions (called Automation "
+#~ "In Shitstudio, automation is also enclosed in regions (called Automation "
 #~ "Regions). This allows automation to be repeated, much like MIDI Regions. "
 #~ "The Automation Editor will appear in the Editor tab when an Automation "
 #~ "Region is selected."
 #~ msgstr ""
-#~ "A Zrythm, l'automatització també està tancada en regions (anomenades "
+#~ "A Shitstudio, l'automatització també està tancada en regions (anomenades "
 #~ "regions d'automatització). Això permet que l'automatització es repeteixi, "
 #~ "igual que les regions MIDI. L'Editor d'automatització apareixerà a la "
 #~ "pestanya Editor quan es seleccioni una regió d'automatització."
@@ -13094,8 +13094,8 @@ msgstr ""
 #~ msgstr ""
 #~ "Els instal·ladors anteriors admeten completament Windows 64bit i MacOS."
 
-#~ msgid "You can install the Zrythm port from the official repositories."
-#~ msgstr "Pots instal·lar el port de Zrythm des dels repositoris oficials."
+#~ msgid "You can install the Shitstudio port from the official repositories."
+#~ msgstr "Pots instal·lar el port de Shitstudio des dels repositoris oficials."
 
 #~ msgid "Add main panel section that contains the timeline."
 #~ msgstr "Afegir la secció principal del quadre que conté la línia de temps."
@@ -13104,10 +13104,10 @@ msgstr ""
 #~ msgstr "Quant al diàleg"
 
 #~ msgid ""
-#~ "Clicking the Zrythm icon will show the About dialog, which contains "
+#~ "Clicking the Shitstudio icon will show the About dialog, which contains "
 #~ "information about authors and copyright."
 #~ msgstr ""
-#~ "En clicar la icona de Zrythm es mostrarà el diàleg Quant a, que conté "
+#~ "En clicar la icona de Shitstudio es mostrarà el diàleg Quant a, que conté "
 #~ "informació sobre els autors i els drets d'autor."
 
 #~ msgid "Zoom"

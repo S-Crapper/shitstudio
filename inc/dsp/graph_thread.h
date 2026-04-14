@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -33,7 +33,7 @@
 #ifndef __AUDIO_GRAPH_THREAD_H__
 #define __AUDIO_GRAPH_THREAD_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 
@@ -60,7 +60,7 @@ typedef struct GraphThread
   pthread_t pthread;
 
   /**
-   * Thread index in zrythm.
+   * Thread index in shitstudio.
    *
    * The main thread will be -1 and the rest in
    * sequence starting from 0.

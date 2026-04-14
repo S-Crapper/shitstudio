@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/undo_manager.h"
 #include "actions/undo_stack.h"
@@ -12,7 +12,7 @@
 #include "utils/objects.h"
 #include "utils/stack.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -88,7 +88,7 @@ do_or_undo_action (
       need_pop = true;
     }
 
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       /* process UI events now */
       event_manager_process_now (EVENT_MANAGER);
@@ -145,7 +145,7 @@ do_or_undo_action (
   undo_stack_push (opposite_stack, action);
   undo_stack_get_total_cached_actions (opposite_stack);
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       project_validate (PROJECT);
     }
@@ -190,7 +190,7 @@ undo_manager_undo (UndoManager * self, GError ** error)
         }
     }
 
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       EVENTS_PUSH (ET_UNDO_REDO_ACTION_DONE, NULL);
 
@@ -240,7 +240,7 @@ undo_manager_redo (UndoManager * self, GError ** error)
         }
     }
 
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       EVENTS_PUSH (ET_UNDO_REDO_ACTION_DONE, NULL);
 
@@ -288,7 +288,7 @@ undo_manager_perform (UndoManager * self, UndoableAction * action, GError ** err
       undo_stack_clear (self->redo_stack, true);
     }
 
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       EVENTS_PUSH (ET_UNDO_REDO_ACTION_DONE, NULL);
 

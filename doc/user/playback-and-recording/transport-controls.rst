@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 .. _transport-controls:
@@ -28,7 +28,7 @@ Metronome toggle
   stays on beat.
 
   .. tip:: The metronome samples can be overridden by
-    placing your own samples in your Zrythm directory.
+    placing your own samples in your Shitstudio directory.
     This is a TODO feature.
 
 Metronome options
@@ -71,7 +71,7 @@ right-clicking on the playhead position display.
 
 JACK Transport
 --------------
-Zrythm can sync to
+Shitstudio can sync to
 `JACK transport <https://jackaudio.org/api/transport-design.html>`_
 or become the JACK transport master.
 These options are available by right-clicking the

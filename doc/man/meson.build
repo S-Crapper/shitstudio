@@ -1,13 +1,13 @@
-# SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 if (not help2man.found ()) or os_windows or not get_option ('manpage')
   subdir_done ()
 endif
 
 manpage_h2m = configure_file (
-  output: 'zrythm.h2m',
-  input: 'zrythm.h2m.in',
+  output: 'shitstudio.h2m',
+  input: 'shitstudio.h2m.in',
   configuration: {
     'COPYRIGHT_NAME': copyright_name,
     'COPYRIGHT_YEARS': copyright_years,
@@ -17,8 +17,8 @@ manpage_h2m = configure_file (
 manpage = custom_target (
   'manpage',
   input: manpage_h2m,
-  output: 'zrythm.1',
-  depends: zrythm_exe,
+  output: 'shitstudio.1',
+  depends: shitstudio_exe,
   command: [
     help2man,
     '-s',
@@ -29,9 +29,9 @@ manpage = custom_target (
     '-o',
     '@OUTPUT@',
     '-n',
-    'Zrythm',
-    '--version-string=Zrythm ' + meson.project_version (),
-    zrythm_exe,
+    'Shitstudio',
+    '--version-string=Shitstudio ' + meson.project_version (),
+    shitstudio_exe,
     ],
   install: get_option ('manpage'),
   install_dir: mandir,
@@ -44,7 +44,7 @@ if os_gnu
   # fish
   fish_completion = custom_target (
     'fish-completion',
-    output: 'zrythm.fish',
+    output: 'shitstudio.fish',
     input: manpage,
     command: [
       gen_completions_sh, manpage.full_path (), 'fish',
@@ -57,7 +57,7 @@ if os_gnu
   # bash
   bash_completion = custom_target (
     'bash-completion',
-    output: 'zrythm',
+    output: 'shitstudio',
     input: manpage,
     depends: fish_completion,
     command: [
@@ -73,7 +73,7 @@ if os_gnu
   if false
     zsh_completion = custom_target (
       'zsh-completion',
-      output: '_zrythm',
+      output: '_shitstudio',
       input: manpage,
       depends: fish_completion,
       command: [

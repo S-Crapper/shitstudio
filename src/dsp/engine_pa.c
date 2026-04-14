@@ -1,9 +1,9 @@
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
- * SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_PORT_AUDIO
 

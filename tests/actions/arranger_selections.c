@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/arranger_selections.h"
 #include "actions/undoable_action.h"
@@ -17,7 +17,7 @@
 #include "utils/dsp.h"
 #include "utils/flags.h"
 #include "utils/string.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -187,7 +187,7 @@ test_create_timeline (void)
     ==, TOTAL_TL_SELECTIONS);
   check_timeline_objects_vs_original_state (1, 1, 0);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -248,7 +248,7 @@ test_delete_timeline (void)
     ==, TOTAL_TL_SELECTIONS);
   check_timeline_objects_vs_original_state (1, 0, 1);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -282,7 +282,7 @@ test_delete_chords (void)
   undo_manager_redo (UNDO_MANAGER, NULL);
   undo_manager_undo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -429,7 +429,7 @@ check_after_move_timeline (int new_tracks)
 static void
 test_move_audio_region_and_lower_bpm (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char audio_file_path[2000];
   sprintf (
@@ -484,13 +484,13 @@ test_move_audio_region_and_lower_bpm (void)
       undo_manager_undo (UNDO_MANAGER, NULL);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_move_audio_region_and_lower_samplerate (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char audio_file_path[2000];
   sprintf (
@@ -522,7 +522,7 @@ test_move_audio_region_and_lower_samplerate (void)
       char * prj_file = g_build_filename (PROJECT->dir, PROJECT_FILE, NULL);
 
       /* adjust the samplerate to be given at startup */
-      zrythm_app->samplerate = (int) AUDIO_ENGINE->sample_rate / 2;
+      shitstudio_app->samplerate = (int) AUDIO_ENGINE->sample_rate / 2;
 
       object_free_w_func_and_null (project_free, PROJECT);
 
@@ -530,7 +530,7 @@ test_move_audio_region_and_lower_samplerate (void)
       test_project_reload (prj_file);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -595,7 +595,7 @@ test_move_timeline (void)
         }
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -648,7 +648,7 @@ test_copy_paste_audio_after_bpm_change (void)
 
   clipboard_free (clipboard);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -942,7 +942,7 @@ test_duplicate_timeline (void)
       check_timeline_objects_vs_original_state (0, 0, 1);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1017,7 +1017,7 @@ test_duplicate_automation_region (void)
   g_assert_cmpfloat_with_epsilon (
     ap->curve_opts.curviness, curviness_after, 0.00001f);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1087,7 +1087,7 @@ test_link_timeline (void)
       g_assert_cmpint (REGION_LINK_GROUP_MANAGER->num_groups, ==, 0);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1240,7 +1240,7 @@ test_link_and_delete (void)
   g_assert_cmpint (r5->id.link_group, ==, 1);
   g_assert_cmpint (REGION_LINK_GROUP_MANAGER->num_groups, ==, 2);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1434,7 +1434,7 @@ test_link_then_duplicate (void)
       g_assert_cmpint (REGION_LINK_GROUP_MANAGER->num_groups, ==, 0);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1479,7 +1479,7 @@ test_edit_marker (void)
   undo_manager_undo (UNDO_MANAGER, NULL);
   undo_manager_undo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1516,7 +1516,7 @@ test_mute (void)
   g_assert_true (IS_ARRANGER_OBJECT (obj));
   g_assert_false (obj->muted);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1594,14 +1594,14 @@ test_split (void)
 
   undo_manager_undo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_split_large_audio_file (void)
 {
 #ifdef TEST_SINE_OGG_30MIN
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * track = track_new (
     TRACK_TYPE_AUDIO, TRACKLIST->num_tracks, "test track", F_WITH_LANE);
@@ -1627,7 +1627,7 @@ test_split_large_audio_file (void)
   arranger_selections_action_perform_split (
     (ArrangerSelections *) TL_SELECTIONS, &pos, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -1651,7 +1651,7 @@ test_quantize (void)
   /* return to original state */
   undo_manager_undo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1728,7 +1728,7 @@ test_audio_functions (void)
   free (orig_frames);
   free (inverted_frames);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1766,7 +1766,7 @@ test_automation_fill (void)
   undo_manager_undo (UNDO_MANAGER, NULL);
   undo_manager_redo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1846,7 +1846,7 @@ test_duplicate_midi_regions_to_track_below (void)
   /* check that new regions are created */
   g_assert_cmpint (target_lane->num_regions, ==, 2);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -2088,7 +2088,7 @@ test_midi_region_split (void)
   position_set_to_bar (&pos, 5);
   g_assert_cmpint (pos.frames, ==, r->base.end_pos.frames);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -2106,7 +2106,7 @@ test_pin_unpin (void)
 
   /* TODO more tests */
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -2151,7 +2151,7 @@ test_delete_markers (void)
       undo_manager_undo (UNDO_MANAGER, NULL);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -2196,7 +2196,7 @@ test_delete_scale_objects (void)
       undo_manager_undo (UNDO_MANAGER, NULL);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -2252,7 +2252,7 @@ test_delete_chord_objects (void)
       undo_manager_undo (UNDO_MANAGER, NULL);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -2312,13 +2312,13 @@ test_delete_automation_points (void)
       undo_manager_undo (UNDO_MANAGER, NULL);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_duplicate_audio_regions (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char audio_file_path[2000];
   sprintf (
@@ -2341,13 +2341,13 @@ test_duplicate_audio_regions (void)
 
   test_project_save_and_reload ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_undo_moving_midi_region_to_other_lane (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create midi track with region */
   track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
@@ -2385,13 +2385,13 @@ test_undo_moving_midi_region_to_other_lane (void)
   undo_manager_redo (UNDO_MANAGER, NULL);
   undo_manager_undo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_delete_multiple_regions (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
   Track * midi_track =
@@ -2442,13 +2442,13 @@ test_delete_multiple_regions (void)
 
   g_assert_nonnull (clip_editor_get_region (CLIP_EDITOR));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_split_and_merge_midi_unlooped (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos, end_pos, tmp;
 
@@ -2671,13 +2671,13 @@ test_split_and_merge_midi_unlooped (void)
   iret = undo_manager_undo (UNDO_MANAGER, &err);
   g_assert_true (iret == 0);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_split_and_merge_audio_unlooped (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos, tmp;
 
@@ -2919,13 +2919,13 @@ test_split_and_merge_audio_unlooped (void)
   g_assert_true (iret == 0);
   test_project_save_and_reload ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_resize_loop_l (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos, tmp;
 
@@ -2989,13 +2989,13 @@ test_resize_loop_l (void)
   (void) audio_track_pos;
   (void) tmp;
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_delete_midi_notes (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * midi_track = track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
 
@@ -3069,13 +3069,13 @@ test_delete_midi_notes (void)
 
 #undef CHECK_INDICES
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_cut_automation_region (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create master fader automation region */
   Position pos1, pos2;
@@ -3129,13 +3129,13 @@ test_cut_automation_region (void)
   undo_manager_redo (UNDO_MANAGER, NULL);
   undo_manager_undo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_copy_and_move_automation_regions (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create a new track */
   Track * audio_track = track_create_empty_with_action (TRACK_TYPE_AUDIO, NULL);
@@ -3254,13 +3254,13 @@ test_copy_and_move_automation_regions (void)
   g_assert_cmpint (fader_at->num_regions, ==, 1);
   g_assert_cmpint (mute_at->num_regions, ==, 2);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_move_region_from_lane_3_to_lane_1 (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos, end_pos;
   position_init (&pos);
@@ -3310,7 +3310,7 @@ test_move_region_from_lane_3_to_lane_1 (void)
   lane = track->lanes[0];
   g_assert_cmpint (lane->num_regions, ==, 1);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -3368,7 +3368,7 @@ test_stretch (void)
 
   free (orig_frames);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

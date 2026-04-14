@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -26,8 +26,8 @@
 #include "project.h"
 #include "utils/flags.h"
 #include "utils/objects.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 /**
  * Inits the ClipEditor after a Project is loaded.
@@ -71,7 +71,7 @@ clip_editor_set_region (ClipEditor * self, ZRegion * region, bool fire_events)
    * avoid potentially sending the events to
    * multiple tracks
    */
-  if (ZRYTHM && ROUTER && engine_get_run (AUDIO_ENGINE))
+  if (SHITSTUDIO && ROUTER && engine_get_run (AUDIO_ENGINE))
     {
       g_debug (
         "clip editor region changed, waiting for "
@@ -103,7 +103,7 @@ clip_editor_set_region (ClipEditor * self, ZRegion * region, bool fire_events)
       g_debug ("clip editor region successfully changed");
     }
 
-  if (fire_events && ZRYTHM_HAVE_UI && MAIN_WINDOW && MW_CLIP_EDITOR)
+  if (fire_events && SHITSTUDIO_HAVE_UI && MAIN_WINDOW && MW_CLIP_EDITOR)
     {
       EVENTS_PUSH (ET_CLIP_EDITOR_REGION_CHANGED, NULL);
 

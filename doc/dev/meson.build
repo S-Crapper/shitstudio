@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2021, 2023 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2021, 2023 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 cdata_dev_docs = configuration_data ()
 cdata_dev_docs.merge_from (cdata)
@@ -32,7 +32,7 @@ if dot_bin.found() and doxygen.found()
     'doxygen-docs',
     input: doxyfile,
     depend_files: [
-      zrythm_srcs,
+      shitstudio_srcs,
       extra_dev_docs,
       ],
     output: 'html',

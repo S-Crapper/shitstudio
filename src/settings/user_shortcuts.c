@@ -1,14 +1,14 @@
 /*
- * SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 #include "settings/user_shortcuts.h"
 #include "utils/file.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 void
 user_shortcut_free (UserShortcut * shortcut)
@@ -23,10 +23,10 @@ user_shortcut_free (UserShortcut * shortcut)
 static char *
 get_user_shortcuts_file_path (void)
 {
-  char * zrythm_dir = zrythm_get_dir (ZRYTHM_DIR_USER_TOP);
-  g_return_val_if_fail (zrythm_dir, NULL);
+  char * shitstudio_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_TOP);
+  g_return_val_if_fail (shitstudio_dir, NULL);
 
-  return g_build_filename (zrythm_dir, "shortcuts.yaml", NULL);
+  return g_build_filename (shitstudio_dir, "shortcuts.yaml", NULL);
 }
 
 static bool

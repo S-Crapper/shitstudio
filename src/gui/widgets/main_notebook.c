@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/backend/event.h"
 #include "gui/backend/event_manager.h"
@@ -15,7 +15,7 @@
 #include "utils/flags.h"
 #include "utils/gtk.h"
 #include "utils/resources.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -66,7 +66,7 @@ main_notebook_widget_init (MainNotebookWidget * self)
   gtk_widget_set_parent (GTK_WIDGET (self->panel_frame), GTK_WIDGET (self));
 
   g_object_set_data (
-    G_OBJECT (g_application_get_default ()), "zrythm-main-panel",
+    G_OBJECT (g_application_get_default ()), "shitstudio-main-panel",
     self->panel_frame);
 
   self->timeline_plus_event_viewer_paned =

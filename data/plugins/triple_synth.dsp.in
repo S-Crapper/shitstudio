@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 declare name "@NAME@";
 declare description "@DESCRIPTION@";
@@ -11,7 +11,7 @@ declare options "[midi:on]";
 declare nvoices "16";
 
 import ("stdfaust.lib");
-import ("zrythm-utils.lib");
+import ("shitstudio-utils.lib");
 
 freq = nentry ("freq", 200, 40, 2000, 0.01);
 pitchwheel = nentry ("Pitchwheel[midi:pitchwheel]", 0, -2, 2, 0.001);

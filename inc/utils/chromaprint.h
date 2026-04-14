@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 /**
@@ -13,7 +13,7 @@
 #ifndef __UTILS_CHROMAPRINT_H__
 #define __UTILS_CHROMAPRINT_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_CHROMAPRINT
 

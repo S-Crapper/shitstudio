@@ -1,14 +1,14 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/transport_action.h"
 #include "dsp/control_port.h"
 #include "dsp/transport.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -18,7 +18,7 @@
 static void
 test_change_bpm_and_time_sig (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* import audio */
   char audio_file_path[2000];
@@ -165,13 +165,13 @@ test_change_bpm_and_time_sig (void)
   /* validate */
   g_assert_true (arranger_object_validate (r_obj));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_change_bpm_twice_during_playback (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* import audio */
   char audio_file_path[2000];
@@ -228,7 +228,7 @@ test_change_bpm_twice_during_playback (void)
   /* validate */
   g_assert_true (arranger_object_validate (r_obj));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

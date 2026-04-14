@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 action_srcs = [
   'actions.c',
@@ -18,4 +18,4 @@ action_srcs = [
   'undo_manager.c',
 ]
 
-zrythm_srcs += files (action_srcs)
+shitstudio_srcs += files (action_srcs)

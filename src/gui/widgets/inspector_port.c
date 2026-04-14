@@ -1,9 +1,9 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2019-2021, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2021, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "actions/midi_mapping_action.h"
 #include "dsp/control_port.h"
@@ -25,7 +25,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 

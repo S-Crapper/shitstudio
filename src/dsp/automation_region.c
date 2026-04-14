@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <stdlib.h>
 
@@ -21,7 +21,7 @@
 #include "utils/flags.h"
 #include "utils/mem.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 int
 automation_region_sort_func (const void * _a, const void * _b)
@@ -153,7 +153,7 @@ automation_region_get_next_ap (
   if (check_positions)
     {
       check_transients =
-        ZRYTHM_HAVE_UI && MW_AUTOMATION_ARRANGER
+        SHITSTUDIO_HAVE_UI && MW_AUTOMATION_ARRANGER
         && MW_AUTOMATION_ARRANGER->action == UI_OVERLAY_ACTION_MOVING_COPY;
       ArrangerObject *  obj = (ArrangerObject *) ap;
       AutomationPoint * next_ap = NULL;

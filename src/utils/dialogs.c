@@ -1,13 +1,13 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2018-2019, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2019, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #include "gui/widgets/main_window.h"
 #include "project.h"
 #include "utils/dialogs.h"
 #include "utils/gtk.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -40,7 +40,7 @@ dialogs_get_basic_ok_message_dialog (GtkWindow * parent_window)
     ADW_MESSAGE_DIALOG (dialog), "ok", _ ("_OK"), NULL);
   adw_message_dialog_set_default_response (ADW_MESSAGE_DIALOG (dialog), "ok");
   adw_message_dialog_set_close_response (ADW_MESSAGE_DIALOG (dialog), "ok");
-  gtk_window_set_icon_name (GTK_WINDOW (dialog), "zrythm");
+  gtk_window_set_icon_name (GTK_WINDOW (dialog), "shitstudio");
   if (parent_window)
     {
       gtk_window_set_transient_for (GTK_WINDOW (dialog), parent_window);

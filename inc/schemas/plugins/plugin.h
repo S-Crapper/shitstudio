@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __SCHEMAS_PLUGINS_PLUGIN_H__
 #define __SCHEMAS_PLUGINS_PLUGIN_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "schemas/dsp/port.h"
 #include "schemas/plugins/plugin_descriptor.h"

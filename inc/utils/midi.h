@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -31,7 +31,7 @@
 #ifndef __AUDIO_MIDI_H__
 #define __AUDIO_MIDI_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdint.h>
 #include <string.h>

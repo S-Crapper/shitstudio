@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include <math.h>
 
@@ -9,11 +9,11 @@
 #include "gui/backend/arranger_selections.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #include <locale.h>
 
@@ -41,7 +41,7 @@ test_region_length_in_ticks (Track * track, int bar_start, int bar_end)
 static void
 test_get_length_in_ticks (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * track = track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
 
@@ -49,13 +49,13 @@ test_get_length_in_ticks (void)
   test_region_length_in_ticks (track, 100, 102);
   test_region_length_in_ticks (track, 1000, 1010);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_get_last_object (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * track = track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
 
@@ -81,13 +81,13 @@ test_get_last_object (void)
   g_assert_nonnull (last_obj);
   g_assert_true (last_obj == mn_obj);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_contains_object_with_property (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * track = track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
 
@@ -117,7 +117,7 @@ test_contains_object_with_property (void)
     ARRANGER_SELECTIONS_PROPERTY_HAS_LENGTH, false);
   g_assert_false (ret);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/port_connection.h"
 #include "dsp/port_identifier.h"
@@ -7,7 +7,7 @@
 #include "project.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 PortConnection *
 port_connection_new (
@@ -54,7 +54,7 @@ port_connection_print_to_str (
   bool         is_send = port_connection_is_send (self);
   const char * send_str = is_send ? " (send)" : "";
   if (
-    ZRYTHM && PROJECT
+    SHITSTUDIO && PROJECT
     && port_connections_manager_contains_connection (PORT_CONNECTIONS_MGR, self))
     {
       Track * src_track = tracklist_find_track_by_name_hash (

@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 sigabrt_lv2_cdata = configuration_data ()
 if os_windows
@@ -33,7 +33,7 @@ sigabrt_lv2_so = shared_library (
 test_lv2_plugin_libs += sigabrt_lv2_so
 test_lv2_plugins += {
   'name': 'sigabrt',
-  'uri': 'https://www.zrythm.org/plugins/sigabrt',
+  'uri': 'https://www.shitstudio.org/plugins/sigabrt',
   'bundle': meson.current_build_dir (),
   'lib': sigabrt_lv2_so,
   }

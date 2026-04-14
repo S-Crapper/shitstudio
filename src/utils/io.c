@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -24,7 +24,7 @@
  * ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #define _XOPEN_SOURCE 500
 #include <stdio.h>
@@ -47,7 +47,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/system.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 #include <glib/gstdio.h>
@@ -267,7 +267,7 @@ io_file_get_last_modified_datetime_as_str (const char * filename)
 int
 io_remove (const char * path)
 {
-  if (ZRYTHM)
+  if (SHITSTUDIO)
     {
       g_message ("Removing %s...", path);
     }
@@ -331,7 +331,7 @@ append_files_from_dir_ending_in (
   dir = g_dir_open (_dir, 0, &error);
   if (error)
     {
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         {
           /* this is needed because
            * g_test_expect_message() doesn't work
@@ -391,7 +391,7 @@ io_copy_dir (
   GDir *   srcdir = g_dir_open (srcdir_str, 0, &err);
   if (!srcdir)
     {
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         {
           /* this is needed because
            * g_test_expect_message() doesn't work

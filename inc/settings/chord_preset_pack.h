@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 /**
@@ -13,7 +13,7 @@
 #ifndef __SETTINGS_CHORD_PRESET_PACK_H__
 #define __SETTINGS_CHORD_PRESET_PACK_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 

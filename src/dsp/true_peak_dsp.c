@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  *
  * This file incorporates work covered by the following copyright and
  * permission notice:

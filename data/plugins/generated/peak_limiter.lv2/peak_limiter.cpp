@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------
-author: "Zrythm DAW"
+author: "Shitstudio DAW"
 copyright: "© 2022 Alexandros Theodotou"
 license: "AGPL-3.0-or-later"
 name: "Peak Limiter"
@@ -815,7 +815,7 @@ class peak_limiter : public dsp {
 		m->declare("analyzers.lib/amp_follower_ar:author", "Jonatan Liljedahl, revised by Romain Michon");
 		m->declare("analyzers.lib/name", "Faust Analyzer Library");
 		m->declare("analyzers.lib/version", "1.2.0");
-		m->declare("author", "Zrythm DAW");
+		m->declare("author", "Shitstudio DAW");
 		m->declare("basics.lib/name", "Faust Basic Element Library");
 		m->declare("basics.lib/tabulateNd", "Copyright (C) 2023 Bart Brouns <bart@magnetophon.nl>");
 		m->declare("basics.lib/version", "1.15.0");
@@ -845,10 +845,10 @@ class peak_limiter : public dsp {
 		m->declare("signals.lib/onePoleSwitching:licence", "STK-4.3");
 		m->declare("signals.lib/version", "1.5.0");
 		m->declare("version", "1.0");
-		m->declare("zrythm-utils.lib/copyright", "© 2022 Alexandros Theodotou");
-		m->declare("zrythm-utils.lib/license", "AGPL-3.0-or-later");
-		m->declare("zrythm-utils.lib/name", "Zrythm utils");
-		m->declare("zrythm-utils.lib/version", "1.0");
+		m->declare("shitstudio-utils.lib/copyright", "© 2022 Alexandros Theodotou");
+		m->declare("shitstudio-utils.lib/license", "AGPL-3.0-or-later");
+		m->declare("shitstudio-utils.lib/name", "Shitstudio utils");
+		m->declare("shitstudio-utils.lib/version", "1.0");
 	}
 
 	virtual int getNumInputs() {
@@ -1259,7 +1259,7 @@ class peak_limiter : public dsp {
 #endif
 
 #ifndef URI_PREFIX
-#define URI_PREFIX "https://lv2.zrythm.org/faust-builtin"
+#define URI_PREFIX "https://lv2.shitstudio.org/faust-builtin"
 #endif
 
 #ifndef PLUGIN_URI

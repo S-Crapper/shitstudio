@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/tracklist_selections.h"
 #include "dsp/audio_region.h"
@@ -29,7 +29,7 @@
 #include "utils/flags.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -366,7 +366,7 @@ tracklist_insert_track (
       track_validate (track);
     }
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       for (int i = 0; i < self->num_tracks; i++)
         {
@@ -383,7 +383,7 @@ tracklist_insert_track (
         }
     }
 
-  if (ZRYTHM_HAVE_UI && !tracklist_is_auditioner (self))
+  if (SHITSTUDIO_HAVE_UI && !tracklist_is_auditioner (self))
     {
       /* generate track widget */
       track->widget = track_widget_new (track);
@@ -465,7 +465,7 @@ tracklist_find_track_by_name_hash (Tracklist * self, unsigned int hash)
       for (int i = 0; i < self->num_tracks; i++)
         {
           Track * track = self->tracks[i];
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               g_return_val_if_fail (IS_TRACK_AND_NONNULL (track), NULL);
             }
@@ -1404,7 +1404,7 @@ tracklist_import_files (
     }
   nfo->track_idx =
     track ? track->pos : (index >= 0 ? index : TRACKLIST->num_tracks);
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       int          i = 0;
       const char * filepath;
@@ -1623,7 +1623,7 @@ tracklist_handle_move_or_copy (
           if (tracklist_selections_contains_track (
                 TRACKLIST_SELECTIONS, this_track))
             {
-              if (!ZRYTHM_TESTING)
+              if (!SHITSTUDIO_TESTING)
                 {
                   ui_show_error_message (
                     _ ("Error"), _ ("Cannot drag folder into itself"));

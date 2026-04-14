@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019-2020, 2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2020, 2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Overview
@@ -35,14 +35,14 @@ and the
 :ref:`Marker Track <tracks/track-types:Marker Track>`,
 which contain chords and markers respectively.
 
-.. important:: In Zrythm, group tracks are used for
+.. important:: In Shitstudio, group tracks are used for
   grouping signals (direct routing), FX/bus tracks
   are used for effects/sends, and folder tracks
   (coming soon) are  used for
   putting tracks under the same folder and
   performing common operations.
 
-  Moreover, Zrythm uses Instrument tracks for
+  Moreover, Shitstudio uses Instrument tracks for
   instrument plugins, such as synthesizers, and
   MIDI tracks for MIDI plugins, such as a
   MIDI arpegiator.

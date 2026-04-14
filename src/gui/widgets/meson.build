@@ -1,6 +1,6 @@
-# SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
+# SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
 # SPDX-FileCopyrightText: © 2024 Miró Allard <miro.allard@pm.me>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 widget_srcs = files([
   'active_hardware_mb.c',
@@ -146,9 +146,9 @@ subdir ('dialogs')
 subdir ('popovers')
 
 widgets_lib = static_library (
-  'zrythm-widgets-lib',
+  'shitstudio-widgets-lib',
   sources: widget_srcs,
-  dependencies: zrythm_deps,
+  dependencies: shitstudio_deps,
   include_directories: all_inc,
   c_args: [ common_cflags, strict_cflags ],
   )

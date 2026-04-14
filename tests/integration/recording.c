@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/engine_dummy.h"
@@ -13,13 +13,13 @@
 #include "utils/arrays.h"
 #include "utils/flags.h"
 #include "utils/io.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "tests/helpers/plugin_manager.h"
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #define CYCLE_SIZE 100
 #define NOTE_PITCH 56
@@ -615,7 +615,7 @@ test_recording_takes (Track * ins_track, Track * audio_track, Track * master_tra
 static void
 test_recording (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop dummy audio engine processing so we can
    * process manually */
@@ -635,13 +635,13 @@ test_recording (void)
 
   test_recording_takes (ins_track, audio_track, master_track);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_automation_touch_recording (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop dummy audio engine processing so we can
    * process manually */
@@ -749,13 +749,13 @@ test_automation_touch_recording (void)
   g_assert_cmppos (&pos, &ap_obj->pos);
   g_assert_cmpfloat_with_epsilon (ap->fvalue, touch_val_at_end, 0.0001f);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_mono_recording (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop dummy audio engine processing so we can
    * process manually */
@@ -833,13 +833,13 @@ test_mono_recording (void)
   undo_manager_undo (UNDO_MANAGER, NULL);
   undo_manager_redo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_long_audio_recording (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef TEST_WAV2
 
@@ -965,7 +965,7 @@ test_long_audio_recording (void)
 
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -975,7 +975,7 @@ test_long_audio_recording (void)
 static void
 test_2nd_audio_recording (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef TEST_WAV2
 
@@ -1074,7 +1074,7 @@ test_2nd_audio_recording (void)
 
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -1083,7 +1083,7 @@ test_2nd_audio_recording (void)
 static void
 test_chord_track_recording (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop dummy audio engine processing so we can
    * process manually */
@@ -1136,7 +1136,7 @@ test_chord_track_recording (void)
       undo_manager_redo (UNDO_MANAGER, NULL);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

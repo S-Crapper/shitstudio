@@ -1,14 +1,14 @@
-// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/region.h"
 #include "gui/widgets/region.h"
 #include "project.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include "tests/helpers/fishbowl.h"
 #include "tests/helpers/fishbowl_window.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 typedef struct
 {
@@ -44,8 +44,8 @@ main (int argc, char * argv[])
 {
   g_test_init (&argc, &argv, NULL);
 
-  test_helper_zrythm_init ();
-  test_helper_zrythm_gui_init (argc, argv);
+  test_helper_shitstudio_init ();
+  test_helper_shitstudio_gui_init (argc, argv);
 
 #define TEST_PREFIX "/gui/widgets/midi_region/"
 

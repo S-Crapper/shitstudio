@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \page weblate Weblate Translations
  *
  * \section introduction_weblate Introduction
  *
- * Zrythm uses Weblate, a web tool where translators
+ * Shitstudio uses Weblate, a web tool where translators
  * can easily edit the translations (PO files).
  * This page explains how to handle those
  * translations.

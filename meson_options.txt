@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 option (
   'profiling',
@@ -109,7 +109,7 @@ option (
   'installer_ver',
   type: 'boolean',
   value: false,
-  description: 'This is only used by Zrythm maintainers when making binary distributions')
+  description: 'This is only used by Shitstudio maintainers when making binary distributions')
 
 option (
   'trial_ver',
@@ -144,7 +144,7 @@ option (
 option (
   'program_name',
   type: 'string',
-  value: 'Zrythm',
+  value: 'Shitstudio',
   description: 'Program name to display in the UI.')
 
 option (

@@ -1,8 +1,8 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2024 Miró Allard <miro.allard@pm.me>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "actions/actions.h"
 #include "dsp/master_track.h"
@@ -55,7 +55,7 @@
 #include "utils/resources.h"
 #include "utils/string.h"
 #include "utils/system.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -78,7 +78,7 @@ on_main_window_destroy (MainWindowWidget * self, gpointer user_data)
    * is loaded, quit the application (check needed
    * because this is also called right after loading
    * a project) */
-  if (PROJECT->loaded && zrythm_app->main_window == self)
+  if (PROJECT->loaded && shitstudio_app->main_window == self)
     {
       event_manager_stop_events (EVENT_MANAGER);
 
@@ -95,7 +95,7 @@ on_main_window_destroy (MainWindowWidget * self, gpointer user_data)
       /* close any plugin windows */
 #endif
 
-      g_application_quit (G_APPLICATION (zrythm_app));
+      g_application_quit (G_APPLICATION (shitstudio_app));
     }
 
   g_message ("main window destroy called");
@@ -113,7 +113,7 @@ save_on_quit_response_cb (
       g_message ("saving project...");
       GError * err = NULL;
       bool     successful = project_save (
-        PROJECT, PROJECT->dir, F_NOT_BACKUP, ZRYTHM_F_NO_NOTIFY, F_NO_ASYNC,
+        PROJECT, PROJECT->dir, F_NOT_BACKUP, SHITSTUDIO_F_NO_NOTIFY, F_NO_ASYNC,
         &err);
       if (!successful)
         {
@@ -172,7 +172,7 @@ on_close_request (GtkWindow * window, MainWindowWidget * self)
 }
 
 MainWindowWidget *
-main_window_widget_new (ZrythmApp * _app)
+main_window_widget_new (ShitstudioApp * _app)
 {
   MainWindowWidget * self = g_object_new (
     MAIN_WINDOW_WIDGET_TYPE, "application", G_APPLICATION (_app), "title",
@@ -210,7 +210,7 @@ on_key_pressed (
       if (!GTK_IS_EDITABLE (focus_child))
         {
           g_action_group_activate_action (
-            G_ACTION_GROUP (zrythm_app), "play-pause", NULL);
+            G_ACTION_GROUP (shitstudio_app), "play-pause", NULL);
           return true;
         }
     }
@@ -244,13 +244,13 @@ static bool
 show_startup_errors (MainWindowWidget * self)
 {
   /* show any startup errors */
-  for (int k = 0; k < zrythm_app->num_startup_errors; k++)
+  for (int k = 0; k < shitstudio_app->num_startup_errors; k++)
     {
-      char * msg = zrythm_app->startup_errors[k];
+      char * msg = shitstudio_app->startup_errors[k];
       ui_show_error_message (_ ("Startup Error"), msg);
       g_free (msg);
     }
-  zrythm_app->num_startup_errors = 0;
+  shitstudio_app->num_startup_errors = 0;
 
   return G_SOURCE_REMOVE;
 }
@@ -363,7 +363,7 @@ main_window_widget_setup (MainWindowWidget * self)
 
   // set icons
   /*gtk_window_set_icon_name (*/
-  /*GTK_WINDOW (self), "zrythm");*/
+  /*GTK_WINDOW (self), "shitstudio");*/
 
   /* setup top and bot bars */
   bot_bar_widget_setup (self->bot_bar);
@@ -786,7 +786,7 @@ main_window_widget_init (MainWindowWidget * self)
     G_N_ELEMENTS (actions), self);
 #endif
   g_action_map_add_action_entries (
-    G_ACTION_MAP (zrythm_app), actions, G_N_ELEMENTS (actions), zrythm_app);
+    G_ACTION_MAP (shitstudio_app), actions, G_N_ELEMENTS (actions), shitstudio_app);
 
   g_type_ensure (CENTER_DOCK_WIDGET_TYPE);
   g_type_ensure (BOT_BAR_WIDGET_TYPE);

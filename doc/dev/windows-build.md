@@ -14,11 +14,11 @@ pacman --sync --noconfirm --needed mingw-w64-x86_64-toolchain mingw-w64-x86_64-g
 Let it run until all packages are done installing.
 The above will install git as well which is needed for the next step.
 
-### Clone Zrythm
+### Clone Shitstudio
 
 ```
 cd && mkdir git && cd git
-git clone https://git.zrythm.org/git/zrythm && cd zrythm
+git clone https://git.shitstudio.org/git/shitstudio && cd shitstudio
 ```
 
 ### Clone dependencies
@@ -27,8 +27,8 @@ Some dependencies are not yet pulled by meson.
 #### Carla
 
 Carla (source code at: https://github.com/falkTX/Carla ) needs two zip:
-* https://www.zrythm.org/downloads/carla/carla-64-b082b8b.zip that needs to be extracted in the mysys dir (`start /mingw64/lib` to locate the lib file for example)
-* https://www.zrythm.org/downloads/carla/carla-2.1-woe32.zip that needs to be extracted into `/mingw64/lib/carla/`
+* https://www.shitstudio.org/downloads/carla/carla-64-b082b8b.zip that needs to be extracted in the mysys dir (`start /mingw64/lib` to locate the lib file for example)
+* https://www.shitstudio.org/downloads/carla/carla-2.1-woe32.zip that needs to be extracted into `/mingw64/lib/carla/`
 
 #### Breeze-icons
 
@@ -51,7 +51,7 @@ ninja -C build install
 ### Run
 The working directory must be the install bin, in the msys root directory:
 ```
-/mingw64/bin/zrythm.exe
+/mingw64/bin/shitstudio.exe
 ```
 You can locate this exe by executing:
 ```
@@ -63,12 +63,12 @@ CarlaNativePlugin.dll can be found in the official ZRythm Trial version bin fold
 
 ### Debugging ( VSCode )
 visual studio code:
-In VSCode open the root folder of zrythm. Hit F5 and you will be prompted with a selection of environment options.
+In VSCode open the root folder of shitstudio. Hit F5 and you will be prompted with a selection of environment options.
 Select `C++(GDB/LLDB)`, this will create a new launch.json file with a configuration for gdb.
 
 Edit the following options:
 
-`"program":"${workspaceFolder}/build/src/zrythm.exe"`
+`"program":"${workspaceFolder}/build/src/shitstudio.exe"`
 
 `"externalConsole":true`
 
@@ -103,17 +103,17 @@ To open the terminal hit `ctrl`+`` ` ``
 
 ### ASIO
 
-Zrythm uses the RtAudio library on Windows, which
+Shitstudio uses the RtAudio library on Windows, which
 can be built with ASIO support, however,
-ASIO is proprietary and Zrythm uses code under the
-GPL so distribution of Zrythm with ASIO support is
+ASIO is proprietary and Shitstudio uses code under the
+GPL so distribution of Shitstudio with ASIO support is
 illegal. For more information on why this is not
 allowed by the GPL, consider:
 
 <https://gitlab.com/gnu-clisp/clisp/blob/dd313099db351c90431c1c90332192edce2bb5c9/doc/Why-CLISP-is-under-GPL>
 
 <!---
-SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
+SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
 SPDX-FileCopyrightText: © 2020 Sidar Talei, Matthieu Talbot
 SPDX-License-Identifier: FSFAP
 -->

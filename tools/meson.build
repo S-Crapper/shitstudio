@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 if jq.found () and get_option ('want_clang_tidy')
 
@@ -66,10 +66,10 @@ if jq.found () and get_option ('want_clang_tidy')
         command: [
           cppcheck,
           '--project=' + meson_build_root / 'compile_commands.json',
-          '--include=' + meson_build_root / 'zrythm-config.h',
+          '--include=' + meson_build_root / 'shitstudio-config.h',
           '--template=gcc',
           '--error-exitcode=1',
-          '-DGETTEXT_PACKAGE=zrythm',
+          '-DGETTEXT_PACKAGE=shitstudio',
           '-DDEPRECATED_MSG(x)=',
           ignore_commands,
           other_files,

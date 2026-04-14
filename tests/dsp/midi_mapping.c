@@ -1,17 +1,17 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/master_track.h"
 #include "dsp/midi_mapping.h"
 #include "project.h"
 #include "utils/math.h"
 #include "utils/objects.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include "helpers/project.h"
-#include "helpers/zrythm.h"
+#include "helpers/shitstudio.h"
 
 static void
 test_midi_mappping (void)
@@ -48,7 +48,7 @@ main (int argc, char * argv[])
 {
   g_test_init (&argc, &argv, NULL);
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #define TEST_PREFIX "/audio/midi_mapping/"
 

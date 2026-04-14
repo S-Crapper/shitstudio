@@ -1,12 +1,12 @@
-.. SPDX-FileCopyrightText: © 2019, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Overview
 ========
 
-Zrythm allows importing the following MIDI and audio file formats.
+Shitstudio allows importing the following MIDI and audio file formats.
 
 Supported Formats
 -----------------
@@ -22,7 +22,7 @@ The following file formats are supported:
 
 MIDI
 ~~~~
-Zrythm supports :abbr:`SMF (Standard MIDI File)`
+Shitstudio supports :abbr:`SMF (Standard MIDI File)`
 files of type 0 and type 1. Each type is explained
 below for reference.
 

@@ -1,16 +1,16 @@
-# Hungarian translations for Zrythm package.
-# Copyright (C) 2018-2022 The Zrythm contributors
-# This file is distributed under the same license as the Zrythm package.
-#  <alex@zrythm.org>, 2022.
+# Hungarian translations for Shitstudio package.
+# Copyright (C) 2018-2022 The Shitstudio contributors
+# This file is distributed under the same license as the Shitstudio package.
+#  <alex@shitstudio.org>, 2022.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Zrythm 1.0.0-beta.1\n"
+"Project-Id-Version: Shitstudio 1.0.0-beta.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-03-16 19:17+0000\n"
 "PO-Revision-Date: 2023-06-09 04:47+0000\n"
 "Last-Translator: István Károlyi <karolyi.istvan1234@gmail.com>\n"
-"Language-Team: Hungarian <https://hosted.weblate.org/projects/zrythm/"
+"Language-Team: Hungarian <https://hosted.weblate.org/projects/shitstudio/"
 "user-manual-sphinx/hu/>\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"

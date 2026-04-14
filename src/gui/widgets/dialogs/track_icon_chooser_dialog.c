@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/region.h"
 #include "dsp/track.h"
@@ -11,7 +11,7 @@
 #include "utils/gtk.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -104,10 +104,10 @@ create_list_store (void)
               /* FIXME GTK4 doesn't have API to return icons of
                * a given context and it also doesn't return
                * icons in non-standard subdirectories like
-               * "tracktypes" - for now, just show all 'zrythm'
+               * "tracktypes" - for now, just show all 'shitstudio'
                * icons */
               if (
-                path && string_contains_substr_case_insensitive (path, "zrythm"))
+                path && string_contains_substr_case_insensitive (path, "shitstudio"))
                 {
                   g_debug ("found track type icon path: %s", path);
                   is_track_type_icon = true;

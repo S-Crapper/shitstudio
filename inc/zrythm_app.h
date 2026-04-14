@@ -1,14 +1,14 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-/* SPDX-License-Identifier: LicenseRef-ZrythmLicense */
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+/* SPDX-License-Identifier: LicenseRef-ShitstudioLicense */
 
 /**
  * \file
  *
- * The Zrythm GTK application.
+ * The Shitstudio GTK application.
  */
 
-#ifndef __ZRYTHM_APP_H__
-#define __ZRYTHM_APP_H__
+#ifndef __SHITSTUDIO_APP_H__
+#define __SHITSTUDIO_APP_H__
 
 #include "utils/types.h"
 
@@ -17,16 +17,16 @@
 
 #include <zix/sem.h>
 
-#define ZRYTHM_APP_TYPE (zrythm_app_get_type ())
-G_DECLARE_FINAL_TYPE (ZrythmApp, zrythm_app, ZRYTHM, APP, GtkApplication)
+#define SHITSTUDIO_APP_TYPE (shitstudio_app_get_type ())
+G_DECLARE_FINAL_TYPE (ShitstudioApp, shitstudio_app, SHITSTUDIO, APP, GtkApplication)
 
-#define ZRYTHM_APP_IS_GTK_THREAD \
-  (zrythm_app && zrythm_app->gtk_thread == g_thread_self ())
+#define SHITSTUDIO_APP_IS_GTK_THREAD \
+  (shitstudio_app && shitstudio_app->gtk_thread == g_thread_self ())
 
 TYPEDEF_STRUCT_UNDERSCORED (MainWindowWidget);
 TYPEDEF_STRUCT_UNDERSCORED (BugReportDialogWidget);
 TYPEDEF_STRUCT_UNDERSCORED (GreeterWidget);
-TYPEDEF_STRUCT (Zrythm);
+TYPEDEF_STRUCT (Shitstudio);
 TYPEDEF_STRUCT (UiCaches);
 
 /**
@@ -38,17 +38,17 @@ TYPEDEF_STRUCT (UiCaches);
 /**
  * UI message for the message queue.
  */
-typedef struct ZrythmAppUiMessage
+typedef struct ShitstudioAppUiMessage
 {
   GtkMessageType type;
   char *         msg;
-} ZrythmAppUiMessage;
+} ShitstudioAppUiMessage;
 
-ZrythmAppUiMessage *
-zrythm_app_ui_message_new (GtkMessageType type, const char * msg);
+ShitstudioAppUiMessage *
+shitstudio_app_ui_message_new (GtkMessageType type, const char * msg);
 
 void
-zrythm_app_ui_message_free (ZrythmAppUiMessage * self);
+shitstudio_app_ui_message_free (ShitstudioAppUiMessage * self);
 
 /**
  * The global struct.
@@ -56,7 +56,7 @@ zrythm_app_ui_message_free (ZrythmAppUiMessage * self);
  * Contains data that is only relevant to the GUI
  * or command line.
  */
-struct _ZrythmApp
+struct _ShitstudioApp
 {
   GtkApplication parent;
 
@@ -87,7 +87,7 @@ struct _ZrythmApp
   GreeterWidget * greeter;
 
   /**
-   * True if this is the first time Zrythm is runh
+   * True if this is the first time Shitstudio is runh
    *
    * This remains true even after setting the corresponding GSettings value.
    */
@@ -149,25 +149,25 @@ struct _ZrythmApp
 /**
  * Global variable, should be available to all files.
  */
-extern ZrythmApp * zrythm_app;
+extern ShitstudioApp * shitstudio_app;
 
 /**
- * Creates the Zrythm GApplication.
+ * Creates the Shitstudio GApplication.
  *
- * This also initializes the Zrythm struct.
+ * This also initializes the Shitstudio struct.
  */
-ZrythmApp *
-zrythm_app_new (int argc, const char ** argv);
+ShitstudioApp *
+shitstudio_app_new (int argc, const char ** argv);
 
 void
-zrythm_app_set_font_scale (ZrythmApp * self, double font_scale);
+shitstudio_app_set_font_scale (ShitstudioApp * self, double font_scale);
 
 /**
  * Handles the logic for checking for updates on
  * startup.
  */
 void
-zrythm_app_check_for_updates (ZrythmApp * self);
+shitstudio_app_check_for_updates (ShitstudioApp * self);
 
 /**
  * Unlike the init thread, this will run in the main GTK thread. Do not put
@@ -176,13 +176,13 @@ zrythm_app_check_for_updates (ZrythmApp * self);
  * This should be ran after the expensive initialization has finished.
  */
 int
-zrythm_app_prompt_for_project_func (ZrythmApp * self);
+shitstudio_app_prompt_for_project_func (ShitstudioApp * self);
 
 /**
- * Returns a pointer to the global zrythm_app.
+ * Returns a pointer to the global shitstudio_app.
  */
-ZrythmApp **
-zrythm_app_get (void);
+ShitstudioApp **
+shitstudio_app_get (void);
 
 /**
  * Shows the trial limitation error message.
@@ -190,39 +190,39 @@ zrythm_app_get (void);
  * @return Whether the limit was reached.
  */
 bool
-zrythm_app_check_and_show_trial_limit_error (ZrythmApp * self);
+shitstudio_app_check_and_show_trial_limit_error (ShitstudioApp * self);
 
 void *
-zrythm_app_init_thread (ZrythmApp * self);
+shitstudio_app_init_thread (ShitstudioApp * self);
 
 /**
  * Install accelerator for an action.
  *
- * @memberof ZrythmApp
+ * @memberof ShitstudioApp
  */
 void
-zrythm_app_install_action_accel (
-  ZrythmApp *  self,
+shitstudio_app_install_action_accel (
+  ShitstudioApp *  self,
   const char * primary,
   const char * secondary,
   const char * action_name);
 
 /**
- * @memberof ZrythmApp
+ * @memberof ShitstudioApp
  */
 char *
-zrythm_app_get_primary_accel_for_action (
-  ZrythmApp *  self,
+shitstudio_app_get_primary_accel_for_action (
+  ShitstudioApp *  self,
   const char * action_name);
 
 /**
- * To be used to exit Zrythm using the "response" signal on a message dialog.
+ * To be used to exit Shitstudio using the "response" signal on a message dialog.
  */
 void
-zrythm_exit_response_callback (AdwDialog * dialog, gpointer user_data);
+shitstudio_exit_response_callback (AdwDialog * dialog, gpointer user_data);
 
 /**
  * @}
  */
 
-#endif /* __ZRYTHM_APP_H__ */
+#endif /* __SHITSTUDIO_APP_H__ */

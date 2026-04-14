@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 .. _export-audio-and-midi:
@@ -11,7 +11,7 @@ Audio & MIDI
 The Export dialog below is used to export the project
 or part of the project into audio or MIDI files.
 It can be accessed by clicking
-:ref:`zrythm-interface/main-toolbar:Export`.
+:ref:`shitstudio-interface/main-toolbar:Export`.
 
 .. figure:: /_static/img/export-dialog.png
    :align: center

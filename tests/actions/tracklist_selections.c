@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "actions/undoable_action.h"
@@ -19,7 +19,7 @@
 #include "utils/color.h"
 #include "utils/flags.h"
 #include "utils/math.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -49,7 +49,7 @@ test_num_tracks_with_file (const char * filepath, const int num_tracks)
 static void
 test_create_from_midi_file (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char * midi_file;
 
@@ -73,13 +73,13 @@ test_create_from_midi_file (void)
   test_num_tracks_with_file (midi_file, 1);
   g_free (midi_file);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_create_ins_when_redo_stack_nonempty (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
 
@@ -97,7 +97,7 @@ test_create_ins_when_redo_stack_nonempty (void)
 
   undo_manager_redo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 #if defined(HAVE_HELM) || defined(HAVE_LSP_COMPRESSOR)
@@ -213,7 +213,7 @@ _test_port_and_plugin_track_pos_after_duplication (
 static void
 test_port_and_plugin_track_pos_after_duplication (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_HELM
   _test_port_and_plugin_track_pos_after_duplication (
@@ -224,14 +224,14 @@ test_port_and_plugin_track_pos_after_duplication (void)
     LSP_COMPRESSOR_BUNDLE, LSP_COMPRESSOR_URI, false, false);
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 #ifdef HAVE_CARLA
 static void
 test_port_and_plugin_track_pos_after_duplication_with_carla (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #  ifdef HAVE_HELM
   _test_port_and_plugin_track_pos_after_duplication (
@@ -242,7 +242,7 @@ test_port_and_plugin_track_pos_after_duplication_with_carla (void)
     LSP_COMPRESSOR_BUNDLE, LSP_COMPRESSOR_URI, false, true);
 #  endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 #endif
 
@@ -324,17 +324,17 @@ _test_undo_track_deletion (
 static void
 test_undo_track_deletion (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 #ifdef HAVE_HELM
   _test_undo_track_deletion (HELM_BUNDLE, HELM_URI, true, false);
 #endif
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_group_track_deletion (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   g_assert_cmpint (P_MASTER_TRACK->num_children, ==, 0);
 
@@ -427,7 +427,7 @@ test_group_track_deletion (void)
   g_assert_false (audio_fx1->channel->has_output);
   g_assert_false (audio_fx2->channel->has_output);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 #ifdef HAVE_AMS_LFO
@@ -637,27 +637,27 @@ test_track_deletion_with_sends (
 static void
 test_target_track_deletion_with_sends (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 #ifdef HAVE_AMS_LFO
   test_track_deletion_with_sends (true, AMS_LFO_BUNDLE, AMS_LFO_URI);
 #endif
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_source_track_deletion_with_sends (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 #ifdef HAVE_AMS_LFO
   test_track_deletion_with_sends (false, AMS_LFO_BUNDLE, AMS_LFO_URI);
 #endif
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_audio_track_deletion (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * track = track_create_empty_with_action (TRACK_TYPE_AUDIO, NULL);
 
@@ -680,13 +680,13 @@ test_audio_track_deletion (void)
 
   undo_manager_redo (UNDO_MANAGER, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_track_deletion_with_lv2_worker (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_LSP_MULTISAMPLER_24_DO
   test_plugin_manager_create_tracks_from_plugin (
@@ -704,13 +704,13 @@ test_track_deletion_with_lv2_worker (void)
   undo_manager_redo (UNDO_MANAGER, NULL);
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_track_deletion_with_plugin (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   test_plugin_manager_create_tracks_from_plugin (
     COMPRESSOR_BUNDLE, COMPRESSOR_URI, false, true, 1);
@@ -739,7 +739,7 @@ test_track_deletion_with_plugin (void)
   success = project_save (PROJECT, PROJECT->dir, 0, 0, F_NO_ASYNC, NULL);
   g_assert_true (success);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -747,7 +747,7 @@ test_ins_track_deletion_w_automation (void)
 {
 #if defined(HAVE_TAL_FILTER) && defined(HAVE_NOIZE_MAKER)
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   engine_activate (AUDIO_ENGINE, false);
 
@@ -856,14 +856,14 @@ test_ins_track_deletion_w_automation (void)
   /* let the engine run */
   g_usleep (1000000);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
 static void
 test_no_visible_tracks_after_track_deletion (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* hide all tracks */
   for (int i = 0; i < TRACKLIST->num_tracks; i++)
@@ -891,7 +891,7 @@ test_no_visible_tracks_after_track_deletion (void)
   /* assert undo history is not empty */
   g_assert_false (undo_stack_is_empty (UNDO_MANAGER->undo_stack));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 #if defined(HAVE_HELM) || defined(HAVE_LSP_COMPRESSOR)
@@ -1077,7 +1077,7 @@ _test_move_tracks (
 static void
 __test_move_tracks (bool with_carla)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_HELM
   _test_move_tracks (HELM_BUNDLE, HELM_URI, true, with_carla);
@@ -1087,7 +1087,7 @@ __test_move_tracks (bool with_carla)
     LSP_COMPRESSOR_BUNDLE, LSP_COMPRESSOR_URI, false, with_carla);
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1102,7 +1102,7 @@ test_move_tracks (void)
 static void
 test_multi_track_duplicate (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   int start_pos = TRACKLIST->num_tracks;
 
@@ -1164,13 +1164,13 @@ test_multi_track_duplicate (void)
   g_assert_true (TRACKLIST->tracks[start_pos + 4]->type == TRACK_TYPE_AUDIO_BUS);
   g_assert_true (TRACKLIST->tracks[start_pos + 5]->type == TRACK_TYPE_AUDIO);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_delete_track_w_midi_file (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char * midi_file =
     g_build_filename (TESTS_SRCDIR, "format_1_two_tracks_with_data.mid", NULL);
@@ -1190,13 +1190,13 @@ test_delete_track_w_midi_file (void)
       ->num_midi_notes,
     ==, 6);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_marker_track_unpin (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   for (int i = 0; i < P_MARKER_TRACK->num_markers; i++)
     {
@@ -1228,7 +1228,7 @@ test_marker_track_unpin (void)
       g_assert_true (track_is_pinned (m_track));
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -1238,7 +1238,7 @@ test_marker_track_unpin (void)
 static void
 test_duplicate_w_output_and_send (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   int start_pos = TRACKLIST->num_tracks;
 
@@ -1342,13 +1342,13 @@ test_duplicate_w_output_and_send (void)
       undo_manager_undo (UNDO_MANAGER, NULL);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_track_deletion_w_mixer_selections (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * first_track =
     track_create_empty_with_action (TRACK_TYPE_AUDIO_BUS, NULL);
@@ -1368,14 +1368,14 @@ test_track_deletion_w_mixer_selections (void)
   tracklist_selections_action_perform_delete (
     TRACKLIST_SELECTIONS, PORT_CONNECTIONS_MGR, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_ins_track_duplicate_w_send (void)
 {
 #if defined HAVE_HELM
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create the instrument track */
   int ins_track_pos = TRACKLIST->num_tracks;
@@ -1413,27 +1413,27 @@ test_ins_track_duplicate_w_send (void)
   /* save and reload the project */
   test_project_save_and_reload ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
 static void
 test_create_midi_fx_track (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create an audio fx track */
   track_create_empty_with_action (TRACK_TYPE_MIDI_BUS, NULL);
 
   g_usleep (10000);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_move_multiple_tracks (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create 5 tracks */
   for (int i = 0; i < 5; i++)
@@ -1585,7 +1585,7 @@ test_move_multiple_tracks (void)
   g_assert_cmpint (track4->pos, ==, TRACKLIST->num_tracks - 2);
   g_assert_cmpint (track5->pos, ==, TRACKLIST->num_tracks - 1);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -1595,7 +1595,7 @@ _test_move_inside (
   bool         is_instrument,
   bool         with_carla)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create folder track */
   track_create_empty_with_action (TRACK_TYPE_FOLDER, NULL);
@@ -2010,7 +2010,7 @@ _test_move_inside (
   g_assert_cmpint (audio_fx->pos, ==, 9);
   g_assert_cmpint (audio_fx2->pos, ==, 10);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -2025,7 +2025,7 @@ test_move_inside (void)
 static void
 test_move_multiple_inside (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create folder track */
   Track * folder = track_create_empty_with_action (TRACK_TYPE_FOLDER, NULL);
@@ -2145,13 +2145,13 @@ test_move_multiple_inside (void)
   g_assert_cmpint (midi->pos, ==, 9);
   g_assert_cmpint (midi2->pos, ==, 10);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_copy_multiple_inside (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create folder track */
   Track * folder = track_create_empty_with_action (TRACK_TYPE_FOLDER, NULL);
@@ -2527,14 +2527,14 @@ test_copy_multiple_inside (void)
   g_assert_cmpint (audio_fx3->pos, ==, 16);
   g_assert_cmpint (TRACKLIST->num_tracks, ==, 17);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_copy_after_uninstalling_plugin (void)
 {
 #ifdef HAVE_HELM
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   bool with_carla = false;
   test_plugin_manager_create_tracks_from_plugin (
@@ -2570,14 +2570,14 @@ test_copy_after_uninstalling_plugin (void)
       g_error_free_and_null (err);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
 static void
 test_move_track_w_clip_editor_region (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char * midi_file = g_build_filename (
     TESTS_SRCDIR, "1_empty_track_1_track_with_data.mid", NULL);
@@ -2603,7 +2603,7 @@ test_move_track_w_clip_editor_region (void)
   clip_editor_region = clip_editor_get_region (CLIP_EDITOR);
   g_assert_nonnull (clip_editor_region);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

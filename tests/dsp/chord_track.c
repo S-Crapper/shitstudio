@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/midi_region.h"
@@ -10,15 +10,15 @@
 #include "project.h"
 #include "utils/flags.h"
 #include "utils/io.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_get_chord_at_pos (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position p1, p2, loop;
 
@@ -90,7 +90,7 @@ test_get_chord_at_pos (void)
   co = chord_track_get_chord_at_pos (P_CHORD_TRACK, &pos);
   g_assert_null (co);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

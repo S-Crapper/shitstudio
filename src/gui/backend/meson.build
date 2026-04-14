@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 backend_srcs = [
   'arranger_object.c',
@@ -25,4 +25,4 @@ backend_srcs = [
   'wrapped_object_with_change_signal.c',
   ]
 
-zrythm_srcs += files (backend_srcs)
+shitstudio_srcs += files (backend_srcs)

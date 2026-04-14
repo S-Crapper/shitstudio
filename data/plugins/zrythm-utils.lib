@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-declare name "Zrythm utils";
+declare name "Shitstudio utils";
 declare copyright "© 2022 Alexandros Theodotou";
 declare version "1.0";
 declare license "AGPL-3.0-or-later";

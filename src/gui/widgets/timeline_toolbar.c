@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/undo_manager.h"
 #include "actions/undoable_action.h"
@@ -13,7 +13,7 @@
 #include "project.h"
 #include "utils/gtk.h"
 #include "utils/resources.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -58,7 +58,7 @@ timeline_toolbar_widget_init (TimelineToolbarWidget * self)
 
 #undef SET_TOOLTIP
 
-#if ZRYTHM_TARGET_VER_MAJ == 1
+#if SHITSTUDIO_TARGET_VER_MAJ == 1
   gtk_widget_set_visible (GTK_WIDGET (self->musical_mode_toggle), false);
 #endif
 

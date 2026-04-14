@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex at zrythm dot org>
+# SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex at shitstudio dot org>
 # SPDX-License-Identifier: FSFAP
 name: MacOS
 on: [ push, pull_request, workflow_dispatch ]
@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v2
         with:
-          path: zrythm
+          path: shitstudio
       - name: Install dependencies
         run: |
           pwd
@@ -30,7 +30,7 @@ jobs:
           git clone https://github.com/mesonbuild/meson
       - name: Build
         run: |
-          cd zrythm
+          cd shitstudio
           mv VERSION VERSION.txt
           gsed -i "s|'VERSION'|'VERSION.txt'|" meson.build
           meson build -Dtests=true -Dgtk4:x11-backend=false -Dx11=disabled
@@ -38,11 +38,11 @@ jobs:
 
       - name: Test
         run: |
-          cd zrythm
+          cd shitstudio
           meson test -C build || cat build/meson-logs/testlog.txt
 
       - name: Install
         run: |
-          cd zrythm
+          cd shitstudio
           ninja -C build install
 

@@ -1,5 +1,5 @@
-;;; SPDX-FileCopyrightText: © 2022-2024 Alexandros Theodotou <alex@zrythm.org>
-;;; SPDX-License-Identifier: LicenseRef-ZrythmLicense
+;;; SPDX-FileCopyrightText: © 2022-2024 Alexandros Theodotou <alex@shitstudio.org>
+;;; SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 ;;;
 ;;; Generate appdata.xml
 ;;;
@@ -131,18 +131,18 @@ Args:
                ;; TODO insert: Copyright 2022 Alexandros Theodotou
                (component
                  (@ (type "desktop-application"))
-                 (id "org.zrythm.Zrythm")
+                 (id "org.shitstudio.Shitstudio")
                  ;; The tag 'metadata_license' means
                  ;; the licence of this file, not the
                  ;;whole product
                  (metadata_license "CC0-1.0")
                  (project_license  "AGPL-3.0-or-later")
-                 (name "Zrythm")
+                 (name "Shitstudio")
                  (developer_name
-                   "The Zrythm project")
+                   "The Shitstudio project")
                  (summary "Digital audio workstation")
                  (description
-                   (p "Zrythm is a digital audio
+                   (p "Shitstudio is a digital audio
 workstation designed to
 be featureful and easy to use.
 It offers streamlined editing workflows with flexible
@@ -188,19 +188,19 @@ various plugin and file formats."))
                        "@MAIN_SCREENSHOT_URL@")
                      (caption
                        "Main window with plugins")))
-                 (update_contact "alex_at_zrythm.org")
+                 (update_contact "alex_at_shitstudio.org")
                  (keywords
-                   (keyword "Zrythm")
+                   (keyword "Shitstudio")
                    (keyword "DAW"))
                  (kudos
                    (kudo "HiDpiIcon")
                    (kudo "ModernToolkit"))
-                 (project_group "Zrythm")
+                 (project_group "Shitstudio")
                  (translation
                    (@ (type "gettext"))
-                   "zrythm")
+                   "shitstudio")
                  (provides
-                   (binary "zrythm_launch"))
+                   (binary "shitstudio_launch"))
                  (branding
                    (color
                      (@ (type "primary")

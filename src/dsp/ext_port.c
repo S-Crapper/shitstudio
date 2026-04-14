@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/engine.h"
 #include "dsp/engine_jack.h"
@@ -14,7 +14,7 @@
 #include "project.h"
 #include "utils/dsp.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #ifdef HAVE_JACK
 #  include "weak_libjack.h"
@@ -613,7 +613,7 @@ static void
 get_ext_ports_from_rtaudio (PortFlow flow, GPtrArray * ports)
 {
   /* note: this is an output port from the graph side that will be used as an
-   * input port on the zrythm side */
+   * input port on the shitstudio side */
   if (flow == FLOW_OUTPUT)
     {
       bool      reuse_rtaudio = true;

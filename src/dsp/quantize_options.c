@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 #include <math.h>
@@ -16,7 +16,7 @@
 #include "utils/algorithms.h"
 #include "utils/objects.h"
 #include "utils/pcg_rand.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <gtk/gtk.h>
 
@@ -155,7 +155,7 @@ quantize_options_quantize_position (QuantizeOptions * self, Position * pos)
 
   const double upper = self->rand_ticks;
   const double lower = -self->rand_ticks;
-  double       rand_double = (double) pcg_rand_u32 (ZRYTHM->rand);
+  double       rand_double = (double) pcg_rand_u32 (SHITSTUDIO->rand);
   double       rand_ticks = fmod (rand_double, (upper - lower + 1.0)) + lower;
 
   /* if previous point is closer */

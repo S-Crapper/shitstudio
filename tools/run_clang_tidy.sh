@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
-# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 clang_tidy_bin="$1"
 meson_build_root="$2"

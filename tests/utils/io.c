@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include <stdlib.h>
 
@@ -11,7 +11,7 @@
 
 #include <glib.h>
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_get_parent_dir (void)
@@ -76,7 +76,7 @@ test_strip_ext (void)
 static void
 test_get_files_in_dir (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef __linux__
   char ** files;
@@ -103,7 +103,7 @@ test_get_files_in_dir (void)
   g_strfreev (files);
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

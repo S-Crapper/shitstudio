@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -19,7 +19,7 @@
 
 #include <glib.h>
 
-typedef struct Zrythm Zrythm;
+typedef struct Shitstudio Shitstudio;
 typedef struct ZEvent ZEvent;
 
 /**
@@ -64,7 +64,7 @@ typedef struct EventManager
   GPtrArray * events_arr;
 } EventManager;
 
-#define EVENT_MANAGER (ZRYTHM->event_manager)
+#define EVENT_MANAGER (SHITSTUDIO->event_manager)
 
 /** The event queue. */
 #define EVENT_QUEUE (EVENT_MANAGER->mqueue)
@@ -80,7 +80,7 @@ typedef struct EventManager
  */
 #define EVENTS_PUSH(et, _arg) \
   if ( \
-    ZRYTHM_HAVE_UI && EVENT_MANAGER && EVENT_QUEUE \
+    SHITSTUDIO_HAVE_UI && EVENT_MANAGER && EVENT_QUEUE \
     && (!PROJECT || !AUDIO_ENGINE || !AUDIO_ENGINE->exporting) \
     && EVENT_MANAGER->process_source_id) \
     { \
@@ -91,7 +91,7 @@ typedef struct EventManager
       _ev->type = (et); \
       _ev->arg = (void *) (_arg); \
       if ( \
-        zrythm_app->gtk_thread == g_thread_self () /* skip backtrace for now */ \
+        shitstudio_app->gtk_thread == g_thread_self () /* skip backtrace for now */ \
         && false) \
         { \
           _ev->backtrace = backtrace_get ("", 40, false); \
@@ -100,7 +100,7 @@ typedef struct EventManager
        * continuously */ \
       if ( \
         (et) != ET_PLAYHEAD_POS_CHANGED \
-        && g_thread_self () == zrythm_app->gtk_thread) \
+        && g_thread_self () == shitstudio_app->gtk_thread) \
         { \
           g_debug ("pushing UI event " #et " (%s:%d)", __func__, __LINE__); \
         } \
@@ -110,8 +110,8 @@ typedef struct EventManager
 /* runs the event logic now */
 #define EVENTS_PUSH_NOW(et, _arg) \
   if ( \
-    ZRYTHM_HAVE_UI && EVENT_MANAGER && EVENT_QUEUE \
-    && zrythm_app->gtk_thread == g_thread_self () \
+    SHITSTUDIO_HAVE_UI && EVENT_MANAGER && EVENT_QUEUE \
+    && shitstudio_app->gtk_thread == g_thread_self () \
     && (!PROJECT || !AUDIO_ENGINE || !AUDIO_ENGINE->exporting) \
     && EVENT_MANAGER->process_source_id) \
     { \

@@ -1,25 +1,25 @@
-// SPDX-FileCopyrightText: © 2021-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/tempo_track.h"
 #include "dsp/track.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
-#include "helpers/zrythm.h"
+#include "helpers/shitstudio.h"
 
 #include <locale.h>
 
 static void
 test_dummy (void)
 {
-  test_helper_zrythm_init ();
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_init ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -28,7 +28,7 @@ test_fetch_latest_release (void)
   /* TODO below is async now */
 #if 0
 #  ifdef CHECK_UPDATES
-  char * ver = zrythm_fetch_latest_release_ver ();
+  char * ver = shitstudio_fetch_latest_release_ver ();
   g_assert_nonnull (ver);
   g_assert_cmpuint (strlen (ver), <, 20);
 #  endif
@@ -40,7 +40,7 @@ main (int argc, char * argv[])
 {
   g_test_init (&argc, &argv, NULL);
 
-#define TEST_PREFIX "/zrythm/"
+#define TEST_PREFIX "/shitstudio/"
 
   g_test_add_func (TEST_PREFIX "test dummy", (GTestFunc) test_dummy);
   g_test_add_func (

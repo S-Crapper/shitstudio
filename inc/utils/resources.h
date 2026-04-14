@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #ifndef __UTILS_RESOURCES_H__
 #define __UTILS_RESOURCES_H__
@@ -18,7 +18,7 @@
  * Helpers for loading and using resources such as icons.
  */
 
-#define RESOURCES_PATH_TOP "/org/zrythm/Zrythm"
+#define RESOURCES_PATH_TOP "/org/shitstudio/Shitstudio"
 #define RESOURCES_PATH RESOURCES_PATH_TOP "/app"
 #define RESOURCES_TEMPLATE_PATH RESOURCES_PATH "/ui"
 #define RESOURCES_GL_SHADERS_PATH RESOURCES_PATH "/gl/shaders"

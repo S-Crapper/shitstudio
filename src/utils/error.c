@@ -1,10 +1,10 @@
-// SPDX-FileCopyrightText: © 2021-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/widgets/main_window.c"
 #include "utils/error.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -21,7 +21,7 @@ error_handle_prv (GError * err, const char * format, ...)
       char * str =
         g_strdup_printf ("%s\n- %s: -\n%s", tmp, _ ("Details"), err->message);
       g_free (tmp);
-      if (ZRYTHM_HAVE_UI)
+      if (SHITSTUDIO_HAVE_UI)
         {
           win = ui_show_message_literal (_ ("Error"), str);
         }

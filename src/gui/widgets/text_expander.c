@@ -1,9 +1,9 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2020-2021, 2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2021, 2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "gui/widgets/main_window.h"
 #include "gui/widgets/text_expander.h"
@@ -138,7 +138,7 @@ text_expander_widget_init (TextExpanderWidget * self)
     style_mgr, CONFIGURE_SOURCEVIEW_STYLES_DIR);
   gtk_source_style_scheme_manager_force_rescan (style_mgr);
   GtkSourceStyleScheme * scheme = gtk_source_style_scheme_manager_get_scheme (
-    style_mgr, "monokai-extended-zrythm");
+    style_mgr, "monokai-extended-shitstudio");
   gtk_source_buffer_set_style_scheme (self->buffer, scheme);
 
   expander_box_widget_add_content (

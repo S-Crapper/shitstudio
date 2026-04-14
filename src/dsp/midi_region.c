@@ -1,7 +1,7 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2022 Robert Panovics <robert.panovics at gmail dot com>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -57,7 +57,7 @@
 #include "utils/mem.h"
 #include "utils/objects.h"
 #include "utils/yaml.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <ext/midilib/src/midifile.h>
 #include <ext/midilib/src/midiutil.h>
@@ -384,14 +384,14 @@ midi_region_new_from_midi_file (
       g_return_val_if_fail (i < 1000, NULL);
       while (midiReadGetNextMessage (mf, i, &msg))
         {
-          /* convert time to zrythm time */
+          /* convert time to shitstudio time */
           ticks = ((double) msg.dwAbsPos * transport_ppqn) / ppqn;
           position_from_ticks (&pos, ticks);
           position_from_ticks (&global_pos, r_obj->pos.ticks + ticks);
           g_debug ("dwAbsPos: %d ", msg.dwAbsPos);
 
           int bars = position_get_bars (&pos, true);
-          if (ZRYTHM_HAVE_UI && bars > TRANSPORT->total_bars - 8)
+          if (SHITSTUDIO_HAVE_UI && bars > TRANSPORT->total_bars - 8)
             {
               transport_update_total_bars (
                 TRANSPORT, bars + 8, F_PUBLISH_EVENTS);
@@ -685,7 +685,7 @@ midi_region_start_unended_note (
  * @param add_region_start Add the region start
  *   offset to the positions.
  * @param export_full Traverse loops and export the
- *   MIDI file as it would be played inside Zrythm.
+ *   MIDI file as it would be played inside Shitstudio.
  *   If this is 0, only the original region (from
  *   true start to true end) is exported.
  * @param lanes_as_tracks Export lanes as separate
@@ -719,7 +719,7 @@ midi_region_write_to_midi_file (
  *
  * @param full_path Absolute path to the MIDI file.
  * @param export_full Traverse loops and export the
- *   MIDI file as it would be played inside Zrythm.
+ *   MIDI file as it would be played inside Shitstudio.
  *   If this is 0, only the original region (from
  *   true start to true end) is exported.
  */
@@ -818,7 +818,7 @@ midi_region_is_note_playable (const ZRegion * self, const MidiNote * midi_note)
 
 /**
  * Set positions to the exact values in the export
- * region as it is played inside Zrythm.
+ * region as it is played inside Shitstudio.
  *
  * @param[in,out] start_pos start position of the event
  * @param[in,out] end_pos end position of the event
@@ -861,7 +861,7 @@ get_note_positions_in_export (
 
 /**
  * Returns if the given positions are in a given
- * region as it is played inside Zrythm.
+ * region as it is played inside Shitstudio.
  *
  * @param offset_in_ticks Offset value if note is
  * repeated inside a loop
@@ -887,7 +887,7 @@ is_note_export_start_pos_in_full_region (
  * @param add_region_start Add the region start offset to the
  *   positions.
  * @param export_full Traverse loops and export the MIDI file
- *   as it would be played inside Zrythm. If this is 0, only
+ *   as it would be played inside Shitstudio. If this is 0, only
  *   the original region (from true start to true end) is
  *   exported.
  * @param start Events before this (global) position will be

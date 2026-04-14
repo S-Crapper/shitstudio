@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 util_srcs = [
   'algorithms.c',
@@ -46,14 +46,14 @@ util_srcs = [
 
 # optimized utils
 optimized_utils_lib = static_library (
-  'zrythm-optimized-utils-lib',
+  'shitstudio-optimized-utils-lib',
   sources: [
     'dsp.c',
     'midi.c',
     'mpmc_queue.c',
     'pcg_rand.c',
     ],
-  dependencies: zrythm_deps,
+  dependencies: shitstudio_deps,
   include_directories: all_inc,
   c_args: [
     common_cflags, strict_cflags, '-O3',
@@ -62,11 +62,11 @@ optimized_utils_lib = static_library (
     ],
   )
 
-zrythm_srcs += files (util_srcs)
+shitstudio_srcs += files (util_srcs)
 
 # use custom lv2apply because upstream doesn't have URID support
 lv2apply = executable (
-  'zrythm_lv2apply',
+  'shitstudio_lv2apply',
   sources: [
     'lv2apply.c',
     'objects.c',

@@ -1,11 +1,11 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: Zrythm
-Upstream-Contact: Alexandros Theodotou <alex@zrythm.org>
-Source: https://gitlab.zrythm.org/zrythm/zrythm
-License: LicenseRef-ZrythmLicense
+Upstream-Name: Shitstudio
+Upstream-Contact: Alexandros Theodotou <alex@shitstudio.org>
+Source: https://gitlab.shitstudio.org/shitstudio/shitstudio
+License: LicenseRef-ShitstudioLicense
 
 Files: .gitlab/issue_templates/*
-Copyright: 2023 Alexandros Theodotou <alex@zrythm.org>
+Copyright: 2023 Alexandros Theodotou <alex@shitstudio.org>
 License: FSFAP
 
 Files: data/fonts/DSEG14-Classic-MINI/*
@@ -13,115 +13,115 @@ Copyright: 2017, keshikan (http://www.keshikan.net), with Reserved Font Name "DS
 License: OFL-1.1
 
 Files:
-  */zrythm-dark/*/add.svg
-  */zrythm-dark/*/articulation-portato.svg
-  */zrythm-dark/*/strum.svg
-  */zrythm-dark/*/dynamics-crescendo.svg
-  */zrythm-dark/*/augmentation-dot.svg
-  */zrythm-dark/*/automate.svg
-  */zrythm-dark/*/bus.svg
-  */zrythm-dark/*/dim.svg
-  */zrythm-dark/*/draw-cross.svg
-  */zrythm-dark/*/expose-to-jack.svg
-  */zrythm-dark/*/jack-timebase-master.svg
-  */zrythm-dark/*/jack-transport-client.svg
-  */zrythm-dark/*/listen.svg
-  */zrythm-dark/*/mute.svg
-  */zrythm-dark/*/phase-invert.svg
-  */zrythm-dark/*/power.svg
-  */zrythm-dark/*/remove.svg
-  */zrythm-dark/*/signal-audio.svg
-  */zrythm-dark/*/signal-cv.svg
-  */zrythm-dark/*/signal-midi.svg
-  */zrythm-dark/*/solo.svg
-  */zrythm-dark/*/synth.svg
-  */zrythm-dark/*/unlisten.svg
-  */zrythm-dark/*/unmute.svg
-  */zrythm-dark/*/unsolo.svg
-  */zrythm-dark/*/window-maximize.svg
-  */zrythm-dark/*/window-minimize.svg
-Copyright: 2019-2020 Alexandros Theodotou <alex@zrythm.org>
+  */shitstudio-dark/*/add.svg
+  */shitstudio-dark/*/articulation-portato.svg
+  */shitstudio-dark/*/strum.svg
+  */shitstudio-dark/*/dynamics-crescendo.svg
+  */shitstudio-dark/*/augmentation-dot.svg
+  */shitstudio-dark/*/automate.svg
+  */shitstudio-dark/*/bus.svg
+  */shitstudio-dark/*/dim.svg
+  */shitstudio-dark/*/draw-cross.svg
+  */shitstudio-dark/*/expose-to-jack.svg
+  */shitstudio-dark/*/jack-timebase-master.svg
+  */shitstudio-dark/*/jack-transport-client.svg
+  */shitstudio-dark/*/listen.svg
+  */shitstudio-dark/*/mute.svg
+  */shitstudio-dark/*/phase-invert.svg
+  */shitstudio-dark/*/power.svg
+  */shitstudio-dark/*/remove.svg
+  */shitstudio-dark/*/signal-audio.svg
+  */shitstudio-dark/*/signal-cv.svg
+  */shitstudio-dark/*/signal-midi.svg
+  */shitstudio-dark/*/solo.svg
+  */shitstudio-dark/*/synth.svg
+  */shitstudio-dark/*/unlisten.svg
+  */shitstudio-dark/*/unmute.svg
+  */shitstudio-dark/*/unsolo.svg
+  */shitstudio-dark/*/window-maximize.svg
+  */shitstudio-dark/*/window-minimize.svg
+Copyright: 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
 License: CC-BY-SA-4.0
 Comment: Custom created icons
 
 Files:
-  data/windows/zrythm.ico
+  data/windows/shitstudio.ico
   doc/user/_static/favicon.ico
   doc/user/_static/z.svg
-  */zrythm-dark/*/zrythm.svg
-  */zrythm-dark/*/zrythm-monochrome.svg
-  */zrythm-dark/*/zrythm-splash*
-Copyright: 2020 Alexandros Theodotou <alex@zrythm.org>
-License: LicenseRef-ZrythmLogoLicense
+  */shitstudio-dark/*/shitstudio.svg
+  */shitstudio-dark/*/shitstudio-monochrome.svg
+  */shitstudio-dark/*/shitstudio-splash*
+Copyright: 2020 Alexandros Theodotou <alex@shitstudio.org>
+License: LicenseRef-ShitstudioLogoLicense
 
 Files:
-  */zrythm-dark/*/audio-insert.svg
-  */zrythm-dark/*/audio-send.svg
-  */zrythm-dark/*/audio-send2.svg
-  */zrythm-dark/*/audition.svg
-  */zrythm-dark/*/audition2.svg
-  */zrythm-dark/*/category.svg
-  */zrythm-dark/*/chord-pad.svg
-  */zrythm-dark/*/cut-tool.svg
-  */zrythm-dark/*/draw-eraser.svg
-  */zrythm-dark/*/draw-line.svg
-  */zrythm-dark/*/bars.svg
-  */zrythm-dark/*/draw-line.svg
-  */zrythm-dark/*/edit-clear.svg
-  */zrythm-dark/*/edit-copy.svg
-  */zrythm-dark/*/edit-cut.svg
-  */zrythm-dark/*/edit-delete.svg
-  */zrythm-dark/*/edit-duplicate.svg
-  */zrythm-dark/*/edit-paste.svg
-  */zrythm-dark/*/edit-purge.svg
-  */zrythm-dark/*/edit-redo.svg
-  */zrythm-dark/*/edit-select
-  */zrythm-dark/*/edit-tool.svg
-  */zrythm-dark/*/edit-undo.svg
-  */zrythm-dark/*/effect.svg
-  */zrythm-dark/*/event-viewer.svg
-  */zrythm-dark/*/face-smile.svg
-  */zrythm-dark/*/fader.svg
-  */zrythm-dark/*/favorite.svg
-  */zrythm-dark/*/image-missing.svg
-  */zrythm-dark/*/info.svg
-  */zrythm-dark/*/instrument.svg
-  */zrythm-dark/*/media-playback-start.svg
-  */zrythm-dark/*/media-playback-stop.svg
-  */zrythm-dark/*/media-playlist-repeat.svg
-  */zrythm-dark/*/media-record.svg
-  */zrythm-dark/*/media-seek-backward.svg
-  */zrythm-dark/*/media-seek-forward.svg
-  */zrythm-dark/*/metronome.svg
-  */zrythm-dark/*/midi-insert.svg
-  */zrythm-dark/*/midi-send.svg
-  */zrythm-dark/*/midi-send2.svg
-  */zrythm-dark/*/mixer.svg
-  */zrythm-dark/*/modulator.svg
-  */zrythm-dark/*/musical-mode.svg
-  */zrythm-dark/*/pencil.svg
-  */zrythm-dark/*/piano-roll.svg
-  */zrythm-dark/*/plug.svg
-  */zrythm-dark/*/protocol.svg
-  */zrythm-dark/*/quantize-options-vertical.svg
-  */zrythm-dark/*/quantize-options.svg
-  */zrythm-dark/*/quick-quantize.svg
-  */zrythm-dark/*/signal-midi.svg
-  */zrythm-dark/*/snap-to-grid.svg
-  */zrythm-dark/*/split.svg
-  */zrythm-dark/*/text-bubble.svg
-  */zrythm-dark/*/track-inspector.svg
-  */zrythm-dark/*/unfavorite.svg
-  */zrythm-dark/*/view-media-visualization.svg
-  */zrythm-dark/*/view-visible.svg
-  */zrythm-dark/*/zoom-in.svg
-  */zrythm-dark/*/zoom-out.svg
+  */shitstudio-dark/*/audio-insert.svg
+  */shitstudio-dark/*/audio-send.svg
+  */shitstudio-dark/*/audio-send2.svg
+  */shitstudio-dark/*/audition.svg
+  */shitstudio-dark/*/audition2.svg
+  */shitstudio-dark/*/category.svg
+  */shitstudio-dark/*/chord-pad.svg
+  */shitstudio-dark/*/cut-tool.svg
+  */shitstudio-dark/*/draw-eraser.svg
+  */shitstudio-dark/*/draw-line.svg
+  */shitstudio-dark/*/bars.svg
+  */shitstudio-dark/*/draw-line.svg
+  */shitstudio-dark/*/edit-clear.svg
+  */shitstudio-dark/*/edit-copy.svg
+  */shitstudio-dark/*/edit-cut.svg
+  */shitstudio-dark/*/edit-delete.svg
+  */shitstudio-dark/*/edit-duplicate.svg
+  */shitstudio-dark/*/edit-paste.svg
+  */shitstudio-dark/*/edit-purge.svg
+  */shitstudio-dark/*/edit-redo.svg
+  */shitstudio-dark/*/edit-select
+  */shitstudio-dark/*/edit-tool.svg
+  */shitstudio-dark/*/edit-undo.svg
+  */shitstudio-dark/*/effect.svg
+  */shitstudio-dark/*/event-viewer.svg
+  */shitstudio-dark/*/face-smile.svg
+  */shitstudio-dark/*/fader.svg
+  */shitstudio-dark/*/favorite.svg
+  */shitstudio-dark/*/image-missing.svg
+  */shitstudio-dark/*/info.svg
+  */shitstudio-dark/*/instrument.svg
+  */shitstudio-dark/*/media-playback-start.svg
+  */shitstudio-dark/*/media-playback-stop.svg
+  */shitstudio-dark/*/media-playlist-repeat.svg
+  */shitstudio-dark/*/media-record.svg
+  */shitstudio-dark/*/media-seek-backward.svg
+  */shitstudio-dark/*/media-seek-forward.svg
+  */shitstudio-dark/*/metronome.svg
+  */shitstudio-dark/*/midi-insert.svg
+  */shitstudio-dark/*/midi-send.svg
+  */shitstudio-dark/*/midi-send2.svg
+  */shitstudio-dark/*/mixer.svg
+  */shitstudio-dark/*/modulator.svg
+  */shitstudio-dark/*/musical-mode.svg
+  */shitstudio-dark/*/pencil.svg
+  */shitstudio-dark/*/piano-roll.svg
+  */shitstudio-dark/*/plug.svg
+  */shitstudio-dark/*/protocol.svg
+  */shitstudio-dark/*/quantize-options-vertical.svg
+  */shitstudio-dark/*/quantize-options.svg
+  */shitstudio-dark/*/quick-quantize.svg
+  */shitstudio-dark/*/signal-midi.svg
+  */shitstudio-dark/*/snap-to-grid.svg
+  */shitstudio-dark/*/split.svg
+  */shitstudio-dark/*/text-bubble.svg
+  */shitstudio-dark/*/track-inspector.svg
+  */shitstudio-dark/*/unfavorite.svg
+  */shitstudio-dark/*/view-media-visualization.svg
+  */shitstudio-dark/*/view-visible.svg
+  */shitstudio-dark/*/zoom-in.svg
+  */shitstudio-dark/*/zoom-out.svg
 Copyright: 2020 Carlos Han (C.K. Design)
 License: CC-BY-SA-4.0
 
 Files:
-  */zrythm-dark/*/insert-silence.svg
-  */zrythm-dark/*/remove-range.svg
+  */shitstudio-dark/*/insert-silence.svg
+  */shitstudio-dark/*/remove-range.svg
   resources/icons/gnome-builder/*.svg
 Copyright: gnome-builder authors
 License: CC-BY-SA-3.0
@@ -132,7 +132,7 @@ Comment:
   git commits in the gnome-builder project.
 
 Files:
-  */zrythm-dark/*/edit-select-stretch.svg
+  */shitstudio-dark/*/edit-select-stretch.svg
 Copyright: Elementor Icons
 License: OFL-1.1
   The files have been modified.
@@ -140,50 +140,50 @@ Comment:
   From https://github.com/elementor/elementor-icons.
 
 Files:
-  */zrythm-dark/*/auto-scroll-playhead.svg
-  */zrythm-dark/*/arrow-down-small.svg
-  */zrythm-dark/*/arrow-up-small.svg
-  */zrythm-dark/*/audio-midi-plain.svg
-  */zrythm-dark/*/audio-midi.svg
-  */zrythm-dark/*/audio-volume-high.svg
-  */zrythm-dark/*/cursor-move.svg
-  */zrythm-dark/*/cut-clip.svg
-  */zrythm-dark/*/data-warning.svg
-  */zrythm-dark/*/document-edit-symbolic.svg
-  */zrythm-dark/*/filename-bpm-amarok.svg
-  */zrythm-dark/*/markers.svg
-  */zrythm-dark/*/minuet-chords.svg
-  */zrythm-dark/*/minuet-scales.svg
-  */zrythm-dark/*/tool-measure.svg
-  */zrythm-dark/*/timeline-insert.svg
-  */zrythm-dark/*/timeline-extract.svg
-  */zrythm-dark/*/zoom-original.svg
+  */shitstudio-dark/*/auto-scroll-playhead.svg
+  */shitstudio-dark/*/arrow-down-small.svg
+  */shitstudio-dark/*/arrow-up-small.svg
+  */shitstudio-dark/*/audio-midi-plain.svg
+  */shitstudio-dark/*/audio-midi.svg
+  */shitstudio-dark/*/audio-volume-high.svg
+  */shitstudio-dark/*/cursor-move.svg
+  */shitstudio-dark/*/cut-clip.svg
+  */shitstudio-dark/*/data-warning.svg
+  */shitstudio-dark/*/document-edit-symbolic.svg
+  */shitstudio-dark/*/filename-bpm-amarok.svg
+  */shitstudio-dark/*/markers.svg
+  */shitstudio-dark/*/minuet-chords.svg
+  */shitstudio-dark/*/minuet-scales.svg
+  */shitstudio-dark/*/tool-measure.svg
+  */shitstudio-dark/*/timeline-insert.svg
+  */shitstudio-dark/*/timeline-extract.svg
+  */shitstudio-dark/*/zoom-original.svg
 Copyright: 2014 Uri Herrera <uri_herrera@nitrux.in> and others
 License: GPL-3.0-or-later
   The files have been modified (color changes and other minor changes).
 Comment: KDE Breeze Icon theme
 
 Files:
-  */zrythm-dark/*/automation-4p.svg
-  */zrythm-dark/*/cutter.svg
-  */zrythm-dark/*/logo-abletonlink.svg
-  */zrythm-dark/*/logo-au.svg
-  */zrythm-dark/*/logo-audacity.svg
-  */zrythm-dark/*/logo-ladspa.svg
-  */zrythm-dark/*/logo-lv2.svg
-  */zrythm-dark/*/logo-vst.svg
-  */zrythm-dark/*/media-loop.svg
-  */zrythm-dark/*/mono.svg
-  */zrythm-dark/*/phase.svg
-  */zrythm-dark/*/preset-a.svg
-  */zrythm-dark/*/preset-ab.svg
-  */zrythm-dark/*/preset-b.svg
-  */zrythm-dark/*/preset-ba.svg
-  */zrythm-dark/*/random-1dice.svg
-  */zrythm-dark/*/random-2dice.svg
-  */zrythm-dark/*/speaker.svg
-  */zrythm-dark/*/stereo.svg
-  */zrythm-dark/*/waveform.svg
+  */shitstudio-dark/*/automation-4p.svg
+  */shitstudio-dark/*/cutter.svg
+  */shitstudio-dark/*/logo-abletonlink.svg
+  */shitstudio-dark/*/logo-au.svg
+  */shitstudio-dark/*/logo-audacity.svg
+  */shitstudio-dark/*/logo-ladspa.svg
+  */shitstudio-dark/*/logo-lv2.svg
+  */shitstudio-dark/*/logo-vst.svg
+  */shitstudio-dark/*/media-loop.svg
+  */shitstudio-dark/*/mono.svg
+  */shitstudio-dark/*/phase.svg
+  */shitstudio-dark/*/preset-a.svg
+  */shitstudio-dark/*/preset-ab.svg
+  */shitstudio-dark/*/preset-b.svg
+  */shitstudio-dark/*/preset-ba.svg
+  */shitstudio-dark/*/random-1dice.svg
+  */shitstudio-dark/*/random-2dice.svg
+  */shitstudio-dark/*/speaker.svg
+  */shitstudio-dark/*/stereo.svg
+  */shitstudio-dark/*/waveform.svg
 Copyright: fontaudio <https://github.com/fefanto/fontaudio>
 License: CC-BY-SA-4.0
   The files have been modified (color changes).
@@ -203,58 +203,58 @@ Comment: From https://gitlab.gnome.org/GNOME/adwaita-icon-theme/-/blob/master/sr
   The file has been modified (export one set of svgs instead of multpile sets of pngs).
 
 Files:
-  */zrythm-dark/*/audition-cursor.svg
-  */zrythm-dark/*/brush-cursor.svg
-  */zrythm-dark/*/cut-cursor.svg
-  */zrythm-dark/*/e-loop-cursor.svg
-  */zrythm-dark/*/e-resize-cursor.svg
-  */zrythm-dark/*/e-stretch-cursor.svg
-  */zrythm-dark/*/edit-cursor.svg
-  */zrythm-dark/*/eraser-cursor.svg
-  */zrythm-dark/*/fade-in-cursor.svg
-  */zrythm-dark/*/fade-out-cursor.svg
-  */zrythm-dark/*/ramp-cursor.svg
-  */zrythm-dark/*/select-cursor.svg
-  */zrythm-dark/*/w-loop-cursor.svg
-  */zrythm-dark/*/w-resize-cursor.svg
-  */zrythm-dark/*/w-stretch-cursor.svg
-  */zrythm-dark/*/cursors.svg
+  */shitstudio-dark/*/audition-cursor.svg
+  */shitstudio-dark/*/brush-cursor.svg
+  */shitstudio-dark/*/cut-cursor.svg
+  */shitstudio-dark/*/e-loop-cursor.svg
+  */shitstudio-dark/*/e-resize-cursor.svg
+  */shitstudio-dark/*/e-stretch-cursor.svg
+  */shitstudio-dark/*/edit-cursor.svg
+  */shitstudio-dark/*/eraser-cursor.svg
+  */shitstudio-dark/*/fade-in-cursor.svg
+  */shitstudio-dark/*/fade-out-cursor.svg
+  */shitstudio-dark/*/ramp-cursor.svg
+  */shitstudio-dark/*/select-cursor.svg
+  */shitstudio-dark/*/w-loop-cursor.svg
+  */shitstudio-dark/*/w-resize-cursor.svg
+  */shitstudio-dark/*/w-stretch-cursor.svg
+  */shitstudio-dark/*/cursors.svg
 Copyright: 2024 Miró Allard <miro.allard@pm.me>
 License: CC-BY-SA-4.0
 Comment: Custom created cursors, based on https://gitlab.gnome.org/GNOME/adwaita-icon-theme/-/blob/master/src/cursors/adwaita.svg.
 
 Files:
-  */zrythm-dark/*/move-cursor.svg
-  */zrythm-dark/*/time-select-cursor.svg
+  */shitstudio-dark/*/move-cursor.svg
+  */shitstudio-dark/*/time-select-cursor.svg
 Copyright: GNOME Project
 License: CC-BY-SA-3.0
 Comment: From https://gitlab.gnome.org/GNOME/adwaita-icon-theme/-/blob/master/src/cursors/adwaita.svg.
 
 Files:
-  */zrythm-dark/*/articulation-legato.svg
-  */zrythm-dark/*/articulation-staccato.svg
-  */zrythm-dark/*/articulation-staccato2.svg
+  */shitstudio-dark/*/articulation-legato.svg
+  */shitstudio-dark/*/articulation-staccato.svg
+  */shitstudio-dark/*/articulation-staccato2.svg
 Copyright: Denelson83 <https://commons.wikimedia.org/wiki/User:Denelson83> and Ekips39 <https://commons.wikimedia.org/wiki/User:Ekips39>
 License: CC-BY-SA-3.0
   The files have been modified (color changes).
 Comment: From WikiPedia
 
 Files:
-  */zrythm-dark/*/drum-flam.svg
+  */shitstudio-dark/*/drum-flam.svg
 Copyright: Vladimir Morozov
 License: CC-BY-2.0
   The files have been modified (color changes).
 Comment: From visualhunt.com
 
 Files:
-  */zrythm-dark/*/carousel-horizontal.svg
-  */zrythm-dark/*/roadmap.svg
+  */shitstudio-dark/*/carousel-horizontal.svg
+  */shitstudio-dark/*/roadmap.svg
 Copyright: carbon authors <https://github.com/carbon-design-system/carbon>
 License: Apache-2.0
 Comment: From carbon icon theme
 
 Files:
-  */zrythm-dark/*/connector.svg
+  */shitstudio-dark/*/connector.svg
   resources/icons/fluentui/*.svg
 Copyright: 2020 Microsoft Corporation
 License: MIT
@@ -331,27 +331,27 @@ License: CC-BY-3.0
   additions)
 
 Files:
-  */zrythm-dark/*/file-music-line.svg
-  */zrythm-dark/*/folder-music-line.svg
+  */shitstudio-dark/*/file-music-line.svg
+  */shitstudio-dark/*/folder-music-line.svg
 Copyright: RemixIcon contributors <https://github.com/Remix-Design/RemixIcon>
 License: Apache-2.0
 Comment: From RemixIcon
 
 Files:
-  */zrythm-dark/*/hdd.svg
+  */shitstudio-dark/*/hdd.svg
 Copyright: Unicons contributors <https://iconscout.com/unicons>
 License: Apache-2.0
 Comment: From Unicons
 
 Files:
-  */zrythm-dark/*/plugin-line.svg
-  */zrythm-dark/*/plugin-solid.svg
+  */shitstudio-dark/*/plugin-line.svg
+  */shitstudio-dark/*/plugin-solid.svg
 Copyright: 2018 VMware, Inc.
 License: MIT
 Comment: From Clarity icons <https://clarity.design/icons>
 
 Files:
-  */zrythm-dark/*/adw-expander-arrow-symbolic.svg
+  */shitstudio-dark/*/adw-expander-arrow-symbolic.svg
 Copyright: libadwaita contributors <https://gitlab.gnome.org/GNOME/libadwaita>
 License: LGPL-2.1-or-later
 
@@ -371,9 +371,9 @@ Files:
 Copyright: 1998-2010 Steven Goodwin <StevenGoodwin@gmail.com>
 License: GPL-2.0-or-later
 
-Files: data/org.zrythm.Zrythm-mime.xml
-Copyright: 2019 Alexandros Theodotou <alex@zrythm.org>
-License: LicenseRef-ZrythmLicense
+Files: data/org.shitstudio.Shitstudio-mime.xml
+Copyright: 2019 Alexandros Theodotou <alex@shitstudio.org>
+License: LicenseRef-ShitstudioLicense
 
 Files: data/samples/klick/*.wav
 Copyright: 2007-2013  Dominic Sacré  <dominic.sacre@gmx.de>
@@ -388,12 +388,12 @@ License: GPL-3.0-only
   * Freepats [http://freepats.zenvoid.org/]
 
 Files: data/scripts/*.scm
-Copyright: Alexandros Theodotou <alex@zrythm.org>
+Copyright: Alexandros Theodotou <alex@shitstudio.org>
 License: CC0-1.0
 Comment: Example Guile scripts
 
 Files: requirements.txt
-Copyright: Alexandros Theodotou <alex@zrythm.org>
+Copyright: Alexandros Theodotou <alex@shitstudio.org>
 License: CC0-1.0
 Comment: Python dependencies
 
@@ -635,7 +635,7 @@ Files:
   doc/user/_static/img/user-interface.png
   doc/user/_static/img/velocity-editor.png
   doc/user/_static/img/zoom-buttons.png
-  doc/user/_static/img/zrythm-in-qjackctl.png
+  doc/user/_static/img/shitstudio-in-qjackctl.png
   doc/user/_static/img/left-panel-toggle.png
   doc/user/_static/img/main-menu.png
   doc/user/_static/img/panel-tabs.png
@@ -666,7 +666,7 @@ Files:
   doc/user/_static/img/gitlab-filling-in-new-issue.png
   doc/user/_static/img/gitlab-issues.png
   doc/user/_static/img/gitlab-new-issue-selecting-template.png
-Copyright: 2019-2024 Alexandros Theodotou <alex@zrythm.org>
+Copyright: 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
 License: CC0-1.0
 Comment:
   Screenshots and other images used in the user manual
@@ -676,17 +676,17 @@ Files:
   resources/gtk/*.blp
   resources/ui/*.ui
   resources/gtk/*.ui
-Copyright: 2019-2024 The Zrythm contributors
-License: LicenseRef-ZrythmLicense
+Copyright: 2019-2024 The Shitstudio contributors
+License: LicenseRef-ShitstudioLicense
 Comment: UI XML files
   See commit history for author info.
 
 Files: po/*.po
-Copyright: The Zrythm translators
-License: LicenseRef-ZrythmLicense
+Copyright: The Shitstudio translators
+License: LicenseRef-ShitstudioLicense
 
 Files: doc/user/locale/*/LC_MESSAGES/*.po
-Copyright: The Zrythm translators
+Copyright: The Shitstudio translators
 License: GFDL-1.3-invariants-or-later
 
 Files:
@@ -787,7 +787,7 @@ Copyright: Juha Nieminen
 License: GPL-2.0-or-later
 
 Files: TRADEMARKS.md
-Copyright: 2020-2022 Alexandros Theodotou <alex@zrythm.org>
+Copyright: 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
 License: LicenseRef-VerbatimCopyLicense
 
 Files:
@@ -869,8 +869,8 @@ Copyright: 2015 Robin Gareus <robin@gareus.org>
 License: GPL-2.0-or-later
 
 Files: data/plugins/generated/*/*.ttl
-Copyright: 2022 Alexandros Theodotou <alex@zrythm.org>
-License: LicenseRef-ZrythmLicense
+Copyright: 2022 Alexandros Theodotou <alex@shitstudio.org>
+License: LicenseRef-ShitstudioLicense
 
 Files: data/plugins/generated/*/*.cpp
 Copyright:
@@ -895,12 +895,12 @@ Files:
   tests/lv2plugins/plumbing.lv2/README
   tests/lv2plugins/test-instrument.lv2/README.txt
   tests/presets/LSP_Multi_Sampler_x24_DirectOut_test.preset.lv2/*.ttl
-  po/zrythm.pot
+  po/shitstudio.pot
   tools/stoat_*.txt
   tools/vg.sup
   VERSION.txt
-Copyright: Alexandros Theodotou <alex@zrythm.org>
-License: LicenseRef-ZrythmLicense
+Copyright: Alexandros Theodotou <alex@shitstudio.org>
+License: LicenseRef-ShitstudioLicense
 Comment:
   Generated files, short files, etc. Catch all under
   the main project license.
@@ -916,7 +916,7 @@ Files:
   tests/test_mixdown_midi_routed_to_instrument_track.ogg
   tests/test_start_with_signal.mp3
   tests/those_who_remain.mid
-Copyright: Alexandros Theodotou <alex@zrythm.org>
+Copyright: Alexandros Theodotou <alex@shitstudio.org>
 License: CC0-1.0
 Comment:
   Simple files for testing. Might be useful for other
@@ -930,10 +930,10 @@ Files:
   tests/loop4_ref.mid
   tests/loopbase.mid
 Copyright: 2022 Robert Panovics
-License: LicenseRef-ZrythmLicense
+License: LicenseRef-ShitstudioLicense
 
 Files:
-  */zrythm-dark/*/document-edit-symbolic.svg
+  */shitstudio-dark/*/document-edit-symbolic.svg
   resources/icons/gnome-icon-library/*.svg
 Copyright: GNOME Design Team
 License: CC0-1.0
@@ -953,8 +953,8 @@ Copyright: Mark Borgerding
 License: BSD-3-Clause
 
 Files:
-  build-aux/flatpak/org.zrythm.Zrythm.json
-Copyright: Flathub and Zrythm contributors
+  build-aux/flatpak/org.shitstudio.Shitstudio.json
+Copyright: Flathub and Shitstudio contributors
 License: AGPL-3.0-or-later
 Comment:
-  Adapted from https://github.com/flathub/org.zrythm.Zrythm.
+  Adapted from https://github.com/flathub/org.shitstudio.Shitstudio.

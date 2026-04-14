@@ -1,12 +1,12 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2018-2019, 2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2019, 2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #ifndef __AUDIO_ENGINE_JACK_H__
 #define __AUDIO_ENGINE_JACK_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_JACK
 

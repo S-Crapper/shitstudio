@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include <stdlib.h>
 
@@ -9,7 +9,7 @@
 
 #include <glib.h>
 
-#include "helpers/zrythm.h"
+#include "helpers/shitstudio.h"
 
 static void
 test_get_int_after_last_space (void)
@@ -115,7 +115,7 @@ test_is_equal (void)
     NULL,
   };
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   const char * str;
   int test_times = 40;
@@ -153,7 +153,7 @@ test_is_equal (void)
 
   g_assert_cmpint (fast_time, <, orig_time);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -189,8 +189,8 @@ test_copy_w_realloc (void)
   string_copy_w_realloc (&str, "aa");
   g_assert_true (string_is_equal (str, "aa"));
 
-  string_copy_w_realloc (&str, "[Zrythm] Enabled");
-  g_assert_true (string_is_equal (str, "[Zrythm] Enabled"));
+  string_copy_w_realloc (&str, "[Shitstudio] Enabled");
+  g_assert_true (string_is_equal (str, "[Shitstudio] Enabled"));
 }
 
 static void

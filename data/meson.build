@@ -1,7 +1,7 @@
-# SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-app_id = 'org.zrythm.Zrythm'
+app_id = 'org.shitstudio.Shitstudio'
 
 gschema = configure_file (
   input: gen_gschema_wrap,
@@ -27,63 +27,63 @@ install_data (
   'samples/klick/square_normal.wav',
   install_dir: samplesdir)
 
-zrythm_launcher_config = configuration_data ()
-zrythm_launcher_config.set (
+shitstudio_launcher_config = configuration_data ()
+shitstudio_launcher_config.set (
   'PREFIX', prefix)
-zrythm_launcher_config.set (
+shitstudio_launcher_config.set (
   'DATADIR', datadir)
-zrythm_launcher_config.set (
+shitstudio_launcher_config.set (
   'SCHEMAS_DIR', schemasdir)
-zrythm_launcher_config.set ('BIN_DIR', bindir)
-zrythm_launcher_config.set (
+shitstudio_launcher_config.set ('BIN_DIR', bindir)
+shitstudio_launcher_config.set (
   'DESKTOP_ENTRY_NAME',
-  installer_ver ? 'Zrythm' : prog_name)
-zrythm_launcher_config.set (
+  installer_ver ? 'Shitstudio' : prog_name)
+shitstudio_launcher_config.set (
   'PROGRAM_NAME_LOWERCASE', prog_name_lowercase)
-zrythm_launcher_config.set (
-  'ZRYTHM_LIBDIR', zrythm_libdir)
-zrythm_launcher_config.set (
-  'ZRYTHM_CARLA_LIBDIR', zrythm_libdir / 'carla')
-zrythm_launcher_config.set ('LIBDIR', libdir)
-zrythm_launcher_config.set (
+shitstudio_launcher_config.set (
+  'SHITSTUDIO_LIBDIR', shitstudio_libdir)
+shitstudio_launcher_config.set (
+  'SHITSTUDIO_CARLA_LIBDIR', shitstudio_libdir / 'carla')
+shitstudio_launcher_config.set ('LIBDIR', libdir)
+shitstudio_launcher_config.set (
   'LD_LIBRARY_PATH_ENV',
   os_darwin ? 'DYLD_LIBRARY_PATH' : 'LD_LIBRARY_PATH')
-zrythm_launcher_config.set ('FLATPAK_BUILD', flatpak_build ? '1' : '0')
-zrythm_launcher_config.set ('IS_INSTALLER_VER', get_option ('installer_ver') ? '1' : '0')
+shitstudio_launcher_config.set ('FLATPAK_BUILD', flatpak_build ? '1' : '0')
+shitstudio_launcher_config.set ('IS_INSTALLER_VER', get_option ('installer_ver') ? '1' : '0')
 
 # install desktop file and launcher scripts
 if os_gnu or os_freebsd or os_darwin
-  zrythm_launcher = configure_file (
-    input: 'zrythm_launch.in',
+  shitstudio_launcher = configure_file (
+    input: 'shitstudio_launch.in',
     output: prog_name_lowercase + '_launch',
-    configuration: zrythm_launcher_config,
+    configuration: shitstudio_launcher_config,
     install: true,
     install_dir: bindir,
     install_mode: 'r-xr-xr-x')
 endif
 
 if os_gnu or os_freebsd
-  zrythm_gdb = configure_file (
-    input: 'zrythm_gdb.in',
+  shitstudio_gdb = configure_file (
+    input: 'shitstudio_gdb.in',
     output: prog_name_lowercase + '_gdb',
-    configuration: zrythm_launcher_config,
+    configuration: shitstudio_launcher_config,
     install: true,
     install_dir: bindir,
     install_mode: 'r-xr-xr-x')
 
-  zrythm_gdb = configure_file (
-    input: 'zrythm_valgrind.in',
+  shitstudio_gdb = configure_file (
+    input: 'shitstudio_valgrind.in',
     output: prog_name_lowercase + '_valgrind',
-    configuration: zrythm_launcher_config,
+    configuration: shitstudio_launcher_config,
     install: true,
     install_dir: bindir,
     install_mode: 'r-xr-xr-x')
 
   # desktop entry
   desktop_file = configure_file (
-    input: 'zrythm.desktop.in',
-    output: 'zrythm.desktop.in',
-    configuration: zrythm_launcher_config)
+    input: 'shitstudio.desktop.in',
+    output: 'shitstudio.desktop.in',
+    configuration: shitstudio_launcher_config)
   localized_desktop_file = i18n.merge_file (
     input: desktop_file,
     output: app_id + '.desktop',
@@ -184,10 +184,10 @@ if appstreamcli.found ()
 endif
 
 if os_darwin
-  zrythm_gdb = configure_file (
-    input: 'zrythm_lldb.in',
+  shitstudio_gdb = configure_file (
+    input: 'shitstudio_lldb.in',
     output: prog_name_lowercase + '_lldb',
-    configuration: zrythm_launcher_config,
+    configuration: shitstudio_launcher_config,
     install: true,
     install_dir: bindir,
     install_mode: 'r-xr-xr-x')
@@ -195,16 +195,16 @@ endif
 
 subdir ('icon-themes')
 
-# Zrythm project MIME type
+# Shitstudio project MIME type
 install_data (
-  'org.zrythm.Zrythm-mime.xml',
+  'org.shitstudio.Shitstudio-mime.xml',
   install_dir: datadir / 'mime/packages')
 
 # GtkSourceView styles
 install_data (
   'gtksourceview-monokai-extended.xml',
   install_dir: sourceviewstylesdir,
-  rename: 'monokai-extended-zrythm.xml')
+  rename: 'monokai-extended-shitstudio.xml')
 
 # css themes
 subdir ('css-themes')

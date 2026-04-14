@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2020, 2023-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020, 2023-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #include "dsp/engine.h"
@@ -11,7 +11,7 @@
 #include "project.h"
 #include "settings/settings.h"
 #include "utils/flags.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 /**
  * Returns a string identifier for the type.
@@ -273,7 +273,7 @@ midi_function_apply (
     }
 
   /* set last action */
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       g_settings_set_int (S_UI, "midi-function", type);
     }

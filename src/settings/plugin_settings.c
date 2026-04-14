@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/port_connection_action.h"
 #include "actions/tracklist_selections.h"
@@ -16,8 +16,8 @@
 #include "utils/gtk.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -27,7 +27,7 @@ PluginSetting *
 plugin_setting_new_default (const PluginDescriptor * descr)
 {
   PluginSetting * existing = NULL;
-  if (S_PLUGIN_SETTINGS && !ZRYTHM_TESTING)
+  if (S_PLUGIN_SETTINGS && !SHITSTUDIO_TESTING)
     {
       existing = plugin_settings_find (S_PLUGIN_SETTINGS, descr);
     }
@@ -561,10 +561,10 @@ plugin_setting_free_closure (void * self, GClosure * closure)
 static char *
 get_plugin_settings_file_path (void)
 {
-  char * zrythm_dir = zrythm_get_dir (ZRYTHM_DIR_USER_TOP);
-  g_return_val_if_fail (zrythm_dir, NULL);
+  char * shitstudio_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_TOP);
+  g_return_val_if_fail (shitstudio_dir, NULL);
 
-  return g_build_filename (zrythm_dir, PLUGIN_SETTINGS_FILENAME, NULL);
+  return g_build_filename (shitstudio_dir, PLUGIN_SETTINGS_FILENAME, NULL);
 }
 
 void

@@ -1,10 +1,10 @@
 /*
- * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "actions/undo_manager.h"
@@ -14,13 +14,13 @@
 #include "utils/arrays.h"
 #include "utils/flags.h"
 #include "utils/io.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "tests/helpers/plugin_manager.h"
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #ifdef HAVE_HELM
 static void
@@ -75,7 +75,7 @@ main (int argc, char * argv[])
 {
   g_test_init (&argc, &argv, NULL);
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #define TEST_PREFIX "/integration/undo_redo_helm_track_creation/"
 

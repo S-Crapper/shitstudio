@@ -1,12 +1,12 @@
-/* SPDX-License-Identifier: LicenseRef-ZrythmLicense */
+/* SPDX-License-Identifier: LicenseRef-ShitstudioLicense */
 /*
- * SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
  */
 
 #ifndef __AUDIO_ENGINE_WINDOWS_MME_H__
 #define __AUDIO_ENGINE_WINDOWS_MME_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef _WOE32
 

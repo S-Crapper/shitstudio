@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -9,7 +9,7 @@
 
 #define _GNU_SOURCE 1 /* To pick up REG_RIP */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <signal.h>
 #include <stdlib.h>
@@ -46,7 +46,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -247,7 +247,7 @@ plugin_init (
   Port * port = port_new_with_type (TYPE_CONTROL, FLOW_INPUT, _ ("Enabled"));
   port->id.sym = g_strdup ("enabled");
   port->id.comment = g_strdup (_ ("Enables or disables the plugin"));
-  port->id.port_group = g_strdup ("[Zrythm]");
+  port->id.port_group = g_strdup ("[Shitstudio]");
   plugin_add_in_port (plugin, port);
   port->id.flags |= PORT_FLAG_PLUGIN_ENABLED;
   port->id.flags |= PORT_FLAG_TOGGLE;
@@ -270,7 +270,7 @@ plugin_init (
   port->id.flags |= PORT_FLAG_PLUGIN_GAIN;
   port->id.flags |= PORT_FLAG_AUTOMATABLE;
   port->id.flags |= PORT_FLAG_GENERIC_PLUGIN_PORT;
-  port->id.port_group = g_strdup ("[Zrythm]");
+  port->id.port_group = g_strdup ("[Shitstudio]");
   port->minf = 0.f;
   port->maxf = 8.f;
   port->zerof = 0.f;
@@ -478,7 +478,7 @@ plugin_new_from_setting (
   self->selected_preset.idx = 0;
   plugin_identifier_copy (&self->selected_preset.plugin_id, &self->id);
 
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
       /* save the new setting (may have changed
        * during instantiation) */
@@ -679,7 +679,7 @@ plugin_move (
   data->fire_events = fire_events;
 
   Plugin * existing_pl = track_get_plugin_at_slot (track, slot_type, slot);
-  if (existing_pl && confirm_overwrite && ZRYTHM_HAVE_UI)
+  if (existing_pl && confirm_overwrite && SHITSTUDIO_HAVE_UI)
     {
       AdwMessageDialog * dialog =
         dialogs_get_overwrite_plugin_dialog (GTK_WINDOW (MAIN_WINDOW));
@@ -1153,7 +1153,7 @@ plugin_move_automation (
 void
 plugin_set_ui_refresh_rate (Plugin * self)
 {
-  if (ZRYTHM_TESTING || ZRYTHM_GENERATING_PROJECT)
+  if (SHITSTUDIO_TESTING || SHITSTUDIO_GENERATING_PROJECT)
     {
       self->ui_update_hz = 30.f;
       self->ui_scale_factor = 1.f;
@@ -2019,7 +2019,7 @@ plugin_process_passthrough (
 void
 plugin_close_ui (Plugin * self)
 {
-  g_return_if_fail (ZRYTHM_HAVE_UI);
+  g_return_if_fail (SHITSTUDIO_HAVE_UI);
   g_return_if_fail (plugin_is_in_active_project (self));
 
   if (self->instantiation_failed)
@@ -2499,7 +2499,7 @@ plugin_disconnect (Plugin * self)
 
   if (plugin_is_in_active_project (self))
     {
-      if (self->visible && ZRYTHM_HAVE_UI)
+      if (self->visible && SHITSTUDIO_HAVE_UI)
         plugin_close_ui (self);
 
       /* disconnect all ports */

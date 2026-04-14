@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2023-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notices:
@@ -15,7 +15,7 @@
 /** \file
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdio.h>
 
@@ -30,7 +30,7 @@
 #include "utils/gtk.h"
 #include "utils/objects.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <zix/ring.h>
 
@@ -262,7 +262,7 @@ spectrum_analyzer_snapshot (GtkWidget * widget, GtkSnapshot * snapshot)
   /* --- end process --- */
 
   /*g_message ("executing");*/
-  /*fftwf_execute (zrythm_app->spectrum_analyzer_plan);*/
+  /*fftwf_execute (shitstudio_app->spectrum_analyzer_plan);*/
 
   GdkRGBA color_green;
   gtk_widget_get_color (widget, &color_green);

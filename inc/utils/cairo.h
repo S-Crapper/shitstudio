@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2019-2020, 2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2020, 2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 /**
@@ -34,7 +34,7 @@ typedef struct CairoCaches
   Dictionary * icon_surface_dict;
 } CairoCaches;
 
-#define CAIRO_CACHES (ZRYTHM->cairo_caches)
+#define CAIRO_CACHES (SHITSTUDIO->cairo_caches)
 
 /**
  * Default font for drawing pango text.

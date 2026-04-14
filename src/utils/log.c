@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -30,7 +30,7 @@
 /* for dprintf */
 #define _GNU_SOURCE
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdio.h>
 
@@ -55,8 +55,8 @@
 #include "utils/object_pool.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib.h>
 #include <glib/gi18n.h>
@@ -141,8 +141,8 @@ typedef struct LogEvent
   char *         backtrace;
   GLogLevelFlags log_level;
 
-  /** Whether the log event is from the "zrythm" log domain. */
-  bool is_zrythm_domain;
+  /** Whether the log event is from the "shitstudio" log domain. */
+  bool is_shitstudio_domain;
 } LogEvent;
 
 static void
@@ -632,7 +632,7 @@ need_backtrace (Log * self, const LogEvent * const ev)
 
   bool ret =
     (time_now - self->last_bt_time > BT_COOLDOWN_TIME)
-    && ev->log_level == G_LOG_LEVEL_CRITICAL && ev->is_zrythm_domain
+    && ev->log_level == G_LOG_LEVEL_CRITICAL && ev->is_shitstudio_domain
     && !string_contains_substr (
       ev->message,
       "assertion 'size >= 0' failed in "
@@ -779,23 +779,23 @@ log_idle_cb (Log * self)
 
       if (ev->backtrace)
         {
-          if (!ZRYTHM || ZRYTHM_TESTING)
+          if (!SHITSTUDIO || SHITSTUDIO_TESTING)
             {
               g_message ("Backtrace: %s", ev->backtrace);
             }
 
           if (
-            ev->log_level == G_LOG_LEVEL_CRITICAL && ZRYTHM_HAVE_UI
-            && !zrythm_app->bug_report_dialog)
+            ev->log_level == G_LOG_LEVEL_CRITICAL && SHITSTUDIO_HAVE_UI
+            && !shitstudio_app->bug_report_dialog)
             {
               char msg[500];
               sprintf (msg, _ ("%s has encountered an error\n"), PROGRAM_NAME);
               GtkWindow * win = gtk_application_get_active_window (
-                GTK_APPLICATION (zrythm_app));
-              zrythm_app->bug_report_dialog = bug_report_dialog_new (
+                GTK_APPLICATION (shitstudio_app));
+              shitstudio_app->bug_report_dialog = bug_report_dialog_new (
                 win ? GTK_WIDGET (win) : NULL, msg, ev->backtrace, false);
               adw_dialog_present (
-                ADW_DIALOG (zrythm_app->bug_report_dialog),
+                ADW_DIALOG (shitstudio_app->bug_report_dialog),
                 win ? GTK_WIDGET (win) : NULL);
             }
 
@@ -809,7 +809,7 @@ log_idle_cb (Log * self)
         } /* endif ev->backtrace */
 
       if (
-        ev->log_level == G_LOG_LEVEL_WARNING && ZRYTHM_HAVE_UI && MAIN_WINDOW
+        ev->log_level == G_LOG_LEVEL_WARNING && SHITSTUDIO_HAVE_UI && MAIN_WINDOW
         && !MAIN_WINDOW->log_has_pending_warnings)
         {
           MAIN_WINDOW->log_has_pending_warnings = true;
@@ -953,14 +953,14 @@ log_writer (
       ev->log_level = log_level;
       ev->message = str;
 
-      ev->is_zrythm_domain = false;
+      ev->is_shitstudio_domain = false;
       for (gsize i = 0; i < n_fields; i++)
         {
           if (
             string_is_equal (fields[i].key, "GLIB_DOMAIN")
-            && string_is_equal ((const char *) fields[i].value, "zrythm"))
+            && string_is_equal ((const char *) fields[i].value, "shitstudio"))
             {
-              ev->is_zrythm_domain = true;
+              ev->is_shitstudio_domain = true;
               break;
             }
         }
@@ -989,7 +989,7 @@ log_writer (
       if (!tmp_log_file)
         {
           char *       datetime = datetime_get_for_filename ();
-          char *       filename = g_strdup_printf ("zrythm_%s.log", datetime);
+          char *       filename = g_strdup_printf ("shitstudio_%s.log", datetime);
           const char * tmpdir = g_get_tmp_dir ();
           tmp_log_file = g_build_filename (tmpdir, filename, NULL);
           g_free (filename);
@@ -1004,7 +1004,7 @@ log_writer (
   /*(void) log_writer_standard_streams;*/
 
   /* call the default log writer */
-  if (ZRYTHM && ZRYTHM_TESTING)
+  if (SHITSTUDIO && SHITSTUDIO_TESTING)
     {
       if (self->use_structured_for_console)
         {
@@ -1169,7 +1169,7 @@ log_init_with_file (Log * self, const char * filepath, GError ** error)
   else
     {
       char * str_datetime = datetime_get_for_filename ();
-      char * user_log_dir = zrythm_get_dir (ZRYTHM_DIR_USER_LOG);
+      char * user_log_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_LOG);
       self->log_filepath = g_strdup_printf (
         "%s%slog_%s.log", user_log_dir, G_DIR_SEPARATOR_S, str_datetime);
       GError * err = NULL;
@@ -1251,7 +1251,7 @@ log_generate_compressed_file (
   g_return_val_if_fail (*ret_dir == NULL && *ret_path == NULL, false);
 
   GError * err = NULL;
-  char *   log_file_tmpdir = g_dir_make_tmp ("zrythm-log-file-XXXXXX", &err);
+  char *   log_file_tmpdir = g_dir_make_tmp ("shitstudio-log-file-XXXXXX", &err);
   if (!log_file_tmpdir)
     {
       g_set_error_literal (

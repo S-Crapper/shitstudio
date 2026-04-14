@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_CARLA
 
@@ -33,8 +33,8 @@
 #  include "utils/math.h"
 #  include "utils/objects.h"
 #  include "utils/string.h"
-#  include "zrythm.h"
-#  include "zrythm_app.h"
+#  include "shitstudio.h"
+#  include "shitstudio_app.h"
 
 #  include <glib/gi18n.h>
 #  include <gtk/gtk.h>
@@ -748,7 +748,7 @@ carla_native_plugin_process (
       midi_event_print (ev);
 #  endif
 
-      /* event time is relative to the current zrythm full cycle (not split). it
+      /* event time is relative to the current shitstudio full cycle (not split). it
        * needs to be made relative to the current split */
       events[num_events_written].time = ev->time - time_nfo->local_offset;
       events[num_events_written].size = 3;
@@ -782,7 +782,7 @@ carla_native_plugin_process (
 }
 
 static ZPluginCategory
-carla_category_to_zrythm_category (int category)
+carla_category_to_shitstudio_category (int category)
 {
   switch (category)
     {
@@ -821,7 +821,7 @@ carla_category_to_zrythm_category (int category)
 }
 
 static char *
-carla_category_to_zrythm_category_str (int category)
+carla_category_to_shitstudio_category_str (int category)
 {
   switch (category)
     {
@@ -912,8 +912,8 @@ carla_native_plugin_get_descriptor_from_cached (
   descr->num_ctrl_ins = (int) info->parameterIns;
   descr->num_ctrl_outs = (int) info->parameterOuts;
 
-  descr->category = carla_category_to_zrythm_category (info->category);
-  descr->category_str = carla_category_to_zrythm_category_str (info->category);
+  descr->category = carla_category_to_shitstudio_category (info->category);
+  descr->category_str = carla_category_to_shitstudio_category_str (info->category);
   descr->min_bridge_mode = plugin_descriptor_get_min_bridge_mode (descr);
   descr->has_custom_ui = info->hints & PLUGIN_HAS_CUSTOM_UI;
 
@@ -1016,7 +1016,7 @@ create_ports (CarlaNativePlugin * self, bool loading)
             && !(port->id.flags & PORT_FLAG_STEREO_L)
             && !(port->id.flags & PORT_FLAG_STEREO_R))
             {
-              port->id.port_group = g_strdup ("[Zrythm] Sidechain Group");
+              port->id.port_group = g_strdup ("[Shitstudio] Sidechain Group");
               if (num_default_sidechains_added == 0)
                 {
                   port->id.flags |= PORT_FLAG_STEREO_L;
@@ -1378,7 +1378,7 @@ carla_native_plugin_instantiate (
     loading, use_state_file, self->ports_created);
 
   self->native_host_descriptor.handle = self;
-  self->native_host_descriptor.uiName = g_strdup ("Zrythm");
+  self->native_host_descriptor.uiName = g_strdup ("Shitstudio");
 
   self->native_host_descriptor.uiParentId = 0;
 
@@ -1541,14 +1541,14 @@ carla_native_plugin_instantiate (
   self->carla_plugin_id = 0;
 
   /* set binary paths */
-  char * zrythm_libdir = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_ZRYTHM_LIBDIR);
-  char * carla_binaries_dir = g_build_filename (zrythm_libdir, "carla", NULL);
+  char * shitstudio_libdir = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_SHITSTUDIO_LIBDIR);
+  char * carla_binaries_dir = g_build_filename (shitstudio_libdir, "carla", NULL);
   g_message (
     "setting carla engine option [ENGINE_OPTION_PATH_BINARIES] to '%s'",
     carla_binaries_dir);
   carla_set_engine_option (
     self->host_handle, ENGINE_OPTION_PATH_BINARIES, 0, carla_binaries_dir);
-  g_free (zrythm_libdir);
+  g_free (shitstudio_libdir);
   g_free (carla_binaries_dir);
 
   /* set plugin paths */
@@ -1570,7 +1570,7 @@ carla_native_plugin_instantiate (
   /* set whether UI should stay on top */
   /* disable for now */
 #  if 0
-  if (!ZRYTHM_TESTING &&
+  if (!SHITSTUDIO_TESTING &&
       g_settings_get_boolean (
         S_P_PLUGINS_UIS, "stay-on-top"))
     {
@@ -1894,7 +1894,7 @@ carla_native_plugin_open_ui (CarlaNativePlugin * self, bool show)
 
           /* set whether to keep window on top */
           if (
-            ZRYTHM_HAVE_UI
+            SHITSTUDIO_HAVE_UI
             && g_settings_get_boolean (S_P_PLUGINS_UIS, "stay-on-top"))
             {
 #  if defined(HAVE_X11) && !defined(GDK_WINDOWING_WAYLAND)
@@ -1963,7 +1963,7 @@ carla_native_plugin_open_ui (CarlaNativePlugin * self, bool show)
             1000 / 60, carla_plugin_tick_cb, self, carla_plugin_tick_cb_destroy);
         }
 
-      if (!ZRYTHM_TESTING)
+      if (!SHITSTUDIO_TESTING)
         {
           EVENTS_PUSH (ET_PLUGIN_WINDOW_VISIBILITY_CHANGED, pl);
         }

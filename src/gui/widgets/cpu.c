@@ -1,10 +1,10 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /** \file
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdio.h>
 
@@ -24,7 +24,7 @@
 #  include <mach/vm_map.h>
 #endif
 
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 G_DEFINE_TYPE (CpuWidget, cpu_widget, GTK_TYPE_WIDGET)
 

@@ -1,5 +1,5 @@
 <!---
-SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
+SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
 SPDX-License-Identifier: FSFAP
 -->
 
@@ -8,14 +8,14 @@ Information for Packagers
 
 # Upstream URLs
 
-You can use <https://www.zrythm.org/releases> to fetch
-tarballs. The project's home page is <https://www.zrythm.org>.
+You can use <https://www.shitstudio.org/releases> to fetch
+tarballs. The project's home page is <https://www.shitstudio.org>.
 The main git repositories for packagers and the general public
-are on [GitHub](https://github.com/zrythm/zrythm).
+are on [GitHub](https://github.com/shitstudio/shitstudio).
 
 # Versioning
 
-Zrythm follows the following
+Shitstudio follows the following
 [Semantic Versioning (SemVer) 2.0.0](https://semver.org/)
 scheme:
 
@@ -54,9 +54,9 @@ nightlies:
 
 # Included Programs
 
-For various reasons, Zrythm ships with some libraries/resources
+For various reasons, Shitstudio ships with some libraries/resources
 that could be packaged separately. If you wish to package them
-separately and make Zrythm use them, you can pass the flags
+separately and make Shitstudio use them, you can pass the flags
 found in `meson_options.txt`.
 
 # Debug Symbols
@@ -88,12 +88,12 @@ for more details.
 # Trademarks
 As mentioned in the
 [Trademark Policy](TRADEMARKS.md),
-if you wish to distribute modified versions of Zrythm, you
+if you wish to distribute modified versions of Shitstudio, you
 must either get permission or replace the name and logo.
 
 To replace the trademarked name and logo, you can use the
 `program_name` and `custom_logo_and_splash` meson options,
 after replacing all files inside
-`data/icon-themes/zrythm-dark/scalable/apps`. There may be more
+`data/icon-themes/shitstudio-dark/scalable/apps`. There may be more
 things that need to be changed that we missed. If you find any,
 please let us know.

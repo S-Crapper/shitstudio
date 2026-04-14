@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/automation_region.h"
 #include "dsp/chord_track.h"
@@ -36,7 +36,7 @@
 #include "utils/flags.h"
 #include "utils/math.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n-lib.h>
 
@@ -821,7 +821,7 @@ arranger_object_should_orig_be_visible (
   ArrangerObject * self,
   ArrangerWidget * arranger)
 {
-  if (!ZRYTHM_HAVE_UI)
+  if (!SHITSTUDIO_HAVE_UI)
     {
       return false;
     }

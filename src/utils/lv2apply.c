@@ -1,6 +1,6 @@
 /*
   Copyright 2007-2019 David Robillard <d@drobilla.net>
-  Copyright 2021 Alexandros Theodotou <alex@zrythm.org>
+  Copyright 2021 Alexandros Theodotou <alex@shitstudio.org>
 
   Permission to use, copy, modify, and/or distribute this software for any
   purpose with or without fee is hereby granted, provided that the above
@@ -287,7 +287,7 @@ static void
 print_version (void)
 {
   printf (
-    "lv2apply (lilv - zrythm)\n"
+    "lv2apply (lilv - shitstudio)\n"
     "Copyright 2007-2021 David Robillard <d@drobilla.net>\n"
     "License: <http://www.opensource.org/licenses/isc-license>\n"
     "This is free software: you are free to change and redistribute it.\n"

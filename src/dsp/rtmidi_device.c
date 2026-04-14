@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_RTMIDI
 
@@ -196,7 +196,7 @@ rtmidi_device_new (
   if (is_input)
     {
       self->in_handle =
-        rtmidi_in_create (api, "Zrythm", AUDIO_ENGINE->midi_buf_size);
+        rtmidi_in_create (api, "Shitstudio", AUDIO_ENGINE->midi_buf_size);
       if (!self->in_handle->ok)
         {
           g_warning (

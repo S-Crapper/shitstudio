@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <inttypes.h>
 
@@ -50,7 +50,7 @@
 #include "utils/flags.h"
 #include "utils/math.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -150,7 +150,7 @@ arranger_object_select (
       arranger_selections_remove_object (selections, self);
     }
 
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       bool autoselect_track = g_settings_get_boolean (S_UI, "track-autoselect");
       Track * track = arranger_object_get_track (self);
@@ -1742,7 +1742,7 @@ arranger_object_validate (const ArrangerObject * const self)
   if (!arranger_object_validate_pos (
         self, &self->pos, ARRANGER_OBJECT_POSITION_TYPE_START))
     {
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         {
           g_message ("invalid start pos");
         }
@@ -1754,7 +1754,7 @@ arranger_object_validate (const ArrangerObject * const self)
       if (!arranger_object_validate_pos (
             self, &self->end_pos, ARRANGER_OBJECT_POSITION_TYPE_END))
         {
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               g_message ("invalid end pos");
             }
@@ -1767,7 +1767,7 @@ arranger_object_validate (const ArrangerObject * const self)
         !arranger_object_validate_pos (
           self, &self->loop_start_pos, ARRANGER_OBJECT_POSITION_TYPE_LOOP_START))
         {
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               g_message ("invalid loop start pos");
             }
@@ -1776,7 +1776,7 @@ arranger_object_validate (const ArrangerObject * const self)
       if (!arranger_object_validate_pos (
             self, &self->loop_end_pos, ARRANGER_OBJECT_POSITION_TYPE_LOOP_END))
         {
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               g_message ("invalid loop end pos");
             }
@@ -1786,7 +1786,7 @@ arranger_object_validate (const ArrangerObject * const self)
         !arranger_object_validate_pos (
           self, &self->clip_start_pos, ARRANGER_OBJECT_POSITION_TYPE_CLIP_START))
         {
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               g_message ("invalid clip start pos");
             }
@@ -1798,7 +1798,7 @@ arranger_object_validate (const ArrangerObject * const self)
       if (!arranger_object_validate_pos (
             self, &self->fade_in_pos, ARRANGER_OBJECT_POSITION_TYPE_FADE_IN))
         {
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               g_message ("invalid fade in pos");
             }
@@ -1807,7 +1807,7 @@ arranger_object_validate (const ArrangerObject * const self)
       if (!arranger_object_validate_pos (
             self, &self->fade_out_pos, ARRANGER_OBJECT_POSITION_TYPE_FADE_OUT))
         {
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               g_message ("invalid fade out pos");
             }
@@ -2420,7 +2420,7 @@ clone_marker (const Marker * src)
 static ArrangerObject *
 clone_automation_point (const AutomationPoint * src)
 {
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       g_return_val_if_fail (
         math_assert_nonnann (src->normalized_val)

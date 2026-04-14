@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/engine.h"
 #include "gui/widgets/active_hardware_mb.h"
@@ -19,8 +19,8 @@
 #include "utils/resources.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -138,7 +138,7 @@ static void
 font_scale_adjustment_changed (GtkAdjustment * adjustment, void * data)
 {
   double factor = gtk_adjustment_get_value (adjustment);
-  zrythm_app_set_font_scale (zrythm_app, factor);
+  shitstudio_app_set_font_scale (shitstudio_app, factor);
 }
 
 static void
@@ -167,7 +167,7 @@ on_reset_to_factory_clicked (GtkButton * btn, gpointer user_data)
     ADW_ALERT_DIALOG (adw_alert_dialog_new (_ ("Reset Settings?"), NULL));
   adw_alert_dialog_format_body_markup (
     dialog,
-    _ ("This will reset Zrythm to factory settings. <b>You will lose "
+    _ ("This will reset Shitstudio to factory settings. <b>You will lose "
        "all your preferences</b>."));
   adw_alert_dialog_add_responses (
     dialog, "cancel", _ ("_Cancel"), "reset", _ ("_Reset"), NULL);
@@ -213,7 +213,7 @@ typedef enum PathType
 static PathType
 get_path_type (const char * group, const char * subgroup, const char * key)
 {
-  if (KEY_IS ("General", "Paths", "zrythm-dir"))
+  if (KEY_IS ("General", "Paths", "shitstudio-dir"))
     {
       return PATH_TYPE_DIRECTORY;
     }
@@ -422,16 +422,16 @@ make_control (
     KEY_IS ("UI", "General", "css-theme")
     || KEY_IS ("UI", "General", "icon-theme"))
     {
-      char * user_css_theme_path = zrythm_get_dir (
+      char * user_css_theme_path = shitstudio_get_dir (
         (KEY_IS ("UI", "General", "css-theme"))
-          ? ZRYTHM_DIR_USER_THEMES_CSS
-          : ZRYTHM_DIR_USER_THEMES_ICONS);
+          ? SHITSTUDIO_DIR_USER_THEMES_CSS
+          : SHITSTUDIO_DIR_USER_THEMES_ICONS);
       char ** css_themes =
         io_get_files_in_dir_as_basenames (user_css_theme_path, true, true);
       const char * default_themes[] = {
         (KEY_IS ("UI", "General", "css-theme"))
-          ? "zrythm-theme.css"
-          : "zrythm-dark",
+          ? "shitstudio-theme.css"
+          : "shitstudio-dark",
         NULL
       };
       GtkStringList * string_list = gtk_string_list_new (default_themes);
@@ -829,7 +829,7 @@ add_group (PreferencesWidget * self, int group_idx)
   while ((schema_str = non_relocatable[i++]))
     {
       if (!string_contains_substr (
-            schema_str, GSETTINGS_ZRYTHM_PREFIX ".preferences"))
+            schema_str, GSETTINGS_SHITSTUDIO_PREFIX ".preferences"))
         continue;
 
       /* get the preferences.x.y schema */

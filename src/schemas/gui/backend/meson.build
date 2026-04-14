@@ -1,6 +1,6 @@
-# SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-zrythm_srcs += files ([
+shitstudio_srcs += files ([
   'tracklist_selections.c',
   ])

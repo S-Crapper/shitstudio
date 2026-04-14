@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 if (not sphinx_build.found ()) or (not sphinx_intl.found ()) or (not sass.found ())
   warning ('sphinx-build/sphinx-intl/sass not found - user manual cannot be built')
@@ -58,7 +58,7 @@ subdir ('routing')
 subdir ('scripting')
 subdir ('theming')
 subdir ('tracks')
-subdir ('zrythm-interface')
+subdir ('shitstudio-interface')
 
 conf_py = configure_file (
   output: 'conf.py',
@@ -169,7 +169,7 @@ sphinx_intl_update_targets = []
 foreach lang, lang_str : locales
   if lang != 'en'
     # note: this updates source files
-    po_file = meson.current_source_dir () / 'locale' / lang / 'LC_MESSAGES/zrythm-manual.po'
+    po_file = meson.current_source_dir () / 'locale' / lang / 'LC_MESSAGES/shitstudio-manual.po'
     pre_command = []
     if fs.is_file(po_file)
       pre_command = [

@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019-2020, 2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2020, 2022 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 .. _ports:
@@ -12,7 +12,7 @@ Before getting into connections, it is necessary
 to understand some basic information about ports.
 
 Ports are the main building blocks used to
-route signals throughout Zrythm. A port
+route signals throughout Shitstudio. A port
 does not process anything on its own, and is
 usually part of a `processor`, like a plugin
 or track.
@@ -71,4 +71,4 @@ during processing.
 In the above example, the output audio port
 ``TP Stereo out L`` is connected to the input audio
 port ``Ch Pre-Fader in L``. This connection is
-created automatically by Zrythm internally.
+created automatically by Shitstudio internally.

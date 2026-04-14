@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "actions/undo_manager.h"
 #include "actions/undo_stack.h"
@@ -19,8 +19,8 @@
 #include "utils/resources.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -65,7 +65,7 @@ get_report_template (BugReportDialogWidget * self, bool for_uri)
 
   /* %23 is hash, %0A is new line */
   char ver_with_caps[2000];
-  zrythm_get_version_with_capabilities (ver_with_caps, false);
+  shitstudio_get_version_with_capabilities (ver_with_caps, false);
   char * report_template = g_strdup_printf (
     "# What did you do?\n"
     "%s\n\n"
@@ -115,7 +115,7 @@ get_json_string (BugReportDialogWidget * self)
   yyjson_mut_obj_add_int (doc, root, "fatal", self->fatal);
 
   char ver_with_caps[2000];
-  zrythm_get_version_with_capabilities (ver_with_caps, false);
+  shitstudio_get_version_with_capabilities (ver_with_caps, false);
   yyjson_mut_obj_add_strcpy (doc, root, "version", ver_with_caps);
 
   char * str = yyjson_mut_write (doc, YYJSON_WRITE_NOFLAG, NULL);
@@ -307,7 +307,7 @@ on_preview_and_send_automatically_response (BugReportDialogWidget * self)
     style_mgr, CONFIGURE_SOURCEVIEW_STYLES_DIR);
   gtk_source_style_scheme_manager_force_rescan (style_mgr);
   GtkSourceStyleScheme * scheme = gtk_source_style_scheme_manager_get_scheme (
-    style_mgr, "monokai-extended-zrythm");
+    style_mgr, "monokai-extended-shitstudio");
   gtk_source_buffer_set_style_scheme (
     GTK_SOURCE_BUFFER (json_label_buf), scheme);
   GtkWidget * scrolled_window = gtk_scrolled_window_new ();
@@ -534,7 +534,7 @@ bug_report_dialog_new (
       ? undo_stack_get_as_string (UNDO_MANAGER->undo_stack, 32)
       : g_strdup ("<undo stack uninitialized>\n");
   self->backtrace = g_strdup (backtrace);
-  self->system_nfo = zrythm_get_system_info ();
+  self->system_nfo = shitstudio_get_system_info ();
   self->fatal = fatal;
 
   gtk_label_set_text (self->backtrace_lbl, self->backtrace);
@@ -557,7 +557,7 @@ dispose (BugReportDialogWidget * self)
   G_OBJECT_CLASS (bug_report_dialog_widget_parent_class)
     ->dispose (G_OBJECT (self));
 
-  zrythm_app->bug_report_dialog = NULL;
+  shitstudio_app->bug_report_dialog = NULL;
 }
 
 static void

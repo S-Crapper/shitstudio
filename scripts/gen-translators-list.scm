@@ -1,5 +1,5 @@
-;;; SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-;;; SPDX-License-Identifier: LicenseRef-ZrythmLicense
+;;; SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+;;; SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 ;;; This file generates a list of translators in
 ;;; the given output type

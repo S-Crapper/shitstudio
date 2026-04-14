@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Devices
@@ -12,7 +12,7 @@ Device Setup
 Connecting MIDI and Audio Devices
 ---------------------------------
 
-Zrythm will auto-connect to the devices specified in
+Shitstudio will auto-connect to the devices specified in
 the
 :ref:`Preferences <configuration/preferences:Preferences>`
 and make these devices available in
@@ -22,25 +22,25 @@ and other places.
 JACK/PipeWire
 -------------
 
-Zrythm exposes ports to JACK (or PipeWire) when
+Shitstudio exposes ports to JACK (or PipeWire) when
 using the JACK audio and MIDI backend. These ports
 can be viewed using a tool like
 `Qjackctl <https://qjackctl.sourceforge.io/>`_.
 
-.. figure:: /_static/img/zrythm-in-qjackctl.png
+.. figure:: /_static/img/shitstudio-in-qjackctl.png
    :align: center
 
    Device connections in Qjackctl
 
-Zrythm will manage hardware connections on its own,
+Shitstudio will manage hardware connections on its own,
 so users are not expected to have to use such a
 patchbay to route MIDI/audio devices, however such
 a tool can be used to route signals from other
-apps into Zrythm to record their output, or to
-route the output of Zrythm into other JACK apps.
+apps into Shitstudio to record their output, or to
+route the output of Shitstudio into other JACK apps.
 
 .. warning:: Any connections made externally will
-   not be remembered by Zrythm.
+   not be remembered by Shitstudio.
 
 MIDI Bindings
 +++++++++++++
@@ -49,7 +49,7 @@ Creating Bindings
 -----------------
 
 MIDI device controls can be mapped to controls
-inside Zrythm (on controls that support it). After
+inside Shitstudio (on controls that support it). After
 enabling a device in the
 :ref:`Preferences <configuration/preferences:Preferences>`,
 a mapping can be created by right-clicking on
@@ -78,7 +78,7 @@ Managing Bindings
 Device
 mappings (bindings) can be found under the
 :guilabel:`Bindings` tab in the
-:ref:`main panel <zrythm-interface/main-panel:Main Panel>`.
+:ref:`main panel <shitstudio-interface/main-panel:Main Panel>`.
 
 .. figure:: /_static/img/midi-bindings-delete.png
    :align: center

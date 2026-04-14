@@ -1,15 +1,15 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the zrythm package.
-# Alexandros Theodotou <alex@zrythm.org>, 2020.
+# This file is distributed under the same license as the shitstudio package.
+# Alexandros Theodotou <alex@shitstudio.org>, 2020.
 msgid ""
 msgstr ""
-"Project-Id-Version: zrythm\n"
-"Report-Msgid-Bugs-To: https://todo.sr.ht/~alextee/zrythm-bug\n"
+"Project-Id-Version: shitstudio\n"
+"Report-Msgid-Bugs-To: https://todo.sr.ht/~alextee/shitstudio-bug\n"
 "POT-Creation-Date: 2021-12-20 16:53+0000\n"
 "PO-Revision-Date: 2020-12-30 23:03+0000\n"
-"Last-Translator: Alexandros Theodotou <alex@zrythm.org>\n"
-"Language-Team: Danish <https://hosted.weblate.org/projects/zrythm/zrythm/da/"
+"Last-Translator: Alexandros Theodotou <alex@shitstudio.org>\n"
+"Language-Team: Danish <https://hosted.weblate.org/projects/shitstudio/shitstudio/da/"
 ">\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
@@ -171,7 +171,7 @@ msgstr "_Dublikér Spor"
 #: src/gui/widgets/monitor_section.c:56 src/gui/widgets/monitor_section.c:371
 #: src/gui/widgets/track.c:1224 src/gui/widgets/track.c:1798
 #: resources/ui/fader_buttons.ui:46
-#: build/data/org.zrythm.Zrythm.gschema.xml:321
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:321
 msgid "Mute"
 msgstr ""
 
@@ -246,13 +246,13 @@ msgstr ""
 
 #: inc/audio/track.h:194 src/gui/widgets/track_properties_expander.c:132
 #: src/gui/widgets/route_target_selector_popover.c:188
-#: build/data/org.zrythm.Zrythm.gschema.xml:595
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:595
 msgid "Instrument"
 msgstr "Instrument"
 
 #: inc/audio/track.h:195 src/gui/widgets/bot_bar.c:503 src/audio/region.c:509
 #: resources/ui/file_browser_filters.ui:10
-#: build/data/org.zrythm.Zrythm.gschema.xml:1052
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1052
 msgid "Audio"
 msgstr ""
 
@@ -477,85 +477,85 @@ msgstr ""
 msgid "Project saved."
 msgstr "Projekt gemt."
 
-#: src/zrythm_app.c:139
+#: src/shitstudio_app.c:139
 msgid "Error - Backtrace:\n"
 msgstr ""
 
-#: src/zrythm_app.c:143
+#: src/shitstudio_app.c:143
 #, c-format
 msgid "Error: %s - Backtrace:\n"
 msgstr ""
 
-#: src/zrythm_app.c:159
+#: src/shitstudio_app.c:159
 #, c-format
 msgid "%s has crashed. "
 msgstr ""
 
-#: src/zrythm_app.c:203
+#: src/shitstudio_app.c:203
 #, c-format
 msgid "Do you want %s to check for updates on startup?"
 msgstr ""
 
-#: src/zrythm_app.c:210
+#: src/shitstudio_app.c:210
 msgid "Check for Updates"
 msgstr ""
 
-#: src/zrythm_app.c:283
+#: src/shitstudio_app.c:283
 #, c-format
 msgid ""
-"A new version of Zrythm has been released: <b>%s</b>\n"
+"A new version of Shitstudio has been released: <b>%s</b>\n"
 "\n"
 "Your current version is %s"
 msgstr ""
 
-#: src/zrythm_app.c:372
+#: src/shitstudio_app.c:372
 msgid "Setting up main window"
 msgstr ""
 
-#: src/zrythm_app.c:417
+#: src/shitstudio_app.c:417
 msgid "Loading project"
 msgstr "Indlæser projekt"
 
-#: src/zrythm_app.c:435
+#: src/shitstudio_app.c:435
 #, c-format
 msgid "No project has been selected. %s will now close."
 msgstr ""
 
-#: src/zrythm_app.c:458
+#: src/shitstudio_app.c:458
 msgid "Initializing settings"
 msgstr ""
 
-#: src/zrythm_app.c:465
+#: src/shitstudio_app.c:465
 #, c-format
 msgid "Initializing %s directories"
 msgstr ""
 
-#: src/zrythm_app.c:475
+#: src/shitstudio_app.c:475
 msgid "Initializing logging system"
 msgstr ""
 
-#: src/zrythm_app.c:485
+#: src/shitstudio_app.c:485
 msgid "Initializing caches"
 msgstr ""
 
-#: src/zrythm_app.c:489
+#: src/shitstudio_app.c:489
 msgid "Initializing file manager"
 msgstr ""
 
-#: src/zrythm_app.c:496
+#: src/shitstudio_app.c:496
 msgid "Scanning plugins"
 msgstr ""
 
-#: src/zrythm_app.c:600
+#: src/shitstudio_app.c:600
 msgid "License Information"
 msgstr ""
 
-#: src/zrythm_app.c:613
+#: src/shitstudio_app.c:613
 #, fuzzy
 msgid "Waiting for project"
 msgstr "Indlæser projekt"
 
-#: src/zrythm_app.c:1016
+#: src/shitstudio_app.c:1016
 #, c-format
 msgid ""
 "%s-%s\n"
@@ -567,78 +567,78 @@ msgid ""
 "under certain conditions. See the file 'COPYING' for details.\n"
 "\n"
 "Write comments and bugs to %s\n"
-"Support this project at https://liberapay.com/Zrythm\n"
+"Support this project at https://liberapay.com/Shitstudio\n"
 "\n"
 msgstr ""
 
-#: src/zrythm_app.c:1500
+#: src/shitstudio_app.c:1500
 #, c-format
 msgid "File %s not found."
 msgstr ""
 
-#: src/zrythm_app.c:1521
+#: src/shitstudio_app.c:1521
 msgid "An output file was not specified. Please pass one with `--output=FILE`."
 msgstr ""
 
-#: src/zrythm_app.c:1587
+#: src/shitstudio_app.c:1587
 #, c-format
 msgid "Project failed to decompress: %s\n"
 msgstr ""
 
-#: src/zrythm_app.c:1606
+#: src/shitstudio_app.c:1606
 msgid "Unknown operation"
 msgstr ""
 
-#: src/zrythm_app.c:1626
+#: src/shitstudio_app.c:1626
 #, c-format
 msgid "libguile is required for this option\n"
 msgstr ""
 
-#: src/zrythm_app.c:1791
+#: src/shitstudio_app.c:1791
 msgid "Print version information"
 msgstr ""
 
-#: src/zrythm_app.c:1796
+#: src/shitstudio_app.c:1796
 msgid "Convert ZPJ-FILE to YAML"
 msgstr ""
 
-#: src/zrythm_app.c:1801
+#: src/shitstudio_app.c:1801
 msgid "Convert YAML-PROJECT-FILE to the .zpj format"
 msgstr ""
 
-#: src/zrythm_app.c:1806
+#: src/shitstudio_app.c:1806
 msgid "Generate a project from SCRIPT-FILE"
 msgstr ""
 
-#: src/zrythm_app.c:1810
+#: src/shitstudio_app.c:1810
 msgid "Print output in user-friendly way"
 msgstr ""
 
-#: src/zrythm_app.c:1814
+#: src/shitstudio_app.c:1814
 msgid "Print current settings"
 msgstr ""
 
-#: src/zrythm_app.c:1818
+#: src/shitstudio_app.c:1818
 msgid "Reset to factory settings"
 msgstr ""
 
-#: src/zrythm_app.c:1821
+#: src/shitstudio_app.c:1821
 msgid "Override the audio backend to use"
 msgstr ""
 
-#: src/zrythm_app.c:1825
+#: src/shitstudio_app.c:1825
 msgid "Override the MIDI backend to use"
 msgstr ""
 
-#: src/zrythm_app.c:1829
+#: src/shitstudio_app.c:1829
 msgid "Shorthand for --midi-backend=none --audio-backend=none"
 msgstr ""
 
-#: src/zrythm_app.c:1861
+#: src/shitstudio_app.c:1861
 msgid "[PROJECT-FILE]"
 msgstr ""
 
-#: src/zrythm_app.c:1866
+#: src/shitstudio_app.c:1866
 #, c-format
 msgid ""
 "Examples:\n"
@@ -650,7 +650,7 @@ msgid ""
 "Please report issues to %s\n"
 msgstr ""
 
-#: src/zrythm_app.c:1878
+#: src/shitstudio_app.c:1878
 #, c-format
 msgid "Run %s, optionally passing a project file."
 msgstr ""
@@ -1770,7 +1770,7 @@ msgid "Create takes (mute previous)"
 msgstr ""
 
 #: src/gui/widgets/transport_controls.c:432
-#: build/data/org.zrythm.Zrythm.gschema.xml:901
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:901
 #, fuzzy
 msgid "Recording mode"
 msgstr "Optag"
@@ -1837,7 +1837,7 @@ msgid "Failed to create selections"
 msgstr ""
 
 #: src/gui/widgets/automation_arranger.c:251
-#: build/data/org.zrythm.Zrythm.gschema.xml:1070
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1070
 msgid "Curve algorithm"
 msgstr ""
 
@@ -1847,7 +1847,7 @@ msgid "About %s"
 msgstr ""
 
 #: src/gui/widgets/header.c:141
-msgid "About Zrythm"
+msgid "About Shitstudio"
 msgstr ""
 
 #: src/gui/widgets/header.c:142 src/gui/widgets/preferences.c:986
@@ -1912,7 +1912,7 @@ msgid "Redo"
 msgstr ""
 
 #: src/gui/widgets/home_toolbar.c:68 src/gui/widgets/home_toolbar.c:209
-#: build/data/org.zrythm.Zrythm.gschema.xml:1080
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1080
 msgid "Undo"
 msgstr ""
 
@@ -2215,17 +2215,17 @@ msgid "Failed to move or copy track(s)"
 msgstr ""
 
 #: src/gui/widgets/file_auditioner_controls.c:275
-#: build/data/org.zrythm.Zrythm.gschema.xml:570
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:570
 msgid "Autoplay"
 msgstr ""
 
 #: src/gui/widgets/file_auditioner_controls.c:277
-#: build/data/org.zrythm.Zrythm.gschema.xml:575
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:575
 msgid "Show unsupported files"
 msgstr ""
 
 #: src/gui/widgets/file_auditioner_controls.c:280
-#: build/data/org.zrythm.Zrythm.gschema.xml:580
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:580
 msgid "Show hidden files"
 msgstr ""
 
@@ -3340,7 +3340,7 @@ msgstr ""
 msgid "PortAudio Error: %s"
 msgstr ""
 
-#: src/audio/region.c:512 build/data/org.zrythm.Zrythm.gschema.xml:1066
+#: src/audio/region.c:512 build/data/org.shitstudio.Shitstudio.gschema.xml:1066
 msgid "Automation"
 msgstr ""
 
@@ -4489,12 +4489,12 @@ msgid "Global Shortcuts"
 msgstr ""
 
 #: resources/gtk/help-overlay.ui:35
-#: build/data/org.zrythm.Zrythm.gschema.xml:915
-#: build/data/org.zrythm.Zrythm.gschema.xml:964
-#: build/data/org.zrythm.Zrythm.gschema.xml:978
-#: build/data/org.zrythm.Zrythm.gschema.xml:1095
-#: build/data/org.zrythm.Zrythm.gschema.xml:1110
-#: build/data/org.zrythm.Zrythm.gschema.xml:1164
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:915
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:964
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:978
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1095
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1110
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1164
 msgid "General"
 msgstr ""
 
@@ -4635,7 +4635,7 @@ msgid "Looping"
 msgstr ""
 
 #: resources/ui/first_run_assistant.ui:5
-msgid "Setup Zrythm"
+msgid "Setup Shitstudio"
 msgstr ""
 
 #: resources/ui/first_run_assistant.ui:15
@@ -4644,10 +4644,10 @@ msgstr "Sprog"
 
 #: resources/ui/first_run_assistant.ui:27
 msgid ""
-"<b><i>Note: Zrythm is currently in alpha</i></b>\n"
+"<b><i>Note: Shitstudio is currently in alpha</i></b>\n"
 "\n"
-"Welcome to Zrythm.\n"
-"This will guide you through the basic setup of Zrythm. First, choose your "
+"Welcome to Shitstudio.\n"
+"This will guide you through the basic setup of Shitstudio. First, choose your "
 "language."
 msgstr ""
 
@@ -4827,7 +4827,7 @@ msgid "Fishbowl"
 msgstr ""
 
 #: resources/ui/timeline_toolbar.ui:33
-#: build/data/org.zrythm.Zrythm.gschema.xml:397
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:397
 msgid "Musical mode"
 msgstr ""
 
@@ -5167,7 +5167,7 @@ msgid "Bounce Options"
 msgstr ""
 
 #: resources/ui/bounce_dialog.ui:22
-#: build/data/org.zrythm.Zrythm.gschema.xml:340
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:340
 msgid "Bounce with parents"
 msgstr ""
 
@@ -5180,7 +5180,7 @@ msgid "ms"
 msgstr ""
 
 #: resources/ui/bounce_dialog.ui:83
-#: build/data/org.zrythm.Zrythm.gschema.xml:345
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:345
 msgid "Disable after bounce"
 msgstr ""
 
@@ -5261,32 +5261,32 @@ msgid "Filename Pattern"
 msgstr ""
 
 #: resources/ui/export_dialog.ui:180
-#: build/data/org.zrythm.Zrythm.gschema.xml:826
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:826
 msgid "Title"
 msgstr ""
 
 #: resources/ui/export_dialog.ui:189
-#: build/data/org.zrythm.Zrythm.gschema.xml:821
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:821
 msgid "Artist"
 msgstr ""
 
 #: resources/ui/export_dialog.ui:208
-#: build/data/org.zrythm.Zrythm.gschema.xml:816
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:816
 msgid "Genre"
 msgstr "Genre"
 
 #: resources/ui/export_dialog.ui:235
-#: build/data/org.zrythm.Zrythm.gschema.xml:836
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:836
 msgid "Format"
 msgstr ""
 
 #: resources/ui/export_dialog.ui:246
-#: build/data/org.zrythm.Zrythm.gschema.xml:856
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:856
 msgid "Bit depth"
 msgstr ""
 
 #: resources/ui/export_dialog.ui:263
-#: build/data/org.zrythm.Zrythm.gschema.xml:846
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:846
 msgid "Dither"
 msgstr ""
 
@@ -5385,1270 +5385,1270 @@ msgstr ""
 msgid "Vertical"
 msgstr ""
 
-#: data/zrythm.desktop.in:10
-msgid "Zrythm"
+#: data/shitstudio.desktop.in:10
+msgid "Shitstudio"
 msgstr ""
 
-#: data/zrythm.desktop.in:11
+#: data/shitstudio.desktop.in:11
 msgid "Digital Audio Workstation"
 msgstr ""
 
-#: data/zrythm.desktop.in:13
+#: data/shitstudio.desktop.in:13
 msgid "highly automated and intuitive digital audio workstation"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:248
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:248
 #, fuzzy
 msgid "Recent project list"
 msgstr "Åben et projekt"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:249
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:249
 msgid "A list of recent projects to be referenced on startup."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:253
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:253
 msgid "First run"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:254
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:254
 msgid "Whether this is the first run or not."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:258
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:258
 msgid "Installation directory"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:259
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:259
 msgid ""
-"This is the directory Zrythm is installed in. Currently only used on Windows."
+"This is the directory Shitstudio is installed in. Currently only used on Windows."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:263
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:263
 msgid "Last project directory"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:264
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:264
 msgid "Last directory a project was created in."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:268
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:268
 msgid "List of all versions run at least once"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:269
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:269
 msgid "A list of versions run at least once."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:273
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:273
 msgid "Last version that was notified of a new release"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:274
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:274
 msgid ""
 "The last version that received a 'new version has been released' "
 "notification."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:278
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:278
 msgid "First check for updates"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:279
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:279
 msgid "Whether this is the first time attempting to check for updates."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:288
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:288
 msgid "Monitor volume"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:289
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:289
 msgid "The monitor volume in amplitude (0 to 2)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:294
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:294
 msgid "Mute volume"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:295
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:295
 msgid "The monitor mute volume in amplitude (0 to 2)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:300
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:300
 msgid "Listen volume"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:301
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:301
 msgid "The monitor listen volume in amplitude (0 to 2)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:306
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:306
 msgid "Dim volume"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:307
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:307
 msgid "The monitor dim volume in amplitude (0 to 2)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:311
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:311
 msgid "Sum to mono"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:312
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:312
 msgid "Whether to sum the monitor signal to mono."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:316
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:316
 msgid "Dim output"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:317
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:317
 msgid "Whether to dim the the monitor signal."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:322
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:322
 msgid "Whether to mute the monitor signal."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:326
-#: build/data/org.zrythm.Zrythm.gschema.xml:331
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:326
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:331
 msgid "Left output devices"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:327
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:327
 msgid "A list of output devices to route the left monitor output to."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:332
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:332
 msgid "A list of output devices to route the right monitor output to."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:341
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:341
 msgid "Whether to bounce with parent tracks (direct outputs)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:346
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:346
 msgid "Disable track after bouncing."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:350
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:350
 msgid "Bounce step"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:351
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:351
 msgid "Step in the processing chain to bounce at."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:355
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:355
 msgid "Bounce tail"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:356
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:356
 msgid ""
 "Tail to allow when bouncing (for example to catch reverb tails), in "
 "milliseconds."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:360
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:360
 msgid "Timeline object length"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:361
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:361
 msgid "Default length to use when creating timeline objects."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:365
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:365
 msgid "Timeline object length type"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:366
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:366
 msgid ""
 "Default length type to use when creating timeline objects (normal, dotted, "
 "triplet)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:371
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:371
 msgid "Last timeline object's length"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:372
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:372
 msgid "The length of the last created timeline object (in ticks)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:376
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:376
 #, fuzzy
 msgid "Editor object length"
 msgstr "Intet objekt valgt"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:377
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:377
 msgid "Default length to use when creating editor objects."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:381
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:381
 #, fuzzy
 msgid "Editor object length type"
 msgstr "Intet objekt valgt"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:382
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:382
 msgid ""
 "Default length type to use when creating editor objects (normal, dotted, "
 "triplet)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:387
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:387
 msgid "Last editor object's length"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:388
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:388
 msgid "The length of the last created editor object (in ticks)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:392
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:392
 msgid "Note notation"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:393
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:393
 msgid ""
 "The note notation used in the piano roll - MIDI pitch index or notes (C, C#, "
 "etc.)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:398
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:398
 msgid ""
 "Whether to use musical mode. If this is on, time-stretching will be applied "
 "to events so that they match the project BPM. This mostly applies to audio "
 "regions."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:402
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:402
 msgid "Listen to notes while they are moved"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:403
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:403
 msgid "Whether to listen to MIDI notes while dragging them in the piano roll."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:407
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:407
 msgid "Piano roll highlight"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:408
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:408
 msgid "Whether to highlight chords, scales, both or none in the piano roll."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:412
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:412
 msgid "Piano roll MIDI modifier"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:413
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:413
 msgid ""
 "The MIDI modifier to display in the MIDI editor (only velocity is valid at "
 "the moment)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:417
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:417
 msgid "Show automation values"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:418
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:418
 msgid "Whether to show automation values in the automation editor."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:422
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:422
 msgid "Browser divider position"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:423
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:423
 msgid "Height of the top part of the plugin/file browser."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:427
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:427
 msgid "Left panel divider position"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:428
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:428
 msgid "Position of the resize handle of the left panel."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:432
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:432
 msgid "Left panel tab index"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:433
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:433
 msgid "Index of the currently opened left panel tab."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:437
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:437
 msgid "Right panel divider position"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:438
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:438
 msgid "Position of the resize handle of the right panel."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:442
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:442
 msgid "Right panel tab index"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:443
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:443
 msgid "Index of the currently opened right panel tab."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:447
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:447
 msgid "Bot panel divider position"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:448
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:448
 msgid "Position of the resize handle of the bot panel."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:452
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:452
 msgid "Bot panel tab index"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:453
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:453
 msgid "Index of the currently opened bottom panel tab."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:457
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:457
 msgid "Timeline event viewer visibility"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:458
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:458
 msgid "Whether the timeline event viewer is visible or not."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:462
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:462
 msgid "Editor event viewer visibility"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:463
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:463
 msgid "Whether the editor event viewer is visible."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:467
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:467
 msgid "Playhead display type"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:468
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:468
 msgid "Selected playhead display type (BBT/time)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:472
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:472
 msgid "JACK transport type"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:473
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:473
 msgid "Selected JACK transport behavior (master/client/none)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:477
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:477
 msgid "Ruler display type"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:478
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:478
 msgid "Selected ruler display type (BBT/time)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:482
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:482
 msgid "Selected editing tool"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:483
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:483
 msgid "Selected editing tool."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:487
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:487
 msgid "Last used MIDI function"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:488
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:488
 msgid ""
 "Last used MIDI function (index corresponding to enum in midi function "
 "action)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:492
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:492
 msgid "Last used automation function"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:493
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:493
 msgid ""
 "Last used automation function (index corresponding to enum in automation "
 "function action)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:497
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:497
 msgid "Last used audio function"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:498
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:498
 msgid ""
 "Last used audio function (index corresponding to enum in audio function "
 "action)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:502
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:502
 msgid "Playhead scroll edges (timeline)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:503
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:503
 msgid ""
 "Whether to scroll when the playhead reaches the visible edge (timeline)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:507
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:507
 msgid "Follow playhead (timeline)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:508
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:508
 msgid ""
 "Whether to follow the playhead. When this is on, the visible area will stay "
 "centered on the playhead (timeline)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:512
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:512
 msgid "Playhead scroll edges (editor)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:513
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:513
 msgid "Whether to scroll when the playhead reaches the visible edge (editor)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:517
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:517
 msgid "Follow playhead (editor)"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:518
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:518
 msgid ""
 "Whether to follow the playhead. When this is on, the visible area will stay "
 "centered on the playhead (editor)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:526
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:526
 msgid "Plugin browser tab"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:527
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:527
 msgid "Selected plugin browser tab."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:531
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:531
 msgid "Plugin browser filter"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:532
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:532
 msgid "Selected plugin browser filter"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:536
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:536
 msgid "Plugin browser collections"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:537
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:537
 msgid "Tree paths of the selected collections in the plugin browser."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:541
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:541
 msgid "Plugin browser authors"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:542
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:542
 msgid "Tree paths of the selected authors in the plugin browser."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:546
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:546
 msgid "Plugin browser categories"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:547
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:547
 msgid "Tree paths of the selected categories in the plugin browser."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:551
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:551
 msgid "Plugin browser protocols"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:552
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:552
 msgid "Tree paths of the selected protocols in the plugin browser."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:560
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:560
 msgid "File browser bookmarks"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:561
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:561
 msgid "Location bookmarks for file browser (absolute paths)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:565
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:565
 msgid "File browser selected bookmark"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:566
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:566
 msgid "Selected bookmark in file browser."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:571
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:571
 msgid "Whether to autoplay the selected file."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:576
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:576
 msgid "Whether to show unsupported files in the file browser."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:581
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:581
 msgid "Whether to show hidden files in the file browser."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:585
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:585
 msgid "File browser filter"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:586
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:586
 msgid "Selected file browser filter"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:590
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:590
 msgid "Last location"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:591
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:591
 msgid "Last visited location."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:596
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:596
 msgid "Instrument plugin to use for MIDI auditioning."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:604
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:604
 msgid "Inserts expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:605
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:605
 msgid "Whether inserts are expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:609
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:609
 msgid "MIDI FX expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:610
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:610
 msgid "Whether MIDI FX are expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:614
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:614
 msgid "Sends expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:615
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:615
 msgid "Whether sends are expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:623
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:623
 msgid "Track properties expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:624
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:624
 msgid "Whether track properties is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:628
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:628
 msgid "Track outputs expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:629
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:629
 msgid "Whether track outputs is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:633
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:633
 msgid "Track sends expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:634
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:634
 msgid "Whether track sends is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:638
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:638
 msgid "Track inputs expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:639
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:639
 msgid "Whether track inputs is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:643
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:643
 msgid "Track controls expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:644
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:644
 msgid "Whether track controls is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:648
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:648
 msgid "Track inserts expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:649
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:649
 msgid "Whether track inserts is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:653
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:653
 msgid "Track midi-fx expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:654
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:654
 msgid "Whether track midi-fx is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:658
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:658
 msgid "Track fader expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:659
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:659
 msgid "Whether track fader is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:663
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:663
 msgid "Track comment expanded"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:664
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:664
 msgid "Whether track comment is expanded."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:672
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:672
 msgid "Track visibility detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:673
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:673
 msgid "Whether the track visibility panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:677
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:677
 msgid "Track visibility size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:678
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:678
 msgid "Track visibility panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:682
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:682
 msgid "Track inspector detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:683
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:683
 msgid "Whether the track inspector panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:687
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:687
 msgid "Track inspector size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:688
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:688
 msgid "Track inspector panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:692
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:692
 msgid "Plugin inspector detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:693
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:693
 msgid "Whether the plugin inspector panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:697
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:697
 msgid "Plugin inspector size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:698
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:698
 msgid "Plugin inspector panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:702
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:702
 msgid "Plugin browser detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:703
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:703
 msgid "Whether the plugin browser panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:707
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:707
 msgid "Plugin browser size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:708
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:708
 msgid "Plugin browser panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:712
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:712
 msgid "File browser detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:713
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:713
 msgid "Whether the file browser panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:717
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:717
 msgid "File browser size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:718
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:718
 msgid "File browser panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:722
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:722
 msgid "Monitor section detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:723
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:723
 msgid "Whether the monitor section panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:727
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:727
 msgid "Monitor section size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:728
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:728
 msgid "Monitor section panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:732
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:732
 msgid "Modulator view detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:733
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:733
 msgid "Whether the modulator view panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:737
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:737
 msgid "Modulator view size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:738
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:738
 msgid "Modulator view panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:742
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:742
 msgid "Mixer detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:743
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:743
 msgid "Whether the mixer panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:747
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:747
 msgid "Mixer size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:748
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:748
 msgid "Mixer panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:752
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:752
 msgid "Clip editor detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:753
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:753
 msgid "Whether the clip editor panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:757
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:757
 msgid "Clip editor size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:758
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:758
 msgid "Clip editor panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:762
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:762
 msgid "Chord pad detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:763
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:763
 msgid "Whether the chord pad panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:767
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:767
 #, fuzzy
 msgid "Chord pad size"
 msgstr "Akkorder"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:768
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:768
 msgid "Chord pad panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:772
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:772
 msgid "Timeline detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:773
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:773
 msgid "Whether the timeline panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:777
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:777
 msgid "Timeline size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:778
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:778
 msgid "Timeline panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:782
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:782
 msgid "CC bindings detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:783
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:783
 msgid "Whether the CC bindings panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:787
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:787
 msgid "CC bindings size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:788
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:788
 msgid "CC bindings panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:792
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:792
 msgid "Port connections detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:793
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:793
 msgid "Whether the port connections panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:797
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:797
 msgid "Port connections size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:798
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:798
 msgid "Port connections panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:802
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:802
 msgid "Scenes detached"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:803
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:803
 msgid "Whether the scenes panel is detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:807
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:807
 msgid "Scenes size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:808
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:808
 msgid "Scenes panel size when detached."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:817
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:817
 msgid "Genre to use when exporting, if the file type supports it."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:822
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:822
 msgid "Artist to use when exporting, if the file type supports it."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:827
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:827
 msgid "Title to use when exporting, if the file type supports it."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:831
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:831
 msgid "Time range"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:832
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:832
 msgid "Time range to export."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:837
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:837
 msgid "Format to export to."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:841
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:841
 msgid "Filename pattern"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:842
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:842
 msgid "Filename pattern for exported files."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:847
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:847
 msgid "Add dither while exporting, if applicable."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:851
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:851
 #, fuzzy
 msgid "Export stems"
 msgstr "Eksporter Som..."
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:852
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:852
 msgid "Whether to export stems instead of the mixdown."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:857
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:857
 msgid "Bit depth to use when exporting"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:865
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:865
 msgid "Transport loop"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:866
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:866
 msgid "Whether looping is enabled."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:870
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:870
 msgid "Return to cue"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:871
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:871
 msgid "Whether return to cue on stop is enabled."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:875
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:875
 msgid "Metronome enabled"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:876
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:876
 msgid "Whether the metronome is enabled."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:881
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:881
 msgid "Metronome volume"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:882
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:882
 msgid "The metronome volume in amplitude (0 to 2)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:886
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:886
 msgid "Metronome Count-in"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:887
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:887
 msgid "Count-in bars for the metronome."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:891
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:891
 msgid "Punch mode enabled"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:892
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:892
 msgid "Whether punch in/out is enabled for recording."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:896
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:896
 msgid "Start playback on MIDI input"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:897
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:897
 msgid "Whether to start playback on MIDI input."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:902
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:902
 msgid "Recording mode."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:906
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:906
 msgid "Recording Pre-Roll"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:907
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:907
 msgid "Number of bars to pre-roll when recording."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:916
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:916
 msgid "Engine"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:920
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:920
 msgid "Audio backend"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:921
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:921
 msgid "The audio backend to use."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:925
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:925
 msgid "RtAudio device"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:926
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:926
 msgid "The name of the RtAudio device to use."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:930
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:930
 msgid "SDL device"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:931
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:931
 msgid "The name of the SDL device to use."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:935
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:935
 msgid "Samplerate"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:936
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:936
 msgid "Samplerate to pass to the backend."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:940
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:940
 msgid "Buffer size"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:941
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:941
 msgid "Buffer size to pass to the backend."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:945
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:945
 msgid "MIDI backend"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:946
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:946
 msgid "The MIDI backend to use."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:950
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:950
 msgid "Audio inputs"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:951
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:951
 msgid "A list of audio inputs to enable."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:955
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:955
 msgid "MIDI controllers"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:956
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:956
 msgid "A list of controllers to enable."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:965
-#: build/data/org.zrythm.Zrythm.gschema.xml:1024
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:965
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1024
 #, fuzzy
 msgid "Paths"
 msgstr "Sti"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:969
-msgid "Zrythm path"
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:969
+msgid "Shitstudio path"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:970
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:970
 msgid "The directory used to save user data in."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:979
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:979
 msgid "Updates"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:983
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:983
 msgid "Check for updates"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:984
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:984
 msgid "Whether to check for updates."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:992
-#: build/data/org.zrythm.Zrythm.gschema.xml:1023
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:992
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1023
 msgid "Plugins"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:993
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:993
 msgid "UIs"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:997
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:997
 msgid "Open UI on instantiation"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:998
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:998
 msgid "Open plugin UIs when they are instantiated."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1002
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1002
 msgid "Keep window on top"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1003
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1003
 msgid "Always show plugin UIs on top of the main window."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1008
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1008
 msgid "Refresh rate"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1009
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1009
 msgid ""
 "Refresh rate in Hz. If set to 0, the screen's refresh rate will be used."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1014
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1014
 msgid "Scale factor"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1015
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1015
 msgid ""
 "Scale factor to pass to plugin UIs. If set to 0, the monitor's scale factor "
 "will be used."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1032
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1032
 msgid "VST plugins"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1033
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1033
 msgid ""
 "The search paths to scan for VST plugins in. Duplicate paths will be "
 "deduplicated."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1037
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1037
 #, fuzzy
 msgid "SFZ instruments"
 msgstr "Instrument"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1038
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1038
 msgid ""
 "The search paths to scan for SFZ instruments in. Duplicate paths will be "
 "deduplicated."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1042
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1042
 #, fuzzy
 msgid "SF2 instruments"
 msgstr "Instrument"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1043
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1043
 msgid ""
 "The search paths to scan for SF2 instruments in. Duplicate paths will be "
 "deduplicated."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1051
-#: build/data/org.zrythm.Zrythm.gschema.xml:1065
-#: build/data/org.zrythm.Zrythm.gschema.xml:1079
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1051
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1065
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1079
 msgid "Editing"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1056
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1056
 msgid "Fade algorithm"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1057
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1057
 msgid "Default fade algorithm to use for fade in/outs."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1071
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1071
 msgid "Default algorithm to use for automation curves."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1085
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1085
 msgid "Undo stack length"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1086
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1086
 msgid "Maximum undo history stack length. Set to -1 for unlimited."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1094
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1094
 #, fuzzy
 msgid "Projects"
 msgstr "Projekt"
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1100
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1100
 msgid "Autosave interval"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1101
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1101
 msgid ""
 "Interval to auto-save projects, in minutes. Auto-saving will be disabled if "
 "this is set to 0."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1109
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1109
 msgid "UI"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1114
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1114
 msgid "Draw detail"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1115
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1115
 msgid "Level of detail to use when drawing graphics."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1120
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1120
 msgid "Font scale"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1121
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1121
 msgid "Font scale."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1125
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1125
 msgid "User interface language"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1126
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1126
 msgid "The language to use for the user interface."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1130
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1130
 msgid "CSS theme"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1131
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1131
 msgid "The CSS theme to use."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1135
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1135
 msgid "Icon theme"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1136
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1136
 msgid "The icon theme to use. This is the directory name."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1144
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1144
 msgid "DSP"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1145
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1145
 msgid "Pan"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1149
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1149
 msgid "Pan algorithm"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1150
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1150
 msgid ""
 "The panning algorithm to use when applying pan on mono signals (not used at "
 "the moment)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1154
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1154
 msgid "Pan law"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1155
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1155
 msgid ""
 "The pan law to use when applying pan on mono signals (not used at the "
 "moment)."
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1163
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1163
 msgid "Scripting"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1168
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1168
 msgid "Default script"
 msgstr ""
 
-#: build/data/org.zrythm.Zrythm.gschema.xml:1169
+#: build/data/org.shitstudio.Shitstudio.gschema.xml:1169
 msgid "The default script to use in the scripting window."
 msgstr ""

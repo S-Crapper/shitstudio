@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/port_connection_action.h"
 #include "dsp/port.h"
@@ -9,7 +9,7 @@
 #include "project.h"
 #include "utils/flags.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -101,7 +101,7 @@ port_connection_action_do_or_undo (
           port_connections_manager_ensure_connect (
             PORT_CONNECTIONS_MGR, &src->id, &dest->id, 1.f, F_NOT_LOCKED,
             F_ENABLE);
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               int num_dests = port_connections_manager_get_sources_or_dests (
                 PORT_CONNECTIONS_MGR, NULL, &src->id, false);

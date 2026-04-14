@@ -1,8 +1,8 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2022 Robert Panovics <robert.panovics@gmail.com>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/midi_region.h"
@@ -12,9 +12,9 @@
 #include "utils/flags.h"
 #include "utils/hash.h"
 #include "utils/io.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_export (void)
@@ -31,7 +31,7 @@ test_export (void)
     {
       g_message ("testing %s", midi_file);
 
-      test_helper_zrythm_init ();
+      test_helper_shitstudio_init ();
 
       SupportedFile * file = supported_file_new_from_path (midi_file);
       track_create_with_action (
@@ -62,7 +62,7 @@ test_export (void)
       g_free (basename);
       g_free (export_filepath);
 
-      test_helper_zrythm_cleanup ();
+      test_helper_shitstudio_cleanup ();
 
       if (iter == max_files)
         break;
@@ -126,7 +126,7 @@ test_full_export (void)
 
   char * export_dir = g_dir_make_tmp ("test_midi_full_export_XXXXXX", NULL);
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   SupportedFile * file = supported_file_new_from_path (base_midi_file);
   track_create_with_action (
@@ -190,7 +190,7 @@ test_full_export (void)
       g_free (export_filepath);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
   io_rmdir (export_dir, true);
   g_free (base_midi_file);
 }

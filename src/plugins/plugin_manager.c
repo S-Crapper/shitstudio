@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -27,7 +27,7 @@
  * ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdlib.h>
 
@@ -48,8 +48,8 @@
 #include "utils/string.h"
 #include "utils/ui.h"
 #include "utils/windows.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -142,7 +142,7 @@ plugin_manager_get_lv2_paths (const PluginManager * self)
 {
   GStrvBuilder * builder = g_strv_builder_new ();
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       /* add test plugins if testing */
       const char * tests_builddir = g_getenv ("G_TEST_BUILDDIR");
@@ -212,9 +212,9 @@ plugin_manager_get_lv2_paths (const PluginManager * self)
 
   /* add special paths */
   char * builtin_plugins_path =
-    zrythm_get_dir (ZRYTHM_DIR_SYSTEM_BUNDLED_PLUGINSDIR);
+    shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_BUNDLED_PLUGINSDIR);
   char * special_plugins_path =
-    zrythm_get_dir (ZRYTHM_DIR_SYSTEM_SPECIAL_LV2_PLUGINS_DIR);
+    shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_SPECIAL_LV2_PLUGINS_DIR);
   g_strv_builder_add_many (
     builder, builtin_plugins_path, special_plugins_path, NULL);
   g_free_and_null (builtin_plugins_path);
@@ -251,7 +251,7 @@ plugin_manager_get_vst2_paths (const PluginManager * self)
 {
   GStrvBuilder * builder = g_strv_builder_new ();
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       const char * paths_from_settings[] = { "${VST_PATH}", NULL };
       add_expanded_paths (builder, (char **) paths_from_settings);
@@ -316,7 +316,7 @@ plugin_manager_get_vst3_paths (const PluginManager * self)
 {
   GStrvBuilder * builder = g_strv_builder_new ();
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       const char * paths_from_settings[] = { "${VST3_PATH}", NULL };
       add_expanded_paths (builder, (char **) paths_from_settings);
@@ -380,7 +380,7 @@ static char **
 plugin_manager_get_sf_paths (const PluginManager * self, bool sf2)
 {
   char ** paths = NULL;
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       paths =
         g_strsplit (G_SEARCHPATH_SEPARATOR_S, G_SEARCHPATH_SEPARATOR_S, -1);
@@ -400,7 +400,7 @@ plugin_manager_get_dssi_paths (const PluginManager * self)
 {
   GStrvBuilder * builder = g_strv_builder_new ();
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       const char * paths_from_settings[] = { "${DSSI_PATH}", NULL };
       add_expanded_paths (builder, (char **) paths_from_settings);
@@ -456,7 +456,7 @@ plugin_manager_get_ladspa_paths (const PluginManager * self)
 {
   GStrvBuilder * builder = g_strv_builder_new ();
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       const char * paths_from_settings[] = { "${LADSPA_PATH}", NULL };
       add_expanded_paths (builder, (char **) paths_from_settings);
@@ -516,7 +516,7 @@ plugin_manager_get_clap_paths (const PluginManager * self)
   return empty_paths;
 #  endif
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       const char * paths_from_settings[] = { "${CLAP_PATH}", NULL };
       add_expanded_paths (builder, (char **) paths_from_settings);
@@ -578,7 +578,7 @@ plugin_manager_get_jsfx_paths (const PluginManager * self)
 {
   GStrvBuilder * builder = g_strv_builder_new ();
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       const char * paths_from_settings[] = { "${JSFX_PATH}", NULL };
       add_expanded_paths (builder, (char **) paths_from_settings);
@@ -813,7 +813,7 @@ plugin_manager_begin_scan (
   GenericCallback cb,
   void *          user_data)
 {
-  if (getenv ("ZRYTHM_SKIP_PLUGIN_SCAN"))
+  if (getenv ("SHITSTUDIO_SKIP_PLUGIN_SCAN"))
     {
       if (cb)
         {
@@ -843,9 +843,9 @@ plugin_manager_begin_scan (
             start_progress
             + ((double) ((i - Z_PLUGIN_PROTOCOL_LV2) + 1) / num_plugin_types)
                 * (max_progress - start_progress);
-          g_return_if_fail (zrythm_app->greeter);
+          g_return_if_fail (shitstudio_app->greeter);
           greeter_widget_set_progress_and_status (
-            zrythm_app->greeter, _ ("Scanning Plugins"), NULL, *progress);
+            shitstudio_app->greeter, _ ("Scanning Plugins"), NULL, *progress);
         }
     }
 
@@ -920,10 +920,10 @@ plugin_manager_set_currently_scanning_plugin (
   const char *    filename,
   const char *    sha1)
 {
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       greeter_widget_set_currently_scanned_plugin (
-        zrythm_app->greeter, filename);
+        shitstudio_app->greeter, filename);
     }
 }
 

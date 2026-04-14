@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_RTAUDIO
 
@@ -11,7 +11,7 @@
 #  include "settings/settings.h"
 #  include "utils/dsp.h"
 #  include "utils/string.h"
-#  include "zrythm.h"
+#  include "shitstudio.h"
 
 #  include <gtk/gtk.h>
 
@@ -231,7 +231,7 @@ engine_rtaudio_setup (AudioEngine * self)
     .flags = RTAUDIO_FLAGS_SCHEDULE_REALTIME,
     .num_buffers = 2,
     .priority = 99,
-    .name = "Zrythm",
+    .name = "Shitstudio",
   };
 
   unsigned int samplerate = (unsigned int) engine_samplerate_enum_to_int (

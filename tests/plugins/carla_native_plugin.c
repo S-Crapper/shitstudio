@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/fader.h"
 #include "dsp/router.h"
@@ -12,7 +12,7 @@
 #include <glib.h>
 
 #include "tests/helpers/plugin_manager.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_vst_instrument_makes_sound (void)
@@ -41,7 +41,7 @@ test_vst_instrument_makes_sound (void)
       if (!pl_path)
         continue;
 
-      test_helper_zrythm_init ();
+      test_helper_shitstudio_init ();
 
       /* stop dummy audio engine processing so we can
        * process manually */
@@ -91,7 +91,7 @@ test_vst_instrument_makes_sound (void)
 
       export_settings_free (settings);
 
-      test_helper_zrythm_cleanup ();
+      test_helper_shitstudio_cleanup ();
     }
 #endif
 }
@@ -101,7 +101,7 @@ test_mono_plugin (void)
 {
 #if defined(HAVE_CARLA) && defined(HAVE_LSP_COMPRESSOR_MONO)
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop dummy audio engine processing so we can
    * process manually */
@@ -162,7 +162,7 @@ test_mono_plugin (void)
 
   export_settings_free (settings);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -170,7 +170,7 @@ test_mono_plugin (void)
 static void
 test_has_custom_ui (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #  ifdef HAVE_CARLA
 #    ifdef HAVE_HELM
@@ -184,7 +184,7 @@ test_has_custom_ui (void)
 #    endif
 #  endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 #endif
 
@@ -192,7 +192,7 @@ static void
 test_crash_handling (void)
 {
 #ifdef HAVE_CARLA
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop dummy audio engine processing so we can
    * process manually */
@@ -215,7 +215,7 @@ test_crash_handling (void)
   engine_process (AUDIO_ENGINE, AUDIO_ENGINE->block_length);
   engine_process (AUDIO_ENGINE, AUDIO_ENGINE->block_length);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -227,7 +227,7 @@ test_process (void)
 {
 #if defined(HAVE_TEST_SIGNAL) && defined(HAVE_CARLA)
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   test_plugin_manager_create_tracks_from_plugin (
     TEST_SIGNAL_BUNDLE, TEST_SIGNAL_URI, false, true, 1);
@@ -264,7 +264,7 @@ test_process (void)
       g_assert_true (fabsf (out->buf[i]) > 1e-10f);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 

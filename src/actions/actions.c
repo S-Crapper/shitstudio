@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -7,7 +7,7 @@
  * GAction actions.
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "actions/actions.h"
 #include "actions/arranger_selections.h"
@@ -112,7 +112,7 @@
 #include "utils/stack.h"
 #include "utils/string.h"
 #include "utils/system.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -126,7 +126,7 @@ void
 actions_set_app_action_enabled (const char * action_name, const bool enabled)
 {
   GAction * action =
-    g_action_map_lookup_action (G_ACTION_MAP (zrythm_app), action_name);
+    g_action_map_lookup_action (G_ACTION_MAP (shitstudio_app), action_name);
   g_simple_action_set_enabled (G_SIMPLE_ACTION (action), enabled);
 }
 
@@ -136,7 +136,7 @@ activate_news (GSimpleAction * action, GVariant * variant, gpointer user_data)
   /* this is not used anymore */
 #if 0
   gtk_show_uri (
-    GTK_WINDOW (MAIN_WINDOW), "https://mastodon.social/@zrythm",
+    GTK_WINDOW (MAIN_WINDOW), "https://mastodon.social/@shitstudio",
     GDK_CURRENT_TIME);
 #endif
 }
@@ -152,7 +152,7 @@ activate_manual (GSimpleAction * action, GVariant * variant, gpointer user_data)
     g_strdup_printf ("file://%s/%s/index.html", MANUAL_PATH, lang_code);
 #else
   char * path =
-    g_strdup_printf ("https://manual.zrythm.org/%s/index.html", lang_code);
+    g_strdup_printf ("https://manual.shitstudio.org/%s/index.html", lang_code);
 #endif
   GtkUriLauncher * launcher = gtk_uri_launcher_new (path);
   gtk_uri_launcher_launch (launcher, GTK_WINDOW (MAIN_WINDOW), NULL, NULL, NULL);
@@ -223,7 +223,7 @@ DEFINE_SIMPLE (activate_focus_first_widget)
 DEFINE_SIMPLE (activate_chat)
 {
   GtkUriLauncher * launcher =
-    gtk_uri_launcher_new ("https://matrix.to/#/#zrythmdaw:matrix.org");
+    gtk_uri_launcher_new ("https://matrix.to/#/#shitstudiodaw:matrix.org");
   gtk_uri_launcher_launch (launcher, GTK_WINDOW (MAIN_WINDOW), NULL, NULL, NULL);
   g_object_unref (launcher);
 }
@@ -231,7 +231,7 @@ DEFINE_SIMPLE (activate_chat)
 DEFINE_SIMPLE (activate_donate)
 {
   GtkUriLauncher * launcher =
-    gtk_uri_launcher_new ("https://liberapay.com/Zrythm");
+    gtk_uri_launcher_new ("https://liberapay.com/Shitstudio");
   gtk_uri_launcher_launch (launcher, GTK_WINDOW (MAIN_WINDOW), NULL, NULL, NULL);
   g_object_unref (launcher);
 }
@@ -303,7 +303,7 @@ activate_log (GSimpleAction * action, GVariant * variant, gpointer user_data)
   g_object_unref (file);
   g_object_unref (launcher);
 
-  if (ZRYTHM_HAVE_UI && MAIN_WINDOW)
+  if (SHITSTUDIO_HAVE_UI && MAIN_WINDOW)
     {
       MAIN_WINDOW->log_has_pending_warnings = false;
       EVENTS_PUSH (ET_LOG_WARNING_STATE_CHANGED, NULL);
@@ -631,7 +631,7 @@ proceed_to_new_response_cb (
   if (string_is_equal (response, "discard"))
     {
       GreeterWidget * greeter =
-        greeter_widget_new (zrythm_app, GTK_WINDOW (MAIN_WINDOW), false, true);
+        greeter_widget_new (shitstudio_app, GTK_WINDOW (MAIN_WINDOW), false, true);
       gtk_window_present (GTK_WINDOW (greeter));
     }
   else if (string_is_equal (response, "save"))
@@ -639,7 +639,7 @@ proceed_to_new_response_cb (
       g_message ("saving project...");
       GError * err = NULL;
       bool     successful = project_save (
-        PROJECT, PROJECT->dir, F_NOT_BACKUP, ZRYTHM_F_NO_NOTIFY, F_NO_ASYNC,
+        PROJECT, PROJECT->dir, F_NOT_BACKUP, SHITSTUDIO_F_NO_NOTIFY, F_NO_ASYNC,
         &err);
       if (!successful)
         {
@@ -647,7 +647,7 @@ proceed_to_new_response_cb (
           return;
         }
       GreeterWidget * greeter =
-        greeter_widget_new (zrythm_app, GTK_WINDOW (MAIN_WINDOW), false, true);
+        greeter_widget_new (shitstudio_app, GTK_WINDOW (MAIN_WINDOW), false, true);
       gtk_window_present (GTK_WINDOW (greeter));
     }
   else
@@ -681,7 +681,7 @@ static void
 choose_and_open_project (void)
 {
   GreeterWidget * greeter =
-    greeter_widget_new (zrythm_app, GTK_WINDOW (MAIN_WINDOW), false, false);
+    greeter_widget_new (shitstudio_app, GTK_WINDOW (MAIN_WINDOW), false, false);
   gtk_window_present (GTK_WINDOW (greeter));
 }
 
@@ -700,7 +700,7 @@ proceed_to_open_response_cb (
       g_message ("saving project...");
       GError * err = NULL;
       bool     successful = project_save (
-        PROJECT, PROJECT->dir, F_NOT_BACKUP, ZRYTHM_F_NO_NOTIFY, F_NO_ASYNC,
+        PROJECT, PROJECT->dir, F_NOT_BACKUP, SHITSTUDIO_F_NO_NOTIFY, F_NO_ASYNC,
         &err);
       if (!successful)
         {
@@ -755,7 +755,7 @@ activate_save (GSimpleAction * action, GVariant * variant, gpointer user_data)
 
   GError * err = NULL;
   bool     success = project_save (
-    PROJECT, PROJECT->dir, F_NOT_BACKUP, ZRYTHM_F_NOTIFY, F_NO_ASYNC, &err);
+    PROJECT, PROJECT->dir, F_NOT_BACKUP, SHITSTUDIO_F_NOTIFY, F_NO_ASYNC, &err);
   if (!success)
     {
       HANDLE_ERROR (err, "%s", _ ("Failed to save project"));
@@ -774,7 +774,7 @@ save_project_ready_cb (GObject * source_object, GAsyncResult * res, gpointer dat
       g_message ("saving project at: %s", filepath);
       GError * err = NULL;
       bool     success = project_save (
-        PROJECT, filepath, F_NOT_BACKUP, ZRYTHM_F_NO_NOTIFY, F_NO_ASYNC, &err);
+        PROJECT, filepath, F_NOT_BACKUP, SHITSTUDIO_F_NO_NOTIFY, F_NO_ASYNC, &err);
       if (!success)
         {
           HANDLE_ERROR_LITERAL (err, _ ("Failed to save project"));
@@ -1604,7 +1604,7 @@ activate_snap_events (
 static void
 create_empty_track (TrackType type)
 {
-  if (zrythm_app_check_and_show_trial_limit_error (zrythm_app))
+  if (shitstudio_app_check_and_show_trial_limit_error (shitstudio_app))
     return;
 
   GError * err = NULL;
@@ -1643,7 +1643,7 @@ open_files_ready_cb (GtkFileDialog * dialog, GAsyncResult * res, void * user_dat
     }
 
   char ** uris = g_strv_builder_end (uris_builder);
-  if (!zrythm_app_check_and_show_trial_limit_error (zrythm_app))
+  if (!shitstudio_app_check_and_show_trial_limit_error (shitstudio_app))
     {
       err = NULL;
       bool success = tracklist_import_files (
@@ -1710,7 +1710,7 @@ DEFINE_SIMPLE (activate_create_folder_track)
 
 DEFINE_SIMPLE (activate_duplicate_selected_tracks)
 {
-  if (zrythm_app_check_and_show_trial_limit_error (zrythm_app))
+  if (shitstudio_app_check_and_show_trial_limit_error (shitstudio_app))
     return;
 
   tracklist_selections_select_foldable_children (TRACKLIST_SELECTIONS);
@@ -3676,7 +3676,7 @@ DEFINE_SIMPLE (activate_panel_file_browser_delete_bookmark)
 static void
 activate_plugin_setting (PluginSetting * setting, PluginDescriptor * descr)
 {
-  if (zrythm_app_check_and_show_trial_limit_error (zrythm_app))
+  if (shitstudio_app_check_and_show_trial_limit_error (shitstudio_app))
     return;
 
   bool setting_created = false;
@@ -4264,5 +4264,5 @@ DEFINE_SIMPLE (activate_app_action_wrapper)
 {
   const char * action_name = g_action_get_name (G_ACTION (action));
   g_action_group_activate_action (
-    G_ACTION_GROUP (zrythm_app), action_name, variant);
+    G_ACTION_GROUP (shitstudio_app), action_name, variant);
 }

@@ -1,5 +1,5 @@
-;;; SPDX-FileCopyrightText: © 2018-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
-;;; SPDX-License-Identifier: LicenseRef-ZrythmLicense
+;;; SPDX-FileCopyrightText: © 2018-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
+;;; SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 ;;;
 ;;; Generate gtk.gresources.xml
 ;;;
@@ -42,22 +42,22 @@ Args:
 
          (display
 "<!--
-  Copyright (C) 2018-2024 Alexandros Theodotou <alex at zrythm dot org>
+  Copyright (C) 2018-2024 Alexandros Theodotou <alex at shitstudio dot org>
 
-  This file is part of Zrythm
+  This file is part of Shitstudio
 
-  Zrythm is free software: you can redistribute it and/or modify
+  Shitstudio is free software: you can redistribute it and/or modify
   it under the terms of the GNU Affero General Public License as published by
   the Free Software Foundation, either version 3 of the License, or
   (at your option) any later version.
 
-  Zrythm is distributed in the hope that it will be useful,
+  Shitstudio is distributed in the hope that it will be useful,
   but WITHOUT ANY WARRANTY; without even the implied warranty of
   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
   GNU Affero General Public License for more details.
 
   You should have received a copy of the GNU Affero General Public License
-  along with Zrythm.  If not, see <https://www.gnu.org/licenses/>.
+  along with Shitstudio.  If not, see <https://www.gnu.org/licenses/>.
 -->
 <?xml version='1.0' encoding='UTF-8'?>
 <gresources>
@@ -65,7 +65,7 @@ Args:
 ")
          (display
 "  </gresource>
-  <gresource prefix='/org/zrythm/Zrythm/app'>
+  <gresource prefix='/org/shitstudio/Shitstudio/app'>
 ")
          ;; print GL shaders
          (let ((gl-shaders-dir "gl/shaders"))
@@ -129,7 +129,7 @@ Args:
          (display
            (string-append
 "  </gresource>
-  <gresource prefix='/org/zrythm/Zrythm'>
+  <gresource prefix='/org/shitstudio/Shitstudio'>
     <file preprocess='xml-stripblanks'>gtk/menus.ui</file>
     <file preprocess='xml-stripblanks'>gtk/help-overlay.ui</file>
     <file preprocess='xml-stripblanks'>" (basename appdata-file) "</file>

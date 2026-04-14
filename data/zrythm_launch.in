@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
-# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 flatpak_build="@FLATPAK_BUILD@"
 if [ "$flatpak_build" != "1" ]; then
@@ -12,16 +12,16 @@ if [ "$flatpak_build" != "1" ]; then
   if [ "@IS_INSTALLER_VER@" = "1" ]; then
     export GDK_PIXBUF_MODULE_FILE="@LIBDIR@/gdk-pixbuf-2.0/2.10.0/loaders.cache"
     export PATH="@PREFIX@/libexec:$PATH"
-    export @LD_LIBRARY_PATH_ENV@="@ZRYTHM_CARLA_LIBDIR@:@ZRYTHM_LIBDIR@:@LIBDIR@:$jack_path:$@LD_LIBRARY_PATH_ENV@"
+    export @LD_LIBRARY_PATH_ENV@="@SHITSTUDIO_CARLA_LIBDIR@:@SHITSTUDIO_LIBDIR@:@LIBDIR@:$jack_path:$@LD_LIBRARY_PATH_ENV@"
   else
-    export @LD_LIBRARY_PATH_ENV@="@ZRYTHM_CARLA_LIBDIR@:@ZRYTHM_LIBDIR@:$jack_path:@LIBDIR@:$@LD_LIBRARY_PATH_ENV@"
+    export @LD_LIBRARY_PATH_ENV@="@SHITSTUDIO_CARLA_LIBDIR@:@SHITSTUDIO_LIBDIR@:$jack_path:@LIBDIR@:$@LD_LIBRARY_PATH_ENV@"
   fi
 fi
 
 # if not first run, set language so that pre-startup
 # output is localized to the user's choice instead
 # of system's locale
-schema_prefix="org.zrythm.Zrythm"
+schema_prefix="org.shitstudio.Shitstudio"
 cmd="gsettings get $schema_prefix.preferences.ui.general language"
 $cmd > /dev/null
 first_run=`gsettings get $schema_prefix.general first-run`

@@ -1,6 +1,6 @@
 #! /bin/sh
-# SPDX-FileCopyrightText: © 2020, 2023 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2020, 2023 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 #
 # This program prints the absolute path of a given vst or
 # vst3 plugin basename

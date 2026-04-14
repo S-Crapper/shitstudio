@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/tracklist_selections.h"
 #include "dsp/balance_control.h"
@@ -22,8 +22,8 @@
 #include "utils/flags.h"
 #include "utils/math.h"
 #include "utils/objects.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -824,7 +824,7 @@ fader_copy_values (Fader * src, Fader * dest)
 void
 fader_process (Fader * self, const EngineProcessTimeInfo * const time_nfo)
 {
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
 #if 0
       g_debug (
@@ -875,7 +875,7 @@ fader_process (Fader * self, const EngineProcessTimeInfo * const time_nfo)
          && !track->bounce);
 
 #if 0
-      if (ZRYTHM_TESTING && track &&
+      if (SHITSTUDIO_TESTING && track &&
           (self->type == FADER_TYPE_AUDIO_CHANNEL ||
            self->type == FADER_TYPE_MIDI_CHANNEL))
         {
@@ -1203,7 +1203,7 @@ fader_process (Fader * self, const EngineProcessTimeInfo * const time_nfo)
 
   self->was_effectively_muted = effectively_muted;
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
 #if 0
       g_debug ("%s: done", __func__);

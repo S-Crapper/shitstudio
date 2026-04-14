@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: 2014-2015 David Robillard <d@drobilla.net>
 // SPDX-License-Identifier: ISC
 
@@ -11,7 +11,7 @@
 #include <lv2/patch/patch.h>
 #include <lv2/state/state.h>
 
-#define TEST_INSTRUMENT_URI "https://lv2.zrythm.org/test-instrument"
+#define TEST_INSTRUMENT_URI "https://lv2.shitstudio.org/test-instrument"
 
 typedef struct
 {

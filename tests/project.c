@@ -1,28 +1,28 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/tempo_track.h"
 #include "dsp/track.h"
 #include "project.h"
 #include "utils/dsp.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "helpers/jack.h"
 #include "helpers/plugin_manager.h"
 #include "helpers/project.h"
-#include "helpers/zrythm.h"
+#include "helpers/shitstudio.h"
 
 #include <locale.h>
 
 static void
 test_empty_save_load (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   g_assert_nonnull (PROJECT);
 
@@ -34,13 +34,13 @@ test_empty_save_load (void)
     project_save (PROJECT, PROJECT->dir, F_NOT_BACKUP, 0, F_NO_ASYNC, NULL);
   g_assert_true (success);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_save_load_with_data (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   g_assert_nonnull (PROJECT);
 
@@ -77,13 +77,13 @@ test_save_load_with_data (void)
   /* verify that the data is correct */
   test_project_check_vs_original_state (&p1, &p2, 0);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_new_from_template (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* add plugins */
   test_plugin_manager_create_tracks_from_plugin (
@@ -150,9 +150,9 @@ test_new_from_template (void)
   char * orig_dir = g_strdup (PROJECT->dir);
   g_return_if_fail (orig_dir);
   char * filepath = g_build_filename (orig_dir, "project.zpj", NULL);
-  g_free_and_null (ZRYTHM->create_project_path);
-  ZRYTHM->create_project_path =
-    g_dir_make_tmp ("zrythm_test_project_XXXXXX", NULL);
+  g_free_and_null (SHITSTUDIO->create_project_path);
+  SHITSTUDIO->create_project_path =
+    g_dir_make_tmp ("shitstudio_test_project_XXXXXX", NULL);
   project_init_flow_manager_load_or_create_default_project (
     filepath, true, _test_helper_project_init_done_cb, NULL);
   io_rmdir (orig_dir, true);
@@ -174,13 +174,13 @@ test_new_from_template (void)
       &MONITOR_FADER->stereo_out->l->buf[0], AUDIO_ENGINE->block_length)
     > 0.0001f);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_save_as_load_w_pool (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position p1, p2;
   test_project_rebootstrap_timeline (&p1, &p2);
@@ -188,7 +188,7 @@ test_save_as_load_w_pool (void)
   /* save the project elsewhere */
   char * orig_dir = g_strdup (PROJECT->dir);
   g_return_if_fail (orig_dir);
-  char * new_dir = g_dir_make_tmp ("zrythm_test_project_XXXXXX", NULL);
+  char * new_dir = g_dir_make_tmp ("shitstudio_test_project_XXXXXX", NULL);
   bool success = project_save (PROJECT, new_dir, false, false, F_NO_ASYNC, NULL);
   g_assert_true (success);
 
@@ -201,13 +201,13 @@ test_save_as_load_w_pool (void)
 
   io_rmdir (orig_dir, true);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_save_backup_w_pool_and_plugins (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position p1, p2;
   test_project_rebootstrap_timeline (&p1, &p2);
@@ -249,7 +249,7 @@ test_save_backup_w_pool_and_plugins (void)
 
   /* attempt to open the latest backup (mimic
    * behavior from UI) */
-  ZRYTHM->open_newer_backup = true;
+  SHITSTUDIO->open_newer_backup = true;
   filepath = g_build_filename (dir, "project.zpj", NULL);
   test_project_reload (filepath);
 
@@ -257,7 +257,7 @@ test_save_backup_w_pool_and_plugins (void)
   g_free (backup_dir);
   g_free (dir);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -268,7 +268,7 @@ test_save_backup_w_pool_and_plugins (void)
 static void
 test_load_with_plugin_after_backup (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* add a plugin */
   int track_pos = test_plugin_manager_create_tracks_from_plugin (
@@ -304,7 +304,7 @@ test_load_with_plugin_after_backup (void)
   object_free_w_func_and_null (project_free, PROJECT);
 
   /* attempt to open the normal project (not backup) */
-  ZRYTHM->open_newer_backup = false;
+  SHITSTUDIO->open_newer_backup = false;
   char * filepath = g_build_filename (dir, "project.zpj", NULL);
   test_project_reload (filepath);
 
@@ -319,7 +319,7 @@ test_load_with_plugin_after_backup (void)
   g_free (backup_dir);
   g_free (dir);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -330,7 +330,7 @@ init_cb (bool success, GError * error, void * user_data)
 static void
 test_load_v1_0_0_beta_2_1_1 (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* TODO test opening a project from 1.0.0 beta 2.1.1 that
    * has undo history */
@@ -338,20 +338,20 @@ test_load_v1_0_0_beta_2_1_1 (void)
   /*yaml_set_log_level (CYAML_LOG_DEBUG);*/
   (void) init_cb;
   /*project_init_flow_manager_load_or_create_default_project
-   * ("/home/alex/.var/app/org.zrythm.Zrythm/data/zrythm/projects/プロジェクト名未設定*/
+   * ("/home/alex/.var/app/org.shitstudio.Shitstudio/data/shitstudio/projects/プロジェクト名未設定*/
   /** (3)/project.zpj", false, init_cb, NULL);*/
   /*project_load
-   * ("/home/alex/.var/app/org.zrythm.Zrythm/data/zrythm/projects/プロジェクト名未設定
+   * ("/home/alex/.var/app/org.shitstudio.Shitstudio/data/shitstudio/projects/プロジェクト名未設定
    * (3)/project.zpj", false);*/
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_exposed_ports_after_load (void)
 {
 #ifdef HAVE_PIPEWIRE
-  test_helper_zrythm_init_with_pipewire ();
+  test_helper_shitstudio_init_with_pipewire ();
 
   Track * track = track_create_empty_with_action (TRACK_TYPE_AUDIO, NULL);
   Port *  port = track->channel->stereo_out->l;
@@ -368,7 +368,7 @@ test_exposed_ports_after_load (void)
   g_assert_true (port_is_exposed_to_backend (port));
   assert_jack_port_exists (buf);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif // HAVE_PIPEWIRE
 }
 

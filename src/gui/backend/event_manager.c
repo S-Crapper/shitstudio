@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <math.h>
 
@@ -85,8 +85,8 @@
 #include "utils/objects.h"
 #include "utils/stack.h"
 #include "utils/string.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -994,19 +994,19 @@ event_manager_process_event (EventManager * self, ZEvent * ev)
       main_notebook_widget_refresh (MW_MAIN_NOTEBOOK);
 
 #ifdef CHECK_UPDATES
-      zrythm_app_check_for_updates (zrythm_app);
+      shitstudio_app_check_for_updates (shitstudio_app);
 #endif /* CHECK_UPDATES */
 
       /* show any pending messages */
       {
-        ZrythmAppUiMessage * ui_msg;
+        ShitstudioAppUiMessage * ui_msg;
         while (
-          (ui_msg = (ZrythmAppUiMessage *) g_async_queue_try_pop (
-             zrythm_app->project_load_message_queue))
+          (ui_msg = (ShitstudioAppUiMessage *) g_async_queue_try_pop (
+             shitstudio_app->project_load_message_queue))
           != NULL)
           {
             ui_show_message_literal (NULL, ui_msg->msg);
-            zrythm_app_ui_message_free (ui_msg);
+            shitstudio_app_ui_message_free (ui_msg);
           }
       }
 
@@ -1226,7 +1226,7 @@ process_events (void * data)
 
       ev = (ZEvent *) g_ptr_array_index (self->events_arr, i);
 
-      if (!ZRYTHM_HAVE_UI)
+      if (!SHITSTUDIO_HAVE_UI)
         {
           g_message ("%s: (%d) No UI, skipping", __func__, i);
           goto return_to_pool;

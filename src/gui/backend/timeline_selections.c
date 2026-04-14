@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/chord_track.h"
 #include "dsp/engine.h"
@@ -21,7 +21,7 @@
 #include "utils/math.h"
 #include "utils/objects.h"
 #include "utils/yaml.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <gtk/gtk.h>
 
@@ -244,7 +244,7 @@ timeline_selections_set_vis_track_indices (TimelineSelections * ts)
 /**
  * Returns whether the selections can be pasted.
  *
- * Zrythm only supports pasting all the selections into a
+ * Shitstudio only supports pasting all the selections into a
  * single destination track.
  *
  * @param pos Position to paste to.

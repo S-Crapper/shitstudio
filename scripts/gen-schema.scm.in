@@ -1,6 +1,6 @@
-;;; SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
+;;; SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
 ;;; SPDX-FileCopyrightText: © 2020 Ryan Gonzalez <rymg19 at gmail dot com>
-;;; SPDX-License-Identifier: LicenseRef-ZrythmLicense
+;;; SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 ;;; This file generates the gsettings schema
 
@@ -15,7 +15,7 @@
   #:use-module (srfi srfi-9) ; records
   #:use-module (sxml simple))
 
-(define top-id "org.zrythm.Zrythm")
+(define top-id "org.shitstudio.Shitstudio")
 
 (define-record-type <schema-key>
   (make-schema-key name type default summary
@@ -52,7 +52,7 @@
 (define-record-type <schema>
   (make-schema local-id keys)
   schema?
-  ;; ID after "org.zrythm.Zrythm."
+  ;; ID after "org.shitstudio.Shitstudio."
   (local-id schema-local-id)
   (keys     schema-keys)
   (preferences-category
@@ -205,27 +205,27 @@ Args:
 "<?xml version=\"1.0\" encoding=\"utf-8\"?>
 <!--
 
-  Copyright (C) 2018-2022 Alexandros Theodotou <alex at zrythm dot org>
+  Copyright (C) 2018-2022 Alexandros Theodotou <alex at shitstudio dot org>
 
-  This file is part of Zrythm
+  This file is part of Shitstudio
 
-  Zrythm is free software: you can redistribute it and/or modify
+  Shitstudio is free software: you can redistribute it and/or modify
   it under the terms of the GNU Affero General Public License as published by
   the Free Software Foundation, either version 3 of the License, or
   (at your option) any later version.
 
-  Zrythm is distributed in the hope that it will be useful,
+  Shitstudio is distributed in the hope that it will be useful,
   but WITHOUT ANY WARRANTY; without even the implied warranty of
   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
   GNU Affero General Public License for more details.
 
   You should have received a copy of the GNU Affero General Public License
-  along with Zrythm.  If not, see <https://www.gnu.org/licenses/>.
+  along with Shitstudio.  If not, see <https://www.gnu.org/licenses/>.
 
 -->
 
 <schemalist
-  gettext-domain=\"zrythm\">
+  gettext-domain=\"shitstudio\">
 
 ")
 
@@ -352,7 +352,7 @@ Args:
                (make-schema-key
                  "install-dir" "s" ""
                  "Installation directory"
-                 "This is the directory Zrythm is installed in. Currently only used on Windows.")
+                 "This is the directory Shitstudio is installed in. Currently only used on Windows.")
                (make-schema-key
                  "last-project-dir" "s" ""
                  "Last project directory"
@@ -1020,7 +1020,7 @@ Args:
                  "Genre"
                  "Genre to use when exporting, if the file type supports it.")
                (make-schema-key
-                 "artist" "s" "Zrythm"
+                 "artist" "s" "Shitstudio"
                  "Artist"
                  "Artist to use when exporting, if the file type supports it.")
                (make-schema-key
@@ -1065,7 +1065,7 @@ Args:
                  "Genre"
                  "Genre to use when exporting.")
                (make-schema-key
-                 "artist" "s" "Zrythm"
+                 "artist" "s" "Shitstudio"
                  "Artist"
                  "Artist to use when exporting.")
                (make-schema-key
@@ -1203,8 +1203,8 @@ Args:
                      "info" "ai" "[0,1]"
                      "General" "Paths")
                    (make-schema-key
-                     "zrythm-dir" "s"
-                     "" "Zrythm path"
+                     "shitstudio-dir" "s"
+                     "" "Shitstudio path"
                      "Directory used to save user data in.")
                  )) ;; general/paths
                (make-schema
@@ -1275,7 +1275,7 @@ Args:
                    (make-schema-key
                      "lv2-search-paths" "as" "[]"
                      "LV2 plugins"
-                     "LV2 plugin search paths. Paths for plugins bundled with Zrythm will be appended to this list.")
+                     "LV2 plugin search paths. Paths for plugins bundled with Shitstudio will be appended to this list.")
                    (make-schema-key
                      "dssi-search-paths" "as" "[]"
                      "DSSI plugins"
@@ -1386,12 +1386,12 @@ Args:
                      "")
                    (make-schema-key
                      "css-theme" "s"
-                     "zrythm-theme.css"
+                     "shitstudio-theme.css"
                      "CSS theme"
                      "")
                    (make-schema-key
                      "icon-theme" "s"
-                     "zrythm-dark"
+                     "shitstudio-dark"
                      "Icon theme"
                      "")
                  )) ;; ui/general

@@ -1,6 +1,6 @@
 /*
- * SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  *
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -40,7 +40,7 @@
 #include "dsp/transport.h"
 #include "project.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 /**
  * Type of MIDI event.
@@ -117,7 +117,7 @@ midi_events_transform_chord_and_append (
       /* only copy events inside the current time
        * range */
       if (
-        ZRYTHM_TESTING
+        SHITSTUDIO_TESTING
         && (src_ev->time < local_offset || src_ev->time >= local_offset + nframes))
         {
           g_debug (
@@ -192,7 +192,7 @@ midi_events_append_w_filter (
       /* only copy events inside the current time
        * range */
       if (
-        ZRYTHM_TESTING
+        SHITSTUDIO_TESTING
         && (src_ev->time < local_offset || src_ev->time >= local_offset + nframes))
         {
           g_debug (
@@ -502,9 +502,9 @@ midi_events_panic_without_lock (MidiEvents * self, bool queued)
 void
 midi_events_panic (MidiEvents * self, bool queued)
 {
-  if (zrythm_app)
+  if (shitstudio_app)
     {
-      g_return_if_fail (g_thread_self () == zrythm_app->gtk_thread);
+      g_return_if_fail (g_thread_self () == shitstudio_app->gtk_thread);
     }
 
   while (zix_sem_try_wait (&self->access_sem) != ZIX_STATUS_SUCCESS)

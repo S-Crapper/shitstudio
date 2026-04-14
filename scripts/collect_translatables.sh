@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 #
-# SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 #
 # This script prints all the translatable files.
 
@@ -26,8 +26,8 @@ for path in ['inc', 'src', 'resources', 'data']:
         potfiles.write (str + '\n')
         count = count + 1
 
-potfiles.write (os.path.join ('build', 'data', 'org.zrythm.Zrythm.gschema.xml') + '\n')
-potfiles.write (os.path.join ('build', 'data', 'org.zrythm.Zrythm.appdata.xml.in'))
+potfiles.write (os.path.join ('build', 'data', 'org.shitstudio.Shitstudio.gschema.xml') + '\n')
+potfiles.write (os.path.join ('build', 'data', 'org.shitstudio.Shitstudio.appdata.xml.in'))
 
 print (
   "wrote {} entries to {}".format (

@@ -1,19 +1,19 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include <math.h>
 
 #include "actions/undo_manager.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #include <locale.h>
 
@@ -43,7 +43,7 @@ perform_create_region_action (void)
 static void
 test_perform_many_actions (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   for (int i = 0; !undo_stack_is_full (UNDO_MANAGER->undo_stack); i++)
     {
@@ -93,13 +93,13 @@ test_perform_many_actions (void)
         }
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_multi_actions (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   int       max_actions = 3;
   const int num_tracks_at_start = TRACKLIST->num_tracks;
@@ -135,13 +135,13 @@ test_multi_actions (void)
   g_assert_cmpint (UNDO_MANAGER->undo_stack->stack->top, ==, -1);
   g_assert_cmpint (UNDO_MANAGER->redo_stack->stack->top, ==, max_actions - 1);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_fill_stack (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   int max_len = UNDO_MANAGER->undo_stack->stack->max_length;
   for (int i = 0; i < max_len + 8; i++)
@@ -151,7 +151,7 @@ test_fill_stack (void)
 
   test_project_save_and_reload ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

@@ -1,6 +1,6 @@
 #!@BASH@
-# SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 set -ex
 
@@ -28,9 +28,9 @@ rm -rf "$out_file"
 for lang in $languages ; do
   mkdir -p $renderdir/$lang
   cp -R $builddir/$lang/html/* $renderdir/$lang/
-  cp $builddir/$lang/epub/Zrythm.epub $renderdir/$lang/ || true
+  cp $builddir/$lang/epub/Shitstudio.epub $renderdir/$lang/ || true
   pushd $builddir/$lang/html
-  zip -r $renderdir/$lang/Zrythm-html.zip ./* ; \
+  zip -r $renderdir/$lang/Shitstudio-html.zip ./* ; \
   popd
 done
 

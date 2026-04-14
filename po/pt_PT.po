@@ -1,16 +1,16 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the zrythm package.
+# This file is distributed under the same license as the shitstudio package.
 # ssantos <ssantos@web.de>, 2020.
 msgid ""
 msgstr ""
-"Project-Id-Version: zrythm\n"
-"Report-Msgid-Bugs-To: https://git.zrythm.org/zrythm/zrythm/issues\n"
+"Project-Id-Version: shitstudio\n"
+"Report-Msgid-Bugs-To: https://git.shitstudio.org/shitstudio/shitstudio/issues\n"
 "POT-Creation-Date: 2019-09-23 12:35+0100\n"
 "PO-Revision-Date: 2020-09-13 07:20+0000\n"
 "Last-Translator: ssantos <ssantos@web.de>\n"
 "Language-Team: Portuguese (Portugal) <https://hosted.weblate.org/projects/"
-"zrythm/zrythm/pt_PT/>\n"
+"shitstudio/shitstudio/pt_PT/>\n"
 "Language: pt_PT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -18,23 +18,23 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 4.3-dev\n"
 
-#: src/zrythm.c:286
+#: src/shitstudio.c:286
 msgid "Initializing settings"
 msgstr "A Inicializar as configurações"
 
-#: src/zrythm.c:297
+#: src/shitstudio.c:297
 msgid "Initializing audio engine"
 msgstr "A inicializar o mecanismo de áudio"
 
-#: src/zrythm.c:302
+#: src/shitstudio.c:302
 msgid "Initializing plugin manager"
 msgstr "A inicializar o gestor de plug-ins"
 
-#: src/zrythm.c:308
+#: src/shitstudio.c:308
 msgid "Setting up backend"
 msgstr "A definir \"backend\""
 
-#: src/zrythm.c:315
+#: src/shitstudio.c:315
 msgid "Loading project"
 msgstr "A carregar o projeto"
 
@@ -56,10 +56,10 @@ msgstr ""
 #: src/project.c:456
 #, c-format
 msgid ""
-"This project was created with a different version of Zrythm (%s). It may not "
+"This project was created with a different version of Shitstudio (%s). It may not "
 "work correctly."
 msgstr ""
-"Este projeto foi criado com uma versão diferente do Zrythm (%s). Este poderá "
+"Este projeto foi criado com uma versão diferente do Shitstudio (%s). Este poderá "
 "não funcionar corretamente."
 
 #: src/project.c:471
@@ -84,69 +84,69 @@ msgstr "Erro: sinal %d - Backtrace:"
 #: src/main.c:121
 #, c-format
 msgid ""
-"Zrythm has crashed. Please help us fix this by %ssubmitting a bug report%s."
+"Shitstudio has crashed. Please help us fix this by %ssubmitting a bug report%s."
 msgstr ""
-"Zrythm crachou. Por favor, ajude-nos a corrigir isto %ssubmetendo um "
+"Shitstudio crachou. Por favor, ajude-nos a corrigir isto %ssubmetendo um "
 "relatório de erros%s."
 
 #: src/main.c:173
 #, c-format
 msgid ""
-"Usage: zrythm [ OPTIONS ] [ PROJECT-NAME ]\n"
+"Usage: shitstudio [ OPTIONS ] [ PROJECT-NAME ]\n"
 "\n"
 "Options:\n"
 "  -h, --help      display this help and exit\n"
 "  -v, --version   output version information and exit\n"
 "\n"
 "Examples:\n"
-"  zrythm          run normally\n"
+"  shitstudio          run normally\n"
 "\n"
 "Write comments and bugs to https://savannah.nongnu.org/support/?"
-"group=zrythm\n"
-"Support this project at https://liberapay.com/Zrythm\n"
-"Website https://www.zrythm.org\n"
+"group=shitstudio\n"
+"Support this project at https://liberapay.com/Shitstudio\n"
+"Website https://www.shitstudio.org\n"
 msgstr ""
-"Utilização: zrythm [ OPÇÕES ] [ NOME DO PROJETO ]\n"
+"Utilização: shitstudio [ OPÇÕES ] [ NOME DO PROJETO ]\n"
 "\n"
 "Opções:\n"
 "  -h, --help      exibe esta ajuda e sai\n"
 "  -v, --version   informação da versão de destino e sai\n"
 "\n"
 "Exemplos:\n"
-"  zrythm          executar normalmente\n"
+"  shitstudio          executar normalmente\n"
 "\n"
 "Escreva comentários e envie erros em: https://savannah.nongnu.org/support/"
-"?group=zrythm\n"
-"Apoie este projeto em: https://liberapay.com/Zrythm\n"
-"Site da Web: https://www.zrythm.org/pt/\n"
+"?group=shitstudio\n"
+"Apoie este projeto em: https://liberapay.com/Shitstudio\n"
+"Site da Web: https://www.shitstudio.org/pt/\n"
 
 #: src/main.c:232
 #, c-format
 msgid ""
-"Zrythm-%s Copyright (C) 2018-2019 Alexandros Theodotou\n"
+"Shitstudio-%s Copyright (C) 2018-2019 Alexandros Theodotou\n"
 "\n"
-"Zrythm comes with ABSOLUTELY NO WARRANTY!\n"
+"Shitstudio comes with ABSOLUTELY NO WARRANTY!\n"
 "\n"
 "This is free software, and you are welcome to redistribute it\n"
 "under certain conditions. Look at the file `COPYING' within this\n"
 "distribution for details.\n"
 "\n"
 "Write comments and bugs to https://savannah.nongnu.org/support/?"
-"group=zrythm\n"
-"Support this project at https://liberapay.com/Zrythm\n"
+"group=shitstudio\n"
+"Support this project at https://liberapay.com/Shitstudio\n"
 "\n"
 msgstr ""
-"Zrythm-%s Diretos de Autor (C) 2018-2019 Alexandros Theodotou\n"
+"Shitstudio-%s Diretos de Autor (C) 2018-2019 Alexandros Theodotou\n"
 "\n"
-"Zrythm vem ABSOLUTAMENTE SEM NENHUMA GARANTIA!\n"
+"Shitstudio vem ABSOLUTAMENTE SEM NENHUMA GARANTIA!\n"
 "\n"
 "É software livre e é bem-vindo para redistribuí-lo\n"
 "sob certas condições. Leia o ficheiro `COPYING' \n"
 "dentro desta distribuição para detalhes.\n"
 "\n"
 "Escreva comentários e envie erros em: https://savannah.nongnu.org/support/"
-"?group=zrythm\n"
-"Apoie este projeto em https://liberapay.com/Zrythm\n"
+"?group=shitstudio\n"
+"Apoie este projeto em https://liberapay.com/Shitstudio\n"
 "\n"
 
 #: src/plugins/plugin_manager.c:230
@@ -312,14 +312,14 @@ msgid ""
 "1. Uncomment any locale starting with the language code <b>%s</b> in <b>/etc/"
 "locale.gen</b> (needs root privileges)\n"
 "2. Run <b>locale-gen</b> as root\n"
-"3. Restart Zrythm"
+"3. Restart Shitstudio"
 msgstr ""
 "Uma localização para o idioma que selecionou não está disponível. Por favor, "
 "ative primeiro uma utilizando os passos abaixo e tente novamente.\n"
 "1. Desselecione qualquer idioma começando com o código de idioma <b>%s</b> "
 "em <b>/etc/locale.gen</b> (precisa de privilégios de \"root\")\n"
 "2. Executar <b>locale-gen</b> como \"root\"\n"
-"3. Reiniciar o Zrythm"
+"3. Reiniciar o Shitstudio"
 
 #: src/gui/widgets/project_assistant.c:263
 #: resources/ui/create_project_dialog.ui:95 resources/ui/control.ui:45
@@ -701,8 +701,8 @@ msgid "Toggle Right Panel"
 msgstr "Alternar Painel Direito"
 
 #: src/gui/widgets/header_notebook.c:87
-msgid "About Zrythm"
-msgstr "Sobre o Zrythm"
+msgid "About Shitstudio"
+msgstr "Sobre o Shitstudio"
 
 #: src/gui/widgets/header_notebook.c:88 resources/ui/shortcuts.ui:40
 #: resources/ui/preferences.ui:27
@@ -1350,17 +1350,17 @@ msgid "expander"
 msgstr "expansor"
 
 #: resources/ui/first_run_assistant.ui:27
-msgid "Setup Zrythm"
-msgstr "Configuração do Zrythm"
+msgid "Setup Shitstudio"
+msgstr "Configuração do Shitstudio"
 
 #: resources/ui/first_run_assistant.ui:51
 msgid ""
-"Welcome to Zrythm.\n"
-" This will guide you through the basic setup of Zrythm. First, choose your "
+"Welcome to Shitstudio.\n"
+" This will guide you through the basic setup of Shitstudio. First, choose your "
 "language."
 msgstr ""
-"Bem-vindo a Zrythm.\n"
-" Isto irá guiá-lo através da configuração básica do Zrythm. Primeiro, "
+"Bem-vindo a Shitstudio.\n"
+" Isto irá guiá-lo através da configuração básica do Shitstudio. Primeiro, "
 "escolha a sua língua."
 
 #: resources/ui/first_run_assistant.ui:89 resources/ui/preferences.ui:392
@@ -1963,12 +1963,12 @@ msgstr "Conteúdo da região"
 #: resources/ui/export_midi_file_dialog.ui:116
 msgid ""
 "Select \"Base region\" to save the original region (without loops/clip-start "
-"points), or \"Full region\" to save the whole region as Zrythm would play it "
+"points), or \"Full region\" to save the whole region as Shitstudio would play it "
 "(traversing loops)."
 msgstr ""
 "Seleccione \"Região base\" para gravar a região original (sem loops/pontos "
 "de início de clipe), ou \"Região completa\" para gravar toda a região como "
-"Zrythm a reproduziria (loops transversais)."
+"Shitstudio a reproduziria (loops transversais)."
 
 #: resources/ui/export_midi_file_dialog.ui:120
 msgid "Base region"
@@ -2147,9 +2147,9 @@ msgstr "Artista"
 msgid "Genre"
 msgstr "Gênero"
 
-#: resources/ui/export_dialog.ui:108 data/zrythm.desktop.in:20
-msgid "Zrythm"
-msgstr "Zrythm"
+#: resources/ui/export_dialog.ui:108 data/shitstudio.desktop.in:20
+msgid "Shitstudio"
+msgstr "Shitstudio"
 
 #: resources/ui/export_dialog.ui:119
 msgid "Electronic"
@@ -2171,7 +2171,7 @@ msgid ""
 "\n"
 "in the directory:\n"
 "\n"
-"/home/alex/Zrythm/Projects/project1/exports/20181023"
+"/home/alex/Shitstudio/Projects/project1/exports/20181023"
 msgstr ""
 "Os seguintes ficheiros serão criados:\n"
 "\n"
@@ -2179,7 +2179,7 @@ msgstr ""
 "\n"
 "no diretório:\n"
 "\n"
-"/home/alex/Zrythm/Projects/project1/exports/20181023"
+"/home/alex/Shitstudio/Projects/project1/exports/20181023"
 
 #: resources/ui/export_dialog.ui:194
 msgid "Output Files"
@@ -2282,13 +2282,13 @@ msgid "The pan law to use"
 msgstr "A Pan law para usar"
 
 #: resources/ui/preferences.ui:239
-msgid "Zrythm path"
-msgstr "Caminho de Zrythm"
+msgid "Shitstudio path"
+msgstr "Caminho de Shitstudio"
 
 #: resources/ui/preferences.ui:250
-msgid "The global Zrythm working path for non-project related files"
+msgid "The global Shitstudio working path for non-project related files"
 msgstr ""
-"O caminho de trabalho global do Zrythm para ficheiros não relacionados a "
+"O caminho de trabalho global do Shitstudio para ficheiros não relacionados a "
 "projetos"
 
 #: resources/ui/preferences.ui:280 resources/ui/preferences.ui:313
@@ -2320,8 +2320,8 @@ msgid "Interface"
 msgstr "Interface"
 
 #: resources/ui/preferences.ui:403
-msgid "The language of the Zrythm interface"
-msgstr "O idioma da interface Zrythm"
+msgid "The language of the Shitstudio interface"
+msgstr "O idioma da interface Shitstudio"
 
 #: resources/ui/preferences.ui:420
 msgid "GUI"
@@ -2343,16 +2343,16 @@ msgstr ""
 "Definir o intervalo para gravar automaticamente os backups do projeto, em "
 "minutos. Configura-lo para 0 irá desativar a gravação automática"
 
-#: data/zrythm.desktop.in:21
+#: data/shitstudio.desktop.in:21
 msgid "Digital Audio Workstation"
 msgstr "Estação de Trabalho de Áudio Digital"
 
-#: data/zrythm.desktop.in:23
+#: data/shitstudio.desktop.in:23
 msgid "highly automated and intuitive digital audio workstation"
 msgstr ""
 "Uma estação de trabalho de áudio digital altamente automatizada e intuitiva"
 
 #. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/zrythm.desktop.in:26
-msgid "zrythm"
-msgstr "zrythm"
+#: data/shitstudio.desktop.in:26
+msgid "shitstudio"
+msgstr "shitstudio"

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notices:
@@ -50,7 +50,7 @@
  * ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifndef _WOE32
 #  include <sys/resource.h>
@@ -75,7 +75,7 @@
 #include "utils/mpmc_queue.h"
 #include "utils/objects.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #ifdef HAVE_JACK
 #  include "weak_libjack.h"
@@ -108,7 +108,7 @@ dsp_worker_thread (void * arg)
     }
 
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_start (&thread->lsp_ctx);
     }
@@ -217,7 +217,7 @@ dsp_worker_thread (void * arg)
 terminate_thread:
 
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_finish (&thread->lsp_ctx);
     }
@@ -543,8 +543,8 @@ graph_thread_new (const int id, const bool is_main, Graph * graph)
 
 dbus_fail_handling:
           if (
-            dbus_fail && is_main && ZRYTHM_HAVE_UI && !ZRYTHM_TESTING
-            && !zrythm_app->rt_priority_message_shown)
+            dbus_fail && is_main && SHITSTUDIO_HAVE_UI && !SHITSTUDIO_TESTING
+            && !shitstudio_app->rt_priority_message_shown)
             {
               char * str = g_strdup_printf (
                 _ (
@@ -556,12 +556,12 @@ dbus_fail_handling:
                   "section in the "
                   "user manual for details."),
                 PROGRAM_NAME);
-              ZrythmAppUiMessage * ui_msg =
-                zrythm_app_ui_message_new (GTK_MESSAGE_WARNING, str);
+              ShitstudioAppUiMessage * ui_msg =
+                shitstudio_app_ui_message_new (GTK_MESSAGE_WARNING, str);
               g_async_queue_push (
-                zrythm_app->project_load_message_queue, ui_msg);
+                shitstudio_app->project_load_message_queue, ui_msg);
               g_free (str);
-              zrythm_app->rt_priority_message_shown = true;
+              shitstudio_app->rt_priority_message_shown = true;
             }
         }
     }

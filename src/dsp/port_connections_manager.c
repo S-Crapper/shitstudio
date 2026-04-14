@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/port_connections_manager.h"
 #include "project.h"
@@ -7,7 +7,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/terminal.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 static void
 free_connections (void * data)
@@ -178,7 +178,7 @@ port_connections_manager_get_sources_or_dests (
   bool                           sources)
 {
   g_return_val_if_fail (self->dest_ht && self->src_ht, 0);
-  g_return_val_if_fail (ZRYTHM_APP_IS_GTK_THREAD, 0);
+  g_return_val_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD, 0);
   /* note: we look at the opposite hashtable */
   GHashTable * ht = sources ? self->dest_ht : self->src_ht;
   GPtrArray *  res = g_hash_table_lookup (ht, id);
@@ -220,7 +220,7 @@ port_connections_manager_get_unlocked_sources_or_dests (
   bool                           sources)
 {
   g_return_val_if_fail (self->dest_ht && self->src_ht, 0);
-  g_return_val_if_fail (ZRYTHM_APP_IS_GTK_THREAD, 0);
+  g_return_val_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD, 0);
   GPtrArray * res = g_hash_table_lookup (
     /* note: we look at the opposite hashtable */
     (sources ? self->dest_ht : self->src_ht), id);
@@ -318,7 +318,7 @@ port_connections_manager_ensure_connect (
   bool                     locked,
   bool                     enabled)
 {
-  g_return_val_if_fail (ZRYTHM_APP_IS_GTK_THREAD, NULL);
+  g_return_val_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD, NULL);
 
   for (int i = 0; i < self->num_connections; i++)
     {
@@ -395,7 +395,7 @@ port_connections_manager_ensure_disconnect (
   const PortIdentifier *   src,
   const PortIdentifier *   dest)
 {
-  g_return_val_if_fail (ZRYTHM_APP_IS_GTK_THREAD, NULL);
+  g_return_val_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD, NULL);
 
   for (int i = 0; i < self->num_connections; i++)
     {
@@ -421,7 +421,7 @@ port_connections_manager_ensure_disconnect_all (
   PortConnectionsManager * self,
   const PortIdentifier *   pi)
 {
-  g_return_if_fail (ZRYTHM_APP_IS_GTK_THREAD);
+  g_return_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD);
 
   for (int i = 0; i < self->num_connections; i++)
     {

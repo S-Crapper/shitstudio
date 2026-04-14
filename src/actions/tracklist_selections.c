@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/tracklist_selections.h"
 #include "dsp/audio_region.h"
@@ -26,7 +26,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -769,7 +769,7 @@ create_track (TracklistSelectionsAction * self, int idx, GError ** error)
         {
           /* create a temporary midi file */
           GError * err = NULL;
-          char *   dir = g_dir_make_tmp ("zrythm_tmp_midi_XXXXXX", &err);
+          char *   dir = g_dir_make_tmp ("shitstudio_tmp_midi_XXXXXX", &err);
           if (!dir)
             {
               g_critical ("failed creating tmpdir: %s", err->message);
@@ -830,7 +830,7 @@ create_track (TracklistSelectionsAction * self, int idx, GError ** error)
         }
 
       if (
-        pl && ZRYTHM_HAVE_UI
+        pl && SHITSTUDIO_HAVE_UI
         && g_settings_get_boolean (S_P_PLUGINS_UIS, "open-on-instantiate"))
         {
           pl->visible = 1;
@@ -1787,7 +1787,7 @@ do_or_undo (TracklistSelectionsAction * self, bool _do, GError ** error)
       break;
     }
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       for (int i = 0; i < TRACKLIST->num_tracks; i++)
         {

@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 plugin_srcs = files ([
   'cached_plugin_descriptors.c',
@@ -15,4 +15,4 @@ plugin_srcs = files ([
   'plugin_preset.c',
   ])
 
-zrythm_srcs += plugin_srcs
+shitstudio_srcs += plugin_srcs

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <inttypes.h>
 
@@ -25,7 +25,7 @@
 #include "utils/mpmc_queue.h"
 #include "utils/object_pool.h"
 #include "utils/objects.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -921,7 +921,7 @@ handle_audio_event (RecordingManager * self, RecordingEvent * ev)
    * write */
   gint64 cur_time = g_get_monotonic_time ();
   gint64 nano_sec_to_wait = 2 * 1000 * 1000;
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       nano_sec_to_wait = 20 * 1000;
     }
@@ -1087,7 +1087,7 @@ handle_automation_event (RecordingManager * self, RecordingEvent * ev)
   Port *            port = port_find_from_identifier (&at->port_id);
   float             value = port_get_control_value (port, false);
   float             normalized_value = port_get_control_value (port, true);
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       math_assert_nonnann (value);
       math_assert_nonnann (normalized_value);
@@ -1493,7 +1493,7 @@ recording_manager_new (void)
 
   self->pending_aps = g_ptr_array_new ();
 
-  const size_t max_events = ZRYTHM_TESTING ? 400 : 10000;
+  const size_t max_events = SHITSTUDIO_TESTING ? 400 : 10000;
   self->event_obj_pool = object_pool_new (
     (ObjectCreatorFunc) recording_event_new,
     (ObjectFreeFunc) recording_event_free, (int) max_events);

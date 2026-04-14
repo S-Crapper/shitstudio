@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 #include "gui/widgets/log_viewer.h"
@@ -10,7 +10,7 @@
 #include "utils/log.h"
 #include "utils/resources.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -83,5 +83,5 @@ log_viewer_widget_init (LogViewerWidget * self)
   gtk_widget_init_template (GTK_WIDGET (self));
 
   gtk_window_set_title (GTK_WINDOW (self), _ ("Log Viewer"));
-  gtk_window_set_icon_name (GTK_WINDOW (self), "zrythm");
+  gtk_window_set_icon_name (GTK_WINDOW (self), "shitstudio");
 }

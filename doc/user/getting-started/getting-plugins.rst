@@ -1,9 +1,9 @@
-.. SPDX-FileCopyrightText: © 2019-2020, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2020, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
-.. sectionauthor:: Alexandros Theodotou <alex@zrythm.org>
+.. sectionauthor:: Alexandros Theodotou <alex@shitstudio.org>
 
 Getting Plugins, Instruments and Samples
 ========================================
@@ -11,7 +11,7 @@ Getting Plugins, Instruments and Samples
 Plugins
 -------
 
-Zrythm ships with a few bundled plugins to help users
+Shitstudio ships with a few bundled plugins to help users
 get started, but users can also download and
 install their own plugins that suit their
 preferences.

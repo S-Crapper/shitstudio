@@ -1,8 +1,8 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2024 Miró Allard <miro.allard@pm.me>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/engine.h"
@@ -30,7 +30,7 @@
 #include "utils/resources.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -252,7 +252,7 @@ on_plugin_row_activated (
   sprintf (tmp, "%p", descr);
   GVariant * variant = g_variant_new_string (tmp);
   g_action_group_activate_action (
-    G_ACTION_GROUP (zrythm_app), "plugin-browser-add-to-project", variant);
+    G_ACTION_GROUP (shitstudio_app), "plugin-browser-add-to-project", variant);
 }
 
 /**

@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
- * SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
  */
 
 #include "dsp/control_room.h"
@@ -11,7 +11,7 @@
 #include "settings/settings.h"
 #include "utils/flags.h"
 #include "utils/objects.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 static void
 init_common (ControlRoom * self)
@@ -20,7 +20,7 @@ init_common (ControlRoom * self)
 
   /* set the monitor volume */
   float amp =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? 1.f
       : (float) g_settings_get_double (S_MONITOR, "monitor-vol");
   fader_set_amp (self->monitor_fader, amp);
@@ -30,16 +30,16 @@ init_common (ControlRoom * self)
   /* init listen/mute/dim faders */
   self->mute_fader = fader_new (FADER_TYPE_GENERIC, false, NULL, self, NULL);
   amp =
-    ZRYTHM_TESTING ? 0.f : (float) g_settings_get_double (S_MONITOR, "mute-vol");
+    SHITSTUDIO_TESTING ? 0.f : (float) g_settings_get_double (S_MONITOR, "mute-vol");
   self->mute_fader->amp->deff =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? 0.f
       : (float) settings_get_default_value_double (
-          GSETTINGS_ZRYTHM_PREFIX ".monitor", "mute-vol");
-  if (!ZRYTHM_TESTING)
+          GSETTINGS_SHITSTUDIO_PREFIX ".monitor", "mute-vol");
+  if (!SHITSTUDIO_TESTING)
     {
       settings_get_range_double (
-        GSETTINGS_ZRYTHM_PREFIX ".monitor", "mute-vol", &lower, &upper);
+        GSETTINGS_SHITSTUDIO_PREFIX ".monitor", "mute-vol", &lower, &upper);
       self->mute_fader->amp->minf = (float) lower;
       self->mute_fader->amp->maxf = (float) upper;
     }
@@ -47,33 +47,33 @@ init_common (ControlRoom * self)
 
   self->listen_fader = fader_new (FADER_TYPE_GENERIC, false, NULL, self, NULL);
   amp =
-    ZRYTHM_TESTING ? 1.f : (float) g_settings_get_double (S_MONITOR, "listen-vol");
+    SHITSTUDIO_TESTING ? 1.f : (float) g_settings_get_double (S_MONITOR, "listen-vol");
   self->listen_fader->amp->deff =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? 1.f
       : (float) settings_get_default_value_double (
-          GSETTINGS_ZRYTHM_PREFIX ".monitor", "listen-vol");
+          GSETTINGS_SHITSTUDIO_PREFIX ".monitor", "listen-vol");
   fader_set_amp (self->listen_fader, amp);
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
       settings_get_range_double (
-        GSETTINGS_ZRYTHM_PREFIX ".monitor", "listen-vol", &lower, &upper);
+        GSETTINGS_SHITSTUDIO_PREFIX ".monitor", "listen-vol", &lower, &upper);
       self->listen_fader->amp->minf = (float) lower;
       self->listen_fader->amp->maxf = (float) upper;
     }
 
   self->dim_fader = fader_new (FADER_TYPE_GENERIC, false, NULL, self, NULL);
   amp =
-    ZRYTHM_TESTING ? 0.1f : (float) g_settings_get_double (S_MONITOR, "dim-vol");
+    SHITSTUDIO_TESTING ? 0.1f : (float) g_settings_get_double (S_MONITOR, "dim-vol");
   self->dim_fader->amp->deff =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? 0.1f
       : (float) settings_get_default_value_double (
-          GSETTINGS_ZRYTHM_PREFIX ".monitor", "dim-vol");
-  if (!ZRYTHM_TESTING)
+          GSETTINGS_SHITSTUDIO_PREFIX ".monitor", "dim-vol");
+  if (!SHITSTUDIO_TESTING)
     {
       settings_get_range_double (
-        GSETTINGS_ZRYTHM_PREFIX ".monitor", "dim-vol", &lower, &upper);
+        GSETTINGS_SHITSTUDIO_PREFIX ".monitor", "dim-vol", &lower, &upper);
       self->dim_fader->amp->minf = (float) lower;
       self->dim_fader->amp->maxf = (float) upper;
     }
@@ -81,13 +81,13 @@ init_common (ControlRoom * self)
 
   fader_set_mono_compat_enabled (
     self->monitor_fader,
-    ZRYTHM_TESTING ? false : g_settings_get_boolean (S_MONITOR, "mono"),
+    SHITSTUDIO_TESTING ? false : g_settings_get_boolean (S_MONITOR, "mono"),
     F_NO_PUBLISH_EVENTS);
 
   self->dim_output =
-    ZRYTHM_TESTING ? false : g_settings_get_boolean (S_MONITOR, "dim-output");
+    SHITSTUDIO_TESTING ? false : g_settings_get_boolean (S_MONITOR, "dim-output");
   bool mute =
-    ZRYTHM_TESTING ? false : g_settings_get_boolean (S_MONITOR, "mute");
+    SHITSTUDIO_TESTING ? false : g_settings_get_boolean (S_MONITOR, "mute");
   self->monitor_fader->mute->control = mute ? 1.f : 0.f;
 }
 

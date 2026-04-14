@@ -1,13 +1,13 @@
-// SPDX-FileCopyrightText: © 2023-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "gui/widgets/dialogs/ask_to_check_for_updates_dialog.h"
 #include "gui/widgets/main_window.h"
 #include "settings/settings.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -20,7 +20,7 @@ response_cb (AdwAlertDialog * self, gchar * response, gpointer user_data)
 
   if (is_yes)
     {
-      zrythm_app_check_for_updates (zrythm_app);
+      shitstudio_app_check_for_updates (shitstudio_app);
     }
 }
 

@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 audio_srcs = files([
   'audio_function.c',
@@ -101,13 +101,13 @@ subdir ('vamp-ports')
 
 # optimized audio
 optimized_audio_lib = static_library (
-  'zrythm-optimized-audio-lib',
+  'shitstudio-optimized-audio-lib',
   sources: [
     'curve.c',
     'kmeter_dsp.c',
     'peak_dsp.c',
     ],
-  dependencies: zrythm_deps,
+  dependencies: shitstudio_deps,
   include_directories: all_inc,
   c_args: [
     common_cflags, strict_cflags, '-O3',
@@ -116,4 +116,4 @@ optimized_audio_lib = static_library (
     ],
   )
 
-zrythm_srcs += audio_srcs
+shitstudio_srcs += audio_srcs

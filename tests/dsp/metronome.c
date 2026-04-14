@@ -1,19 +1,19 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/metronome.h"
 #include "dsp/position.h"
 #include "dsp/sample_processor.h"
 #include "utils/math.h"
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_find_and_queue_metronome (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* this catches a bug where if the ticks were 0
    * but sub_tick was not, invalid offsets would
@@ -30,7 +30,7 @@ test_find_and_queue_metronome (void)
   }
 
   /*
-   * from https://redmine.zrythm.org/issues/1824
+   * from https://redmine.shitstudio.org/issues/1824
    *
    * Cause: start_pos wraps remaining frames from
    * current loop to next loop. Every fourth loop,
@@ -135,7 +135,7 @@ test_find_and_queue_metronome (void)
       g_assert_cmpuint (sp->start_offset, ==, 0);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

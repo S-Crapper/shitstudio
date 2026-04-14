@@ -1,9 +1,9 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2020-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_CARLA
 
@@ -17,7 +17,7 @@
 #  include "utils/objects.h"
 #  include "utils/string.h"
 #  include "utils/system.h"
-#  include "zrythm.h"
+#  include "shitstudio.h"
 
 #  include <CarlaBackend.h>
 
@@ -35,18 +35,18 @@ z_carla_discovery_get_discovery_path (PluginArchitecture arch)
   );
   strcat (carla_discovery_filename, BIN_SUFFIX);
   char * carla_discovery;
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       carla_discovery =
         g_build_filename (CARLA_BINARIES_DIR, carla_discovery_filename, NULL);
     }
   else
     {
-      char * zrythm_libdir = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_ZRYTHM_LIBDIR);
-      g_debug ("using zrythm_libdir: %s", zrythm_libdir);
+      char * shitstudio_libdir = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_SHITSTUDIO_LIBDIR);
+      g_debug ("using shitstudio_libdir: %s", shitstudio_libdir);
       carla_discovery = g_build_filename (
-        zrythm_libdir, "carla", carla_discovery_filename, NULL);
-      g_free (zrythm_libdir);
+        shitstudio_libdir, "carla", carla_discovery_filename, NULL);
+      g_free (shitstudio_libdir);
     }
   g_return_val_if_fail (file_exists (carla_discovery), NULL);
 

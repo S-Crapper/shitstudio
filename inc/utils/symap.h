@@ -30,7 +30,7 @@
 
 #include <stdint.h>
 
-#define ZSYMAP (ZRYTHM->symap)
+#define ZSYMAP (SHITSTUDIO->symap)
 
 typedef struct Symap
 {

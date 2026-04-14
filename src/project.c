@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <sys/stat.h>
 
@@ -61,8 +61,8 @@
 #include "utils/progress_info.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -597,7 +597,7 @@ project_autosave_cb (void * data)
     }
 
   /* skip if any modal window is open */
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       GListModel * toplevels = gtk_window_get_toplevels ();
       guint        num_toplevels = g_list_model_get_n_items (toplevels);
@@ -709,19 +709,19 @@ project_init_common (Project * self)
  * Creates an empty project object.
  */
 Project *
-project_new (Zrythm * _zrythm)
+project_new (Shitstudio * _shitstudio)
 {
   g_message ("%s: Creating...", __func__);
 
   Project * self = object_new (Project);
   /*self->schema_version = PROJECT_SCHEMA_VERSION;*/
 
-  if (_zrythm)
+  if (_shitstudio)
     {
-      _zrythm->project = self;
+      _shitstudio->project = self;
     }
 
-  self->version = zrythm_get_version (0);
+  self->version = shitstudio_get_version (0);
   self->clip_editor = clip_editor_new ();
   self->timeline = timeline_new ();
   self->snap_grid_timeline = snap_grid_new ();
@@ -834,22 +834,22 @@ project_idle_saved_cb (ProjectSaveData * data)
   if (data->is_backup)
     {
       g_message (_ ("Backup saved."));
-      if (ZRYTHM_HAVE_UI)
+      if (SHITSTUDIO_HAVE_UI)
         {
           ui_show_notification (_ ("Backup saved."));
         }
     }
   else
     {
-      if (!ZRYTHM_TESTING)
+      if (!SHITSTUDIO_TESTING)
         {
-          zrythm_add_to_recent_projects (ZRYTHM, data->project_file_path);
+          shitstudio_add_to_recent_projects (SHITSTUDIO, data->project_file_path);
         }
       if (data->show_notification)
         ui_show_notification (_ ("Project saved."));
     }
 
-  if (ZRYTHM_HAVE_UI && PROJECT->loaded && MAIN_WINDOW)
+  if (SHITSTUDIO_HAVE_UI && PROJECT->loaded && MAIN_WINDOW)
     {
       EVENTS_PUSH (ET_PROJECT_SAVED, PROJECT);
     }
@@ -881,7 +881,7 @@ cleanup_plugin_state_dirs (ProjectSaveData * data)
    * the rest
    *
    * that said, there is still an issue
-   * (see https://todo.sr.ht/~alextee/zrythm-bug/1047)
+   * (see https://todo.sr.ht/~alextee/shitstudio-bug/1047)
    * so just don't delete any plugins in either the clone
    * or the current/main project
    * */
@@ -1012,7 +1012,7 @@ project_save (
 
   /* set the project version */
   g_free_and_null (self->version);
-  self->version = zrythm_get_version (false);
+  self->version = shitstudio_get_version (false);
 
   /* if backup, get next available backup dir */
   if (is_backup)
@@ -1092,7 +1092,7 @@ project_save (
         data);
 
       /* TODO: show progress dialog */
-      if (ZRYTHM_HAVE_UI && false)
+      if (SHITSTUDIO_HAVE_UI && false)
         {
           g_idle_add ((GSourceFunc) project_idle_saved_cb, data);
 
@@ -1124,7 +1124,7 @@ project_save (
     g_free (finished_file_path);
   }
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     tracklist_validate (self->tracklist);
 
   UndoableAction * last_action =
@@ -1167,7 +1167,7 @@ project_has_unsaved_changes (const Project * self)
 Project *
 project_clone (const Project * src, bool for_backup, GError ** error)
 {
-  g_return_val_if_fail (ZRYTHM_APP_IS_GTK_THREAD, NULL);
+  g_return_val_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD, NULL);
   g_message ("cloning project...");
 
   Project * self = object_new (Project);

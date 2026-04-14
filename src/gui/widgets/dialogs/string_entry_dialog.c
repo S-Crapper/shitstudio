@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/arranger_selections.h"
 #include "dsp/marker.h"
@@ -12,7 +12,7 @@
 #include "utils/gtk.h"
 #include "utils/objects.h"
 #include "utils/resources.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -56,7 +56,7 @@ string_entry_dialog_widget_new (
   GenericStringSetter setter)
 {
   StringEntryDialogWidget * self = g_object_new (
-    STRING_ENTRY_DIALOG_WIDGET_TYPE, "icon-name", "zrythm", "heading", label,
+    STRING_ENTRY_DIALOG_WIDGET_TYPE, "icon-name", "shitstudio", "heading", label,
     NULL);
 
   self->obj = obj;

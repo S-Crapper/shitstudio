@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __PLUGINS_BASE_PLUGIN_H__
 #define __PLUGINS_BASE_PLUGIN_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "dsp/port.h"
 #include "plugins/plugin_descriptor.h"
@@ -43,8 +43,8 @@ typedef struct _WrappedObjectWithChangeSignal WrappedObjectWithChangeSignal;
 #define IS_PLUGIN(x) (((Plugin *) x)->magic == PLUGIN_MAGIC)
 #define IS_PLUGIN_AND_NONNULL(x) (x && IS_PLUGIN (x))
 
-#define PLUGIN_DEFAULT_BANK_URI "https://lv2.zrythm.org#default-bank"
-#define PLUGIN_INIT_PRESET_URI "https://lv2.zrythm.org#init-preset"
+#define PLUGIN_DEFAULT_BANK_URI "https://lv2.shitstudio.org#default-bank"
+#define PLUGIN_INIT_PRESET_URI "https://lv2.shitstudio.org#init-preset"
 
 /**
  * Plugin UI refresh rate limits.

@@ -1,12 +1,12 @@
-.. SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Project Structure
 =================
 
-In Zrythm, work is saved inside
+In Shitstudio, work is saved inside
 :term:`projects <Project>`.
 Projects consist of a directory with a project
 file describing the project along with additional
@@ -25,7 +25,7 @@ parent project are considered backups of the
 parent project.
 
 .. hint::
-  Zrythm will keep backups automatically by default
+  Shitstudio will keep backups automatically by default
   during autosave.
   You can change the autosave interval or turn it off
   in the
@@ -36,7 +36,7 @@ Project Directory
 
 .. code-block:: tree
 
-    ~/zrythm/Projects/myproject # Project directory
+    ~/shitstudio/Projects/myproject # Project directory
     ├── backups # Project backups
     │   ├── myproject.bak
     │   │   ├── exports
@@ -106,11 +106,11 @@ Project Directory
 
 Project File Format
 -------------------
-Zrythm project files (``project.zpj``) are
+Shitstudio project files (``project.zpj``) are
 `zstd <https://facebook.github.io/zstd/>`_-compressed
 `JSON <https://www.json.org/>`_ files (the project file
 `MIME type <https://en.wikipedia.org/wiki/MIME>`_
-``x-zrythm-project`` is an alias of ``application/zstd``).
+``x-shitstudio-project`` is an alias of ``application/zstd``).
 
 Project files can be converted to JSON using:
 
@@ -121,7 +121,7 @@ Project files can be converted to JSON using:
 Audio Pool
 ----------
 The audio pool (:file:`pool` directory) contains all
-audio files currently used by the project. Zrythm
+audio files currently used by the project. Shitstudio
 will automatically delete unused files during save.
 
 .. note:: These files will be copied to backups as
@@ -131,5 +131,5 @@ Project Compatibility
 ---------------------
 
 Project format is not expected to change in a breaking way. When we make
-changes to the project format, Zrythm will auto-convert old projects to the
+changes to the project format, Shitstudio will auto-convert old projects to the
 new format.

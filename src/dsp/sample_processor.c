@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/audio_region.h"
 #include "dsp/engine.h"
@@ -34,7 +34,7 @@ init_common (SampleProcessor * self)
   self->midi_events = midi_events_new ();
   zix_sem_init (&self->rebuilding_sem, 1);
 
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
       char * setting_yaml =
         g_settings_get_string (S_UI_FILE_BROWSER, "instrument");

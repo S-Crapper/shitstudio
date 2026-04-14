@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -25,7 +25,7 @@
   ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <math.h>
 
@@ -47,8 +47,8 @@
 #include "utils/math.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -270,7 +270,7 @@ plugin_gtk_create_window (Plugin * plugin)
   /* create window */
   plugin->window = GTK_WINDOW (gtk_window_new ());
   plugin_gtk_set_window_title (plugin, plugin->window);
-  gtk_window_set_icon_name (plugin->window, "zrythm");
+  gtk_window_set_icon_name (plugin->window, "shitstudio");
   /*gtk_window_set_role (*/
   /*plugin->window, "plugin_ui");*/
 
@@ -889,7 +889,7 @@ plugin_gtk_open_generic_ui (Plugin * plugin, bool fire_events)
 int
 plugin_gtk_close_ui (Plugin * pl)
 {
-  g_return_val_if_fail (ZRYTHM_HAVE_UI, -1);
+  g_return_val_if_fail (SHITSTUDIO_HAVE_UI, -1);
 
   if (pl->update_ui_source_id)
     {

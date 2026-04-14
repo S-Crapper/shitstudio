@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/exporter.h"
@@ -11,12 +11,12 @@
 #include "utils/math.h"
 #include "utils/objects.h"
 #include "utils/progress_info.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "helpers/plugin_manager.h"
-#include "helpers/zrythm.h"
+#include "helpers/shitstudio.h"
 
 #include <sndfile.h>
 
@@ -35,7 +35,7 @@ print_progress_and_sleep (ProgressInfo * info)
 static void
 test_export_wav (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char *          filepath = g_build_filename (TESTS_SRCDIR, "test.wav", NULL);
   SupportedFile * file = supported_file_new_from_path (filepath);
@@ -113,14 +113,14 @@ test_export_wav (void)
 
   g_free (filepath);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 bounce_region (bool with_bpm_automation)
 {
 #ifdef HAVE_GEONKICK
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos, end_pos;
   position_set_to_bar (&pos, 2);
@@ -197,7 +197,7 @@ bounce_region (bool with_bpm_automation)
 
   export_settings_free (settings);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -223,7 +223,7 @@ static void
 test_mixdown_midi_routed_to_instrument_track (void)
 {
 #ifdef HAVE_GEONKICK
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create the instrument track */
   test_plugin_manager_create_tracks_from_plugin (
@@ -279,7 +279,7 @@ test_mixdown_midi_routed_to_instrument_track (void)
       export_settings_free (settings);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -287,7 +287,7 @@ static void
 test_bounce_region_with_first_note (void)
 {
 #ifdef HAVE_HELM
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos, end_pos;
   position_set_to_bar (&pos, 2);
@@ -372,7 +372,7 @@ test_bounce_region_with_first_note (void)
       export_settings_free (settings);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -382,7 +382,7 @@ _test_bounce_midi_track_routed_to_instrument_track (
   bool       with_parents)
 {
 #ifdef HAVE_GEONKICK
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create the instrument track */
   test_plugin_manager_create_tracks_from_plugin (
@@ -451,7 +451,7 @@ _test_bounce_midi_track_routed_to_instrument_track (
 
   export_settings_free (settings);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -469,7 +469,7 @@ _test_bounce_instrument_track (BounceStep bounce_step, bool with_parents)
 {
   g_message ("=== Bounce instrument track start ===");
 #if defined(HAVE_GEONKICK) && defined(HAVE_MVERB)
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create the instrument track */
   test_plugin_manager_create_tracks_from_plugin (
@@ -639,7 +639,7 @@ _test_bounce_instrument_track (BounceStep bounce_step, bool with_parents)
   g_assert_cmppos (&start_marker_obj->pos, &bounce_r_obj->pos);
   g_assert_cmppos (&end_marker_obj->pos, &bounce_r_obj->end_pos);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
   g_message ("=== Bounce instrument track end ===");
 }
@@ -656,7 +656,7 @@ test_bounce_instrument_track (void)
 static void
 test_bounce_with_note_at_start (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create the instrument track */
   test_plugin_manager_create_tracks_from_plugin (
@@ -716,7 +716,7 @@ static void
 test_chord_routed_to_instrument (void)
 {
 #ifdef HAVE_GEONKICK
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create the instrument track */
   test_plugin_manager_create_tracks_from_plugin (
@@ -789,7 +789,7 @@ test_chord_routed_to_instrument (void)
       export_settings_free (settings);
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -799,7 +799,7 @@ test_chord_routed_to_instrument (void)
 static void
 test_export_send (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create an audio track */
   char *          filepath = g_build_filename (TESTS_SRCDIR, "test.wav", NULL);
@@ -887,13 +887,13 @@ test_export_send (void)
         }
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_mixdown_midi (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create a MIDI track with 2 adjacent regions
    * with 1 MIDI note each */
@@ -989,13 +989,13 @@ test_mixdown_midi (void)
 
   export_settings_free (settings);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_export_midi_range (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* create a MIDI track with 1 region with 1 MIDI note */
   Track * track = track_create_empty_with_action (TRACK_TYPE_MIDI, NULL);
@@ -1060,7 +1060,7 @@ test_export_midi_range (void)
 
   export_settings_free (settings);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

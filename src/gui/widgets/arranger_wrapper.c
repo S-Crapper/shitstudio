@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #include "gui/widgets/arranger.h"
@@ -14,7 +14,7 @@
 #include "gui/widgets/midi_editor_space.h"
 #include "gui/widgets/timeline_panel.h"
 #include "gui/widgets/tracklist.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <gtk/gtk.h>
 

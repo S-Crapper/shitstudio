@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: © 2024 Miró Allard <miro.allard@pm.me>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /* -*- Mode: C; indent-tabs-mode: nil; c-basic-offset: 2 -*- */
 

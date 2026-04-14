@@ -1,21 +1,21 @@
-# SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 scripts_conf = {
   'SCRIPTS_DIR': meson.current_build_dir (),
   'MESON_BUILD_ROOT': meson_build_root,
   'MESON_SOURCE_ROOT': meson_src_root,
-  'HOMEPAGE_URL': 'https://www.zrythm.org/en/index.html',
-  'DONATION_URL': 'https://www.zrythm.org/en/community.html#donate',
+  'HOMEPAGE_URL': 'https://www.shitstudio.org/en/index.html',
+  'DONATION_URL': 'https://www.shitstudio.org/en/community.html#donate',
   'MAIN_REPO_URL': main_repo_url,
   'BUG_REPORT_URL': issue_tracker_url,
   'CHATROOM_URL': chatroom_url,
   'FAQ_URL': faq_url,
   'USER_MANUAL_URL': user_manual_url,
-  'TRANSLATE_URL': 'https://hosted.weblate.org/engage/zrythm/',
-  'CONTACT_URL': 'https://www.zrythm.org/en/community.html#contact',
-  'MAIN_SCREENSHOT_URL': 'https://www.zrythm.org/static/images/screenshots/screenshot-20240208.png',
-  'RELEASE_TAG_BASE_URL': 'https://gitlab.zrythm.org/zrythm/zrythm/-/tags/'
+  'TRANSLATE_URL': 'https://hosted.weblate.org/engage/shitstudio/',
+  'CONTACT_URL': 'https://www.shitstudio.org/en/community.html#contact',
+  'MAIN_SCREENSHOT_URL': 'https://www.shitstudio.org/static/images/screenshots/screenshot-20240208.png',
+  'RELEASE_TAG_BASE_URL': 'https://gitlab.shitstudio.org/shitstudio/shitstudio/-/tags/'
   }
 if os_windows
   scripts_conf += { 'GUILE': 'guile' }

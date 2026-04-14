@@ -11,7 +11,7 @@ corresponding .blp file and regenerate this file with blueprint-compiler.
     <property name="decorated">false</property>
     <property name="use-header-bar">0</property>
     <property name="modal">true</property>
-    <property name="icon-name">zrythm</property>
+    <property name="icon-name">shitstudio</property>
     <child internal-child="content_area">
       <object class="GtkBox">
         <property name="orientation">1</property>

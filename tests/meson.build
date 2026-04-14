@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 if get_option ('tests')
 
@@ -24,16 +24,16 @@ if get_option ('tests')
     '$GUILE_LOAD_PATH:' + meson.current_build_dir ())
   test_env.set ('G_DEBUG', 'gc-friendly')
   test_env.set ('MALLOC_CHECK_', '3')
-  test_env.set ('VST_PATH', '/tmp/zrythm_vst')
-  test_env.set ('VST3_PATH', '/tmp/zrythm_vst3')
-  test_env.set ('LADSPA_PATH', '/tmp/zrythm_ladspa')
-  test_env.set ('DSSI_PATH', '/tmp/zrythm_dssi')
-  test_env.set ('CLAP_PATH', '/tmp/zrythm_clap')
-  test_env.set ('ZRYTHM_DEBUG', '1')
+  test_env.set ('VST_PATH', '/tmp/shitstudio_vst')
+  test_env.set ('VST3_PATH', '/tmp/shitstudio_vst3')
+  test_env.set ('LADSPA_PATH', '/tmp/shitstudio_ladspa')
+  test_env.set ('DSSI_PATH', '/tmp/shitstudio_dssi')
+  test_env.set ('CLAP_PATH', '/tmp/shitstudio_clap')
+  test_env.set ('SHITSTUDIO_DEBUG', '1')
   test_env.set ('Z_CURL_TIMEOUT', '10')
-  test_env.set ('G_MESSAGES_DEBUG', 'zrythm')
-  test_env.set ('ZRYTHM_DSP_THREADS', '4')
-  test_env.set ('PIPEWIRE_RUNTIME_DIR', '/tmp/zrythm-pipewire')
+  test_env.set ('G_MESSAGES_DEBUG', 'shitstudio')
+  test_env.set ('SHITSTUDIO_DSP_THREADS', '4')
+  test_env.set ('PIPEWIRE_RUNTIME_DIR', '/tmp/shitstudio-pipewire')
   test_env.set ('PIPEWIRE_DEBUG', '3')
   test_env.set ('ASAN_OPTIONS', 'detect_leaks=0:verify_asan_link_order=0')
   #test_env.set ('LSAN_OPTIONS', 'suppressions=' + meson_src_root / 'subprojects/gtk4/lsan.supp')
@@ -49,7 +49,7 @@ if get_option ('tests')
     'MIDILIB_TEST_MIDI_FILES_PATH',
     meson_src_root / 'ext/midilib/MIDIFiles')
   test_config.set_quoted (
-    'PIPEWIRE_SERVER_NAME', 'zrythm-pipewire-0')
+    'PIPEWIRE_SERVER_NAME', 'shitstudio-pipewire-0')
   test_config.set ('HAVE_PIPEWIRE', pipewire_bin.found ())
   test_config.set_quoted ('PIPEWIRE_BIN', pipewire_bin.full_path ())
   test_config.set_quoted (
@@ -207,7 +207,7 @@ if get_option ('tests')
   endforeach
 
   test_config_h = configure_file (
-    output: 'zrythm-test-config.h',
+    output: 'shitstudio-test-config.h',
     configuration: test_config,
     )
 
@@ -276,8 +276,8 @@ if get_option ('tests')
     'utils/string': { 'parallel': true },
     'utils/ui': { 'parallel': true },
     'utils/yaml': { 'parallel': true },
-    'zrythm_app': { 'parallel': true },
-    'zrythm': { 'parallel': true },
+    'shitstudio_app': { 'parallel': true },
+    'shitstudio': { 'parallel': true },
     }
 
   if os_gnu or os_darwin
@@ -325,9 +325,9 @@ if get_option ('tests')
   test_link_libs = []
   if os_windows
     # tests fail to link otherwise
-    test_link_libs += zrythm_lib.get_static_lib ()
+    test_link_libs += shitstudio_lib.get_static_lib ()
   else
-    test_link_libs += zrythm_lib.get_shared_lib ()
+    test_link_libs += shitstudio_lib.get_shared_lib ()
   endif
 
   foreach name, info : tests
@@ -370,7 +370,7 @@ if get_option ('tests')
           test_c_args,
           ],
         dependencies: [
-          zrythm_deps,
+          shitstudio_deps,
           ],
         export_dynamic: false,
         link_with: test_link_libs,

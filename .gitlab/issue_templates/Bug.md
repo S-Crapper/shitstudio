@@ -30,11 +30,11 @@ submitting your own.
 
 ## Version information
 <!--
-  Click Help -> About Zrythm to view version information.
+  Click Help -> About Shitstudio to view version information.
 
-  Alternatively, post the output of `zrythm_launch --version`.
+  Alternatively, post the output of `shitstudio_launch --version`.
 
-  Please mention where you obtained Zrythm (did you use our
+  Please mention where you obtained Shitstudio (did you use our
   installers, did you build it yourself, or did you obtain it
   from your distribution?)
 -->
@@ -44,6 +44,6 @@ submitting your own.
  - Screenshots and/or screen recordings
  - Warnings or message printed on the terminal, or the last 100 lines of the log file
  - Backtrace, if available
- - Debug information foud in Help -> About Zrythm -> Troubleshooting -> Debugging information
+ - Debug information foud in Help -> About Shitstudio -> Troubleshooting -> Debugging information
 -->
 

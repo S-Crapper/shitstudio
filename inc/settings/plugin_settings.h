@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __SETTINGS_PLUGIN_SETTINGS_H__
 #define __SETTINGS_PLUGIN_SETTINGS_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 

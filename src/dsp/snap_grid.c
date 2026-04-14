@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/engine.h"
 #include "dsp/snap_grid.h"
@@ -20,7 +20,7 @@
 #include "utils/arrays.h"
 #include "utils/mem.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -97,7 +97,7 @@ snap_grid_get_snap_ticks (const SnapGrid * self)
 {
   if (self->snap_adaptive)
     {
-      if (!ZRYTHM_HAVE_UI || ZRYTHM_TESTING)
+      if (!SHITSTUDIO_HAVE_UI || SHITSTUDIO_TESTING)
         {
           g_critical ("can only be used with UI");
           return -1;

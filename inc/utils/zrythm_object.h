@@ -1,11 +1,11 @@
 /*
- * SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
-#ifndef __UTILS_ZRYTHM_OBJECT_H__
-#define __UTILS_ZRYTHM_OBJECT_H__
+#ifndef __UTILS_SHITSTUDIO_OBJECT_H__
+#define __UTILS_SHITSTUDIO_OBJECT_H__
 
 /**
  * @addtogroup utils
@@ -13,26 +13,26 @@
  * @{
  */
 
-#define ZRYTHM_OBJECT_MAGIC 4111481
-#define IS_ZRYTHM_OBJECT(_p) \
-  ((_p) && ((ZrythmObject *) (_p))->magic == ZRYTHM_OBJECT_MAGIC)
+#define SHITSTUDIO_OBJECT_MAGIC 4111481
+#define IS_SHITSTUDIO_OBJECT(_p) \
+  ((_p) && ((ShitstudioObject *) (_p))->magic == SHITSTUDIO_OBJECT_MAGIC)
 
 /**
  * Base object for debugging.
  */
-typedef struct ZrythmObject
+typedef struct ShitstudioObject
 {
   const char * file;
   const char * func;
   int          line;
   int          magic;
-} ZrythmObject;
+} ShitstudioObject;
 
-#define zrythm_object_init(x) \
-  ((ZrythmObject *) x)->file = __FILE__; \
-  ((ZrythmObject *) x)->func = __func__; \
-  ((ZrythmObject *) x)->line = __LINE__; \
-  ((ZrythmObject *) x)->magic = ZRYTHM_OBJECT_MAGIC
+#define shitstudio_object_init(x) \
+  ((ShitstudioObject *) x)->file = __FILE__; \
+  ((ShitstudioObject *) x)->func = __func__; \
+  ((ShitstudioObject *) x)->line = __LINE__; \
+  ((ShitstudioObject *) x)->magic = SHITSTUDIO_OBJECT_MAGIC
 
 /**
  * @}

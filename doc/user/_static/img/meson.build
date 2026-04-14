@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 c = run_command ([
   'find', '.', '(',
@@ -17,7 +17,7 @@ endforeach
 
 c = run_command ([
   'find',
-  meson_src_root / 'data/icon-themes/zrythm-dark/scalable',
+  meson_src_root / 'data/icon-themes/shitstudio-dark/scalable',
   '-name', '*.svg',
   ])
 gui_icons = c.stdout().strip().split('\n')

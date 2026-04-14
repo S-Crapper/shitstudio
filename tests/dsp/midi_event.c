@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include <stdlib.h>
 
@@ -9,12 +9,12 @@
 
 #include <glib.h>
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 static void
 test_add_note_ons (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   midi_time_t _time = 402;
 
@@ -35,7 +35,7 @@ test_add_note_ons (void)
 
   midi_events_free (events);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void

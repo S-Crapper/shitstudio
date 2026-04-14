@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/track.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -17,7 +17,7 @@
 static void
 test_new_track (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * track = track_new (
     TRACK_TYPE_INSTRUMENT, TRACKLIST->num_tracks, "Test Instrument Track 1",
@@ -28,13 +28,13 @@ test_new_track (void)
 
   object_free_w_func_and_null (track_free, track);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_get_direct_folder_parent (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * audio_group =
     track_create_empty_with_action (TRACK_TYPE_AUDIO_GROUP, NULL);
@@ -64,7 +64,7 @@ test_get_direct_folder_parent (void)
   Track * direct_folder_parent = track_get_direct_folder_parent (audio_group3);
   g_assert_true (direct_folder_parent == audio_group2);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

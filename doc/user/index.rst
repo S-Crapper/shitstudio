@@ -1,14 +1,14 @@
-.. SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See below for copying conditions.
 
-.. sectionauthor:: Alexandros Theodotou <alex@zrythm.org>
+.. sectionauthor:: Alexandros Theodotou <alex@shitstudio.org>
 
-Zrythm
+Shitstudio
 ======
 
-Welcome to the Zrythm manual.
+Welcome to the Shitstudio manual.
 
 .. To print this right after the ToC we need to put
    this here in latex.
@@ -25,7 +25,7 @@ Welcome to the Zrythm manual.
    entitled "GNU Free Documentation License" in the section
    entitled "Appendix".*
 
-   *Zrythm and the Zrythm logo are registered
+   *Shitstudio and the Shitstudio logo are registered
    trademarks of Alexandros Theodotou in the United
    Kingdom.*
 
@@ -33,7 +33,7 @@ Welcome to the Zrythm manual.
    :maxdepth: 1
 
    getting-started/intro
-   zrythm-interface/intro
+   shitstudio-interface/intro
    configuration/intro
    projects/intro
    plugins-files/intro
@@ -68,6 +68,6 @@ Welcome to the Zrythm manual.
    entitled "GNU Free Documentation License" in the section
    entitled "Appendix".*
 
-   *Zrythm and the Zrythm logo are registered
+   *Shitstudio and the Shitstudio logo are registered
    trademarks of Alexandros Theodotou in the United
    Kingdom.*

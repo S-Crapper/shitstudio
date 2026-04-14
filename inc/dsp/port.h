@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -11,7 +11,7 @@
 #ifndef __AUDIO_PORTS_H__
 #define __AUDIO_PORTS_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 
@@ -824,7 +824,7 @@ port_find_by_alsa_seq_id (const int id);
  *   control change event to the plugin UI. Only
  *   applicable for plugin control ports.
  *   If the control is being changed manually or
- *   from within Zrythm, this should be true to
+ *   from within Shitstudio, this should be true to
  *   notify the plugin of the change.
  */
 NONNULL void
@@ -972,7 +972,7 @@ port_restore_from_non_project (Port * self, Port * non_project);
 /**
  * Clears the port buffer.
  *
- * @note Only the Zrythm buffer is cleared. Use
+ * @note Only the Shitstudio buffer is cleared. Use
  * port_clear_external_buffer() to clear backend buffers.
  */
 #define port_clear_buffer(_port) \

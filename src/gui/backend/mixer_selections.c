@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/backend/event.h"
 #include "gui/backend/event_manager.h"
@@ -13,7 +13,7 @@
 #include "utils/flags.h"
 #include "utils/objects.h"
 #include "utils/yaml.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -261,7 +261,7 @@ mixer_selections_remove_slot (
       ms->track_name_hash = 0;
     }
 
-  if (ZRYTHM_HAVE_UI && publish_events)
+  if (SHITSTUDIO_HAVE_UI && publish_events)
     {
       EVENTS_PUSH (ET_MIXER_SELECTIONS_CHANGED, NULL);
     }

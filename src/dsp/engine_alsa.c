@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #if 0
 
@@ -234,7 +234,7 @@ on_midi_event (
       snd_seq_event_input (
         self->seq_handle, &ev);
 
-      /* find the zrythm port by the alsa seq
+      /* find the shitstudio port by the alsa seq
        * port ID */
       port =
         port_find_by_alsa_seq_id (
@@ -445,7 +445,7 @@ midi_thread (void * _self)
     }
 
   snd_seq_set_client_name (
-    self->seq_handle, "Zrythm");
+    self->seq_handle, "Shitstudio");
 
   int seq_nfds, l1;
   struct pollfd *pfds;

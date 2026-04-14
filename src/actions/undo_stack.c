@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/undo_stack.h"
 #include "settings/settings.h"
@@ -7,8 +7,8 @@
 #include "utils/mem.h"
 #include "utils/objects.h"
 #include "utils/stack.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 NONNULL size_t
 undo_stack_get_total_cached_actions (UndoStack * self)
@@ -90,13 +90,13 @@ UndoStack *
 undo_stack_new (void)
 {
   g_return_val_if_fail (
-    (ZRYTHM && ZRYTHM->testing) || G_IS_SETTINGS (S_P_EDITING_UNDO), NULL);
+    (SHITSTUDIO && SHITSTUDIO->testing) || G_IS_SETTINGS (S_P_EDITING_UNDO), NULL);
 
   UndoStack * self = object_new (UndoStack);
 
   int undo_stack_length =
-    ZRYTHM_TESTING
-      ? ZRYTHM->undo_stack_len
+    SHITSTUDIO_TESTING
+      ? SHITSTUDIO->undo_stack_len
       : g_settings_get_int (S_P_EDITING_UNDO, "undo-stack-length");
   self->stack = stack_new (undo_stack_length);
   self->stack->top = -1;

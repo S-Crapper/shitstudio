@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
- * SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
  */
 
 #include <stdlib.h>
@@ -14,8 +14,8 @@
 #include "utils/flags.h"
 #include "utils/mem.h"
 #include "utils/objects.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 void
 foldable_track_init (Track * self)

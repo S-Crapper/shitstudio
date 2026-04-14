@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/port_connection_action.h"
 #include "actions/undo_manager.h"
@@ -16,7 +16,7 @@
 #include "plugins/plugin_manager.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -252,7 +252,7 @@ _test_port_connection (
 static void
 test_port_connection (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_AMS_LFO
 #  ifdef HAVE_CARLA
@@ -261,14 +261,14 @@ test_port_connection (void)
 #  endif /* HAVE_CARLA */
 #endif   /* HAVE_AMS_LFO */
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_cv_to_control_connection (void)
 {
 #if defined(HAVE_AMS_LFO)
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   test_plugin_manager_create_tracks_from_plugin (
     LOWPASS_FILTER_BUNDLE, LOWPASS_FILTER_URI, false, true, 1);
@@ -284,7 +284,7 @@ test_cv_to_control_connection (void)
   port_connection_action_perform_connect (
     &cv_out_port->id, &freq_port->id, NULL);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif // HAVE_AMS_LFO
 }
 

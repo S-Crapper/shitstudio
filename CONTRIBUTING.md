@@ -1,29 +1,29 @@
 <!---
-SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
+SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
 SPDX-License-Identifier: FSFAP
 
 Initially written for the GNU Guix project by
 sirgazil who waives all copyright interest.
 -->
 
-Contributing to Zrythm
+Contributing to Shitstudio
 ======================
 
-Zrythm is a project developed mostly by volunteers
+Shitstudio is a project developed mostly by volunteers
 from all around the world. You are welcome to join
-us on our mailing lists or in the #zrythm channel in
+us on our mailing lists or in the #shitstudio channel in
 Libera.chat IRC. Tell us how would you like to
 help, and we will do our best to guide you.
 
 # Project Management
-We use [GitLab](https://gitlab.zrythm.org/zrythm/zrythm)
+We use [GitLab](https://gitlab.shitstudio.org/shitstudio/shitstudio)
 as the central point for development, maintenance and
-issue tracking of Zrythm.
+issue tracking of Shitstudio.
 
 The source files for all the components of the
 project, including software, web site, documentation,
 and artwork, are available in our
-[git repositories](https://gitlab.zrythm.org/zrythm).
+[git repositories](https://gitlab.shitstudio.org/shitstudio).
 
 # Art
 We are always looking for artists to help us design
@@ -36,13 +36,13 @@ You can read the project documentation already
 available in the manual and help us identify any
 errors or omissions. Creating new manuals,
 tutorials, and blog entries will also help users and
-developers discover Zrythm.
+developers discover Shitstudio.
 
 # Programming
 Source code is in the
-[main Git repository](https://gitlab.zrythm.org/zrythm/zrythm/).
+[main Git repository](https://gitlab.shitstudio.org/shitstudio/shitstudio/).
 We use C as the main programming language for the
-various components of Zrythm, in addition to
+various components of Shitstudio, in addition to
 Scheme for writing scripts and Python for the
 website.
 
@@ -56,14 +56,14 @@ cooperation conventions used in the project.
 
 ## Contributing Code
 We prefer contributions in the form of [merge requests on our
-GitLab instance](https://gitlab.zrythm.org/zrythm/zrythm/-/merge_requests).
+GitLab instance](https://gitlab.shitstudio.org/shitstudio/shitstudio/-/merge_requests).
 
-The Zrythm project uses a Contributor Ceritificate of
+The Shitstudio project uses a Contributor Ceritificate of
 Origin, which is a mechanism similar to the
 [Developer Certificate of Origin (DCO)](https://developercertificate.org/) to manage contributions.
 The Contributor Certificate of Origin is an affirmation that
 you are the creator of your contribution, and that you wish to
-allow the Zrythm project to use your work.
+allow the Shitstudio project to use your work.
 
 Acknowledgement of this permission is done using a sign-off
 process in Git. The sign-off is a simple line at the end of the
@@ -92,7 +92,7 @@ project by reporting issues.
 # Translation
 You can help translate the software, the website
 and the manual into your language. Visit
-[Weblate](https://hosted.weblate.org/engage/zrythm)
+[Weblate](https://hosted.weblate.org/engage/shitstudio)
 to get started.
 
 Alternatively, you can edit the PO files directly
@@ -101,4 +101,4 @@ and submit a patch.
 # Other resources for contributors
 Documents, supporting material and auxiliary
 information useful to hackers and maintainers is
-available at <https://docs.zrythm.org>.
+available at <https://docs.shitstudio.org>.

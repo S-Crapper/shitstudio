@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/position.h"
 #include "dsp/snap_grid.h"
@@ -16,7 +16,7 @@
 #include "utils/error.h"
 #include "utils/flags.h"
 #include "utils/math.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 void
 audio_arranger_widget_snap_range_r (ArrangerWidget * self, Position * pos)

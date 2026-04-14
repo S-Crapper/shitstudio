@@ -1,13 +1,13 @@
 /*
- * SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 #ifndef __AUDIO_RTAUDIO_DEVICE_H__
 #define __AUDIO_RTAUDIO_DEVICE_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_RTAUDIO
 

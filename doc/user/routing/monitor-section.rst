@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020, 2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Monitor Section
@@ -8,7 +8,7 @@ Monitor Section
 The monitor section is used to edit global settings
 related to mixing and routing signals. It is found
 inside the
-:ref:`Right Panel <zrythm-interface/right-panel:Right Panel>`.
+:ref:`Right Panel <shitstudio-interface/right-panel:Right Panel>`.
 
 .. figure:: /_static/img/monitor-section.png
    :align: center
@@ -39,7 +39,7 @@ Dim Level
 Monitor Output
 --------------
 
-In Zrythm, what you actually hear through your
+In Shitstudio, what you actually hear through your
 speakers is not the output of the master track,
 but the monitor output. The master track routes
 its output to this special processor that processes

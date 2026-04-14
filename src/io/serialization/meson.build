@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 io_serialization_srcs = files([
   'actions.c',
@@ -16,4 +16,4 @@ io_serialization_srcs = files([
   'track.c',
   ])
 
-zrythm_srcs += io_serialization_srcs
+shitstudio_srcs += io_serialization_srcs

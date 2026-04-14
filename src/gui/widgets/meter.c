@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/channel.h"
 #include "dsp/engine.h"
@@ -12,7 +12,7 @@
 #include "utils/math.h"
 #include "utils/objects.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 G_DEFINE_TYPE (MeterWidget, meter_widget, GTK_TYPE_WIDGET)
 

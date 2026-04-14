@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \page release_checklist Release Checklist
@@ -39,9 +39,9 @@
  * 1. Create a Savannah news post
  * 2. Scp the tarball and sig to Savannah downloads
  * 3. Rebuild the website to apply the new version and news, create a tag with
- * the same version as zrythm
+ * the same version as shitstudio
  * 4. Rebuild the manual to apply the new version, create a tag with the same
- * version as zrythm
+ * version as shitstudio
  * 5. git archive the manual and scp to Savannah downloads
  * 6. Announce to social media (Mastodon)
  * 7. If major version, announce to linux-audio-announce@lists.linuxaudio.org

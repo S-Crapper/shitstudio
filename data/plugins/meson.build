@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 if not get_option ('bundled_plugins')
   subdir_done ()
@@ -50,7 +50,7 @@ plugins = [
     'ReverbPlugin' ],
   ]
 
-uri_prefix = 'https://lv2.zrythm.org/faust-builtin'
+uri_prefix = 'https://lv2.shitstudio.org/faust-builtin'
 gen_lv2_sh = configure_file (
   output: 'gen-lv2.sh',
   input: 'gen-lv2.sh.in',
@@ -88,13 +88,13 @@ foreach pl : plugins
       configuration: {
         'NAME': pl_name,
         'DESCRIPTION': pl_descr,
-        'AUTHOR': 'Zrythm DAW',
+        'AUTHOR': 'Shitstudio DAW',
         },
       )
 
     plugin = custom_target (
       pl_underscored_name + '-lv2-gen',
-      input: [pl_dsp, 'zrythm-utils.lib'],
+      input: [pl_dsp, 'shitstudio-utils.lib'],
       output: pl_underscored_name + '.lv2.gen',
       command: [
         gen_lv2_sh, faust2lv2.full_path (),
@@ -107,7 +107,7 @@ foreach pl : plugins
   endif
 
   pl_generated_dir = 'generated' / pl_underscored_name + '.lv2'
-  pl_install_dir = zrythm_libdir / 'lv2' / pl_underscored_name + '.lv2'
+  pl_install_dir = shitstudio_libdir / 'lv2' / pl_underscored_name + '.lv2'
 
   pl_cpp = pl_generated_dir / pl_underscored_name + '.cpp'
   if fs.is_file (pl_cpp)

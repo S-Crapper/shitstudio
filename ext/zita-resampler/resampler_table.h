@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense OR GPL-3.0-or-later
+// SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense OR GPL-3.0-or-later
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:

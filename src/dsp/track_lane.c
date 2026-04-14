@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <stdlib.h>
 
@@ -18,7 +18,7 @@
 #include "utils/flags.h"
 #include "utils/mem.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -222,13 +222,13 @@ track_lane_update_positions (TrackLane * self, bool from_ticks, bool bpm_change)
         continue;
 
       g_return_if_fail (IS_REGION_AND_NONNULL (r_obj));
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         {
           region_validate (
             (ZRegion *) r_obj, track_lane_is_in_active_project (self), 0);
         }
       arranger_object_update_positions (r_obj, from_ticks, bpm_change, NULL);
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         {
           region_validate (
             (ZRegion *) r_obj, track_lane_is_in_active_project (self), 0);

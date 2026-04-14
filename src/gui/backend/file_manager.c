@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * Copyright (C) 2015 Georges Basile Stavracas Neto <georges.stavracas@gmail.com>
  *
@@ -28,7 +28,7 @@
 #include "utils/io.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -147,7 +147,7 @@ file_manager_new (void)
   g_list_free_full (volumes, g_object_unref);
   g_object_unref (vol_monitor);
 
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
       /* add bookmarks */
       char ** bookmarks =

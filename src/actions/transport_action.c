@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/transport_action.h"
 #include "dsp/control_port.h"
@@ -14,8 +14,8 @@
 #include "utils/error.h"
 #include "utils/flags.h"
 #include "utils/objects.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -44,7 +44,7 @@ transport_action_new_bpm_change (
   self->bpm_after = bpm_after;
   self->already_done = already_done;
   self->musical_mode =
-    ZRYTHM_TESTING ? false : g_settings_get_boolean (S_UI, "musical-mode");
+    SHITSTUDIO_TESTING ? false : g_settings_get_boolean (S_UI, "musical-mode");
 
   return ua;
 }
@@ -67,7 +67,7 @@ transport_action_new_time_sig_change (
   self->int_after = after;
   self->already_done = already_done;
   self->musical_mode =
-    ZRYTHM_TESTING ? false : g_settings_get_boolean (S_UI, "musical-mode");
+    SHITSTUDIO_TESTING ? false : g_settings_get_boolean (S_UI, "musical-mode");
 
   return ua;
 }

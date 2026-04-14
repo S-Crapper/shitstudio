@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <inttypes.h>
 
@@ -21,7 +21,7 @@
 #include "utils/gtk.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -146,7 +146,7 @@ apply_plugin (
   /* create window */
   pl->window = GTK_WINDOW (gtk_dialog_new ());
   gtk_window_set_title (pl->window, descr->name);
-  gtk_window_set_icon_name (pl->window, "zrythm");
+  gtk_window_set_icon_name (pl->window, "shitstudio");
   /*gtk_window_set_role (*/
   /*pl->window, "plugin_ui");*/
   gtk_window_set_modal (pl->window, true);
@@ -656,7 +656,7 @@ audio_function_apply (
     }
 
   if (
-    !ZRYTHM_TESTING && type != AUDIO_FUNCTION_INVALID
+    !SHITSTUDIO_TESTING && type != AUDIO_FUNCTION_INVALID
     && type != AUDIO_FUNCTION_CUSTOM_PLUGIN)
     {
       /* set last action */

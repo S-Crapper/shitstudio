@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 /**
@@ -81,7 +81,7 @@ localization_locale_exists (
  * inits gettext.
  *
  * @param use_locale Use the user's local instead of
- *   the Zrythm settings.
+ *   the Shitstudio settings.
  *
  * Returns if a locale for the selected language
  * exists on the system or not.

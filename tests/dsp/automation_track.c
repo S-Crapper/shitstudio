@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/arranger_selections.h"
 #include "dsp/automation_region.h"
@@ -10,19 +10,19 @@
 #include "dsp/master_track.h"
 #include "project.h"
 #include "utils/arrays.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #include <locale.h>
 
 static void
 test_set_at_index (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * master = P_MASTER_TRACK;
   track_set_automation_visible (master, true);
@@ -56,7 +56,7 @@ test_set_at_index (void)
   /* check that clip editor region can be found */
   clip_editor_get_region (CLIP_EDITOR);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 /**
@@ -71,7 +71,7 @@ test_set_at_index (void)
 static void
 test_region_in_2nd_automation_track_get_muted (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Track * master = P_MASTER_TRACK;
   track_set_automation_visible (master, true);
@@ -112,13 +112,13 @@ test_region_in_2nd_automation_track_get_muted (void)
   /* assert not muted */
   g_assert_false (arranger_object_get_muted ((ArrangerObject *) region, true));
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_curve_value (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* stop engine to run manually */
   test_project_stop_dummy_engine ();
@@ -187,7 +187,7 @@ test_curve_value (void)
 
   g_assert_cmpfloat_with_epsilon (port->control, 2.32830644e-10, 0.0001f);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

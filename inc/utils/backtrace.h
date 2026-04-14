@@ -1,7 +1,7 @@
 /*
- * SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
  *
- * SPDX-License-Identifier: LicenseRef-ZrythmLicense
+ * SPDX-License-Identifier: LicenseRef-ShitstudioLicense
  */
 
 /**
@@ -43,8 +43,8 @@ _backtrace_get (
 
 #define backtrace_get_with_lines(prefix, max_lines, write_to_file) \
   _backtrace_get ( \
-    (ZRYTHM && ZRYTHM->exe_path) ? ZRYTHM->exe_path : NULL, prefix, max_lines, \
-    ZRYTHM && ZRYTHM->exe_path ? true : false, write_to_file)
+    (SHITSTUDIO && SHITSTUDIO->exe_path) ? SHITSTUDIO->exe_path : NULL, prefix, max_lines, \
+    SHITSTUDIO && SHITSTUDIO->exe_path ? true : false, write_to_file)
 
 /**
  * @}

@@ -1,6 +1,6 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2024 Miró Allard <miro.allard@pm.me>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <math.h>
 
@@ -39,8 +39,8 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -1716,7 +1716,7 @@ on_motion (
             }
           int drag_threshold;
           g_object_get (
-            zrythm_app->default_settings, "gtk-dnd-drag-threshold",
+            shitstudio_app->default_settings, "gtk-dnd-drag-threshold",
             &drag_threshold, NULL);
           if (
             !math_doubles_equal_epsilon (offset_y, 0.0, 0.1)

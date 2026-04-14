@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/transport.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -16,7 +16,7 @@
 static void
 test_load_project_bpm (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Position pos;
   position_init (&pos);
@@ -30,7 +30,7 @@ test_load_project_bpm (void)
   bpm_t bpm_after = tempo_track_get_bpm_at_pos (P_TEMPO_TRACK, &pos);
   g_assert_cmpfloat_with_epsilon (bpm_after, bpm_before + 20.f, 0.0001f);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -14,7 +14,7 @@
 #include "utils/mem.h"
 #include "utils/objects.h"
 #include "utils/pcg_rand.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -238,7 +238,7 @@ array_shuffle (void * array, size_t n, size_t size)
       for (i = 0; i < n - 1; ++i)
         {
           size_t rnd =
-            (size_t) ((double) pcg_rand_uf (ZRYTHM->rand) * (double) RAND_MAX);
+            (size_t) ((double) pcg_rand_uf (SHITSTUDIO->rand) * (double) RAND_MAX);
           size_t j = i + rnd / (RAND_MAX / (n - i) + 1);
 
           memcpy (tmp, arr + j * stride, size);

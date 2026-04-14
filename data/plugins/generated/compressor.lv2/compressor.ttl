@@ -8,14 +8,14 @@
 @prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix units: <http://lv2plug.in/ns/extensions/units#> .
 @prefix urid:  <http://lv2plug.in/ns/ext/urid#> .
-<https://lv2.zrythm.org/faust-builtin/compressor>
+<https://lv2.shitstudio.org/faust-builtin/compressor>
        a lv2:CompressorPlugin, lv2:Plugin ;
        doap:name "Compressor" ;
        lv2:binary <compressor@LIB_SUFFIX@> ;
        lv2:requiredFeature urid:map ;
        lv2:optionalFeature epp:supportsStrictBounds ;
        lv2:optionalFeature lv2:hardRTCapable ;
-       doap:maintainer [ foaf:name "Zrythm DAW" ] ;
+       doap:maintainer [ foaf:name "Shitstudio DAW" ] ;
        rdfs:comment "Basic compressor" ;
        doap:revision "1.0" ;
        doap:license "AGPL-3.0-or-later" ;

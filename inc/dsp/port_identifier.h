@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2018-2021, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2021, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 /**
@@ -12,7 +12,7 @@
 #ifndef __AUDIO_PORT_IDENTIFIER_H__
 #define __AUDIO_PORT_IDENTIFIER_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 
@@ -247,7 +247,7 @@ typedef enum PortFlags
    * Generic plugin port not belonging to the
    * underlying plugin.
    *
-   * This is for ports that are added by Zrythm
+   * This is for ports that are added by Shitstudio
    * such as Enabled and Gain.
    */
   PORT_FLAG_GENERIC_PLUGIN_PORT = 1 << 23,

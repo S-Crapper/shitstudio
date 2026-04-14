@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/channel.h"
 #include "dsp/region.h"
@@ -30,7 +30,7 @@
 #include "project.h"
 #include "utils/gtk.h"
 #include "utils/resources.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -174,7 +174,7 @@ clip_editor_inner_widget_refresh (ClipEditorInnerWidget * self)
           automation_editor_space_widget_update_size_group (
             self->automation_editor_space, true);
           automation_editor_space_widget_refresh (self->automation_editor_space);
-#if ZRYTHM_TARGET_VER_MAJ > 1
+#if SHITSTUDIO_TARGET_VER_MAJ > 1
           gtk_widget_set_visible (
             GTK_WIDGET (self->show_automation_values), true);
 #endif

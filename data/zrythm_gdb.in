@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
-# SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2021-2022 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 set -x
 
@@ -14,15 +14,15 @@ if [ "$flatpak_build" != "1" ]; then
   if [ "@IS_INSTALLER_VER@" = "1" ]; then
     export GDK_PIXBUF_MODULE_FILE="@LIBDIR@/gdk-pixbuf-2.0/2.10.0/loaders.cache"
     export PATH="@PREFIX@/libexec:$PATH"
-    export @LD_LIBRARY_PATH_ENV@="@ZRYTHM_CARLA_LIBDIR@:@ZRYTHM_LIBDIR@:@LIBDIR@:$jack_path:$@LD_LIBRARY_PATH_ENV@"
+    export @LD_LIBRARY_PATH_ENV@="@SHITSTUDIO_CARLA_LIBDIR@:@SHITSTUDIO_LIBDIR@:@LIBDIR@:$jack_path:$@LD_LIBRARY_PATH_ENV@"
   else
-    export @LD_LIBRARY_PATH_ENV@="@ZRYTHM_CARLA_LIBDIR@:@ZRYTHM_LIBDIR@:$jack_path:@LIBDIR@:$@LD_LIBRARY_PATH_ENV@"
+    export @LD_LIBRARY_PATH_ENV@="@SHITSTUDIO_CARLA_LIBDIR@:@SHITSTUDIO_LIBDIR@:$jack_path:@LIBDIR@:$@LD_LIBRARY_PATH_ENV@"
   fi
 fi
 
-export G_MESSAGES_DEBUG=zrythm
+export G_MESSAGES_DEBUG=shitstudio
 
-user_dir="`gsettings get org.zrythm.Zrythm.preferences.general.paths zrythm-dir | sed s/\'//g`"
+user_dir="`gsettings get org.shitstudio.Shitstudio.preferences.general.paths shitstudio-dir | sed s/\'//g`"
 user_gdb_dir="$user_dir/gdb"
 date_str=`date +%Y-%m-%d_%H-%M-%S`
 gdb_out_file="$user_gdb_dir/gdb_$date_str.bt"

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -7,7 +7,7 @@
  * Code related to Carla plugins.
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifndef __PLUGINS_CARLA_NATIVE_PLUGIN_H__
 #  define __PLUGINS_CARLA_NATIVE_PLUGIN_H__

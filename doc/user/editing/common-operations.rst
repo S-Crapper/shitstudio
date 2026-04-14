@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019-2020, 2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2020, 2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Common Operations
@@ -12,15 +12,15 @@ The following operations are common to most editors.
 
 Undo/Redo
 ---------
-Most actions in Zrythm are undoable, which means
+Most actions in Shitstudio are undoable, which means
 that you can go back to the state before that
 action was made, or you can come back to a state
 that you've undone from.
 
 For example, if you create a MIDI note and press
-undo, the MIDI note will be deleted (Zrythm goes
+undo, the MIDI note will be deleted (Shitstudio goes
 back into the state where the MIDI note did not
-exist). Pressing the :guilabel:`Redo` button in the :ref:`main toolbar <zrythm-interface/main-toolbar:Main Toolbar>` will
+exist). Pressing the :guilabel:`Redo` button in the :ref:`main toolbar <shitstudio-interface/main-toolbar:Main Toolbar>` will
 create the note again, and you can go back between
 :guilabel:`Undo` and :guilabel:`Redo` as many times
 as you want.
@@ -120,7 +120,7 @@ Pressing and holding :kbd:`Alt`, then clicking and dragging in an editor (or rul
 allows panning (moving) the view based on the location initially clicked.
 Panning is also possible by clicking and dragging using the middle button on a mouse/pointer device (without using the :kbd:`Alt` button).
 
-Zrythm also supports two-finger scroll on mousepads (like on laptops) to pan views.
+Shitstudio also supports two-finger scroll on mousepads (like on laptops) to pan views.
 
 Common Key Modifiers and Shortcuts
 ----------------------------------

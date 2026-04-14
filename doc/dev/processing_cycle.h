@@ -1,12 +1,12 @@
-// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \page processing_cycle The Processing Cycle
  *
  * \section introduction_processing_cycle Introduction
  *
- * Thanks to Robin Gareus' advice and help, Zrythm
+ * Thanks to Robin Gareus' advice and help, Shitstudio
  * uses a processing algorithm that depends on an
  * acyclic graph of ports. This algorithm splits
  * processing jobs into threads and processes

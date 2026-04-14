@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * @file
@@ -13,13 +13,13 @@
 #ifndef __UTILS_DSP_H__
 #define __UTILS_DSP_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 #include <stddef.h>
 
 #include "utils/math.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 
@@ -34,7 +34,7 @@ NONNULL HOT static inline void
 dsp_fill (float * buf, float val, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_fill (buf, val, size);
     }
@@ -57,7 +57,7 @@ NONNULL HOT static inline void
 dsp_limit1 (float * buf, float minf, float maxf, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_limit1 (buf, minf, maxf, size);
     }
@@ -80,7 +80,7 @@ NONNULL HOT static inline void
 dsp_copy (float * dest, const float * src, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_copy (dest, src, size);
     }
@@ -103,7 +103,7 @@ NONNULL HOT static inline void
 dsp_mul_k2 (float * dest, float k, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_mul_k2 (dest, k, size);
     }
@@ -126,7 +126,7 @@ NONNULL WARN_UNUSED_RESULT static inline float
 dsp_abs_max (float * buf, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       return lsp_dsp_abs_max (buf, size);
     }
@@ -158,7 +158,7 @@ dsp_abs_max_with_existing_peak (float * buf, float * cur_peak, size_t size)
   float new_peak = *cur_peak;
 
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       new_peak = lsp_dsp_abs_max (buf, size);
     }
@@ -202,7 +202,7 @@ NONNULL HOT static inline void
 dsp_add2 (float * dest, const float * src, size_t count)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_add2 (dest, src, count);
     }
@@ -225,7 +225,7 @@ NONNULL HOT static inline void
 dsp_mix2 (float * dest, const float * src, float k1, float k2, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_mix2 (dest, src, k1, k2, size);
     }
@@ -248,7 +248,7 @@ NONNULL HOT static inline void
 dsp_reverse1 (float * dest, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_reverse1 (dest, size);
     }
@@ -271,7 +271,7 @@ NONNULL HOT static inline void
 dsp_reverse2 (float * dest, float * src, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_reverse2 (dest, src, size);
     }
@@ -295,7 +295,7 @@ NONNULL HOT static inline void
 dsp_normalize (float * dest, const float * src, size_t size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_normalize (dest, src, size);
     }

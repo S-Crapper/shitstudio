@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Tracklist
@@ -29,7 +29,7 @@ This is useful to do with chords and markers so you can always see where
 you are musically/structurally in your project.
 Tracks are pinned by selecting :guilabel:`Pin/Unpin Track` in their context menu.
 
-.. hint:: Zrythm pins the Chord and Marker tracks by default.
+.. hint:: Shitstudio pins the Chord and Marker tracks by default.
 
 Track Visibility and Filtering
 ------------------------------

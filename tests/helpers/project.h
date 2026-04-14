@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __TEST_HELPERS_PROJECT_H__
 #define __TEST_HELPERS_PROJECT_H__
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/audio_region.h"
 #include "dsp/automation_region.h"
@@ -31,12 +31,12 @@
 #include "utils/flags.h"
 #include "utils/objects.h"
 #include "utils/ui.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <glib.h>
 #include <glib/gi18n.h>
 
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #include "project/project_init_flow_manager.h"
 
@@ -139,8 +139,8 @@ test_project_save_and_reload (void)
   /* recreate the recording manager to drop any
    * events */
   object_free_w_func_and_null (
-    recording_manager_free, ZRYTHM->recording_manager);
-  ZRYTHM->recording_manager = recording_manager_new ();
+    recording_manager_free, SHITSTUDIO->recording_manager);
+  SHITSTUDIO->recording_manager = recording_manager_new ();
 
   /* reload it */
   test_project_reload (prj_file);
@@ -263,7 +263,7 @@ test_project_rebootstrap_timeline (Position * p1, Position * p2)
 {
   GError * err = NULL;
 
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   /* pause engine */
   EngineState state;

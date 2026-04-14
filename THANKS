@@ -14,7 +14,7 @@ Thanks:
    * UI/feature ideas
    * Bug reports
  bill-auger
-   * Coming up with the original Zrythm tagline
+   * Coming up with the original Shitstudio tagline
    * Packaging advice
  Robin Gareus <https://gareus.org/>
    * Help and advice
@@ -41,7 +41,7 @@ Thanks:
    * JACK
  unfa
    * Testing, ideas, bug reports
-   * Promoting Zrythm
+   * Promoting Shitstudio
  falkTX
    * Help with audio and LV2 plugin development
    * Exposing API we use in Carla
@@ -55,13 +55,13 @@ Thanks:
    * Multiple bug reports
    * Helping with debugging
  Carlos Han (C.K. Design)
-   * Zrythm logo design
+   * Shitstudio logo design
  jxself
    * Help and advice regarding GPL issues
  sr.ht
    * CI infrastructure for builds and testing
  Weblate
-   * Free hosting for Zrythm translations
+   * Free hosting for Shitstudio translations
  sadko4u
    * Adding a C interface to lsp-dsp-lib
  MrTeeXD

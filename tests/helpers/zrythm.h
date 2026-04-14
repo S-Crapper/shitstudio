@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -34,13 +34,13 @@
 /**
  * \file
  *
- * Zrythm test helper.
+ * Shitstudio test helper.
  */
 
-#ifndef __TEST_HELPERS_ZRYTHM_H__
-#define __TEST_HELPERS_ZRYTHM_H__
+#ifndef __TEST_HELPERS_SHITSTUDIO_H__
+#define __TEST_HELPERS_SHITSTUDIO_H__
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include <signal.h>
 
@@ -57,8 +57,8 @@
 #include "utils/log.h"
 #include "utils/objects.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib.h>
 #include <glib/gi18n.h>
@@ -77,15 +77,15 @@
  */
 
 void
-test_helper_zrythm_init (void);
+test_helper_shitstudio_init (void);
 void
-test_helper_zrythm_init_with_pipewire (void);
+test_helper_shitstudio_init_with_pipewire (void);
 void
-test_helper_zrythm_init_optimized (void);
+test_helper_shitstudio_init_optimized (void);
 void
-test_helper_zrythm_cleanup (void);
+test_helper_shitstudio_cleanup (void);
 void
-test_helper_zrythm_gui_init (int argc, char * argv[]);
+test_helper_shitstudio_gui_init (int argc, char * argv[]);
 
 /** Time to run fishbowl, in seconds */
 #define DEFAULT_FISHBOWL_TIME 20
@@ -156,9 +156,9 @@ segv_handler (int sig)
 /* -------------------------------------------------------------------------- */
 /* Utilities to cleanup the mess in the case unit test process crash */
 
-typedef struct ZrythmTestPipewire
+typedef struct ShitstudioTestPipewire
 {
-} ZrythmTestPipewire;
+} ShitstudioTestPipewire;
 
 #ifdef G_OS_WIN32
 
@@ -409,7 +409,7 @@ make_pipe (gint pipe_fds[2], GError ** error)
 }
 
 static void
-start_daemon (Zrythm * self)
+start_daemon (Shitstudio * self)
 {
   const gchar * argv[] = { PIPEWIRE_BIN, "-c", PIPEWIRE_CONF_PATH, NULL };
   gint          pipe_fds[2] = { -1, -1 };
@@ -441,7 +441,7 @@ start_daemon (Zrythm * self)
 }
 
 static void
-stop_daemon (Zrythm * self)
+stop_daemon (Shitstudio * self)
 {
 #ifdef G_OS_WIN32
   if (!TerminateProcess (self->pipewire_pid, 0))
@@ -462,13 +462,13 @@ _test_helper_project_init_done_cb (bool success, GError * error, void * user_dat
 }
 
 static void
-_test_helper_zrythm_init (
+_test_helper_shitstudio_init (
   bool optimized,
   int  samplerate,
   int  buf_size,
   bool use_pipewire)
 {
-  object_free_w_func_and_null (zrythm_free, ZRYTHM);
+  object_free_w_func_and_null (shitstudio_free, SHITSTUDIO);
   object_free_w_func_and_null (log_free, LOG);
 
   Log ** log_ptr = log_get ();
@@ -476,37 +476,37 @@ _test_helper_zrythm_init (
   *log_ptr = log_obj;
   LOG = log_obj;
 
-  ZRYTHM = zrythm_new (NULL, false, true, optimized);
-  ZRYTHM->undo_stack_len = 64;
+  SHITSTUDIO = shitstudio_new (NULL, false, true, optimized);
+  SHITSTUDIO->undo_stack_len = 64;
 
   if (use_pipewire)
     {
 #ifndef HAVE_PIPEWIRE
       g_error ("pipewire program not found but requested pipewire engine");
 #endif
-      ZRYTHM->use_pipewire_in_tests = use_pipewire;
-      start_daemon (ZRYTHM);
+      SHITSTUDIO->use_pipewire_in_tests = use_pipewire;
+      start_daemon (SHITSTUDIO);
     }
 
   /* init logic - note: will use a random dir in
    * tmp as the user dir */
   GError * err = NULL;
-  bool     success = zrythm_init_user_dirs_and_files (ZRYTHM, &err);
+  bool     success = shitstudio_init_user_dirs_and_files (SHITSTUDIO, &err);
   g_assert_true (success);
-  zrythm_init_templates (ZRYTHM);
+  shitstudio_init_templates (SHITSTUDIO);
 
-  /* dummy ZrythmApp object for testing */
-  ZrythmApp ** zapp_ptr = zrythm_app_get ();
-  ZrythmApp *  zapp = object_new (ZrythmApp);
+  /* dummy ShitstudioApp object for testing */
+  ShitstudioApp ** zapp_ptr = shitstudio_app_get ();
+  ShitstudioApp *  zapp = object_new (ShitstudioApp);
   *zapp_ptr = zapp;
   zapp->gtk_thread = g_thread_self ();
-  zrythm_app = zapp;
-  zrythm_app->samplerate = samplerate;
-  zrythm_app->buf_size = buf_size;
+  shitstudio_app = zapp;
+  shitstudio_app->samplerate = samplerate;
+  shitstudio_app->buf_size = buf_size;
 
   /* init logging to custom file */
   char * tmp_log_dir =
-    g_build_filename (g_get_tmp_dir (), "zrythm_test_logs", NULL);
+    g_build_filename (g_get_tmp_dir (), "shitstudio_test_logs", NULL);
   success = io_mkdir (tmp_log_dir, NULL);
   g_assert_true (success);
   char * str_datetime = datetime_get_for_filename ();
@@ -518,8 +518,8 @@ _test_helper_zrythm_init (
   g_assert_true (success);
   log_init_writer_idle (LOG, 1);
 
-  ZRYTHM->create_project_path =
-    g_dir_make_tmp ("zrythm_test_project_XXXXXX", NULL);
+  SHITSTUDIO->create_project_path =
+    g_dir_make_tmp ("shitstudio_test_project_XXXXXX", NULL);
   project_init_flow_manager_load_or_create_default_project (
     NULL, false, _test_helper_project_init_done_cb, NULL);
 
@@ -532,24 +532,24 @@ _test_helper_zrythm_init (
 
 /**
  * To be called by every test's main to initialize
- * Zrythm to default values.
+ * Shitstudio to default values.
  */
 void
-test_helper_zrythm_init (void)
+test_helper_shitstudio_init (void)
 {
-  _test_helper_zrythm_init (false, 0, 0, false);
+  _test_helper_shitstudio_init (false, 0, 0, false);
 }
 
 void
-test_helper_zrythm_init_with_pipewire (void)
+test_helper_shitstudio_init_with_pipewire (void)
 {
-  _test_helper_zrythm_init (false, 0, 0, true);
+  _test_helper_shitstudio_init (false, 0, 0, true);
 }
 
 void
-test_helper_zrythm_init_optimized (void)
+test_helper_shitstudio_init_optimized (void)
 {
-  _test_helper_zrythm_init (true, 0, 0, false);
+  _test_helper_shitstudio_init (true, 0, 0, false);
 }
 
 /**
@@ -557,27 +557,27 @@ test_helper_zrythm_init_optimized (void)
  * clean up.
  */
 void
-test_helper_zrythm_cleanup (void)
+test_helper_shitstudio_cleanup (void)
 {
-  g_assert_nonnull (ZRYTHM->testing_dir);
-  io_rmdir (ZRYTHM->testing_dir, true);
-  object_free_w_func_and_null (project_free, ZRYTHM->project);
-  if (ZRYTHM->use_pipewire_in_tests)
+  g_assert_nonnull (SHITSTUDIO->testing_dir);
+  io_rmdir (SHITSTUDIO->testing_dir, true);
+  object_free_w_func_and_null (project_free, SHITSTUDIO->project);
+  if (SHITSTUDIO->use_pipewire_in_tests)
     {
-      stop_daemon (ZRYTHM);
+      stop_daemon (SHITSTUDIO);
     }
-  object_free_w_func_and_null (zrythm_free, ZRYTHM);
+  object_free_w_func_and_null (shitstudio_free, SHITSTUDIO);
   object_free_w_func_and_null (log_free, LOG);
 }
 
 /**
- * To be called after test_helper_zrythm_init() to
+ * To be called after test_helper_shitstudio_init() to
  * initialize the UI (GTK).
  */
 void
-test_helper_zrythm_gui_init (int argc, char * argv[])
+test_helper_shitstudio_gui_init (int argc, char * argv[])
 {
-  ZRYTHM->have_ui = 1;
+  SHITSTUDIO->have_ui = 1;
   if (gtk_init_check ())
     {
       gtk_init ();
@@ -596,22 +596,22 @@ test_helper_zrythm_gui_init (int argc, char * argv[])
   GdkDisplay *   display = gdk_display_get_default ();
   GtkIconTheme * icon_theme = gtk_icon_theme_get_for_display (display);
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/fork-awesome");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/fork-awesome");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/font-awesome");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/font-awesome");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/zrythm");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/shitstudio");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/ext");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/ext");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/gnome-builder");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/gnome-builder");
 
   g_message ("set resource paths");
 
   // set default css provider
   GtkCssProvider * css_provider = gtk_css_provider_new ();
   gtk_css_provider_load_from_resource (
-    css_provider, "/org/zrythm/Zrythm/app/theme.css");
+    css_provider, "/org/shitstudio/Shitstudio/app/theme.css");
   gtk_style_context_add_provider_for_display (
     display, GTK_STYLE_PROVIDER (css_provider), 800);
   g_object_unref (css_provider);

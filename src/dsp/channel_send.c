@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/channel_send.h"
 #include "dsp/control_port.h"
@@ -19,7 +19,7 @@
 #include "utils/flags.h"
 #include "utils/math.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -663,7 +663,7 @@ channel_send_clone (const ChannelSend * src)
 bool
 channel_send_is_enabled (const ChannelSend * self)
 {
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       g_return_val_if_fail (IS_PORT_AND_NONNULL (self->enabled), false);
     }
@@ -721,7 +721,7 @@ channel_send_is_enabled (const ChannelSend * self)
 ChannelSendWidget *
 channel_send_find_widget (ChannelSend * self)
 {
-  if (ZRYTHM_HAVE_UI && MAIN_WINDOW)
+  if (SHITSTUDIO_HAVE_UI && MAIN_WINDOW)
     {
       return MW_TRACK_INSPECTOR->sends->slots[self->slot];
     }

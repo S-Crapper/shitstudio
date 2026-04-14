@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -22,7 +22,7 @@ declare version "1.0";
 declare license "AGPL-3.0-or-later";
 
 import ("stdfaust.lib");
-import ("zrythm-utils.lib");
+import ("shitstudio-utils.lib");
 
 phaser2_demo = phaser2_stereo_demo
 with{

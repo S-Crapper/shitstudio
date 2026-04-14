@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "actions/mixer_selections_action.h"
 #include "dsp/channel.h"
@@ -17,7 +17,7 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -413,7 +413,7 @@ revert_deleted_plugin (
       plugin_activate (new_pl, F_ACTIVATE);
 
       /* show if was visible before */
-      if (ZRYTHM_HAVE_UI && self->deleted_ms->plugins[j]->visible)
+      if (SHITSTUDIO_HAVE_UI && self->deleted_ms->plugins[j]->visible)
         {
           new_pl->visible = true;
           EVENTS_PUSH (ET_PLUGIN_VISIBILITY_CHANGED, new_pl);
@@ -552,7 +552,7 @@ do_or_undo_create_or_delete (
             {
               /* set visible from settings */
               pl->visible =
-                ZRYTHM_HAVE_UI
+                SHITSTUDIO_HAVE_UI
                 && g_settings_get_boolean (
                   S_P_PLUGINS_UIS, "open-on-instantiate");
             }
@@ -560,7 +560,7 @@ do_or_undo_create_or_delete (
             {
               /* set visible if plugin was visible
                * before deletion */
-              pl->visible = ZRYTHM_HAVE_UI && own_ms->plugins[i]->visible;
+              pl->visible = SHITSTUDIO_HAVE_UI && own_ms->plugins[i]->visible;
             }
           EVENTS_PUSH (ET_PLUGIN_VISIBILITY_CHANGED, pl);
 
@@ -757,7 +757,7 @@ do_or_undo_change_load_behavior (
 #endif
     }
 
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       ui_show_error_message (
         _ ("Project Reload Needed"),
@@ -1013,7 +1013,7 @@ do_or_undo_move_or_copy (
             g_return_val_if_fail (plugin_activate (pl, F_ACTIVATE) == 0, -1);
 
             /* show if was visible before */
-            if (ZRYTHM_HAVE_UI && own_ms->plugins[i]->visible)
+            if (SHITSTUDIO_HAVE_UI && own_ms->plugins[i]->visible)
               {
                 pl->visible = true;
                 EVENTS_PUSH (ET_PLUGIN_VISIBILITY_CHANGED, pl);

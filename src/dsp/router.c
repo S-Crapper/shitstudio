@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -26,7 +26,7 @@
  * ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_C11_THREADS
 #  include <threads.h>
@@ -62,7 +62,7 @@
 #include "utils/mpmc_queue.h"
 #include "utils/objects.h"
 #include "utils/stoat.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #ifdef HAVE_JACK
 #  include "weak_libjack.h"
@@ -94,7 +94,7 @@ router_start_cycle (Router * self, EngineProcessTimeInfo time_nfo)
 
   /* only set the kickoff thread when not called from the gtk thread (sometimes
    * this is called from the gtk thread to force some processing) */
-  if (g_thread_self () != zrythm_app->gtk_thread)
+  if (g_thread_self () != shitstudio_app->gtk_thread)
     self->process_kickoff_thread = g_thread_self ();
 
   if (zix_sem_try_wait (&self->graph_access) != ZIX_STATUS_SUCCESS)

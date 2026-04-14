@@ -1,6 +1,6 @@
-# SPDX-FileCopyrightText: © 2019-2021, 2023 Alexandros Theodotou <alex@zrythm.org>
+# SPDX-FileCopyrightText: © 2019-2021, 2023 Alexandros Theodotou <alex@shitstudio.org>
 # SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-# This is part of the Zrythm Manual.
+# This is part of the Shitstudio Manual.
 # See the file index.rst for copying conditions.
 
 # Configuration file for the Sphinx documentation builder.
@@ -98,7 +98,7 @@ html_static_path = ['_static']
 #
 # html_theme_path = ['./_themes']
 # html_theme_path = ['@MESON_DOC_USER_SRC_DIR@']
-# html_theme = 'sphinx_zrythm_theme'
+# html_theme = 'sphinx_shitstudio_theme'
 html_theme = 'furo'
 html_last_updated_fmt = ''
 
@@ -146,7 +146,7 @@ rst_epilog = """
 # options available for each theme, see the
 # documentation.
 html_theme_options = {
-    # 'canonical_url': 'https://manual.zrythm.org/',
+    # 'canonical_url': 'https://manual.shitstudio.org/',
     # 'logo_only': True,
     # 'display_version': False,
     # 'prev_next_buttons_location': 'bottom',
@@ -217,17 +217,17 @@ html_context = {
         'show_source': False,
         'downloads':
             [('pdf',
-              'https://manual.zrythm.org/en/Zrythm.pdf'),
+              'https://manual.shitstudio.org/en/Shitstudio.pdf'),
              ('htmlzip',
-              'https://www.zrythm.org'),
+              'https://www.shitstudio.org'),
              ('epub',
-              'https://www.zrythm.org')]}
+              'https://www.shitstudio.org')]}
 
 
 # -- Options for HTMLHelp output ---------------------------------------------
 
 # Output file base name for HTML help builder.
-htmlhelp_basename = 'Zrythmdoc'
+htmlhelp_basename = 'Shitstudiodoc'
 
 
 # -- Options for LaTeX output ------------------------------------------------
@@ -254,8 +254,8 @@ latex_elements = {
 # (source start file, target name, title,
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
-    (master_doc, 'Zrythm.tex', 'Zrythm User Manual',
-     'The Zrythm contributors', 'manual'),
+    (master_doc, 'Shitstudio.tex', 'Shitstudio User Manual',
+     'The Shitstudio contributors', 'manual'),
 ]
 
 
@@ -264,7 +264,7 @@ latex_documents = [
 # One entry per manual page. List of tuples
 # (source start file, name, description, authors, manual section).
 man_pages = [
-    (master_doc, 'zrythm', 'Zrythm User Manual',
+    (master_doc, 'shitstudio', 'Shitstudio User Manual',
      [author], 1)
 ]
 
@@ -275,8 +275,8 @@ man_pages = [
 # (source start file, target name, title, author,
 #  dir menu entry, description, category)
 texinfo_documents = [
-    (master_doc, 'Zrythm', 'Zrythm User Manual',
-     author, 'Zrythm', 'One line description of project.',
+    (master_doc, 'Shitstudio', 'Shitstudio User Manual',
+     author, 'Shitstudio', 'One line description of project.',
      'Miscellaneous'),
 ]
 
@@ -300,14 +300,14 @@ epub_exclude_files = ['search.html']
 
 # -- Localization ----------------------------------------
 locale_dirs = ['locale/']
-# TODO after 3.3, set this to 'zrythm-manual' to
+# TODO after 3.3, set this to 'shitstudio-manual' to
 # compact all PO files into one
-gettext_compact = 'zrythm-manual'
+gettext_compact = 'shitstudio-manual'
 
 # -- Options for linkcheck builder ---------------
 linkcheck_ignore = [
     # too many redirects
-    'https://paypal.me/zrythm',
+    'https://paypal.me/shitstudio',
     # doesn't allow bots to visit
     'https://helpcenter.steinberg.de/hc/en-us/articles/115000171310',
     ]

@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
- * SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2019-2021 Alexandros Theodotou <alex@shitstudio.org>
  */
 
 #include "dsp/engine.h"
@@ -9,7 +9,7 @@
 #include "dsp/router.h"
 #include "dsp/tempo_track.h"
 #include "project.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <gtk/gtk.h>
 
@@ -21,7 +21,7 @@ process_cb (gpointer data)
   double secs_per_block = (double) self->block_length / self->sample_rate;
   gulong sleep_time = (gulong) (secs_per_block * 1000.0 * 1000);
 
-  g_return_val_if_fail (g_thread_self () != zrythm_app->gtk_thread, NULL);
+  g_return_val_if_fail (g_thread_self () != shitstudio_app->gtk_thread, NULL);
 
   g_message ("Running dummy audio engine for first time");
 
@@ -45,18 +45,18 @@ engine_dummy_setup (AudioEngine * self)
   /* Set audio engine properties */
   self->midi_buf_size = 4096;
 
-  if (ZRYTHM_HAVE_UI && zrythm_app->buf_size > 0)
+  if (SHITSTUDIO_HAVE_UI && shitstudio_app->buf_size > 0)
     {
-      self->block_length = (nframes_t) zrythm_app->buf_size;
+      self->block_length = (nframes_t) shitstudio_app->buf_size;
     }
   else
     {
       self->block_length = 256;
     }
 
-  if (zrythm_app->samplerate > 0)
+  if (shitstudio_app->samplerate > 0)
     {
-      self->sample_rate = (nframes_t) zrythm_app->samplerate;
+      self->sample_rate = (nframes_t) shitstudio_app->samplerate;
     }
   else
     {

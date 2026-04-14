@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <inttypes.h>
 #include <stdlib.h>
@@ -20,7 +20,7 @@
 #include "utils/flags.h"
 #include "utils/io.h"
 #include "utils/objects.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <gtk/gtk.h>
 
@@ -33,7 +33,7 @@ metronome_new (void)
 {
   Metronome * self = object_new (Metronome);
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       const char * src_root = getenv ("G_TEST_SRC_ROOT_DIR");
       g_warn_if_fail (src_root);
@@ -44,7 +44,7 @@ metronome_new (void)
     }
   else
     {
-      char * samplesdir = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_SAMPLESDIR);
+      char * samplesdir = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_SAMPLESDIR);
       self->emphasis_path =
         g_build_filename (samplesdir, "square_emphasis.wav", NULL);
       self->normal_path =
@@ -82,7 +82,7 @@ metronome_new (void)
 
   /* set volume */
   self->volume =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? 1.f
       : (float) g_settings_get_double (S_TRANSPORT, "metronome-volume");
 

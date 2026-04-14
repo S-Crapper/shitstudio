@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <stdlib.h>
 
@@ -22,7 +22,7 @@
 #include "utils/objects.h"
 #include "utils/resampler.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -541,7 +541,7 @@ audio_clip_write_to_file (
 
   /* TODO move this to a unit test for this
    * function */
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       err = NULL;
       AudioClip * new_clip = audio_clip_new_from_file (filepath, &err);
@@ -658,7 +658,7 @@ AudioClip *
 audio_clip_edit_in_ext_program (AudioClip * self, GError ** error)
 {
   GError * err = NULL;
-  char *   tmp_dir = g_dir_make_tmp ("zrythm-audio-clip-tmp-XXXXXX", &err);
+  char *   tmp_dir = g_dir_make_tmp ("shitstudio-audio-clip-tmp-XXXXXX", &err);
   if (!tmp_dir)
     {
       PROPAGATE_PREFIXED_ERROR (error, err, "%s", "Failed to create tmp dir");

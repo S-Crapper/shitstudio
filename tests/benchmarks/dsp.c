@@ -1,15 +1,15 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "utils/dsp.h"
 #include "utils/objects.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include "tests/helpers/plugin_manager.h"
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #ifdef HAVE_LSP_DSP
 #  include <lsp-plug.in/dsp/dsp.h>
@@ -60,11 +60,11 @@ _test_dsp_fill (bool optimized, bool large_buff)
 {
   if (optimized)
     {
-      test_helper_zrythm_init_optimized ();
+      test_helper_shitstudio_init_optimized ();
     }
   else
     {
-      test_helper_zrythm_init ();
+      test_helper_shitstudio_init ();
     }
 
   gint64  start, end;
@@ -144,7 +144,7 @@ _test_dsp_fill (bool optimized, bool large_buff)
   free (buf);
   free (src);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
@@ -161,11 +161,11 @@ _test_run_engine (bool optimized)
 {
   if (optimized)
     {
-      test_helper_zrythm_init_optimized ();
+      test_helper_shitstudio_init_optimized ();
     }
   else
     {
-      test_helper_zrythm_init ();
+      test_helper_shitstudio_init ();
     }
 
   AUDIO_ENGINE->stop_dummy_audio_thread = true;
@@ -204,7 +204,7 @@ _test_run_engine (bool optimized)
         }
 #endif
 
-      test_helper_zrythm_cleanup ();
+      test_helper_shitstudio_cleanup ();
     }
 
   static void test_run_engine (void)

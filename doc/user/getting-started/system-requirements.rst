@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2019-2020, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2020, 2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 System Requirements
@@ -9,7 +9,7 @@ System Requirements
 Platform Support
 ----------------
 
-Zrythm aims to support all platforms, however due to lack of resources we
+Shitstudio aims to support all platforms, however due to lack of resources we
 focus on the most used ones. See the matrix below for support status of each
 platform.
 
@@ -114,7 +114,7 @@ CPU
   speed and at least 4 cores in total.
 Monitor
   It is recommended to have at least 16 inches of monitor space to work
-  efficiently with Zrythm.
+  efficiently with Shitstudio.
 Audio interface
   An audio interface offers low latency and better quality than integrated
   sound cards (especially if recording audio).
@@ -125,7 +125,7 @@ JACK
 ----
 When using the :term:`JACK` backend, JACK needs to
 be set up
-and configured before running Zrythm. You will find
+and configured before running Shitstudio. You will find
 lots of information online about how to configure
 JACK, such as
 `Demystifying JACK - A Beginners Guide to Getting Started with JACK <https://linuxaudio.github.io/libremusicproduction/html/articles/demystifying-jack-%E2%80%93-beginners-guide-getting-started-jack.html>`_,
@@ -133,11 +133,11 @@ so we will skip this part.
 
 Memory Locking
 --------------
-Zrythm requires memory locking privileges for reliable, dropout-free operation. In short, if data is not locked into memory, it can be swapped by the kernel, causing xruns when attempting to access the data.
+Shitstudio requires memory locking privileges for reliable, dropout-free operation. In short, if data is not locked into memory, it can be swapped by the kernel, causing xruns when attempting to access the data.
 
 Realtime Scheduling
 -------------------
-Zrythm requires realtime scheduling privileges for reliable, dropout-free operation. Realtime (RT) scheduling is a feature that enables applications to meet timing deadlines more reliably.
+Shitstudio requires realtime scheduling privileges for reliable, dropout-free operation. Realtime (RT) scheduling is a feature that enables applications to meet timing deadlines more reliably.
 
 GNU/Linux
 +++++++++
@@ -152,6 +152,6 @@ the user class' ``memorylocked`` value in
 
 Open File Limit
 ---------------
-On startup, Zrythm will attempt to increase the
+On startup, Shitstudio will attempt to increase the
 maximum limit of files it can open. You should give
 your user enough permissions to allow this.

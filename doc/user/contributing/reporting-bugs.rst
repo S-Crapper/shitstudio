@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Reporting Bugs
@@ -24,7 +24,7 @@ You should include the following details:
 * a screenshot/screencast showing the problem
 * a description of the problem
 * steps to reproduce the problem
-* OS and Zrythm version information
+* OS and Shitstudio version information
 * last 100 lines of the log file
 
 The following subsections explain how to provide this
@@ -45,7 +45,7 @@ Problem Description
 You should include as many details as possible to help us
 understand and reproduce the problem, otherwise we can't
 do anything about it.
-`Here is an example <https://gitlab.zrythm.org/zrythm/zrythm/-/issues/4202>`_
+`Here is an example <https://gitlab.shitstudio.org/shitstudio/shitstudio/-/issues/4202>`_
 of a good bug description:
 
   Pixelated and misaligned timebase master and transport client icons
@@ -69,13 +69,13 @@ Here is an example of helpful steps to reproduce:
 4. Add a note inside the region starting at bar 2 and ending at bar 4
 5. Split the note at bar 3
 6. Delete the 2nd note
-7. Zrythm freezes
+7. Shitstudio freezes
 
-OS and Zrythm Version Information
+OS and Shitstudio Version Information
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-You can copy the Zrythm version from the About dialog or
-(preferred) use the :option:`--version option <zrythm --version>` when launching Zrythm in a terminal.
+You can copy the Shitstudio version from the About dialog or
+(preferred) use the :option:`--version option <shitstudio --version>` when launching Shitstudio in a terminal.
 
 .. image:: /_static/img/terminal-version-info.png
    :align: center
@@ -106,7 +106,7 @@ First, go to our `issue tracker <issue_tracker_>`_. You will see the following p
 .. figure:: /_static/img/gitlab-issues.png
    :align: center
 
-   List of Zrythm issues
+   List of Shitstudio issues
 
 Click on :guilabel:`New Issue`. You will see the following page where you can fill in details about the issue you are facing.
 Click on :guilabel:`Choose a template...` under :guilabel:`Description` and select what best describes your issue (e.g., a bug).
@@ -144,13 +144,13 @@ If you are not sure if your issue is a duplicate, please submit it anyway.
 Soft Errors
 -----------
 
-In this case Zrythm will display a bug report dialog. Please
+In this case Shitstudio will display a bug report dialog. Please
 follow the instructions in this dialog to report the issue.
 
 Crashes
 -------
 
-If Zrythm crashed, then a bug report dialog may not be shown
+If Shitstudio crashed, then a bug report dialog may not be shown
 or the log file may not contain enough information to help us
 fix the issue. In this case, please follow the steps below to
 generate a core dump or a backtrace.
@@ -165,7 +165,7 @@ package installed on your distro.
 .. note:: The following steps apply to systemd users (the vast
    majority of GNU/Linux users). For non-systemd users, you can
    usually obtain the core file in the current directory after
-   running the first 2 commands below and running Zrythm until
+   running the first 2 commands below and running Shitstudio until
    it crashes.
 
 First, enable core dumps:
@@ -180,7 +180,7 @@ Tell Linux to add the PID (Process ID) to the core dump:
 
   sudo sysctl -w kernel.core_uses_pid=1
 
-Run Zrythm and make it crash. An intermediate core dump file
+Run Shitstudio and make it crash. An intermediate core dump file
 should now be generated in :file:`/var/lib/systemd/coredump`.
 Use ``coredumpctl`` to verify:
 
@@ -193,7 +193,7 @@ You should see something like the following:
 .. code-block:: text
 
   TIME                          PID  UID  GID SIG    COREFILE EXE
-  Thu 2023-08-24 05:48:14 CDT 23179 1000 1000 SIGILL present  /opt/zrythm-1.0.0.beta.4.12.1/bin/zrythm
+  Thu 2023-08-24 05:48:14 CDT 23179 1000 1000 SIGILL present  /opt/shitstudio-1.0.0.beta.4.12.1/bin/shitstudio
 
 Note that under `COREFILE` it says `present`, so a core file
 exists.
@@ -226,7 +226,7 @@ and press enter/return:
 
 .. code-block:: bash
 
-  "C:\Program Files\Zrythm\bin\drmingw.exe" -i"
+  "C:\Program Files\Shitstudio\bin\drmingw.exe" -i"
 
 .. image:: /_static/img/drmingw-install.png
    :align: center
@@ -237,8 +237,8 @@ uninstall it afterwards).
 .. image:: /_static/img/drmingw-install-confirmation.png
    :align: center
 
-Then, run :file:`C:\Program Files\Zrythm\bin\zrythm_debug_gdb.exe`
-and make it crash. When Zrythm crashes, you
+Then, run :file:`C:\Program Files\Shitstudio\bin\shitstudio_debug_gdb.exe`
+and make it crash. When Shitstudio crashes, you
 will see a Dr. Mingw window appear on the screen with error
 details.
 
@@ -256,7 +256,7 @@ following command:
 
 .. code-block:: bash
 
-  "C:\Program Files\Zrythm\bin\drmingw.exe" -u"
+  "C:\Program Files\Shitstudio\bin\drmingw.exe" -u"
 
 .. image:: /_static/img/drmingw-uninstall.png
    :align: center

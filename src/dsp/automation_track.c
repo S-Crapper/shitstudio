@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include <math.h>
 
@@ -24,7 +24,7 @@
 #include "utils/mem.h"
 #include "utils/objects.h"
 #include "utils/string.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -97,10 +97,10 @@ automation_track_validate (AutomationTrack * self)
     }
 
   /* this is expensive so only do this during tests */
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       AutomationTrack * found_at =
-        automation_track_find_from_port_id (&self->port_id, !ZRYTHM_TESTING);
+        automation_track_find_from_port_id (&self->port_id, !SHITSTUDIO_TESTING);
       if (found_at != self)
         {
           g_message (
@@ -377,7 +377,7 @@ automation_track_find_from_port (Port * port, Track * track, bool basic_search)
                   if (pl->setting->descr->protocol == Z_PLUGIN_PROTOCOL_LV2)
                     {
                       /* if lv2 plugin port (not
-                       * standard zrythm-provided
+                       * standard shitstudio-provided
                        * port), make sure the symbol
                        * matches (some plugins have
                        * multiple ports with the same
@@ -443,7 +443,7 @@ automation_track_set_automation_mode (
   AutomationMode    mode,
   bool              fire_events)
 {
-  g_return_if_fail (ZRYTHM_APP_IS_GTK_THREAD);
+  g_return_if_fail (SHITSTUDIO_APP_IS_GTK_THREAD);
 
   AutomationTracklist * atl = automation_track_get_automation_tracklist (self);
   g_return_if_fail (atl);
@@ -808,7 +808,7 @@ automation_track_verify (AutomationTrack * self)
         {
           AutomationPoint * ap = r->aps[j];
 
-          if (ZRYTHM_TESTING)
+          if (SHITSTUDIO_TESTING)
             {
               if (
                 !math_assert_nonnann (ap->fvalue)

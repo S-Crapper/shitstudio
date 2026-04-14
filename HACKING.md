@@ -1,9 +1,9 @@
 <!---
-SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
+SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
 SPDX-License-Identifier: FSFAP
 -->
 
-Hacking Zrythm
+Hacking Shitstudio
 ==============
 
 # Code Structure
@@ -28,13 +28,13 @@ Hacking Zrythm
     │   ├── fonts                         # Fonts
     │   ├── gtksourceview-*.xml           # GtkSourceView themes
     │   ├── icon-themes                   # Icon themes
-    │   ├── org.zrythm.Zrythm-mime.xml    # Custom MIME types
+    │   ├── org.shitstudio.Shitstudio-mime.xml    # Custom MIME types
     │   ├── samples                       # Audio samples
     │   ├── scripts                       # Built-in Guile scripts
     │   ├── windows                       # Files used on windows builds
-    │   ├── zrythm.desktop.in             # Desktop file
-    │   ├── zrythm_launch.in              # Launcher script
-    │   └── zrythm_*.in                   # Other scripts
+    │   ├── shitstudio.desktop.in             # Desktop file
+    │   ├── shitstudio_launch.in              # Launcher script
+    │   └── shitstudio_*.in                   # Other scripts
     ├── doc                               # Documentation
     │   ├── dev                           # Developer docs
     │   ├── man                           # Manpage
@@ -61,7 +61,7 @@ Hacking Zrythm
     │   ├── schemas                       # Struct schema history
     │   ├── settings                      # Settings
     │   ├── utils                         # Various utils
-    │   └── zrythm.h                      # Main zrythm struct
+    │   └── shitstudio.h                      # Main shitstudio struct
     ├── meson.build                       # Meson conf
     ├── meson.options                     # Meson options
     ├── po                                # I18n
@@ -85,26 +85,26 @@ with the following options:
 
     -Db_lto=false -Dstrict_flags=true -Ddebug=true -Doptimization=0 -Dtests=true -Db_sanitize=address
 
-After installing Zrythm once, for example in `~/.local`, use
+After installing Shitstudio once, for example in `~/.local`, use
 
-    G_MESSAGES_DEBUG=zrythm G_DEBUG=fatal_criticals GSETTINGS_SCHEMA_DIR=~/.local/share/glib-2.0/schemas GDK_SYNCHRONIZE=1 ZRYTHM_DEBUG=1 gdb -ex "handle SIG32 noprint nostop" -ex run --args build/src/zrythm
+    G_MESSAGES_DEBUG=shitstudio G_DEBUG=fatal_criticals GSETTINGS_SCHEMA_DIR=~/.local/share/glib-2.0/schemas GDK_SYNCHRONIZE=1 SHITSTUDIO_DEBUG=1 gdb -ex "handle SIG32 noprint nostop" -ex run --args build/src/shitstudio
 
 Command-line options can be passed at the end. For example,
 
-    ... -ex run --args build/src/zrythm --dummy
+    ... -ex run --args build/src/shitstudio --dummy
 
-- `G_MESSAGES_DEBUG=zrythm` will enable debug messages.
+- `G_MESSAGES_DEBUG=shitstudio` will enable debug messages.
 - `G_DEBUG=fatal_criticals` will trigger breakpoints at
 critical messages. `fatal_warnings` is similar and also
 includes warnings.
 - `GSETTINGS_SCHEMA_DIR` specifies the path to look
-for GSettings schemas. Zrythm will install its
+for GSettings schemas. Shitstudio will install its
 schema under `share/glib-2.0/schemas` in the install
 prefix.
 - `GDK_SYNCHRONIZE=1` will make all X requests
 synchronously, which can be useful for UI debugging,
 but it will slow down performance.
-- `ZRYTHM_DEBUG=1` behaves like a "developer mode" -
+- `SHITSTUDIO_DEBUG=1` behaves like a "developer mode" -
 it shows more debug info in various elements in
 the UI.
 
@@ -132,7 +132,7 @@ Also see [Running GLib Applications](https://docs.gtk.org/glib/running.html).
 We suggest building with `-Dextra_debug_info` which
 essentially adds `-g3` to the CFLAGS. This allows
 use of C macros in gdb so you can do `p TRACKLIST`
-instead of `p zrythm->project->tracklist`. This may
+instead of `p shitstudio->project->tracklist`. This may
 slow down gdb on some systems.
 
 Use `MALLOC_CHECK_=3` to enforce additional checks
@@ -144,7 +144,7 @@ See `man malloc` for details.
 To debug memory errors (invalid read/writes), use Valgrind
 as follows:
 
-    valgrind --num-callers=30 --log-file=valog --suppressions=tools/vg.sup --vgdb-error=1 build/src/zrythm
+    valgrind --num-callers=30 --log-file=valog --suppressions=tools/vg.sup --vgdb-error=1 build/src/shitstudio
 
 The same environment variables mentioned above should be passed
 as appropriate before the command.
@@ -152,24 +152,24 @@ as appropriate before the command.
 Explanation for options:
 - `--num-callers=30` makes valgrind show enough functions in the call stack
 - `--log-file=valog` makes valgrind log into a file instead of in the console (optional)
-- `--suppressions=tools/vg.sup` tells valgrind to ignore errors that are outside Zrythm's control and false positives
+- `--suppressions=tools/vg.sup` tells valgrind to ignore errors that are outside Shitstudio's control and false positives
 - `--vgdb-error=1` will make valgrind pause execution on the first error and allow gdb to be attached to it (valgrind will print instructions)
 
 ## Verifying Compiler Flags
-Zrythm is built with `-frecord-gcc-switches` by
+Shitstudio is built with `-frecord-gcc-switches` by
 default, which stores the gcc flags used in each
 compiled object. To view these flags, use
 
-    readelf -p .GCC.command.line build/src/zrythm
+    readelf -p .GCC.command.line build/src/shitstudio
 
 *TODO add --gcc-switches option and use libelf to
 print this info*
 
 ## Environment Variables
-In addition to GTK/GLib variables, Zrythm
+In addition to GTK/GLib variables, Shitstudio
 understands the environment variables mentioned
 in the
-[Environment Variables section in the user manual](https://manual.zrythm.org/en/appendix/environment.html).
+[Environment Variables section in the user manual](https://manual.shitstudio.org/en/appendix/environment.html).
 
 ## UI Debugging
 [GTK inspector](https://wiki.gnome.org/action/show/Projects/GTK/Inspector)
@@ -191,7 +191,7 @@ to color all the track backgrounds red.
 We use blueprint-compiler to compile .blp files into GTK XML .ui files. This
 is done manually:
 
-    flatpak run org.zrythm.DevTools.BlueprintCompiler batch-compile resources resources resources/ui/*.blp resources/gtk/*.blp
+    flatpak run org.shitstudio.DevTools.BlueprintCompiler batch-compile resources resources resources/ui/*.blp resources/gtk/*.blp
     # or, with a recent version of blueprint-compiler installed
     blueprint-compiler batch-compile resources resources resources/ui/*.blp resources/gtk/*.blp
 
@@ -217,7 +217,7 @@ To get a coverage report see
 To profile with perf (recommended), set optimization to 2 and debug to true
 and run:
 
-    perf record --event=cache-references,cache-misses,cycles,instructions,branches,faults,migrations,cpu-clock --stat build/src/zrythm --dummy
+    perf record --event=cache-references,cache-misses,cycles,instructions,branches,faults,migrations,cpu-clock --stat build/src/shitstudio --dummy
 
 Then examine the report with:
 
@@ -233,7 +233,7 @@ then build and run the program normally. The program
 must end gracefully (ie, not Ctrl-C). When the
 program ends, run
 
-    gprof --flat-profile --annotated-source -B --exec-counts --directory-path="$pwd)" --print-path --graph --table-length=16 --function-ordering --min-count=100 build/src/zrythm > results
+    gprof --flat-profile --annotated-source -B --exec-counts --directory-path="$pwd)" --print-path --graph --table-length=16 --function-ordering --min-count=100 build/src/shitstudio > results
 
 and check the results file for the profiling results.
 
@@ -245,17 +245,17 @@ results.
 
 gprof has the advantage of being fast (the program runs at normal speed).
 
-*If you are running Zrythm using `zrythm_launch`, use the path of the `zrythm`
+*If you are running Shitstudio using `shitstudio_launch`, use the path of the `shitstudio`
 binary in the same directory.*
 
 ## Callgrind
 Alternatively, you can use callgrind with kcachegrind.
-Build Zrythm normally and then run it through
+Build Shitstudio normally and then run it through
 callgrind as follows:
 
-    tools/run_callgrind.sh build/src/zrythm
+    tools/run_callgrind.sh build/src/shitstudio
 
-When you are finished, close Zrythm and run
+When you are finished, close Shitstudio and run
 `kcachegrind` in the same directory to display the
 profiling info in the kcachegrind GUI.
 For more information, see
@@ -316,12 +316,12 @@ To collect all translatable filenames into
 `po/POTFILES`, generate the POT file and update
 the PO files, use
 
-    ninja -C build collect-translatables zrythm-pot zrythm-update-po
+    ninja -C build collect-translatables shitstudio-pot shitstudio-update-po
 
 # Adding New Languages
 
-    msginit -i ./po/zrythm.pot -l 'ca_ES.UTF-8' -o ./po/ca.po
-    msginit -i ./build/doc/user/_build/gettext/zrythm-manual.pot -l 'ca_ES.UTF-8' -o ./doc/user/locale/ca/LC_MESSAGES/zrythm-manual.po
+    msginit -i ./po/shitstudio.pot -l 'ca_ES.UTF-8' -o ./po/ca.po
+    msginit -i ./build/doc/user/_build/gettext/shitstudio-manual.pot -l 'ca_ES.UTF-8' -o ./doc/user/locale/ca/LC_MESSAGES/shitstudio-manual.po
     msginit -i ./build/doc/user/_build/gettext/sphinx.pot -l 'ca_ES.UTF-8' -o ./doc/user/locale/ca/LC_MESSAGES/sphinx.po
 
 # Creating Releases
@@ -418,7 +418,7 @@ notice must be separated by `---`. See
 [src/audio/graph_thread.c](src/audio/graph_thread.c)
 for an example.
 
-For the copyright years, Zrythm uses a range
+For the copyright years, Shitstudio uses a range
 (“2008-2010”) instead of listing individual years
 (“2008, 2009, 2010”) if and only if every year
 in the range, inclusive, is a “copyrightable” year

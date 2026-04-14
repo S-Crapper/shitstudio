@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/audio_region.h"
 #include "dsp/automation_region.h"
@@ -44,7 +44,7 @@
 #include "utils/flags.h"
 #include "utils/objects.h"
 #include "utils/yaml.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -290,7 +290,7 @@ region_move_to_track (
   region_print_to_str (region, buf, sz);
   g_debug ("after: %s", buf);
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       region_link_group_manager_validate (REGION_LINK_GROUP_MANAGER);
     }
@@ -1117,7 +1117,7 @@ region_get_arranger_for_children (ZRegion * self)
 bool
 region_get_musical_mode (ZRegion * self)
 {
-#if ZRYTHM_TARGET_VER_MAJ == 1
+#if SHITSTUDIO_TARGET_VER_MAJ == 1
   /* off for v1 */
   return false;
 #endif
@@ -1392,7 +1392,7 @@ region_disconnect (ZRegion * self)
       arranger_selections_remove_object (
         (ArrangerSelections *) AUTOMATION_SELECTIONS, (ArrangerObject *) ap);
     }
-  if (ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_HAVE_UI)
     {
       /*ARRANGER_WIDGET_GET_PRIVATE (MW_TIMELINE);*/
       /*if (ar_prv->start_object ==*/

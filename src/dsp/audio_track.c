@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
- * SPDX-FileCopyrightText: © 2018-2020 Alexandros Theodotou <alex@zrythm.org>
+ * SPDX-FileCopyrightText: © 2018-2020 Alexandros Theodotou <alex@shitstudio.org>
  */
 
 #include <math.h>
@@ -19,7 +19,7 @@
 #include "utils/arrays.h"
 #include "utils/dsp.h"
 #include "utils/math.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 void
 audio_track_init (Track * self)

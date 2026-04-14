@@ -1,8 +1,8 @@
-# SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2024 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 project (
-  'zrythm', ['c', 'cpp'],
+  'shitstudio', ['c', 'cpp'],
   version: files ('VERSION.txt'),
   license: 'AGPL-3-or-later',
   meson_version: '>= 0.58.0',
@@ -85,11 +85,11 @@ prog_name = get_option ('program_name')
 prog_name_lowercase = prog_name.to_lower()
 copyright_name = 'The ' + prog_name + ' contributors'
 copyright_years = '2018-2024'
-main_repo_url = 'https://gitlab.zrythm.org/zrythm/zrythm'
+main_repo_url = 'https://gitlab.shitstudio.org/shitstudio/shitstudio'
 issue_tracker_url = main_repo_url + '/-/issues'
-chatroom_url = 'https://matrix.to/#/#zrythmdaw:matrix.org'
-user_manual_url = 'https://manual.zrythm.org/en/index.html'
-faq_url = 'https://manual.zrythm.org/en/getting-started/faq.html'
+chatroom_url = 'https://matrix.to/#/#shitstudiodaw:matrix.org'
+user_manual_url = 'https://manual.shitstudio.org/en/index.html'
+faq_url = 'https://manual.shitstudio.org/en/getting-started/faq.html'
 
 prefix = get_option ('prefix')
 bindir = prefix / get_option ('bindir')
@@ -101,14 +101,14 @@ sysconfdir = get_option ('sysconfdir')
 mandir = datadir / 'man' / 'man1'
 schemasdir = datadir / 'glib-2.0/schemas'
 fontsdir = datadir / 'fonts' / prog_name_lowercase
-zrythm_libdir = prefix / get_option ('libdir') / 'zrythm'
-zrythmdatadir = datadir / prog_name_lowercase
-themesdir = zrythmdatadir / 'themes'
+shitstudio_libdir = prefix / get_option ('libdir') / 'shitstudio'
+shitstudiodatadir = datadir / prog_name_lowercase
+themesdir = shitstudiodatadir / 'themes'
 themes_css_dir = themesdir / 'css'
-samplesdir = zrythmdatadir / 'samples'
-scriptsdir = zrythmdatadir / 'scripts'
+samplesdir = shitstudiodatadir / 'samples'
+scriptsdir = shitstudiodatadir / 'scripts'
 docdir = datadir / 'doc' / prog_name_lowercase
-sourceviewstylesdir = zrythmdatadir / 'sourceview-styles'
+sourceviewstylesdir = shitstudiodatadir / 'sourceview-styles'
 
 resources_dir = meson_src_root / 'resources'
 data_dir = meson_src_root / 'data'
@@ -199,7 +199,7 @@ if os_windows
     language: [ 'c', 'cpp' ])
 endif
 
-have_custom_name = prog_name != 'Zrythm'
+have_custom_name = prog_name != 'Shitstudio'
 have_custom_logo_and_splash = get_option ('custom_logo_and_splash')
 
 # include dirs
@@ -286,7 +286,7 @@ cdata.set_quoted (
 cdata.set_quoted (
   'RELEASE_VERSION', meson.project_version ())
 # target major version (what this branch targets)
-cdata.set ('ZRYTHM_TARGET_VER_MAJ', 1)
+cdata.set ('SHITSTUDIO_TARGET_VER_MAJ', 1)
 cdata.set_quoted (
   'COMPILER',
   meson.get_compiler('c').get_id())
@@ -309,7 +309,7 @@ if get_option ('check_updates')
 endif
 cdata.set_quoted ('CONFIGURE_LIBDIR', libdir)
 cdata.set_quoted (
-  'CONFIGURE_ZRYTHM_LIBDIR', zrythm_libdir)
+  'CONFIGURE_SHITSTUDIO_LIBDIR', shitstudio_libdir)
 cdata.set_quoted ('CONFIGURE_BINDIR', bindir)
 cdata.set_quoted ('LIB_SUFFIX', lib_suffix)
 cdata.set_quoted ('BIN_SUFFIX', bin_suffix)
@@ -355,24 +355,24 @@ cdata.set_quoted (
   'NEW_ISSUE_URL', issue_tracker_url + '/new')
 cdata.set_quoted (
   'PRIVACY_POLICY_URL',
-  'https://www.zrythm.org/en/privacy.html')
+  'https://www.shitstudio.org/en/privacy.html')
 cdata.set_quoted (
   'DONATION_URL',
-  'https://www.zrythm.org/en/community.html#donate')
+  'https://www.shitstudio.org/en/community.html#donate')
 cdata.set_quoted (
   'PURCHASE_URL',
-  'https://www.zrythm.org/en/download.html')
+  'https://www.shitstudio.org/en/download.html')
 cdata.set_quoted (
   'USER_MANUAL_URL', user_manual_url)
 cdata.set_quoted (
   'LICENSE_URL',
-  main_repo_url + '/-/raw/master/LICENSES/LicenseRef-ZrythmLicense.txt')
+  main_repo_url + '/-/raw/master/LICENSES/LicenseRef-ShitstudioLicense.txt')
 cdata.set_quoted (
   'TRADEMARK_POLICY_URL',
   main_repo_url + '/-/raw/master/TRADEMARKS.md')
 cdata.set_quoted (
   'BUG_REPORT_API_ENDPOINT',
-  'https://accounts.zrythm.org/api/v1/error-reports/new')
+  'https://accounts.shitstudio.org/api/v1/error-reports/new')
 if get_option ('user_manual')
   cdata.set_quoted ('MANUAL_PATH', docdir)
 endif
@@ -821,7 +821,7 @@ endif
 cyaml_dep = dependency(
   'libcyaml', version: '>=1.2.0',
   static: all_static,
-  fallback: ['libcyaml', 'zrythm_cyaml_dep'],
+  fallback: ['libcyaml', 'shitstudio_cyaml_dep'],
   default_options: [
     'default_library=static',
     ])
@@ -1038,7 +1038,7 @@ foreach func : fftw3_funcs
   if not cc.has_function (func, dependencies: fftw3_deps)
     error (
       func + ' missing. If linking fails, on some systems you may have to ' +
-      'point Zrythm to the library that provides it directly, eg., ' +
+      'point Shitstudio to the library that provides it directly, eg., ' +
       'LDFLAGS="$LDFLAGS /usr/lib/libfftw3_threads.so ' +
       '/usr/lib/libfftw3f_threads.so"')
   endif
@@ -1087,7 +1087,7 @@ if have_carla
       carla_bins_dir / 'carla-discovery-native.exe',
       carla_bins_dir /
         'carla-discovery-native').full_path(),
-    install_dir: zrythm_libdir / 'carla')
+    install_dir: shitstudio_libdir / 'carla')
   cdata.set('HAVE_CARLA', 1)
   cdata.set_quoted('Z_CARLA_VERSION_STRING', carla_host_plugin_dep.version ())
   if carla_host_plugin_dep.version().version_compare('>=2.6.0')
@@ -1102,12 +1102,12 @@ if have_carla
       find_program (
         carla_bins_dir_32bit /
           'carla-discovery-win32.exe').full_path(),
-      install_dir: zrythm_libdir / 'carla')
+      install_dir: shitstudio_libdir / 'carla')
     install_data (
       find_program (
         carla_bins_dir_32bit /
           'carla-bridge-win32.exe').full_path(),
-      install_dir: zrythm_libdir / 'carla')
+      install_dir: shitstudio_libdir / 'carla')
   endif
 
   # install gnu/linux bridges
@@ -1122,7 +1122,7 @@ if have_carla
       cdata.set('HAVE_CARLA_BRIDGE_' + bridge_type.underscorify().to_upper(), 1)
       install_data (
         carla_bridge.full_path(),
-        install_dir: zrythm_libdir / 'carla')
+        install_dir: shitstudio_libdir / 'carla')
     endif
   endforeach
 
@@ -1139,7 +1139,7 @@ endif
 rtmidi_dep = dependency (
   'rtmidi', version: '>= 5.0.0',
   required: get_option ('rtmidi'),
-  fallback: ['rtmidi', 'zrythm_rtmidi_dep'],
+  fallback: ['rtmidi', 'shitstudio_rtmidi_dep'],
   default_options: [
     'default_library=static'])
 if rtmidi_dep.found ()
@@ -1160,7 +1160,7 @@ rtaudio_dep = dependency (
     # TODO use shared in the future so .dll can be
     # replaced on windows
     'default_library=static',
-    # distribution of Zrythm with ASIO support is
+    # distribution of Shitstudio with ASIO support is
     # illegal. see the discussion in
     # https://gitlab.com/gnu-clisp/clisp/blob/dd313099db351c90431c1c90332192edce2bb5c9/doc/Why-CLISP-is-under-GPL
     'asio=disabled',])
@@ -1240,7 +1240,7 @@ yyjson_dep = dependency (
 
 # TODO add Cantarell font as dependency
 
-zrythm_deps = [
+shitstudio_deps = [
   libadwaita_dep,
   libpanel_dep,
   fontconfig_dep,
@@ -1281,7 +1281,7 @@ zrythm_deps = [
 ]
 
 if all_static
-  zrythm_deps += [
+  shitstudio_deps += [
     # provided by bzip2
     cc.find_library (
       'bz2', static: all_static),
@@ -1293,7 +1293,7 @@ endif
 
 if os_windows
   # Windows MME
-  zrythm_deps += cc.find_library (
+  shitstudio_deps += cc.find_library (
     'winmm', static: true)
 
   # use MgwHelp if found, otherwise regular DbgHelp
@@ -1301,7 +1301,7 @@ if os_windows
   if not dbg_help_lib.found ()
     cc.find_library ('dbghelp')
   endif
-  zrythm_deps += dbg_help_lib
+  shitstudio_deps += dbg_help_lib
 else # else if not windows
   libbacktrace_dep = cc.find_library (
     'backtrace', required: false)
@@ -1309,24 +1309,24 @@ else # else if not windows
     libbacktrace_proj = subproject ('libbacktrace')
     libbacktrace_dep = libbacktrace_proj.get_variable ('libbacktrace_dep')
   endif
-  zrythm_deps += libbacktrace_dep
+  shitstudio_deps += libbacktrace_dep
   cdata.set ('HAVE_LIBBACKTRACE', 1)
 endif
 
 if use_weak_jack
-  zrythm_deps += jack_dep.partial_dependency (
+  shitstudio_deps += jack_dep.partial_dependency (
     link_args: false, links: false)
 else
-  zrythm_deps += have_jack ? jack_dep : []
+  shitstudio_deps += have_jack ? jack_dep : []
 endif
 
 if os_gnu
-  zrythm_deps += cc.find_library (
+  shitstudio_deps += cc.find_library (
     'rt', static: all_static)
 endif
 
 if (os_darwin)
-  zrythm_deps += dependency (
+  shitstudio_deps += dependency (
     'appleframeworks',
     modules: [
       'foundation',
@@ -1334,7 +1334,7 @@ if (os_darwin)
       'appkit',
       ])
 else
-  zrythm_deps += x11_dep
+  shitstudio_deps += x11_dep
 endif
 
 # copy doc files to build dir
@@ -1358,13 +1358,13 @@ tmp_h = configure_file (
   )
 config_h_vcs = vcs_tag (
   input: tmp_h,
-  output: 'zrythm-config.h',
+  output: 'shitstudio-config.h',
   fallback: version_fallback,
   )
 config_h_dep = declare_dependency (
   sources: config_h_vcs,
   )
-zrythm_deps += config_h_dep
+shitstudio_deps += config_h_dep
 
 test_cflags_c_only = [
   '-Wno-bad-function-cast',

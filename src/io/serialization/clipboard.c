@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2023-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/backend/clipboard.h"
 #include "io/serialization/clipboard.h"
@@ -39,7 +39,7 @@ clipboard_serialize_to_json_str (
     }
   yyjson_mut_doc_set_root (doc, root);
 
-  yyjson_mut_obj_add_str (doc, root, "type", "ZrythmClipboard");
+  yyjson_mut_obj_add_str (doc, root, "type", "ShitstudioClipboard");
   yyjson_mut_obj_add_int (doc, root, "format", 1);
   yyjson_mut_obj_add_int (doc, root, "clipboardType", clipboard->type);
   if (clipboard->timeline_sel)

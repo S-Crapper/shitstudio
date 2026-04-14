@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2022-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2022-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * @file
@@ -10,7 +10,7 @@
 #ifndef __SETTINGS_CHORD_PRESET_PACK_MANAGERH__
 #define __SETTINGS_CHORD_PRESET_PACK_MANAGERH__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 
@@ -22,7 +22,7 @@
  * @{
  */
 
-#define CHORD_PRESET_PACK_MANAGER (ZRYTHM->chord_preset_pack_manager)
+#define CHORD_PRESET_PACK_MANAGER (SHITSTUDIO->chord_preset_pack_manager)
 
 /**
  * Chord preset pack manager.

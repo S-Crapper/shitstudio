@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -31,7 +31,7 @@
  *  ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef _WOE32
 #  include <stdio.h> // for _setmaxstdio
@@ -77,8 +77,8 @@
 #include "utils/symap.h"
 #include "utils/ui.h"
 #include "utils/vamp.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -104,10 +104,10 @@
 #  include <valgrind/valgrind.h>
 #endif
 
-/** This is declared extern in zrythm_app.h. */
-ZrythmApp * zrythm_app = NULL;
+/** This is declared extern in shitstudio_app.h. */
+ShitstudioApp * shitstudio_app = NULL;
 
-G_DEFINE_TYPE (ZrythmApp, zrythm_app, GTK_TYPE_APPLICATION);
+G_DEFINE_TYPE (ShitstudioApp, shitstudio_app, GTK_TYPE_APPLICATION);
 
 #pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wanalyzer-unsafe-call-within-signal-handler"
@@ -128,7 +128,7 @@ segv_handler (int sig)
   /* avoid getting backtraces too often if a bug report dialog
    * is already opened - it makes it hard to type due to lag */
   char * bt;
-  if (zrythm_app->bug_report_dialog)
+  if (shitstudio_app->bug_report_dialog)
     {
       bt = g_strdup ("");
     }
@@ -146,17 +146,17 @@ segv_handler (int sig)
 
   if (MAIN_WINDOW)
     {
-      if (!zrythm_app->bug_report_dialog)
+      if (!shitstudio_app->bug_report_dialog)
         {
           char str[500];
           sprintf (str, _ ("%s has crashed. "), PROGRAM_NAME);
           GtkWindow * win =
-            gtk_application_get_active_window (GTK_APPLICATION (zrythm_app));
-          zrythm_app->bug_report_dialog = bug_report_dialog_new (
+            gtk_application_get_active_window (GTK_APPLICATION (shitstudio_app));
+          shitstudio_app->bug_report_dialog = bug_report_dialog_new (
             win ? GTK_WIDGET (win) : NULL, str, bt, true);
 
           adw_dialog_present (
-            ADW_DIALOG (zrythm_app->bug_report_dialog),
+            ADW_DIALOG (shitstudio_app->bug_report_dialog),
             win ? GTK_WIDGET (win) : NULL);
         }
 
@@ -170,18 +170,18 @@ segv_handler (int sig)
 static void
 sigterm_handler (int sig)
 {
-  if (zrythm_app)
+  if (shitstudio_app)
     {
-      g_application_quit (G_APPLICATION (zrythm_app));
+      g_application_quit (G_APPLICATION (shitstudio_app));
     }
 }
 
 #pragma GCC diagnostic pop
 
-ZrythmAppUiMessage *
-zrythm_app_ui_message_new (GtkMessageType type, const char * msg)
+ShitstudioAppUiMessage *
+shitstudio_app_ui_message_new (GtkMessageType type, const char * msg)
 {
-  ZrythmAppUiMessage * self = object_new (ZrythmAppUiMessage);
+  ShitstudioAppUiMessage * self = object_new (ShitstudioAppUiMessage);
 
   self->msg = g_strdup (msg);
   self->type = type;
@@ -190,7 +190,7 @@ zrythm_app_ui_message_new (GtkMessageType type, const char * msg)
 }
 
 void
-zrythm_app_ui_message_free (ZrythmAppUiMessage * self)
+shitstudio_app_ui_message_free (ShitstudioAppUiMessage * self)
 {
   g_free_and_null (self->msg);
 
@@ -204,7 +204,7 @@ check_for_updates_latest_release_ver_ready (
   gpointer       data)
 {
   GError * err = NULL;
-  char *   latest_release = zrythm_fetch_latest_release_ver_finish (res, &err);
+  char *   latest_release = shitstudio_fetch_latest_release_ver_finish (res, &err);
   if (!latest_release)
     {
       HANDLE_ERROR_LITERAL (
@@ -212,7 +212,7 @@ check_for_updates_latest_release_ver_ready (
       return;
     }
 
-  bool is_latest_release = zrythm_is_latest_release (latest_release);
+  bool is_latest_release = shitstudio_is_latest_release (latest_release);
 #ifdef HAVE_CHANGELOG
   /* if latest release and first run on this release show
    * CHANGELOG */
@@ -239,12 +239,12 @@ check_for_updates_latest_release_ver_ready (
     "\n package version: %s",
     last_version_notified_on, PACKAGE_VERSION);
   if (
-    !is_latest_release && zrythm_is_release (true)
+    !is_latest_release && shitstudio_is_release (true)
     && !string_is_equal (last_version_notified_on, PACKAGE_VERSION))
     {
       ui_show_message_printf (
-        _ ("New Zrythm Version"),
-        _ ("A new version of Zrythm has been released: "
+        _ ("New Shitstudio Version"),
+        _ ("A new version of Shitstudio has been released: "
            "<b>%s</b>\n\n"
            "Your current version is %s"),
         latest_release, PACKAGE_VERSION);
@@ -260,11 +260,11 @@ check_for_updates_latest_release_ver_ready (
  * startup.
  */
 void
-zrythm_app_check_for_updates (ZrythmApp * self)
+shitstudio_app_check_for_updates (ShitstudioApp * self)
 {
   if (g_settings_get_boolean (S_GENERAL, "first-check-for-updates"))
     {
-      /* this will call zrythm_app_check_for_updates() again later if the
+      /* this will call shitstudio_app_check_for_updates() again later if the
        * response is yes */
       ask_to_check_for_updates_dialog_run_async (GTK_WIDGET (MAIN_WINDOW));
       return;
@@ -273,13 +273,13 @@ zrythm_app_check_for_updates (ZrythmApp * self)
   if (!g_settings_get_boolean (S_P_GENERAL_UPDATES, "check-for-updates"))
     return;
 
-  zrythm_fetch_latest_release_ver_async (
+  shitstudio_fetch_latest_release_ver_async (
     check_for_updates_latest_release_ver_ready, NULL);
 }
 
 /**
  * Initializes the array of recent projects in
- * Zrythm app.
+ * Shitstudio app.
  */
 static void
 init_recent_projects (void)
@@ -289,7 +289,7 @@ init_recent_projects (void)
   gchar ** recent_projects = g_settings_get_strv (S_GENERAL, "recent-projects");
 
   /* get recent projects */
-  ZRYTHM->num_recent_projects = 0;
+  SHITSTUDIO->num_recent_projects = 0;
   int    count = 0;
   char * prj;
   while (recent_projects[count])
@@ -299,25 +299,25 @@ init_recent_projects (void)
       /* skip duplicates */
       if (
         array_contains_cmp (
-          ZRYTHM->recent_projects, ZRYTHM->num_recent_projects, prj, strcmp, 0,
+          SHITSTUDIO->recent_projects, SHITSTUDIO->num_recent_projects, prj, strcmp, 0,
           1))
         {
           count++;
           continue;
         }
 
-      ZRYTHM->recent_projects[ZRYTHM->num_recent_projects++] = g_strdup (prj);
+      SHITSTUDIO->recent_projects[SHITSTUDIO->num_recent_projects++] = g_strdup (prj);
     }
   g_strfreev (recent_projects);
 
   /* set last element to NULL because the call
    * takes a NULL terminated array */
-  ZRYTHM->recent_projects[ZRYTHM->num_recent_projects] = NULL;
+  SHITSTUDIO->recent_projects[SHITSTUDIO->num_recent_projects] = NULL;
 
   /* save the new list */
   g_settings_set_strv (
     S_GENERAL, "recent-projects",
-    (const char * const *) ZRYTHM->recent_projects);
+    (const char * const *) SHITSTUDIO->recent_projects);
 
   g_message ("done");
 }
@@ -333,7 +333,7 @@ on_setup_main_window (GSimpleAction * action, GVariant * parameter, gpointer dat
 {
   g_message ("setting up...");
 
-  ZrythmApp * self = ZRYTHM_APP (data);
+  ShitstudioApp * self = SHITSTUDIO_APP (data);
 
   /*greeter_widget_set_progress_and_status (self->greeter, _("Setting Up"), _
    * ("Setting up main window"), 0.98);*/
@@ -388,7 +388,7 @@ project_load_or_create_ready_cb (bool success, GError * error, void * user_data)
     }
 
   g_action_group_activate_action (
-    G_ACTION_GROUP (zrythm_app), "setup_main_window", NULL);
+    G_ACTION_GROUP (shitstudio_app), "setup_main_window", NULL);
 }
 
 /**
@@ -399,7 +399,7 @@ project_load_or_create_ready_cb (bool success, GError * error, void * user_data)
 static void
 on_load_project (GSimpleAction * action, GVariant * parameter, gpointer user_data)
 {
-  ZrythmApp * self = ZRYTHM_APP (user_data);
+  ShitstudioApp * self = SHITSTUDIO_APP (user_data);
 
   greeter_widget_set_progress_and_status (
     self->greeter, NULL, _ ("Loading Project"), 0.99);
@@ -407,42 +407,42 @@ on_load_project (GSimpleAction * action, GVariant * parameter, gpointer user_dat
   g_debug (
     "on_load_project called | open filename '%s' "
     "| opening template %d",
-    ZRYTHM->open_filename, ZRYTHM->opening_template);
+    SHITSTUDIO->open_filename, SHITSTUDIO->opening_template);
   g_application_hold (g_application_get_default ());
   project_init_flow_manager_load_or_create_default_project (
-    ZRYTHM->open_filename, ZRYTHM->opening_template,
+    SHITSTUDIO->open_filename, SHITSTUDIO->opening_template,
     project_load_or_create_ready_cb, NULL);
 }
 
 static void
-on_plugin_scan_finished (ZrythmApp * self)
+on_plugin_scan_finished (ShitstudioApp * self)
 {
   g_message ("plugin scan finished");
   self->init_finished = true;
 }
 
 void *
-zrythm_app_init_thread (ZrythmApp * self)
+shitstudio_app_init_thread (ShitstudioApp * self)
 {
   g_message ("init thread starting...");
 
   greeter_widget_set_progress_and_status (
     self->greeter, _ ("Initializing"), _ ("Initializing settings"), 0.0);
 
-  ZRYTHM->debug = env_get_int ("ZRYTHM_DEBUG", 0);
-  /* init zrythm folders ~/Zrythm */
+  SHITSTUDIO->debug = env_get_int ("SHITSTUDIO_DEBUG", 0);
+  /* init shitstudio folders ~/Shitstudio */
   char msg[500];
   sprintf (msg, _ ("Initializing %s directories"), PROGRAM_NAME);
   greeter_widget_set_progress_and_status (self->greeter, NULL, msg, 0.01);
   GError * err = NULL;
-  bool     success = zrythm_init_user_dirs_and_files (ZRYTHM, &err);
+  bool     success = shitstudio_init_user_dirs_and_files (SHITSTUDIO, &err);
   if (!success)
     {
       g_error ("Failed to create user dirs and files: %s", err->message);
       return NULL;
     }
   init_recent_projects ();
-  zrythm_init_templates (ZRYTHM);
+  shitstudio_init_templates (SHITSTUDIO);
 
   /* init log */
   greeter_widget_set_progress_and_status (
@@ -456,7 +456,7 @@ zrythm_app_init_thread (ZrythmApp * self)
 
   {
     char ver[2000];
-    zrythm_get_version_with_capabilities (ver, false);
+    shitstudio_get_version_with_capabilities (ver, false);
     g_message ("\n%s", ver);
   }
 
@@ -477,14 +477,14 @@ zrythm_app_init_thread (ZrythmApp * self)
   greeter_widget_set_progress_and_status (
     self->greeter, _ ("Scanning Plugins"), _ ("Scanning Plugins"), 0.10);
   plugin_manager_begin_scan (
-    ZRYTHM->plugin_manager, 0.90, &self->greeter->progress,
+    SHITSTUDIO->plugin_manager, 0.90, &self->greeter->progress,
     (GenericCallback) on_plugin_scan_finished, self);
 
   return NULL;
 }
 
 int
-zrythm_app_prompt_for_project_func (ZrythmApp * self)
+shitstudio_app_prompt_for_project_func (ShitstudioApp * self)
 {
   if (self->init_finished)
     {
@@ -510,9 +510,9 @@ on_prompt_for_project (GSimpleAction * action, GVariant * parameter, gpointer da
 {
   g_message ("prompting for project...");
 
-  ZrythmApp * self = zrythm_app;
+  ShitstudioApp * self = shitstudio_app;
 
-  if (ZRYTHM->open_filename)
+  if (SHITSTUDIO->open_filename)
     {
       g_action_group_activate_action (
         G_ACTION_GROUP (self), "load_project", NULL);
@@ -521,7 +521,7 @@ on_prompt_for_project (GSimpleAction * action, GVariant * parameter, gpointer da
     {
       /* if running for the first time (even after the GSetting is set to false)
        * run the demo project, otherwise ask the user for a project */
-      bool use_demo_template = self->is_first_run && ZRYTHM->demo_template;
+      bool use_demo_template = self->is_first_run && SHITSTUDIO->demo_template;
 #ifdef _WOE32
       /* crashes on windows -- fix first then re-enable */
       use_demo_template = false;
@@ -533,7 +533,7 @@ on_prompt_for_project (GSimpleAction * action, GVariant * parameter, gpointer da
 
       greeter_widget_select_project (
         self->greeter, false, false,
-        use_demo_template ? ZRYTHM->demo_template : NULL);
+        use_demo_template ? SHITSTUDIO->demo_template : NULL);
 
 #ifdef __APPLE__
       /* possibly not necessary / working, forces app window on top */
@@ -545,7 +545,7 @@ on_prompt_for_project (GSimpleAction * action, GVariant * parameter, gpointer da
 }
 
 void
-zrythm_app_set_font_scale (ZrythmApp * self, double font_scale)
+shitstudio_app_set_font_scale (ShitstudioApp * self, double font_scale)
 {
   /* this was taken from the GtkInspector
    * visual.c code */
@@ -557,7 +557,7 @@ zrythm_app_set_font_scale (ZrythmApp * self, double font_scale)
  * Called after startup if no filename is passed on command line.
  */
 static void
-zrythm_app_activate (GApplication * _app)
+shitstudio_app_activate (GApplication * _app)
 {
   g_message ("Activating...");
   /*g_message ("activate %d", *task_id);*/
@@ -571,7 +571,7 @@ zrythm_app_activate (GApplication * _app)
  * Always gets called after startup and before the tasks.
  */
 static void
-zrythm_app_open (
+shitstudio_app_open (
   GApplication * _app,
   GFile **       files,
   gint           n_files,
@@ -582,35 +582,35 @@ zrythm_app_open (
   g_warn_if_fail (n_files == 1);
 
   GFile * file = files[0];
-  ZRYTHM->open_filename = g_file_get_path (file);
-  g_message ("open %s", ZRYTHM->open_filename);
+  SHITSTUDIO->open_filename = g_file_get_path (file);
+  g_message ("open %s", SHITSTUDIO->open_filename);
 
   g_message ("done");
 }
 
 void
-zrythm_app_install_action_accel (
-  ZrythmApp *  self,
+shitstudio_app_install_action_accel (
+  ShitstudioApp *  self,
   const char * primary,
   const char * secondary,
   const char * action_name)
 {
-  g_warn_if_fail (zrythm_app);
+  g_warn_if_fail (shitstudio_app);
   const char * accels[] = { primary, secondary, NULL };
   gtk_application_set_accels_for_action (
-    GTK_APPLICATION (zrythm_app), action_name, accels);
+    GTK_APPLICATION (shitstudio_app), action_name, accels);
 }
 
 char *
-zrythm_app_get_primary_accel_for_action (
-  ZrythmApp *  self,
+shitstudio_app_get_primary_accel_for_action (
+  ShitstudioApp *  self,
   const char * action_name)
 {
-  g_warn_if_fail (zrythm_app);
+  g_warn_if_fail (shitstudio_app);
   guint           accel_key;
   GdkModifierType accel_mods;
   gchar **        accels = gtk_application_get_accels_for_action (
-    GTK_APPLICATION (zrythm_app), action_name);
+    GTK_APPLICATION (shitstudio_app), action_name);
   char * ret = NULL;
   if (accels[0] != NULL)
     {
@@ -625,7 +625,7 @@ static void
 print_gdk_pixbuf_format_info (gpointer data, gpointer user_data)
 {
   GdkPixbufFormat * format = (GdkPixbufFormat *) data;
-  ZrythmApp *       self = ZRYTHM_APP (user_data);
+  ShitstudioApp *       self = SHITSTUDIO_APP (user_data);
 
   char *  name = gdk_pixbuf_format_get_name (format);
   char *  description = gdk_pixbuf_format_get_description (format);
@@ -683,13 +683,13 @@ load_icon (
   g_message ("found: %d", found);
   if (!gtk_icon_theme_has_icon (icon_theme, icon_name))
     {
-      /* fallback to zrythm-dark and try again */
+      /* fallback to shitstudio-dark and try again */
       g_warning (
         "icon '%s' not found, falling back to "
-        "zrythm-dark",
+        "shitstudio-dark",
         icon_name);
       g_object_set (
-        default_settings, "gtk-icon-theme-name", "zrythm-dark", NULL);
+        default_settings, "gtk-icon-theme-name", "shitstudio-dark", NULL);
       found = gtk_icon_theme_has_icon (icon_theme, icon_name);
       g_message ("found: %d", found);
     }
@@ -700,7 +700,7 @@ load_icon (
       strcpy (
         err_msg,
         "Failed to load icon from icon theme. "
-        "Please install zrythm.");
+        "Please install shitstudio.");
       g_critical ("%s", err_msg);
       fprintf (stderr, "%s\n", err_msg);
       ui_show_message_literal (_ ("Icon Theme Not Found"), err_msg);
@@ -710,7 +710,7 @@ load_icon (
 }
 
 static void
-lock_memory (ZrythmApp * self)
+lock_memory (ShitstudioApp * self)
 {
 #ifdef _WOE32
   /* TODO */
@@ -736,7 +736,7 @@ lock_memory (ZrythmApp * self)
                 }
               else
                 {
-                  ZrythmAppUiMessage * ui_msg = zrythm_app_ui_message_new (
+                  ShitstudioAppUiMessage * ui_msg = shitstudio_app_ui_message_new (
                     GTK_MESSAGE_ERROR,
                     "Could not set system memory "
                     "lock limit to 'unlimited'");
@@ -754,8 +754,8 @@ lock_memory (ZrythmApp * self)
                "the 'Getting Started' section in "
                "the user manual for details."),
             PROGRAM_NAME);
-          ZrythmAppUiMessage * ui_msg =
-            zrythm_app_ui_message_new (GTK_MESSAGE_WARNING, str);
+          ShitstudioAppUiMessage * ui_msg =
+            shitstudio_app_ui_message_new (GTK_MESSAGE_WARNING, str);
           g_async_queue_push (self->project_load_message_queue, ui_msg);
           g_free (str);
         }
@@ -766,8 +766,8 @@ lock_memory (ZrythmApp * self)
         _ ("Could not get system memory lock "
            "limit (%s)"),
         strerror (errno));
-      ZrythmAppUiMessage * ui_msg =
-        zrythm_app_ui_message_new (GTK_MESSAGE_WARNING, str);
+      ShitstudioAppUiMessage * ui_msg =
+        shitstudio_app_ui_message_new (GTK_MESSAGE_WARNING, str);
       g_async_queue_push (self->project_load_message_queue, ui_msg);
       g_free (str);
     }
@@ -783,8 +783,8 @@ lock_memory (ZrythmApp * self)
 #  else
           char * str = g_strdup_printf (
             _ ("Cannot lock down memory: %s"), strerror (errno));
-          ZrythmAppUiMessage * ui_msg =
-            zrythm_app_ui_message_new (GTK_MESSAGE_WARNING, str);
+          ShitstudioAppUiMessage * ui_msg =
+            shitstudio_app_ui_message_new (GTK_MESSAGE_WARNING, str);
           g_async_queue_push (self->project_load_message_queue, ui_msg);
           g_free (str);
 #  endif
@@ -878,14 +878,14 @@ raise_open_file_limit (void)
  * This gets called before open or activate.
  */
 static void
-zrythm_app_startup (GApplication * app)
+shitstudio_app_startup (GApplication * app)
 {
   g_message ("Starting up...");
 
-  ZrythmApp * self = ZRYTHM_APP (app);
+  ShitstudioApp * self = SHITSTUDIO_APP (app);
 
   /* init localization, using system locale if first run */
-  GSettings * prefs = g_settings_new (GSETTINGS_ZRYTHM_PREFIX ".general");
+  GSettings * prefs = g_settings_new (GSETTINGS_SHITSTUDIO_PREFIX ".general");
   self->is_first_run = g_settings_get_boolean (prefs, "first-run");
   localization_init (self->is_first_run, true, true);
   g_object_unref (G_OBJECT (prefs));
@@ -900,12 +900,12 @@ zrythm_app_startup (GApplication * app)
       exe_path[length] = '\0';
     }
 
-  ZRYTHM = zrythm_new (exe_path ? exe_path : self->argv[0], true, false, true);
-  g_return_if_fail (ZRYTHM);
+  SHITSTUDIO = shitstudio_new (exe_path ? exe_path : self->argv[0], true, false, true);
+  g_return_if_fail (SHITSTUDIO);
 
   const char * copyright_line =
     "Copyright (C) " COPYRIGHT_YEARS " " COPYRIGHT_NAME;
-  char * ver = zrythm_get_version (0);
+  char * ver = shitstudio_get_version (0);
   fprintf (
     stdout,
     _ ("%s-%s\n%s\n\n"
@@ -913,12 +913,12 @@ zrythm_app_startup (GApplication * app)
        "This is free software, and you are welcome to redistribute it\n"
        "under certain conditions. See the file 'COPYING' for details.\n\n"
        "Write comments and bugs to %s\n"
-       "Support this project at https://liberapay.com/Zrythm\n\n"),
+       "Support this project at https://liberapay.com/Shitstudio\n\n"),
     PROGRAM_NAME, ver, copyright_line, PROGRAM_NAME, ISSUE_TRACKER_URL);
   g_free (ver);
 
   char * cur_dir = g_get_current_dir ();
-  g_message ("Running Zrythm in %s", cur_dir);
+  g_message ("Running Shitstudio in %s", cur_dir);
   g_free (cur_dir);
 
   g_message ("GTK_THEME was '%s'. unsetting...", getenv ("GTK_THEME"));
@@ -991,7 +991,7 @@ zrythm_app_startup (GApplication * app)
   gtk_source_init ();
   z_gtk_source_language_manager_get ();
 
-  G_APPLICATION_CLASS (zrythm_app_parent_class)->startup (G_APPLICATION (self));
+  G_APPLICATION_CLASS (shitstudio_app_parent_class)->startup (G_APPLICATION (self));
 
   g_message ("called startup on G_APPLICATION_CLASS");
 
@@ -1030,7 +1030,7 @@ zrythm_app_startup (GApplication * app)
 
   /* explicitly set font scaling */
   double font_scale = g_settings_get_double (S_P_UI_GENERAL, "font-scale");
-  zrythm_app_set_font_scale (self, font_scale);
+  shitstudio_app_set_font_scale (self, font_scale);
 
   g_message ("Theme set");
 
@@ -1045,7 +1045,7 @@ zrythm_app_startup (GApplication * app)
 
   /* prepend freedesktop system icons to search
    * path, just in case */
-  char * parent_datadir = zrythm_get_dir (ZRYTHM_DIR_SYSTEM_PARENT_DATADIR);
+  char * parent_datadir = shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_PARENT_DATADIR);
   char * freedesktop_icon_theme_dir =
     g_build_filename (parent_datadir, "icons", NULL);
   gtk_icon_theme_add_search_path (icon_theme, freedesktop_icon_theme_dir);
@@ -1053,10 +1053,10 @@ zrythm_app_startup (GApplication * app)
   g_free (parent_datadir);
   g_free (freedesktop_icon_theme_dir);
 
-  /* prepend zrythm system icons to search path */
+  /* prepend shitstudio system icons to search path */
   {
     char * system_icon_theme_dir =
-      zrythm_get_dir (ZRYTHM_DIR_SYSTEM_THEMES_ICONS_DIR);
+      shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_THEMES_ICONS_DIR);
     gtk_icon_theme_add_search_path (icon_theme, system_icon_theme_dir);
     g_message ("added icon theme search path: %s", system_icon_theme_dir);
     g_free (system_icon_theme_dir);
@@ -1064,7 +1064,7 @@ zrythm_app_startup (GApplication * app)
 
   /* prepend user custom icons to search path */
   {
-    char * user_icon_theme_dir = zrythm_get_dir (ZRYTHM_DIR_USER_THEMES_ICONS);
+    char * user_icon_theme_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_THEMES_ICONS);
     gtk_icon_theme_add_search_path (icon_theme, user_icon_theme_dir);
     g_message ("added icon theme search path: %s", user_icon_theme_dir);
     g_free (user_icon_theme_dir);
@@ -1084,50 +1084,50 @@ zrythm_app_startup (GApplication * app)
     }
 
   /* try to load some icons */
-  /* zrythm */
+  /* shitstudio */
   load_icon (self->default_settings, icon_theme, "solo");
 
   g_message ("Setting gtk icon theme resource paths...");
   /* TODO auto-generate this code from meson (also in gen-gtk-resources-xml
    * script) */
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/zrythm");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/shitstudio");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/arena");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/arena");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/fork-awesome");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/fork-awesome");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/font-awesome");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/font-awesome");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/ext");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/ext");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/gnome-builder");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/gnome-builder");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/gnome-icon-library");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/gnome-icon-library");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/fluentui");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/fluentui");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/jam-icons");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/jam-icons");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/box-icons");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/box-icons");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/iconpark");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/iconpark");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/iconoir");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/iconoir");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/material-design");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/material-design");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/untitled-ui");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/untitled-ui");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/css.gg");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/css.gg");
   gtk_icon_theme_add_resource_path (
-    icon_theme, "/org/zrythm/Zrythm/app/icons/codicons");
+    icon_theme, "/org/shitstudio/Shitstudio/app/icons/codicons");
 
   g_message ("Resource paths set");
 
   /* get css theme file path */
   GtkCssProvider * css_provider = gtk_css_provider_new ();
-  char * user_themes_dir = zrythm_get_dir (ZRYTHM_DIR_USER_THEMES_CSS);
+  char * user_themes_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_THEMES_CSS);
   char * css_theme_file = g_settings_get_string (S_P_UI_GENERAL, "css-theme");
   char * css_theme_path =
     g_build_filename (user_themes_dir, css_theme_file, NULL);
@@ -1137,19 +1137,19 @@ zrythm_app_startup (GApplication * app)
       /* fallback to theme in system path */
       g_free (css_theme_path);
       char * system_themes_dir =
-        zrythm_get_dir (ZRYTHM_DIR_SYSTEM_THEMES_CSS_DIR);
+        shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_THEMES_CSS_DIR);
       css_theme_path =
         g_build_filename (system_themes_dir, css_theme_file, NULL);
       g_free (system_themes_dir);
     }
   if (!g_file_test (css_theme_path, G_FILE_TEST_EXISTS))
     {
-      /* fallback to zrythm-theme.css */
+      /* fallback to shitstudio-theme.css */
       g_free (css_theme_path);
       char * system_themes_dir =
-        zrythm_get_dir (ZRYTHM_DIR_SYSTEM_THEMES_CSS_DIR);
+        shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_THEMES_CSS_DIR);
       css_theme_path =
-        g_build_filename (system_themes_dir, "zrythm-theme.css", NULL);
+        g_build_filename (system_themes_dir, "shitstudio-theme.css", NULL);
       g_free (system_themes_dir);
     }
   g_free (css_theme_file);
@@ -1164,7 +1164,7 @@ zrythm_app_startup (GApplication * app)
   g_message ("set default css provider from path: %s", css_theme_path);
 
   /* set default window icon */
-  gtk_window_set_default_icon_name ("zrythm");
+  gtk_window_set_default_icon_name ("shitstudio");
 
   /* allow maximum number of open files (taken from
    * ardour) */
@@ -1185,7 +1185,7 @@ zrythm_app_startup (GApplication * app)
   primary = user_shortcuts_get (S_USER_SHORTCUTS, true, action, keybind); \
   secondary = \
     user_shortcuts_get (S_USER_SHORTCUTS, false, action, secondary_keybind); \
-  zrythm_app_install_action_accel (self, primary, secondary, action)
+  shitstudio_app_install_action_accel (self, primary, secondary, action)
 
 #define INSTALL_ACCEL(keybind, action) \
   INSTALL_ACCEL_WITH_SECONDARY (keybind, NULL, action)
@@ -1241,7 +1241,7 @@ zrythm_app_startup (GApplication * app)
  * This is also called manually on SIGINT.
  */
 static void
-zrythm_app_on_shutdown (GApplication * application, ZrythmApp * self)
+shitstudio_app_on_shutdown (GApplication * application, ShitstudioApp * self)
 {
   g_message ("Shutting down...");
 
@@ -1251,9 +1251,9 @@ zrythm_app_on_shutdown (GApplication * application, ZrythmApp * self)
       self->project_autosave_source_id = 0;
     }
 
-  if (ZRYTHM)
+  if (SHITSTUDIO)
     {
-      zrythm_free (ZRYTHM);
+      shitstudio_free (SHITSTUDIO);
     }
 
   object_free_w_func_and_null (
@@ -1269,7 +1269,7 @@ zrythm_app_on_shutdown (GApplication * application, ZrythmApp * self)
  * Checks that the output is not NULL and exits if it is.
  */
 static void
-verify_output_exists (ZrythmApp * self)
+verify_output_exists (ShitstudioApp * self)
 {
   if (!self->output_file)
     {
@@ -1284,7 +1284,7 @@ verify_output_exists (ZrythmApp * self)
 #endif
 
 static bool
-print_settings (ZrythmApp * self)
+print_settings (ShitstudioApp * self)
 {
   localization_init (false, false, false);
   settings_print (self->pretty_print);
@@ -1304,7 +1304,7 @@ reset_to_factory (void)
  * Called on the local instance to handle options.
  */
 static int
-on_handle_local_options (GApplication * app, GVariantDict * opts, ZrythmApp * self)
+on_handle_local_options (GApplication * app, GVariantDict * opts, ShitstudioApp * self)
 {
   /*g_debug ("handling options");*/
 
@@ -1368,7 +1368,7 @@ print_version (
   GError **     error)
 {
   char ver_with_caps[2000];
-  zrythm_get_version_with_capabilities (ver_with_caps, false);
+  shitstudio_get_version_with_capabilities (ver_with_caps, false);
   fprintf (
     stdout, "%s\n%s\n%s\n%s\n", ver_with_caps,
     "Copyright © " COPYRIGHT_YEARS " " COPYRIGHT_NAME,
@@ -1386,8 +1386,8 @@ set_dummy (
   gpointer      data,
   GError **     error)
 {
-  zrythm_app->midi_backend = g_strdup ("none");
-  zrythm_app->audio_backend = g_strdup ("none");
+  shitstudio_app->midi_backend = g_strdup ("none");
+  shitstudio_app->audio_backend = g_strdup ("none");
 
   return true;
 }
@@ -1403,7 +1403,7 @@ set_dummy (
  * in the handle-local-options handler.
  */
 static void
-add_option_entries (ZrythmApp * self)
+add_option_entries (ShitstudioApp * self)
 {
   GOptionEntry entries[] = {
     { "version", 'v', G_OPTION_FLAG_NO_ARG, G_OPTION_ARG_CALLBACK,
@@ -1459,12 +1459,12 @@ add_option_entries (ZrythmApp * self)
 }
 
 /**
- * Returns a pointer to the global zrythm_app.
+ * Returns a pointer to the global shitstudio_app.
  */
-ZrythmApp **
-zrythm_app_get (void)
+ShitstudioApp **
+shitstudio_app_get (void)
 {
-  return &zrythm_app;
+  return &shitstudio_app;
 }
 
 /**
@@ -1473,14 +1473,14 @@ zrythm_app_get (void)
  * @return Whether the limit was reached.
  */
 bool
-zrythm_app_check_and_show_trial_limit_error (ZrythmApp * self)
+shitstudio_app_check_and_show_trial_limit_error (ShitstudioApp * self)
 {
 #ifdef TRIAL_VER
   if (PROJECT && TRACKLIST && TRACKLIST->num_tracks >= TRIAL_MAX_TRACKS)
     {
       ui_show_error_message_printf (
         _ ("Track Limitation"),
-        _ ("This version of Zrythm does not support creating more than %d tracks."),
+        _ ("This version of Shitstudio does not support creating more than %d tracks."),
         TRIAL_MAX_TRACKS);
       return true;
     }
@@ -1490,28 +1490,28 @@ zrythm_app_check_and_show_trial_limit_error (ZrythmApp * self)
 }
 
 void
-zrythm_exit_response_callback (AdwDialog * dialog, gpointer user_data)
+shitstudio_exit_response_callback (AdwDialog * dialog, gpointer user_data)
 {
   exit (EXIT_SUCCESS);
 }
 
 /**
- * Creates the Zrythm GApplication.
+ * Creates the Shitstudio GApplication.
  *
- * This also initializes the Zrythm struct.
+ * This also initializes the Shitstudio struct.
  */
-ZrythmApp *
-zrythm_app_new (int argc, const char ** argv)
+ShitstudioApp *
+shitstudio_app_new (int argc, const char ** argv)
 {
-  ZrythmApp * self = g_object_new (
-    ZRYTHM_APP_TYPE,
+  ShitstudioApp * self = g_object_new (
+    SHITSTUDIO_APP_TYPE,
     /* if an ID is provided, this application
      * becomes unique (only one instance allowed) */
-    /*"application-id", "org.zrythm.Zrythm",*/
-    "resource-base-path", "/org/zrythm/Zrythm", "flags",
+    /*"application-id", "org.shitstudio.Shitstudio",*/
+    "resource-base-path", "/org/shitstudio/Shitstudio", "flags",
     G_APPLICATION_HANDLES_OPEN, NULL);
 
-  zrythm_app = self;
+  shitstudio_app = self;
 
   self->gtk_thread = g_thread_self ();
 
@@ -1522,7 +1522,7 @@ zrythm_app_new (int argc, const char ** argv)
 
   /* add handlers */
   g_signal_connect (
-    G_OBJECT (self), "shutdown", G_CALLBACK (zrythm_app_on_shutdown), self);
+    G_OBJECT (self), "shutdown", G_CALLBACK (shitstudio_app_on_shutdown), self);
   g_signal_connect (
     G_OBJECT (self), "handle-local-options",
     G_CALLBACK (on_handle_local_options), self);
@@ -1531,9 +1531,9 @@ zrythm_app_new (int argc, const char ** argv)
 }
 
 static void
-finalize (ZrythmApp * self)
+finalize (ShitstudioApp * self)
 {
-  g_message ("%s (%s): finalizing ZrythmApp...", __func__, __FILE__);
+  g_message ("%s (%s): finalizing ShitstudioApp...", __func__, __FILE__);
 
   if (self->default_settings)
     {
@@ -1549,13 +1549,13 @@ finalize (ZrythmApp * self)
 }
 
 static void
-zrythm_app_class_init (ZrythmAppClass * class)
+shitstudio_app_class_init (ShitstudioAppClass * class)
 {
-  G_APPLICATION_CLASS (class)->activate = zrythm_app_activate;
-  G_APPLICATION_CLASS (class)->startup = zrythm_app_startup;
-  G_APPLICATION_CLASS (class)->open = zrythm_app_open;
+  G_APPLICATION_CLASS (class)->activate = shitstudio_app_activate;
+  G_APPLICATION_CLASS (class)->startup = shitstudio_app_startup;
+  G_APPLICATION_CLASS (class)->open = shitstudio_app_open;
   /*G_APPLICATION_CLASS (class)->shutdown =*/
-  /*zrythm_app_shutdown;*/
+  /*shitstudio_app_shutdown;*/
 
   GObjectClass * klass = G_OBJECT_CLASS (class);
 
@@ -1563,7 +1563,7 @@ zrythm_app_class_init (ZrythmAppClass * class)
 }
 
 static void
-zrythm_app_init (ZrythmApp * self)
+shitstudio_app_init (ShitstudioApp * self)
 {
   gdk_set_allowed_backends (
     /* 1. prefer native backends on windows/mac (avoid x11)

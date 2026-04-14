@@ -1,16 +1,16 @@
-.. SPDX-FileCopyrightText: © 2020, 2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Plugin Overview
 ===============
 
 There are various :term:`plugin <Plugin>`
-formats supported by Zrythm, covered in
+formats supported by Shitstudio, covered in
 :ref:`scanning-plugins`.
 
-.. hint:: In Zrythm, :term:`SFZ`/:term:`SF2` are also used as plugins.
+.. hint:: In Shitstudio, :term:`SFZ`/:term:`SF2` are also used as plugins.
 
 .. _plugin-types:
 
@@ -41,9 +41,9 @@ Plugins are classified into the following categories.
   :ref:`MIDI Track <tracks/track-types:MIDI Track>`.
 
 .. note::
-  Zrythm looks inside the plugin's metadata to
+  Shitstudio looks inside the plugin's metadata to
   determine what type the plugin is. If that is not
-  enough, Zrythm makes a decision based on the
+  enough, Shitstudio makes a decision based on the
   number of audio, MIDI, control and CV input and
   output ports a plugin has.
 
@@ -53,9 +53,9 @@ Plugins consist of controls (parameters) and
 a variety of audio, :term:`MIDI` and :term:`CV`
 :ref:`ports <ports>`.
 
-Zrythm first creates all plugins with the following
+Shitstudio first creates all plugins with the following
 special control ports.
-After these ports are created, Zrythm appends
+After these ports are created, Shitstudio appends
 the rest of the plugin's ports.
 
 Enabled

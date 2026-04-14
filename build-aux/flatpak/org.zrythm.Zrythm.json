@@ -1,9 +1,9 @@
 {
-  "id": "org.zrythm.Zrythm",
+  "id": "org.shitstudio.Shitstudio",
   "runtime": "org.gnome.Platform",
   "runtime-version": "master",
   "sdk": "org.gnome.Sdk",
-  "command": "zrythm",
+  "command": "shitstudio",
   "finish-args": [
     "--share=ipc",
     "--socket=wayland",
@@ -898,10 +898,10 @@
           "type": "git",
           "url": "https://git.sr.ht/~alextee/libpanel-detach",
           "commit": "3f77a2cc2cfc3c3c75b9cd5bd6d8174466906faf",
-          "tag": "1.3.0-1-for-zrythm",
+          "tag": "1.3.0-1-for-shitstudio",
           "x-checker-data": {
             "type": "git",
-            "tag-pattern": "^([\\d.-]+)-for-zrythm$"
+            "tag-pattern": "^([\\d.-]+)-for-shitstudio$"
           }
         }
       ]
@@ -923,7 +923,7 @@
       ]
     },
     {
-      "name": "zrythm",
+      "name": "shitstudio",
       "builddir": true,
       "buildsystem": "meson",
       "config-opts": [
@@ -944,7 +944,7 @@
       "sources": [
         {
           "type": "git",
-          "url": "https://github.com/zrythm/zrythm",
+          "url": "https://github.com/shitstudio/shitstudio",
           "commit": "882fc0d2c91ac68016ceffd7fb6c4cfc96694943",
           "tag": "v1.0.0-beta.6.3.18",
           "x-checker-data": {

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -66,8 +66,8 @@
 #include "utils/resources.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #ifdef GDK_WINDOWING_WAYLAND
 #  include <gdk/wayland/gdkwayland.h>
@@ -118,7 +118,7 @@ z_gtk_get_primary_monitor_scale_factor (void)
   GdkMonitor * monitor;
   int          scale_factor;
 
-  if (ZRYTHM_TESTING || !ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_TESTING || !SHITSTUDIO_HAVE_UI)
     {
       return 1;
     }
@@ -154,7 +154,7 @@ z_gtk_get_primary_monitor_refresh_rate (void)
   GdkMonitor * monitor;
   int          refresh_rate;
 
-  if (ZRYTHM_TESTING || !ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_TESTING || !SHITSTUDIO_HAVE_UI)
     {
       return 30;
     }
@@ -187,7 +187,7 @@ return_default_refresh_rate:
 bool
 z_gtk_is_wayland (void)
 {
-  if (ZRYTHM_TESTING || !ZRYTHM_HAVE_UI)
+  if (SHITSTUDIO_TESTING || !SHITSTUDIO_HAVE_UI)
     {
       return false;
     }
@@ -600,7 +600,7 @@ char *
 z_gtk_get_tooltip_for_action (const char * detailed_action, const char * tooltip)
 {
   char * tmp =
-    zrythm_app_get_primary_accel_for_action (zrythm_app, detailed_action);
+    shitstudio_app_get_primary_accel_for_action (shitstudio_app, detailed_action);
   if (tmp)
     {
       char * accel = g_markup_escape_text (tmp, -1);
@@ -785,7 +785,7 @@ z_gtk_source_language_manager_get (void)
 
   /* add the new path if not already in the list */
   char * language_specs_dir =
-    zrythm_get_dir (ZRYTHM_DIR_SYSTEM_SOURCEVIEW_LANGUAGE_SPECS_DIR);
+    shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_SOURCEVIEW_LANGUAGE_SPECS_DIR);
   g_return_val_if_fail (language_specs_dir, NULL);
   char ** tmp_dirs = g_strv_builder_end (after_paths_builder_tmp);
   if (!g_strv_contains ((const char * const *) tmp_dirs, language_specs_dir))
@@ -797,7 +797,7 @@ z_gtk_source_language_manager_get (void)
 
   /* add bundled dir for GNU/Linux packages */
   language_specs_dir =
-    zrythm_get_dir (ZRYTHM_DIR_SYSTEM_BUNDLED_SOURCEVIEW_LANGUAGE_SPECS_DIR);
+    shitstudio_get_dir (SHITSTUDIO_DIR_SYSTEM_BUNDLED_SOURCEVIEW_LANGUAGE_SPECS_DIR);
   g_strv_builder_add (after_paths_builder, language_specs_dir);
   g_free (language_specs_dir);
 
@@ -957,8 +957,8 @@ on_create_window (
   g_object_ref_sink (new_notebook);
   gtk_window_set_child (GTK_WINDOW (new_window), GTK_WIDGET (new_notebook));
 
-  const char * title = "Zrythm";
-  /*const char * role = "zrythm-panel";*/
+  const char * title = "Shitstudio";
+  /*const char * role = "shitstudio-panel";*/
 
 #define SET_TITLE_AND_ROLE(w, t, r) \
   if (page == GTK_WIDGET (w)) \
@@ -1026,7 +1026,7 @@ on_create_window (
     G_OBJECT (new_window), "close-request",
     G_CALLBACK (on_new_window_close_request), delete_data,
     (GClosureNotify) free_delete_data, 0);
-  gtk_window_set_icon_name (GTK_WINDOW (new_window), "zrythm");
+  gtk_window_set_icon_name (GTK_WINDOW (new_window), "shitstudio");
   gtk_window_set_transient_for (
     GTK_WINDOW (new_window), GTK_WINDOW (data->parent_window));
   gtk_window_set_destroy_with_parent (new_window, true);
@@ -1034,7 +1034,7 @@ on_create_window (
   /* set application so that actions are connected
    * properly */
   gtk_window_set_application (
-    GTK_WINDOW (new_window), GTK_APPLICATION (zrythm_app));
+    GTK_WINDOW (new_window), GTK_APPLICATION (shitstudio_app));
 
   gtk_window_present (GTK_WINDOW (new_window));
   gtk_widget_set_visible (page, true);
@@ -1223,7 +1223,7 @@ z_gtk_generate_screenshot_image (
   GdkTexture * texture = gsk_renderer_render_texture (renderer, node, NULL);
 
   GError * err = NULL;
-  *ret_dir = g_dir_make_tmp ("zrythm-widget-XXXXXX", &err);
+  *ret_dir = g_dir_make_tmp ("shitstudio-widget-XXXXXX", &err);
   if (*ret_dir == NULL)
     {
       g_warning ("failed creating temporary dir: %s", err->message);
@@ -1785,7 +1785,7 @@ z_gtk_simple_action_shortcut_func (
   GVariant *   variant = NULL;
   if (param)
     variant = g_variant_new_string (param);
-  g_action_group_activate_action (G_ACTION_GROUP (zrythm_app), strs[0], variant);
+  g_action_group_activate_action (G_ACTION_GROUP (shitstudio_app), strs[0], variant);
   g_message ("activating %s::%s", action_name, param);
   g_strfreev (strs);
 

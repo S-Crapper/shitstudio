@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2020 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 languages_for_gettext = []
 foreach l_key, l_mapping : locales
@@ -11,7 +11,7 @@ i18n.gettext (
   meson.project_name(),
   languages: languages_for_gettext,
   args: [
-    '--package-name=Zrythm',
+    '--package-name=Shitstudio',
     '--package-version=' + meson.project_version (),
     '--directory=' + meson_src_root,
     '--msgid-bugs-address=' + cdata.get ('ISSUE_TRACKER_URL'),
@@ -55,7 +55,7 @@ foreach lang, lang_str : locales
 endforeach
 locales_h = configure_file (
   input: 'locales.h.in',
-  output: 'zrythm-locales.h',
+  output: 'shitstudio-locales.h',
   configuration: {
     'LANG_CODES': lang_codes,
     'LANG_STRINGS': lang_strings,

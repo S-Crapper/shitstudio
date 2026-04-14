@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "dsp/chord_track.h"
 #include "dsp/engine.h"
@@ -19,7 +19,7 @@
 #include "utils/flags.h"
 #include "utils/objects.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -129,7 +129,7 @@ tracklist_selections_add_track (
 
   /* if recording is not already on, auto-arm */
   if (
-    ZRYTHM_HAVE_UI && g_settings_get_boolean (S_UI, "track-autoarm")
+    SHITSTUDIO_HAVE_UI && g_settings_get_boolean (S_UI, "track-autoarm")
     && track_type_can_record (track->type) && !track_get_recording (track)
     && track->channel)
     {
@@ -183,7 +183,7 @@ tracklist_selections_clear (TracklistSelections * self, const bool fire_events)
         }
     }
 
-  if (fire_events && self->is_project && ZRYTHM_HAVE_UI && PROJECT->loaded)
+  if (fire_events && self->is_project && SHITSTUDIO_HAVE_UI && PROJECT->loaded)
     {
       EVENTS_PUSH (ET_TRACKLIST_SELECTIONS_CHANGED, NULL);
     }

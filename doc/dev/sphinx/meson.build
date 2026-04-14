@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 if sphinx_build.found ()
   # note: needs exhale to be inside the ext dir
@@ -7,7 +7,7 @@ if sphinx_build.found ()
     'sphinx-dev-docs',
     depend_files: [
       doxyfile,
-      zrythm_srcs,
+      shitstudio_srcs,
       extra_dev_docs,
       ],
     input: [
@@ -17,7 +17,7 @@ if sphinx_build.found ()
     output: 'sphinx-dev-docs-built',
     command: [
       sphinx_build, '-b', 'html',
-      '-D', 'breathe_projects.Zrythm=' + meson.current_build_dir () / '..' / 'xml/',
+      '-D', 'breathe_projects.Shitstudio=' + meson.current_build_dir () / '..' / 'xml/',
       '-j', '4',
       meson.current_source_dir () / 'source',
       meson.current_build_dir () / 'build', '&&',

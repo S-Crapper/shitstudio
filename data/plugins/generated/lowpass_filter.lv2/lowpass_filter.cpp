@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------
-author: "Zrythm DAW"
+author: "Shitstudio DAW"
 copyright: "© 2022 Alexandros Theodotou"
 license: "AGPL-3.0-or-later"
 name: "Lowpass Filter"
@@ -807,7 +807,7 @@ class lowpass_filter : public dsp {
 	lowpass_filter() {}
 
 	void metadata(Meta* m) { 
-		m->declare("author", "Zrythm DAW");
+		m->declare("author", "Shitstudio DAW");
 		m->declare("compile_options", "-a /usr/share/faust/lv2.cpp -lang cpp -i -ct 1 -cn lowpass_filter -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 0 -vec -lv 0 -vs 32");
 		m->declare("copyright", "© 2022 Alexandros Theodotou");
 		m->declare("description", "2nd-order Butterworth lowpass filter");
@@ -843,10 +843,10 @@ class lowpass_filter : public dsp {
 		m->declare("signals.lib/name", "Faust Signal Routing Library");
 		m->declare("signals.lib/version", "1.5.0");
 		m->declare("version", "1.0");
-		m->declare("zrythm-utils.lib/copyright", "© 2022 Alexandros Theodotou");
-		m->declare("zrythm-utils.lib/license", "AGPL-3.0-or-later");
-		m->declare("zrythm-utils.lib/name", "Zrythm utils");
-		m->declare("zrythm-utils.lib/version", "1.0");
+		m->declare("shitstudio-utils.lib/copyright", "© 2022 Alexandros Theodotou");
+		m->declare("shitstudio-utils.lib/license", "AGPL-3.0-or-later");
+		m->declare("shitstudio-utils.lib/name", "Shitstudio utils");
+		m->declare("shitstudio-utils.lib/version", "1.0");
 	}
 
 	virtual int getNumInputs() {
@@ -1121,7 +1121,7 @@ class lowpass_filter : public dsp {
 #endif
 
 #ifndef URI_PREFIX
-#define URI_PREFIX "https://lv2.zrythm.org/faust-builtin"
+#define URI_PREFIX "https://lv2.shitstudio.org/faust-builtin"
 #endif
 
 #ifndef PLUGIN_URI

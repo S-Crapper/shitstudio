@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #ifndef __GUI_WIDGETS_GREETER_H__
 #define __GUI_WIDGETS_GREETER_H__
@@ -14,7 +14,7 @@
 #define GREETER_WIDGET_TYPE (greeter_widget_get_type ())
 G_DECLARE_FINAL_TYPE (GreeterWidget, greeter_widget, Z, GREETER_WIDGET, AdwWindow)
 
-TYPEDEF_STRUCT_UNDERSCORED (ZrythmApp);
+TYPEDEF_STRUCT_UNDERSCORED (ShitstudioApp);
 TYPEDEF_STRUCT_UNDERSCORED (IdeFileChooserEntry);
 TYPEDEF_STRUCT_UNDERSCORED (CcListRowInfoButton);
 
@@ -37,7 +37,7 @@ typedef struct ProjectInfo
 } ProjectInfo;
 
 /**
- * This widget handles the UI part of the initialization of Zrythm and presents
+ * This widget handles the UI part of the initialization of Shitstudio and presents
  * a project selector when ready so that a project can be opened.
  *
  * Projects are opened in a MainWindowWidget when this widget is disposed.
@@ -109,7 +109,7 @@ typedef struct _GreeterWidget
 
   char * template;
 
-  bool zrythm_already_running;
+  bool shitstudio_already_running;
 
   /* --- other --- */
 
@@ -122,14 +122,14 @@ typedef struct _GreeterWidget
 /**
  * Creates a greeter widget.
  *
- * @param is_startup Whether the greeter is shown as part of the Zrythm startup
+ * @param is_startup Whether the greeter is shown as part of the Shitstudio startup
  * process. If not, The greeter will jump to the project selection screen.
  * @param is_for_new_project Whether this is called for a new project (ie, when
- * using Ctrl+N while Zrythm is running).
+ * using Ctrl+N while Shitstudio is running).
  */
 GreeterWidget *
 greeter_widget_new (
-  ZrythmApp * app,
+  ShitstudioApp * app,
   GtkWindow * parent,
   bool        is_startup,
   bool        is_for_new_project);
@@ -152,18 +152,18 @@ greeter_widget_set_currently_scanned_plugin (
 /**
  * Proceed to the project selection screen.
  *
- * @param zrythm_already_running If true, the logic applied is
+ * @param shitstudio_already_running If true, the logic applied is
  *   different (eg, close does not quit the program). Used when
  *   doing Ctrl+N. This should be set to false if during
  *   startup.
  * @param is_for_new_project Whether this is called for a new project (ie, when
- * using Ctrl+N while Zrythm is running).
+ * using Ctrl+N while Shitstudio is running).
  * @param template_to_use Template to create a new project from, if non-NULL.
  */
 void
 greeter_widget_select_project (
   GreeterWidget * self,
-  bool            zrythm_already_running,
+  bool            shitstudio_already_running,
   bool            is_for_new_project,
   const char *    template_to_use);
 

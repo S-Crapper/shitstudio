@@ -1,10 +1,10 @@
-// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
  *
- * Zrythm settings.
+ * Shitstudio settings.
  */
 
 #ifndef __SETTINGS_SETTINGS_H__
@@ -23,8 +23,8 @@ typedef struct UserShortcuts  UserShortcuts;
  * @{
  */
 
-#define GSETTINGS_ZRYTHM_PREFIX "org.zrythm.Zrythm"
-#define SETTINGS (ZRYTHM->settings)
+#define GSETTINGS_SHITSTUDIO_PREFIX "org.shitstudio.Shitstudio"
+#define SETTINGS (SHITSTUDIO->settings)
 
 /* ---- Standard settings ---- */
 #define S_MONITOR SETTINGS->monitor

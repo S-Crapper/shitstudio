@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __PROJECT_PROJECT_INIT_FLOW_MANAGER_H__
 #define __PROJECT_PROJECT_INIT_FLOW_MANAGER_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 /**
  * @addtogroup project

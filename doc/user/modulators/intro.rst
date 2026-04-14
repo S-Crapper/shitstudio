@@ -1,21 +1,21 @@
-.. SPDX-FileCopyrightText: © 2020, 2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
-.. sectionauthor:: Alexandros Theodotou <alex@zrythm.org>
+.. sectionauthor:: Alexandros Theodotou <alex@shitstudio.org>
 
 Modulators
 ==========
 Modulators are any plugins that have at least one
 :term:`CV` output port. These CV ports can be routed
-to any automatable parameter inside Zrythm. For
+to any automatable parameter inside Shitstudio. For
 example, you can route an LFO to a filter cutoff
 parameter to modulate its value.
 
 Modulators Tab
 --------------
-Zrythm has a modulators tab in the bottom
+Shitstudio has a modulators tab in the bottom
 panel that can hold any number of modulators and
 a fixed number of macro knobs.
 

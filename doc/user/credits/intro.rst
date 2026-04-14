@@ -1,11 +1,11 @@
-.. SPDX-FileCopyrightText: © 2019-2020, 2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2019-2020, 2022 Alexandros Theodotou <alex@shitstudio.org>
 .. SPDX-License-Identifier: GFDL-1.3-invariants-or-later
 
 Credits
 =======
 
 This section lists the original contributors to
-Zrythm project.
+Shitstudio project.
 
 Authors
 -------

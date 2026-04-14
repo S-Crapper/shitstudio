@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2024 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/backend/event.h"
 #include "gui/backend/event_manager.h"
@@ -7,7 +7,7 @@
 #include "gui/widgets/channel_slot_activate_button.h"
 #include "project.h"
 #include "utils/flags.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 G_DEFINE_TYPE (
   ChannelSlotActivateButtonWidget,
@@ -25,7 +25,7 @@ on_toggled (GtkToggleButton * btn, gpointer user_data)
     return;
 
   GAction * action = g_action_map_lookup_action (
-    G_ACTION_MAP (zrythm_app), "plugin-toggle-enabled");
+    G_ACTION_MAP (shitstudio_app), "plugin-toggle-enabled");
   char tmp[500];
   sprintf (tmp, "%p", pl);
   GVariant * var = g_variant_new_string (tmp);

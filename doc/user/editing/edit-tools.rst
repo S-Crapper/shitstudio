@@ -1,15 +1,15 @@
-.. SPDX-FileCopyrightText: © 2020, 2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
 .. SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Edit Tools
 ==========
 
 When working in each editor or arranger, you will most
-likely be using the cursor tools provided by Zrythm
+likely be using the cursor tools provided by Shitstudio
 to create, edit and delete objects. Each cursor
-signifies a separate tool, and Zrythm offers the
+signifies a separate tool, and Shitstudio offers the
 following tools.
 
 .. image:: /_static/img/toolbox.png

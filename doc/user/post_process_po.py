@@ -1,6 +1,6 @@
 #!@PYTHON3@
 #
-# SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@zrythm.org>
+# SPDX-FileCopyrightText: © 2019 Alexandros Theodotou <alex@shitstudio.org>
 # SPDX-License-Identifier: FSFAP
 
 # This is a script to remove GFDL translations from the PO
@@ -27,7 +27,7 @@ for subdir, dirs, files in os.walk(srcpath):
                     '#: ../../', filedata, flags=re.DOTALL)
 
                 # run msggrep
-                if file.endswith ('zrythm-manual.po'):
+                if file.endswith ('shitstudio-manual.po'):
 
                     # remove prolog
                     completed_process = subprocess.run ([

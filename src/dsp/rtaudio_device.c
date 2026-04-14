@@ -1,9 +1,9 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2020-2021, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2021, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_RTAUDIO
 
@@ -145,7 +145,7 @@ rtaudio_device_open (RtAudioDevice * self, int start)
     .flags = RTAUDIO_FLAGS_SCHEDULE_REALTIME,
     .num_buffers = 2,
     .priority = 99,
-    .name = "Zrythm",
+    .name = "Shitstudio",
   };
 
   unsigned int samplerate = AUDIO_ENGINE->sample_rate;

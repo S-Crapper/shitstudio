@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2022 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "dsp/fader.h"
 #include "dsp/midi_event.h"
@@ -11,7 +11,7 @@
 #include <glib.h>
 
 #include "tests/helpers/plugin_manager.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #ifdef HAVE_HELM
 static void
@@ -53,13 +53,13 @@ _test_loading_non_existing_plugin (
 static void
 test_loading_non_existing_plugin (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_HELM
   _test_loading_non_existing_plugin (HELM_BUNDLE, HELM_URI, false);
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static Port *
@@ -83,7 +83,7 @@ get_skew_duty_port (void)
 static void
 test_loading_fully_bridged_plugin (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_CARLA
 #  ifdef HAVE_CHIPWAVE
@@ -108,13 +108,13 @@ test_loading_fully_bridged_plugin (void)
 #  endif
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_loading_plugins_needing_bridging (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
 #ifdef HAVE_CARLA
 #  ifdef HAVE_CALF_MONOSYNTH
@@ -128,14 +128,14 @@ test_loading_plugins_needing_bridging (void)
 #  endif
 #endif
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_bypass_state_after_project_load (void)
 {
 #ifdef HAVE_LSP_COMPRESSOR
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   for (
     int i = 0;
@@ -168,7 +168,7 @@ test_bypass_state_after_project_load (void)
       g_assert_false (plugin_is_enabled (pl, false));
     }
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 
@@ -176,7 +176,7 @@ static void
 test_plugin_without_outputs (void)
 {
 #ifdef HAVE_KXSTUDIO_LFO
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   test_plugin_manager_create_tracks_from_plugin (
     KXSTUDIO_LFO_BUNDLE, KXSTUDIO_LFO_URI, false, true, 1);
@@ -187,7 +187,7 @@ test_plugin_without_outputs (void)
   /* reload project */
   test_project_save_and_reload ();
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 #endif
 }
 

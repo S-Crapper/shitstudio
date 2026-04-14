@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019, 2021 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019, 2021 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 settings_srcs = [
   'chord_preset.c',
@@ -10,4 +10,4 @@ settings_srcs = [
   'user_shortcuts.c',
   ]
 
-zrythm_srcs += files (settings_srcs)
+shitstudio_srcs += files (settings_srcs)

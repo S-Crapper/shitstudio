@@ -1,5 +1,5 @@
-# SPDX-FileCopyrightText: © 2019-2020, 2024 Alexandros Theodotou <alex@zrythm.org>
-# SPDX-License-Identifier: LicenseRef-ZrythmLicense
+# SPDX-FileCopyrightText: © 2019-2020, 2024 Alexandros Theodotou <alex@shitstudio.org>
+# SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 blp_filenames = [
   'ui/chord_selector_window.blp',
@@ -74,9 +74,9 @@ foreach blp : blp_filenames
   ui_files += files (blp.replace ('.blp', '.ui'))
 endforeach
 
-zrythm_gresources_xml = custom_target (
-  'zrythm-gresources-xml',
-  output: 'zrythm.gresources.xml',
+shitstudio_gresources_xml = custom_target (
+  'shitstudio-gresources-xml',
+  output: 'shitstudio.gresources.xml',
   input: gen_gtk_resources_xml_wrap,
   depend_files: [ gen_gtk_resources_xml_wrap, ui_files ],
   depends: [ appdata_file, ],
@@ -86,13 +86,13 @@ zrythm_gresources_xml = custom_target (
     meson.current_source_dir(),
     meson.current_source_dir(),
     appdata_file.full_path(),
-    meson.current_build_dir() / 'zrythm.gresources.xml'
+    meson.current_build_dir() / 'shitstudio.gresources.xml'
     ])
 
-zrythm_resources = gnome.compile_resources (
-  'zrythm-resources',
-  zrythm_gresources_xml,
+shitstudio_resources = gnome.compile_resources (
+  'shitstudio-resources',
+  shitstudio_gresources_xml,
   dependencies: [ appdata_file, ui_files, ],
   source_dir: [ meson.current_source_dir (), meson.current_build_dir (), ],
-  c_name: 'zrythm',
+  c_name: 'shitstudio',
 )

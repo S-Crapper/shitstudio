@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -24,7 +24,7 @@
  * ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef _WOE32
 
@@ -40,7 +40,7 @@
 #  include "project.h"
 #  include "settings/settings.h"
 #  include "utils/ui.h"
-#  include "zrythm_app.h"
+#  include "shitstudio_app.h"
 
 #  include <glib/gi18n.h>
 #  include <gtk/gtk.h>

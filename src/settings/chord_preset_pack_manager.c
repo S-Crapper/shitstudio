@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2022-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2022-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/backend/event.h"
 #include "gui/backend/event_manager.h"
@@ -8,7 +8,7 @@
 #include "utils/error.h"
 #include "utils/io.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -18,10 +18,10 @@
 static char *
 get_user_packs_path (void)
 {
-  char * zrythm_dir = zrythm_get_dir (ZRYTHM_DIR_USER_TOP);
-  g_return_val_if_fail (zrythm_dir, NULL);
+  char * shitstudio_dir = shitstudio_get_dir (SHITSTUDIO_DIR_USER_TOP);
+  g_return_val_if_fail (shitstudio_dir, NULL);
 
-  return g_build_filename (zrythm_dir, USER_PACKS_DIR_NAME, NULL);
+  return g_build_filename (shitstudio_dir, USER_PACKS_DIR_NAME, NULL);
 }
 
 static bool
@@ -403,7 +403,7 @@ chord_preset_pack_manager_new (bool scan_for_packs)
   /* add standard preset packs */
   add_standard_packs (self);
 
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
       /* add user preset packs */
       char * main_path = get_user_packs_path ();

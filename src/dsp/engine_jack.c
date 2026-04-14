@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #ifdef HAVE_JACK
 
@@ -26,7 +26,7 @@
 #  include "utils/object_pool.h"
 #  include "utils/string.h"
 #  include "utils/ui.h"
-#  include "zrythm_app.h"
+#  include "shitstudio_app.h"
 
 #  include <glib/gi18n.h>
 #  include <gtk/gtk.h>
@@ -101,7 +101,7 @@ static void
 process_change_request (AudioEngine * self)
 {
   /* process immediately if gtk thread */
-  if (g_thread_self () == zrythm_app->gtk_thread)
+  if (g_thread_self () == shitstudio_app->gtk_thread)
     {
       engine_process_events (self);
     }
@@ -172,7 +172,7 @@ engine_jack_buffer_size_cb (uint32_t nframes, AudioEngine * self)
   ENGINE_EVENTS_PUSH (AUDIO_ENGINE_EVENT_BUFFER_SIZE_CHANGE, NULL, nframes, 0.f);
 
   /* process immediately if gtk thread */
-  if (g_thread_self () == zrythm_app->gtk_thread)
+  if (g_thread_self () == shitstudio_app->gtk_thread)
     {
       engine_process_events (self);
     }
@@ -344,7 +344,7 @@ shutdown_cb (void * arg)
 {
   g_warning ("Jack shutting down...");
 
-  if (ZRYTHM_HAVE_UI && MAIN_WINDOW)
+  if (SHITSTUDIO_HAVE_UI && MAIN_WINDOW)
     {
       char * msg = _ ("JACK has shut down");
       ui_show_error_message ("Error", msg);
@@ -386,7 +386,7 @@ port_connect_cb (jack_port_id_t a, jack_port_id_t b, int connect, void * arg)
     "JACK: port '%s' %sconnected %s '%s'", jack_port_name (jport_a),
     connect ? "" : "dis", connect ? "to" : "from", jack_port_name (jport_b));
 
-  /* if port was disconnected from one of Zrythm's
+  /* if port was disconnected from one of Shitstudio's
    * tracked hardware ports, set it as deactivated
    * so it can be force-activated next scan */
   if (!connect)
@@ -437,7 +437,7 @@ engine_jack_set_transport_type (
   AudioEngine *                self,
   AudioEngineJackTransportType type)
 {
-  if (!ZRYTHM_TESTING)
+  if (!SHITSTUDIO_TESTING)
     {
       g_settings_set_enum (S_UI, "jack-transport-type", type);
     }
@@ -518,9 +518,9 @@ engine_jack_setup (AudioEngine * self)
   const char *   client_name = PROGRAM_NAME;
   const char *   server_name = NULL;
   jack_options_t options = JackNoStartServer;
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
-      server_name = "zrythm-pipewire-0";
+      server_name = "shitstudio-pipewire-0";
       options = options | JackServerName;
     }
   jack_status_t status;
@@ -569,7 +569,7 @@ engine_jack_setup (AudioEngine * self)
 
   engine_jack_set_transport_type (
     self,
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? AUDIO_ENGINE_JACK_TRANSPORT_CLIENT
       : g_settings_get_enum (S_UI, "jack-transport-type"));
 
@@ -661,7 +661,7 @@ engine_jack_tear_down (AudioEngine * self)
 bool
 engine_jack_reconnect_monitor (AudioEngine * self, bool left, GError ** error)
 {
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     return true;
 
   gchar ** devices =

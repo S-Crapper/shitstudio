@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-test-config.h"
+#include "shitstudio-test-config.h"
 
 #include "actions/tracklist_selections.h"
 #include "dsp/midi_region.h"
@@ -10,16 +10,16 @@
 #include "project.h"
 #include "utils/flags.h"
 #include "utils/io.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include "tests/helpers/project.h"
-#include "tests/helpers/zrythm.h"
+#include "tests/helpers/shitstudio.h"
 
 #if 0
 static void
 test_port_disconnect (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Port * port =
     port_new_with_type (
@@ -70,13 +70,13 @@ test_port_disconnect (void)
   g_assert_cmpint (
     port->dest_enabled[0], ==, 1);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 static void
 test_serialization (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   char * yaml = NULL;
   yaml_set_log_level (CYAML_LOG_DEBUG);
@@ -147,14 +147,14 @@ test_serialization (void)
   port_free (port3);
   port_free (deserialized_port);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 #endif
 
 static void
 test_get_hash (void)
 {
-  test_helper_zrythm_init ();
+  test_helper_shitstudio_init ();
 
   Port * port1 = port_new_with_type (TYPE_AUDIO, FLOW_OUTPUT, "test-port");
   Port * port2 = port_new_with_type (TYPE_AUDIO, FLOW_OUTPUT, "test-port");
@@ -178,7 +178,7 @@ test_get_hash (void)
   port_free (port2);
   port_free (port3);
 
-  test_helper_zrythm_cleanup ();
+  test_helper_shitstudio_cleanup ();
 }
 
 int

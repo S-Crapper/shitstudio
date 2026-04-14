@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #include "gui/backend/clip_editor.h"
 #include "gui/widgets/arranger.h"
@@ -21,7 +21,7 @@
 #include "project.h"
 #include "utils/flags.h"
 #include "utils/resources.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 G_DEFINE_TYPE (ClipEditorWidget, clip_editor_widget, GTK_TYPE_BOX)
 
@@ -115,7 +115,7 @@ clip_editor_widget_navigate_to_region_start (
     {
       /* execute the best fit action to center contents */
       GAction * action =
-        g_action_map_lookup_action (G_ACTION_MAP (zrythm_app), "best-fit");
+        g_action_map_lookup_action (G_ACTION_MAP (shitstudio_app), "best-fit");
       GVariant * var = g_variant_new_string ("editor");
       g_action_activate (action, var);
     }

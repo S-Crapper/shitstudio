@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020, 2022, 2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022, 2024 Alexandros Theodotou <alex@shitstudio.org>
 .. SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-.. This is part of the Zrythm Manual.
+.. This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 .. _automation-editor:
@@ -17,7 +17,7 @@ region is selected.
 
 The automation arranger contains automation points
 drawn as circles and curves connecting them. During
-playback, Zrythm will interpolate the value of the
+playback, Shitstudio will interpolate the value of the
 control being automated based on the curve.
 
 Curves can be dragged up or down to change their `curviness`.

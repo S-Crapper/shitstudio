@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2021, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2021, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -19,12 +19,12 @@
  */
 // clang-format on
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include "utils/curl.h"
 #include "utils/env.h"
 #include "utils/objects.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib.h>
 
@@ -81,7 +81,7 @@ z_curl_get_page_contents (const char * url, int timeout, GError ** error)
   curl_easy_setopt (curl, CURLOPT_WRITEFUNCTION, curl_to_string);
   curl_easy_setopt (curl, CURLOPT_WRITEDATA, page_str);
   curl_easy_setopt (curl, CURLOPT_TIMEOUT, timeout);
-  curl_easy_setopt (curl, CURLOPT_USERAGENT, "zrythm-daw/" PACKAGE_VERSION);
+  curl_easy_setopt (curl, CURLOPT_USERAGENT, "shitstudio-daw/" PACKAGE_VERSION);
 
   char * page = NULL;
   res = curl_easy_perform (curl);
@@ -224,7 +224,7 @@ z_curl_post_json_no_auth (
   curl_easy_setopt (curl, CURLOPT_WRITEFUNCTION, curl_to_string);
   curl_easy_setopt (curl, CURLOPT_WRITEDATA, response);
   curl_easy_setopt (curl, CURLOPT_TIMEOUT, timeout);
-  curl_easy_setopt (curl, CURLOPT_USERAGENT, "zrythm-daw/" PACKAGE_VERSION);
+  curl_easy_setopt (curl, CURLOPT_USERAGENT, "shitstudio-daw/" PACKAGE_VERSION);
 #if 0
   curl_easy_setopt (curl, CURLOPT_VERBOSE, 1L);
 #endif
@@ -334,7 +334,7 @@ char *
 z_curl_get_page_contents_finish (GAsyncResult * res, GError ** error)
 {
   g_debug ("finished getting page contents");
-  g_return_val_if_fail (g_task_is_valid (res, zrythm_app), NULL);
+  g_return_val_if_fail (g_task_is_valid (res, shitstudio_app), NULL);
   return (char *) g_task_propagate_pointer ((GTask *) res, error);
 }
 
@@ -345,7 +345,7 @@ z_curl_get_page_contents_async (
   GAsyncReadyCallback callback,
   gpointer            callback_data)
 {
-  GTask *         task = g_task_new (zrythm_app, NULL, callback, callback_data);
+  GTask *         task = g_task_new (shitstudio_app, NULL, callback, callback_data);
   ZCurlTaskData * task_data = object_new (ZCurlTaskData);
   task_data->url = url;
   task_data->timeout_sec = timeout_sec;

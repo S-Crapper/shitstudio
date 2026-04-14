@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020, 2022-2024 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022-2024 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Timeline
@@ -10,7 +10,7 @@ Overview
 --------
 
 Editing in the timeline is the most common workflow
-inside Zrythm. The timeline section consists of the
+inside Shitstudio. The timeline section consists of the
 :ref:`tracklist <tracks/tracklist:Tracklist>` on the left and the ruler/arranger on the
 right, along with a timeline-specific toolbar at the
 top.

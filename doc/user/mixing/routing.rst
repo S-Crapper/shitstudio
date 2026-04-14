@@ -1,6 +1,6 @@
-.. SPDX-FileCopyrightText: © 2020, 2022 Alexandros Theodotou <alex@zrythm.org>
+.. SPDX-FileCopyrightText: © 2020, 2022 Alexandros Theodotou <alex@shitstudio.org>
    SPDX-License-Identifier: GFDL-1.3-invariants-or-later
-   This is part of the Zrythm Manual.
+   This is part of the Shitstudio Manual.
    See the file index.rst for copying conditions.
 
 Routing
@@ -38,9 +38,9 @@ section in the track inspector explained in
 :ref:`track-sends`.
 
 .. note:: Some other DAWs use the term `bus` to
-   refer to what Zrythm refers to as `group`.
+   refer to what Shitstudio refers to as `group`.
    Please keep this in mind if you are coming from
-   other DAWs as they are different things in Zrythm.
+   other DAWs as they are different things in Shitstudio.
 
 Sidechaining
 ------------

@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2018-2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 /**
  * \file
@@ -10,7 +10,7 @@
 #ifndef __PLUGINS_PLUGIN_DESCRIPTOR_H__
 #define __PLUGINS_PLUGIN_DESCRIPTOR_H__
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdbool.h>
 
@@ -425,7 +425,7 @@ plugin_descriptor_get_min_bridge_mode (const PluginDescriptor * self);
  * be whitelisted.
  *
  * Non-whitelisted plugins will run in full bridge mode. This
- * is to prevent crashes when Zrythm is not at fault.
+ * is to prevent crashes when Shitstudio is not at fault.
  *
  * These must all be free-software plugins so that they can
  * be debugged if issues arise.

@@ -1,6 +1,6 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
 // SPDX-FileCopyrightText: © 2020 Ryan Gonzalez <rymg19 at gmail dot com>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 /*
  * This file incorporates work covered by the following copyright and
  * permission notice:
@@ -27,7 +27,7 @@
  * ---
  */
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <math.h>
 #include <signal.h>
@@ -77,8 +77,8 @@
 #include "utils/objects.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm.h"
-#include "zrythm_app.h"
+#include "shitstudio.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 #include <gtk/gtk.h>
@@ -107,7 +107,7 @@ engine_audio_backend_to_string (AudioBackend backend)
 void
 engine_set_buffer_size (AudioEngine * self, uint32_t buf_size)
 {
-  g_return_if_fail (g_thread_self () == zrythm_app->gtk_thread);
+  g_return_if_fail (g_thread_self () == shitstudio_app->gtk_thread);
 
   g_message ("request to set engine buffer size to %u", buf_size);
 
@@ -141,7 +141,7 @@ engine_update_frames_per_tick (
   bool                update_from_ticks,
   bool                bpm_change)
 {
-  if (g_thread_self () == zrythm_app->gtk_thread)
+  if (g_thread_self () == shitstudio_app->gtk_thread)
     {
       g_message (
         "updating frames per tick: beats per bar %d, bpm %f, sample rate %u",
@@ -241,7 +241,7 @@ int
 engine_process_events (AudioEngine * self)
 {
   g_return_val_if_fail (
-    g_thread_self () == zrythm_app->gtk_thread, G_SOURCE_REMOVE);
+    g_thread_self () == shitstudio_app->gtk_thread, G_SOURCE_REMOVE);
 
   if (self->exporting)
     {
@@ -473,7 +473,7 @@ engine_pre_setup (AudioEngine * self)
     }
   if (ret)
     {
-      if (ZRYTHM_HAVE_UI && !ZRYTHM_TESTING)
+      if (SHITSTUDIO_HAVE_UI && !SHITSTUDIO_TESTING)
         {
           ui_show_message_printf (
             _ ("Backend Initialization Failed"),
@@ -550,7 +550,7 @@ setup_dummy_midi:
     }
   if (mret)
     {
-      if (!ZRYTHM_TESTING)
+      if (!SHITSTUDIO_TESTING)
         {
           ui_show_message_printf (
             _ ("Backend Initialization Failed"),
@@ -651,14 +651,14 @@ init_common (AudioEngine * self)
 
   /* get audio backend */
   AudioBackend ab_code = AUDIO_BACKEND_DUMMY;
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       ab_code =
-        ZRYTHM->use_pipewire_in_tests ? AUDIO_BACKEND_JACK : AUDIO_BACKEND_DUMMY;
+        SHITSTUDIO->use_pipewire_in_tests ? AUDIO_BACKEND_JACK : AUDIO_BACKEND_DUMMY;
     }
-  else if (zrythm_app->audio_backend)
+  else if (shitstudio_app->audio_backend)
     {
-      ab_code = engine_audio_backend_from_string (zrythm_app->audio_backend);
+      ab_code = engine_audio_backend_from_string (shitstudio_app->audio_backend);
     }
   else
     {
@@ -725,14 +725,14 @@ init_common (AudioEngine * self)
 
   /* get midi backend */
   MidiBackend mb_code = MIDI_BACKEND_DUMMY;
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       mb_code =
-        ZRYTHM->use_pipewire_in_tests ? MIDI_BACKEND_JACK : MIDI_BACKEND_DUMMY;
+        SHITSTUDIO->use_pipewire_in_tests ? MIDI_BACKEND_JACK : MIDI_BACKEND_DUMMY;
     }
-  else if (zrythm_app->midi_backend)
+  else if (shitstudio_app->midi_backend)
     {
-      mb_code = engine_midi_backend_from_string (zrythm_app->midi_backend);
+      mb_code = engine_midi_backend_from_string (shitstudio_app->midi_backend);
     }
   else
     {
@@ -781,7 +781,7 @@ init_common (AudioEngine * self)
       break;
     }
 
-  if (backend_reset_to_dummy && !ZRYTHM_TESTING)
+  if (backend_reset_to_dummy && !SHITSTUDIO_TESTING)
     {
       ui_show_message_printf (
         _ ("Selected Backend Not Found"),
@@ -795,11 +795,11 @@ init_common (AudioEngine * self)
     }
 
   self->pan_law =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? PAN_LAW_MINUS_3DB
       : (PanLaw) g_settings_get_enum (S_P_DSP_PAN, "pan-law");
   self->pan_algo =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? PAN_ALGORITHM_SINE_LAW
       : (PanAlgorithm) g_settings_get_enum (S_P_DSP_PAN, "pan-algorithm");
 
@@ -1210,7 +1210,7 @@ engine_activate (AudioEngine * self, bool activate)
 
   self->activated = activate;
 
-  if (ZRYTHM_HAVE_UI && PROJECT->loaded)
+  if (SHITSTUDIO_HAVE_UI && PROJECT->loaded)
     {
       EVENTS_PUSH (ET_ENGINE_ACTIVATE_CHANGED, NULL);
     }
@@ -1377,7 +1377,7 @@ engine_process_prepare (AudioEngine * self, nframes_t nframes)
 
   if (self->transport->play_state == PLAYSTATE_PAUSE_REQUESTED)
     {
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         {
           g_message ("pause requested handled");
         }
@@ -1437,7 +1437,7 @@ engine_process_prepare (AudioEngine * self, nframes_t nframes)
 
   if (!lock_acquired && !self->exporting)
     {
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         g_message (
           "port operation lock is busy, skipping "
           "cycle...");
@@ -1511,7 +1511,7 @@ receive_midi_events (AudioEngine * self, uint32_t nframes, int print)
 int
 engine_process (AudioEngine * self, const nframes_t total_frames_to_process)
 {
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       /*g_debug (*/
       /*"engine process started. total frames to "*/
@@ -1592,7 +1592,7 @@ engine_process (AudioEngine * self, const nframes_t total_frames_to_process)
     {
       nframes_t num_preroll_frames =
         MIN (total_frames_remaining, self->remaining_latency_preroll);
-      if (ZRYTHM_TESTING)
+      if (SHITSTUDIO_TESTING)
         {
           if (num_preroll_frames > 0)
             {
@@ -1743,7 +1743,7 @@ finalize_processing:
 
   g_atomic_int_set (&self->cycle_running, 0);
 
-  if (ZRYTHM_TESTING)
+  if (SHITSTUDIO_TESTING)
     {
       /*g_debug ("engine process ended...");*/
     }

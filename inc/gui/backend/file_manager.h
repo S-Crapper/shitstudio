@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2019-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
 #ifndef __GUI_BACKEND_FILE_MANAGER_H__
 #define __GUI_BACKEND_FILE_MANAGER_H__
@@ -25,13 +25,13 @@ typedef enum FileManagerSpecialLocation
   FILE_MANAGER_DRIVE,
 } FileManagerSpecialLocation;
 
-#define FILE_MANAGER (ZRYTHM->file_manager)
+#define FILE_MANAGER (SHITSTUDIO->file_manager)
 
 /**
  * Locations to be used in the file browser.
  *
  * These are to be saved/updated every time there are changes and reloaded when
- * Zrythm starts.
+ * Shitstudio starts.
  *
  * Label is the visible part and path is the actual path.
  * Eg. "Home" -> /home/user

@@ -1,6 +1,6 @@
 // clang-format off
-// SPDX-FileCopyrightText: © 2020-2021, 2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2021, 2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 // clang-format on
 
 #include "dsp/port.h"
@@ -134,6 +134,6 @@ static void
 port_info_dialog_widget_init (PortInfoDialogWidget * self)
 {
   gtk_window_set_title (GTK_WINDOW (self), _ ("Port Info"));
-  gtk_window_set_icon_name (GTK_WINDOW (self), "zrythm");
+  gtk_window_set_icon_name (GTK_WINDOW (self), "shitstudio");
   gtk_window_set_default_size (GTK_WINDOW (self), 480, -1);
 }

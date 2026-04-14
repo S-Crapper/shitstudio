@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2018-2023 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <stdio.h>
 
@@ -33,7 +33,7 @@
 #include "utils/progress_info.h"
 #include "utils/string.h"
 #include "utils/ui.h"
-#include "zrythm_app.h"
+#include "shitstudio_app.h"
 
 #include <glib/gi18n.h>
 
@@ -298,7 +298,7 @@ export_audio (ExportSettings * info)
         AUDIO_ENGINE, AUDIO_ENGINE_NO_JACK_TRANSPORT);
 
       /* FIXME this is not how freewheeling should
-       * work. see https://todo.sr.ht/~alextee/zrythm-feature/371 */
+       * work. see https://todo.sr.ht/~alextee/shitstudio-feature/371 */
 #  if 0
       g_message ("setting freewheel on");
       jack_set_freewheel (
@@ -472,7 +472,7 @@ export_audio (ExportSettings * info)
   if (AUDIO_ENGINE->audio_backend == AUDIO_BACKEND_JACK)
     {
       /* FIXME this is not how freewheeling should
-       * work. see https://todo.sr.ht/~alextee/zrythm-feature/371 */
+       * work. see https://todo.sr.ht/~alextee/shitstudio-feature/371 */
 #  if 0
       g_message ("setting freewheel off");
       jack_set_freewheel (
@@ -645,7 +645,7 @@ export_settings_set_bounce_defaults (
       break;
     case EXPORT_MODE_TRACKS:
       self->disable_after_bounce =
-        ZRYTHM_TESTING
+        SHITSTUDIO_TESTING
           ? false
           : g_settings_get_boolean (S_UI, "disable-after-bounce");
       /* fallthrough */
@@ -662,14 +662,14 @@ export_settings_set_bounce_defaults (
     }
   position_add_ms (
     &self->custom_end,
-    ZRYTHM_TESTING ? 100 : g_settings_get_int (S_UI, "bounce-tail"));
+    SHITSTUDIO_TESTING ? 100 : g_settings_get_int (S_UI, "bounce-tail"));
 
   self->bounce_step =
-    ZRYTHM_TESTING
+    SHITSTUDIO_TESTING
       ? BOUNCE_STEP_POST_FADER
       : g_settings_get_enum (S_UI, "bounce-step");
   self->bounce_with_parents =
-    ZRYTHM_TESTING ? true : g_settings_get_boolean (S_UI, "bounce-with-parents");
+    SHITSTUDIO_TESTING ? true : g_settings_get_boolean (S_UI, "bounce-with-parents");
 
   if (filepath)
     {
@@ -678,7 +678,7 @@ export_settings_set_bounce_defaults (
     }
   else
     {
-      char *       tmp_dir = g_dir_make_tmp ("zrythm_bounce_XXXXXX", NULL);
+      char *       tmp_dir = g_dir_make_tmp ("shitstudio_bounce_XXXXXX", NULL);
       const char * ext = export_format_to_ext (self->format);
       char         filename[800];
       sprintf (filename, "%s.%s", bounce_name, ext);

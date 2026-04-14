@@ -1,13 +1,13 @@
-// SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@zrythm.org>
-// SPDX-License-Identifier: LicenseRef-ZrythmLicense
+// SPDX-FileCopyrightText: © 2020-2021 Alexandros Theodotou <alex@shitstudio.org>
+// SPDX-License-Identifier: LicenseRef-ShitstudioLicense
 
-#include "zrythm-config.h"
+#include "shitstudio-config.h"
 
 #include <math.h>
 
 #include "utils/dsp.h"
 #include "utils/math.h"
-#include "zrythm.h"
+#include "shitstudio.h"
 
 #include <gtk/gtk.h>
 
@@ -23,7 +23,7 @@ dsp_min (float * buf, size_t size)
 {
   float min = 1000.f;
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       min = lsp_dsp_min (buf, size);
     }
@@ -52,7 +52,7 @@ dsp_max (float * buf, size_t size)
 {
   float max = -1000.f;
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       max = lsp_dsp_max (buf, size);
     }
@@ -87,7 +87,7 @@ dsp_mix_add2 (
   size_t        size)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_mix_add2 (dest, src1, src2, k1, k2, size);
     }
@@ -126,7 +126,7 @@ dsp_linear_fade_in_from (
   float   fade_from_multiplier)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_lin_inter_mul2 (
         dest, 0, fade_from_multiplier, total_frames_to_fade, 1.f, start_offset,
@@ -167,7 +167,7 @@ dsp_linear_fade_out_to (
   float   fade_to_multiplier)
 {
 #ifdef HAVE_LSP_DSP
-  if (ZRYTHM_USE_OPTIMIZED_DSP)
+  if (SHITSTUDIO_USE_OPTIMIZED_DSP)
     {
       lsp_dsp_lin_inter_mul2 (
         dest, 0, 1.f, total_frames_to_fade, fade_to_multiplier, start_offset,
